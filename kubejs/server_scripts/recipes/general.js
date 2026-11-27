@@ -1,3 +1,65 @@
+// 下面这些 modifyResult 回调必须定义在脚本顶层，不要写回 ServerEvents.recipes 的回调内部。
+// 原因：配方会长期持有这些回调；写在内部的箭头函数会连同外层作用域里的 event 一起被持有，
+// 整个配方事件对象（实测约 50 MB）在加载完成后就无法释放。需要用到外层变量时，用下面 saSphereConvertModifyResult 那样的工厂函数传进来。
+let starChartModifyResult = (grid, result) => {
+    let targetDimension = '';
+
+    for (let slot = 0; slot < 9; slot++) {
+        let fragment = grid.get(slot);
+        let dimension = fragment.nbt ? String(fragment.nbt.getString('dimension')) : '';
+        if (!dimension) return Item.of('minecraft:air');
+
+        if (!targetDimension) {
+            targetDimension = dimension;
+        } else if (dimension !== targetDimension) {
+            return Item.of('minecraft:air');
+        }
+    }
+
+    result.getOrCreateTag().putString('dimension', targetDimension);
+    return result;
+};
+
+let jadeToSoulModifyResult = (grid, result) => {
+    let bloodJade = grid.find('slashblade_sendims:blood_jade');
+    if (bloodJade && bloodJade.nbt) {
+        let count = Math.floor(bloodJade.nbt.getInt('sbsd.bj.kill_count') / 15);
+        count = Math.max(1, Math.min(56, count));
+        return Item.of('slashblade:proudsoul_tiny', count);
+    }
+
+    return result;
+};
+
+let jadeToMarrowModifyResult = (grid, result) => {
+    let bloodJade = grid.find('slashblade_sendims:blood_jade');
+    if (!bloodJade || !bloodJade.nbt) return Item.of('minecraft:air');
+    let kills = bloodJade.nbt.getInt('sbsd.bj.kill_count');
+    if (kills <= 0) return Item.of('minecraft:air');
+    let marrow = Item.of('slashblade_sendims:blood_marrow');
+    marrow.getOrCreateTag().putInt('sbsd.bm.proud_soul', Math.min(200000, kills * 10));
+    return marrow;
+};
+
+let principleCopySasModifyResult = (grid, result) => {
+    let principle = grid.find('slashblade_sendims:principle_of_sword_arts');
+    if (principle && principle.nbt &&
+        principle.nbt.principle_of_sword_arts && principle.nbt.principle_of_sword_arts.item_list) {
+        result.getOrCreateTag().item_list = principle.nbt.principle_of_sword_arts.item_list;
+    }
+
+    return result;
+};
+
+let saSphereConvertModifyResult = to => (grid, result) => {
+    let sphere = grid.find('slashblade:proudsoul_sphere');
+    if (!sphere || !sphere.nbt) return result;
+    let converted = sphere.copy();
+    converted.setCount(1);
+    converted.getOrCreateTag().putString('SpecialAttackType', to);
+    return converted;
+};
+
 ServerEvents.recipes(event => {
     event.shapeless('kubejs:difficulty_selector', [
         'minecraft:book',
@@ -44,66 +106,24 @@ ServerEvents.recipes(event => {
     ], {
         F: 'kubejs:star_chart_fragment'
     })
-        .modifyResult((grid, result) => {
-            let targetDimension = '';
-
-            for (let slot = 0; slot < 9; slot++) {
-                let fragment = grid.get(slot);
-                let dimension = fragment.nbt ? String(fragment.nbt.getString('dimension')) : '';
-                if (!dimension) return Item.of('minecraft:air');
-
-                if (!targetDimension) {
-                    targetDimension = dimension;
-                } else if (dimension !== targetDimension) {
-                    return Item.of('minecraft:air');
-                }
-            }
-
-            result.getOrCreateTag().putString('dimension', targetDimension);
-            return result;
-        })
+        .modifyResult(starChartModifyResult)
         .id('sdbf:star_chart')
 
     event.shapeless('slashblade:proudsoul_tiny',
         [Item.of('slashblade_sendims:blood_jade')])
-        .modifyResult((grid, result) => {
-            let bloodJade = grid.find('slashblade_sendims:blood_jade');
-            if (bloodJade && bloodJade.nbt) {
-                let count = Math.floor(bloodJade.nbt.getInt('sbsd.bj.kill_count') / 15);
-                count = Math.max(1, Math.min(56, count));
-                return Item.of('slashblade:proudsoul_tiny', count);
-            }
-
-            return result;
-        })
+        .modifyResult(jadeToSoulModifyResult)
         .id("sdbf:jade_to_soul")
 
 
     event.shapeless('slashblade_sendims:blood_marrow',
         ['slashblade_sendims:blood_jade', 'slashblade:proudsoul_tiny'])
-        .modifyResult((grid, result) => {
-            let bloodJade = grid.find('slashblade_sendims:blood_jade');
-            if (!bloodJade || !bloodJade.nbt) return Item.of('minecraft:air');
-            let kills = bloodJade.nbt.getInt('sbsd.bj.kill_count');
-            if (kills <= 0) return Item.of('minecraft:air');
-            let marrow = Item.of('slashblade_sendims:blood_marrow');
-            marrow.getOrCreateTag().putInt('sbsd.bm.proud_soul', Math.min(200000, kills * 10));
-            return marrow;
-        })
+        .modifyResult(jadeToMarrowModifyResult)
         .id("sdbf:jade_to_marrow")
 
     event.shapeless('slashblade:proudsoul_sphere',
         ['slashblade_sendims:principle_of_sword_arts', 'slashblade:proudsoul_sphere'])
         .keepIngredient('slashblade_sendims:principle_of_sword_arts')
-        .modifyResult((grid, result) => {
-            let principle = grid.find('slashblade_sendims:principle_of_sword_arts');
-            if (principle && principle.nbt &&
-                principle.nbt.principle_of_sword_arts && principle.nbt.principle_of_sword_arts.item_list) {
-                result.getOrCreateTag().item_list = principle.nbt.principle_of_sword_arts.item_list;
-            }
-
-            return result;
-        })
+        .modifyResult(principleCopySasModifyResult)
         .id("sdbf:principle_of_sword_arts_copy_sas")
 
     // SA 宝珠：原版 SA 与对应的弹药 SA 可通过合成互相转换，宝珠上的其他 NBT 保留
@@ -115,14 +135,7 @@ ServerEvents.recipes(event => {
     let saSphere = sa => Item.of('slashblade:proudsoul_sphere', `{SpecialAttackType:"${sa}"}`)
     let addSaSphereConversion = (from, to, recipeId) => {
         event.shapeless(saSphere(to), [saSphere(from).weakNBT()])
-            .modifyResult((grid, result) => {
-                let sphere = grid.find('slashblade:proudsoul_sphere')
-                if (!sphere || !sphere.nbt) return result
-                let converted = sphere.copy()
-                converted.setCount(1)
-                converted.getOrCreateTag().putString('SpecialAttackType', to)
-                return converted
-            })
+            .modifyResult(saSphereConvertModifyResult(to))
             .id(recipeId)
     }
     saAmmoPairs.forEach(pair => {

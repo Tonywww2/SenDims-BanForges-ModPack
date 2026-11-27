@@ -541,6 +541,12 @@
 		}
 		{
 			dependencies: ["5189F5C67CC54B72"]
+			description: [
+				"&e潜行+右键&r打开扫描器，把&b扫描模块&r放进模块栏；然后&e按住右键&r，等进度走完，周围的目标就会透过方块短暂地显示出来。"
+				"每装一个模块就多扫描一类目标，例如矿石、生物、流体、箱子；&b范围模块&r可以扩大扫描范围。"
+				""
+				"最简单的充电方法是使用 Ad Astra 的&b燃煤发电机&r：把扫描器放进发电机的充电槽，发电时就会给它充电。"
+			]
 			id: "1AD9019A80B12C4E"
 			quest_enhance_disable_scroll_paging: false
 			shape: "diamond"

@@ -41,6 +41,13 @@ let omniValidCarrier = (stack, check) => {
     }
 };
 
+// 定义在脚本顶层：写在 ServerEvents.recipes 回调内部的箭头函数会连同外层作用域里的 event 一起被配方长期持有，
+// 配方事件对象在加载完成后就无法释放（说明见 general.js 顶部）。
+let omniCarrierModifyResult = (carrierId, check) => (grid, result) => {
+    let carrier = grid.find(carrierId);
+    return omniValidCarrier(carrier, check) ? result : Item.of('minecraft:air');
+};
+
 ServerEvents.recipes(event => {
     // 祭坛附魔加工 (aether_01)
     event.custom({
@@ -3567,128 +3574,89 @@ ServerEvents.recipes(event => {
         throw new Error('Missing omni carrier or output: aether_08');
     }
     event.shapeless("kubejs:omni_aether_08", ["aether_redux:infused_veridium_axe", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("aether_redux:infused_veridium_axe");
-            return omniValidCarrier(carrier, "none") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/aether_08_pack");
+        .modifyResult(omniCarrierModifyResult("aether_redux:infused_veridium_axe", "none")).id("sdbf:omni_alloy/aether_08_pack");
 
     // mana_10: 吸收效果的完整植物酿造药水瓶，至少四口剩余次数。
     if (Item.of("botania:brew_vial").isEmpty() || Item.of("kubejs:omni_mana_10").isEmpty()) {
         throw new Error('Missing omni carrier or output: mana_10');
     }
     event.shapeless("kubejs:omni_mana_10", ["botania:brew_vial", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("botania:brew_vial");
-            return omniValidCarrier(carrier, "brew_absorption") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/mana_10_pack");
+        .modifyResult(omniCarrierModifyResult("botania:brew_vial", "brew_absorption")).id("sdbf:omni_alloy/mana_10_pack");
 
     // engineering_12: 沿用原生加工产物，装配时消耗实物。
     if (Item.of("kubejs:charged_soul_filter").isEmpty() || Item.of("kubejs:omni_engineering_12").isEmpty()) {
         throw new Error('Missing omni carrier or output: engineering_12');
     }
     event.shapeless("kubejs:omni_engineering_12", ["kubejs:charged_soul_filter", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("kubejs:charged_soul_filter");
-            return omniValidCarrier(carrier, "none") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/engineering_12_pack");
+        .modifyResult(omniCarrierModifyResult("kubejs:charged_soul_filter", "none")).id("sdbf:omni_alloy/engineering_12_pack");
 
     // pneumatic_16: 必须在紫外灯箱曝光至 100%，未曝光或部分曝光板不能封装。
     if (Item.of("pneumaticcraft:unassembled_pcb").isEmpty() || Item.of("kubejs:omni_pneumatic_16").isEmpty()) {
         throw new Error('Missing omni carrier or output: pneumatic_16');
     }
     event.shapeless("kubejs:omni_pneumatic_16", ["pneumaticcraft:unassembled_pcb", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("pneumaticcraft:unassembled_pcb");
-            return omniValidCarrier(carrier, "uv_full") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/pneumatic_16_pack");
+        .modifyResult(omniCarrierModifyResult("pneumaticcraft:unassembled_pcb", "uv_full")).id("sdbf:omni_alloy/pneumatic_16_pack");
 
     // pneumatic_17: 消耗原生蚀刻成功的空白 PCB；完全曝光后蚀刻避免失败。
     if (Item.of("pneumaticcraft:empty_pcb").isEmpty() || Item.of("kubejs:omni_pneumatic_17").isEmpty()) {
         throw new Error('Missing omni carrier or output: pneumatic_17');
     }
     event.shapeless("kubejs:omni_pneumatic_17", ["pneumaticcraft:empty_pcb", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("pneumaticcraft:empty_pcb");
-            return omniValidCarrier(carrier, "none") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/pneumatic_17_pack");
+        .modifyResult(omniCarrierModifyResult("pneumaticcraft:empty_pcb", "none")).id("sdbf:omni_alloy/pneumatic_17_pack");
 
     // nuclear_22: 消耗固体裂变的原生乏燃料，后续在燃料后处理机继续处理。
     if (Item.of("nuclearcraft:depleted_fuel_americium_hea_242").isEmpty() || Item.of("kubejs:omni_nuclear_22").isEmpty()) {
         throw new Error('Missing omni carrier or output: nuclear_22');
     }
     event.shapeless("kubejs:omni_nuclear_22", ["nuclearcraft:depleted_fuel_americium_hea_242", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("nuclearcraft:depleted_fuel_americium_hea_242");
-            return omniValidCarrier(carrier, "none") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/nuclear_22_pack");
+        .modifyResult(omniCarrierModifyResult("nuclearcraft:depleted_fuel_americium_hea_242", "none")).id("sdbf:omni_alloy/nuclear_22_pack");
 
     // nuclear_23: 消耗熔盐反应堆的原生乏燃料载体。
     if (Item.of("nuclearcraft:depleted_fuel_americium_hea_242_tr").isEmpty() || Item.of("kubejs:omni_nuclear_23").isEmpty()) {
         throw new Error('Missing omni carrier or output: nuclear_23');
     }
     event.shapeless("kubejs:omni_nuclear_23", ["nuclearcraft:depleted_fuel_americium_hea_242_tr", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("nuclearcraft:depleted_fuel_americium_hea_242_tr");
-            return omniValidCarrier(carrier, "none") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/nuclear_23_pack");
+        .modifyResult(omniCarrierModifyResult("nuclearcraft:depleted_fuel_americium_hea_242_tr", "none")).id("sdbf:omni_alloy/nuclear_23_pack");
 
     // precision_15: 单件刀胚在有水炼药锅中淬火，消耗一层水后封装。
     if (Item.of("last_smith:blade_unfinished_4").isEmpty() || Item.of("kubejs:omni_precision_15").isEmpty()) {
         throw new Error('Missing omni carrier or output: precision_15');
     }
     event.shapeless("kubejs:omni_precision_15", ["last_smith:blade_unfinished_4", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("last_smith:blade_unfinished_4");
-            return omniValidCarrier(carrier, "none") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/precision_15_pack");
+        .modifyResult(omniCarrierModifyResult("last_smith:blade_unfinished_4", "none")).id("sdbf:omni_alloy/precision_15_pack");
 
     // precision_08: 显影胶卷至少保留一帧真实拍摄数据，空胶卷不能封装。
     if (Item.of("exposure:developed_black_and_white_film").isEmpty() || Item.of("kubejs:omni_precision_08").isEmpty()) {
         throw new Error('Missing omni carrier or output: precision_08');
     }
     event.shapeless("kubejs:omni_precision_08", ["exposure:developed_black_and_white_film", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("exposure:developed_black_and_white_film");
-            return omniValidCarrier(carrier, "developed_film") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/precision_08_pack");
+        .modifyResult(omniCarrierModifyResult("exposure:developed_black_and_white_film", "developed_film")).id("sdbf:omni_alloy/precision_08_pack");
 
     // precision_16: 打印的照片必须具有有效拍摄标识，空白照片不能封装。
     if (Item.of("exposure:photograph").isEmpty() || Item.of("kubejs:omni_precision_16").isEmpty()) {
         throw new Error('Missing omni carrier or output: precision_16');
     }
     event.shapeless("kubejs:omni_precision_16", ["exposure:photograph", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("exposure:photograph");
-            return omniValidCarrier(carrier, "photograph") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/precision_16_pack");
+        .modifyResult(omniCarrierModifyResult("exposure:photograph", "photograph")).id("sdbf:omni_alloy/precision_16_pack");
 
     // precision_10: 老化照片必须保留有效拍摄数据。
     if (Item.of("exposure:aged_photograph").isEmpty() || Item.of("kubejs:omni_precision_10").isEmpty()) {
         throw new Error('Missing omni carrier or output: precision_10');
     }
     event.shapeless("kubejs:omni_precision_10", ["exposure:aged_photograph", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("exposure:aged_photograph");
-            return omniValidCarrier(carrier, "photograph") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/precision_10_pack");
+        .modifyResult(omniCarrierModifyResult("exposure:aged_photograph", "photograph")).id("sdbf:omni_alloy/precision_10_pack");
 
     // precision_17: 照片叠至少包含两张具有有效拍摄标识的照片，整叠消耗。
     if (Item.of("exposure:stacked_photographs").isEmpty() || Item.of("kubejs:omni_precision_17").isEmpty()) {
         throw new Error('Missing omni carrier or output: precision_17');
     }
     event.shapeless("kubejs:omni_precision_17", ["exposure:stacked_photographs", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("exposure:stacked_photographs");
-            return omniValidCarrier(carrier, "photo_stack") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/precision_17_pack");
+        .modifyResult(omniCarrierModifyResult("exposure:stacked_photographs", "photo_stack")).id("sdbf:omni_alloy/precision_17_pack");
 
     // precision_12: 使用原生酿造的迅捷 II 药水，按 Potion 字段检查。
     if (Item.of("minecraft:potion").isEmpty() || Item.of("kubejs:omni_precision_12").isEmpty()) {
         throw new Error('Missing omni carrier or output: precision_12');
     }
     event.shapeless("kubejs:omni_precision_12", ["minecraft:potion", 'kubejs:omni_process_liner'])
-        .modifyResult((grid, result) => {
-            let carrier = grid.find("minecraft:potion");
-            return omniValidCarrier(carrier, "strong_swiftness") ? result : Item.of('minecraft:air');
-        }).id("sdbf:omni_alloy/precision_12_pack");
+        .modifyResult(omniCarrierModifyResult("minecraft:potion", "strong_swiftness")).id("sdbf:omni_alloy/precision_12_pack");
 });

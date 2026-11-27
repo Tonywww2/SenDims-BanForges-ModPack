@@ -4,7 +4,8 @@ let difficultyData = global.sdbfDifficultyData;
 // configs.js 的 difficulty_extreme_modifiers_enabled 为 false 时，移除 N-6 及以下（N-6、N-7）的全部子修正。
 // 旧开关 difficulty_cvu_enabled = false（原先只禁用创造贩卖升级）也按此处理。
 let DIFFICULTY_EXTREME_LEVEL = -6;
-if (global.difficulty_extreme_modifiers_enabled === false || global.difficulty_cvu_enabled === false) {
+let difficultyExtremeModifiersDisabled = global.difficulty_extreme_modifiers_enabled === false || global.difficulty_cvu_enabled === false;
+if (difficultyExtremeModifiersDisabled) {
     difficultyData.modifiers = difficultyData.modifiers.filter(modifier => modifier.requiredLevel > DIFFICULTY_EXTREME_LEVEL);
 }
 let difficultyDataJson = JSON.stringify(difficultyData);
@@ -81,7 +82,8 @@ let subCategories = difficultyData.categories.map(category => ({
     order: category.order
 }));
 
-let subModifierDefinitions = difficultyData.modifiers.map(definition => {
+// 扩展包追加子修正项时也用这个函数编译（difficulty.js 的 addDifficultySubModifier）。
+let compileSubModifierDefinition = definition => {
     let effect = definition.effect;
     let runtimeEffect = Object.assign({}, effect);
     if (effect.type == 'item') {
@@ -104,4 +106,5 @@ let subModifierDefinitions = difficultyData.modifiers.map(definition => {
         icon: definition.icon,
         effect: runtimeEffect
     };
-});
+};
+let subModifierDefinitions = difficultyData.modifiers.map(compileSubModifierDefinition);

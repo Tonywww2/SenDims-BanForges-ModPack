@@ -27,14 +27,16 @@ ServerEvents.highPriorityData(event => {
         .setRequiredTool("hammer_dig", 1)
         .build();
 
-    // 3.2.2 世界树铁木：铁木锭 + 泰拉钢（融合）。2026-11-18 由 50/48 下调，压回小行星带的材料区间（最高 164.5）
+    // 3.2.2 世界树铁木：铁木锭 + 泰拉钢（融合）。2026-11-18 由 50/48 下调到 46/44；
+    // 2026-11-25 改为略强于催化的泰拉钢：硬度/密度 46/44 → 52/50（实得 154.9 → 175.3，泰拉钢为 167.7），
+    // 魔力共振 1 → 2，魔法穿透 1 → 2，魔力容量 160 → 180。不再压在小行星带最高材料（164.5）以下，低于 3.2.3 的参考 183.5。
     tetraMaterialBuilder(event, "alter_ironwood", 4).setCategory("metal")
-        .setPrimary(46).setSecondary(44).setTertiary(29)
+        .setPrimary(52).setSecondary(50).setTertiary(29)
         .setDurability(760).setIntegrityCost(7).setIntegrityGain(13)
-        .setMagicCapacity(160).setToolLevel(4).setToolEfficiency(8)
+        .setMagicCapacity(180).setToolLevel(4).setToolEfficiency(8)
         .addAttributes("attributeslib:armor_pierce", 3)
-        .addAttributes("slashblade_sendims:magic_penetration", 1)
-        .addEffects("mana_resonance", [1, 0])
+        .addAttributes("slashblade_sendims:magic_penetration", 2)
+        .addEffects("mana_resonance", [2, 0])
         .addImprovements("mana_repair", 1)
         .setTints("6bfa8f", "5a8f3c").addTexture("heavy").addTexture("metal")
         .addItemMaterial('kubejs:alter_ironwood')

@@ -94,11 +94,11 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .setCountFactor(0.5)
         .build();
 
-    // 8. 泰拉钢 / Terrasteel
+    // 8. 泰拉钢 / Terrasteel。2026-11-25 获取难度较高，硬度/密度 51/41 → 52/42（实得 164.3 → 167.7），魔力容量 160 → 180
     tetraMaterialBuilder(event, "terrasteel").setCategory("metal")
-        .setPrimary(51).setSecondary(41).setTertiary(29)
+        .setPrimary(52).setSecondary(42).setTertiary(29)
         .setDurability(760).setIntegrityCost(7).setIntegrityGain(13)
-        .setMagicCapacity(160).setToolLevel(4).setToolEfficiency(8)
+        .setMagicCapacity(180).setToolLevel(4).setToolEfficiency(8)
         .addAttributes("slashblade_sendims:madness_reduce", 20)
         .addAttributes("slashblade_sendims:magic_penetration", 2)
         .addAttributes("slashblade_sendims:magic_resistance", 2)

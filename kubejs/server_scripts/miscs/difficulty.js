@@ -40,13 +40,14 @@ let attributeSubModifiers = [];
 let dropSubModifiers = [];
 let enemySubModifiers = [];
 let damageTakenSubModifiers = [];
-subModifierDefinitions.forEach(modifier => {
+let indexSubModifier = modifier => {
     subModifierById[modifier.id] = modifier;
     if (modifier.effect.type == 'attribute') attributeSubModifiers.push(modifier);
     if (modifier.effect.type == 'drop') dropSubModifiers.push(modifier);
     if (modifier.effect.type == 'enemy') enemySubModifiers.push(modifier);
     if (modifier.effect.type == 'damage_taken') damageTakenSubModifiers.push(modifier);
-});
+};
+subModifierDefinitions.forEach(indexSubModifier);
 
 let buildSubRows = () => {
     let rows = [];
@@ -73,34 +74,107 @@ let buildSubRows = () => {
     return rows;
 };
 
-let compiledSubRows = buildSubRows();
-let visibleSubRowsByPage = axisWindows.map(window => {
-    let levels = {};
-    window.forEach(axis => levels[String(axis.level)] = true);
-    return compiledSubRows.filter(row => {
-        for (let levelKey in row.cells) {
-            if (levels[levelKey]) return true;
-        }
-        return false;
+let compiledSubRows = [];
+let visibleSubRowsByPage = [];
+let rebuildSubRows = () => {
+    compiledSubRows = buildSubRows();
+    visibleSubRowsByPage = axisWindows.map(window => {
+        let levels = {};
+        window.forEach(axis => levels[String(axis.level)] = true);
+        return compiledSubRows.filter(row => {
+            for (let levelKey in row.cells) {
+                if (levels[levelKey]) return true;
+            }
+            return false;
+        });
     });
-});
+};
+rebuildSubRows();
 
+let compileModifierCatalogEntry = (key, definition) => {
+    definition.javaUuid = $UUID.fromString(definition.uuid);
+    definition.javaOperation = $AttributeModifierOperation.valueOf(String(definition.operation).toUpperCase());
+    definition.attributeInstance = $ForgeRegistries.ATTRIBUTES.getValue(ResourceLocation.parse(definition.attribute));
+    definition.instance = new $AttributeModifier(
+        definition.javaUuid,
+        `sdbf.difficulty.${key}`,
+        definition.amount,
+        definition.javaOperation
+    );
+};
 let compileModifierCatalog = () => {
-    Object.keys(modifierCatalog).forEach(key => {
-        let definition = modifierCatalog[key];
-        definition.javaUuid = $UUID.fromString(definition.uuid);
-        definition.javaOperation = $AttributeModifierOperation.valueOf(String(definition.operation).toUpperCase());
-        definition.attributeInstance = $ForgeRegistries.ATTRIBUTES.getValue(ResourceLocation.parse(definition.attribute));
-        definition.instance = new $AttributeModifier(
-            definition.javaUuid,
-            `sdbf.difficulty.${key}`,
-            definition.amount,
-            definition.javaOperation
-        );
-    });
+    Object.keys(modifierCatalog).forEach(key => compileModifierCatalogEntry(key, modifierCatalog[key]));
 };
 
 compileModifierCatalog();
+
+// ---- 扩展包追加子修正项（SDBF.difficulty.addSubModifier，见 api/api.js 与 SDBF_DLC/DLC_README.md）----
+// 扩展包脚本在本体之后加载，这时上面的索引、界面行和发给客户端的 JSON 都已生成，所以追加时逐项补上。
+// 字段与 difficulty_data.js 的 modifiers 相同；effect.type 另可写 'custom'（不带内置效果，由扩展包用 hasSubModifier 自行实现）。
+// 属性类可以直接写 effect: { type: 'attribute', attribute, operation, amount[, uuid] }，这里登记到 modifierCatalog；
+// 不写 uuid 时按 ID 生成固定的 UUID，重启后仍能移除旧的属性修饰符。
+let DIFFICULTY_SUB_MODIFIER_ID = /^[a-z0-9_]+$/;
+let DIFFICULTY_SUB_EFFECT_TYPES = ['item', 'attribute', 'drop', 'enemy', 'damage_taken', 'custom'];
+let difficultyStableUuid = text => {
+    let hex = '';
+    for (let seed = 1; seed <= 4; seed++) {
+        let hash = (2166136261 ^ seed) >>> 0;
+        for (let i = 0; i < text.length; i++) {
+            hash = (hash ^ text.charCodeAt(i)) >>> 0;
+            hash = (hash + (hash << 1) + (hash << 4) + (hash << 7) + (hash << 8) + (hash << 24)) >>> 0;
+        }
+        hex += ('00000000' + hash.toString(16)).slice(-8);
+    }
+    return `${hex.substring(0, 8)}-${hex.substring(8, 12)}-${hex.substring(12, 16)}-${hex.substring(16, 20)}-${hex.substring(20)}`;
+};
+let addDifficultySubModifier = definition => {
+    let id = definition && definition.id != undefined ? String(definition.id) : '';
+    if (!DIFFICULTY_SUB_MODIFIER_ID.test(id)) throw new Error(`[SDBF Difficulty] 子修正 ID 只能使用小写字母、数字和下划线：${id}`);
+    if (subModifierById[id]) throw new Error(`[SDBF Difficulty] 子修正 ID 已存在：${id}`);
+    if (!subCategoryById[definition.category]) throw new Error(`[SDBF Difficulty] ${id}：未知分类 ${definition.category}`);
+    let requiredLevel = Number(definition.requiredLevel);
+    if (!axisByLevel[requiredLevel]) throw new Error(`[SDBF Difficulty] ${id}：不存在难度 N${definition.requiredLevel}`);
+    let effect = Object.assign({}, definition.effect);
+    if (DIFFICULTY_SUB_EFFECT_TYPES.indexOf(effect.type) < 0) throw new Error(`[SDBF Difficulty] ${id}：未知效果类型 ${effect.type}`);
+    if (difficultyExtremeModifiersDisabled && requiredLevel <= DIFFICULTY_EXTREME_LEVEL) {
+        console.info(`[SDBF Difficulty] ${id}：N${DIFFICULTY_EXTREME_LEVEL} 及以下的子修正已在 configs.js 中关闭，跳过`);
+        return false;
+    }
+    if (effect.type == 'attribute' && !effect.modifierKey) {
+        if (!effect.attribute || !isFinite(Number(effect.amount))) throw new Error(`[SDBF Difficulty] ${id}：属性类效果需要 attribute 和 amount`);
+        let key = `sub_${id}`;
+        let catalogEntry = {
+            uuid: String(effect.uuid || difficultyStableUuid(`sdbf.difficulty.sub.${id}`)),
+            attribute: String(effect.attribute),
+            translationKey: String(effect.translationKey || ''),
+            operation: String(effect.operation || 'addition'),
+            amount: Number(effect.amount)
+        };
+        compileModifierCatalogEntry(key, catalogEntry);
+        if (!catalogEntry.attributeInstance) throw new Error(`[SDBF Difficulty] ${id}：找不到属性 ${effect.attribute}`);
+        modifierCatalog[key] = catalogEntry;
+        effect.modifierKey = key;
+    }
+    if (effect.type == 'attribute' && !modifierCatalog[effect.modifierKey]) throw new Error(`[SDBF Difficulty] ${id}：modifierCatalog 中没有 ${effect.modifierKey}`);
+    let data = {
+        id: id,
+        category: String(definition.category),
+        requiredLevel: requiredLevel,
+        short: String(definition.short || definition.name || id),
+        score: Number(definition.score || 0),
+        name: String(definition.name || id),
+        description: String(definition.description || ''),
+        icon: String(definition.icon || 'minecraft:barrier'),
+        effect: effect
+    };
+    let compiled = compileSubModifierDefinition(data);
+    difficultyData.modifiers.push(data);
+    subModifierDefinitions.push(compiled);
+    indexSubModifier(compiled);
+    rebuildSubRows();
+    difficultyDataJson = JSON.stringify(difficultyData);
+    return true;
+};
 
 let isRealPlayer = player => {
     return player && !(player.isFake && player.isFake());

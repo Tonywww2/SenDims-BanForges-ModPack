@@ -271,6 +271,14 @@
 		}
 		{
 			dependencies: ["713CA11C25A8A2E2"]
+			description: [
+				"&b黄金神像&r供奉在果阿乌德的神庙里，主世界有三种神庙："
+				"&b丛林金字塔&r：出现在丛林，石砖砌成；"
+				"&b沙漠金字塔&r：出现在沙漠，砂岩砌成；"
+				"&b恶地塔庙&r：出现在恶地，红砂岩砌成。"
+				""
+				"满级的&b考古学家&r村民会出售&b恰帕艾地图&r，标出附近一座&e被掩埋的星门&r的位置。"
+			]
 			id: "02E6CE202E6EF60E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -364,6 +372,12 @@
 		}
 		{
 			dependencies: ["4BABF9CAFF0F35FB"]
+			description: [
+				"前往&b阿比多斯&r需要知道它的星门地址。"
+				""
+				"&b被掩埋的星门&r周围会有&b石碑&r（王名圈），上面刻着的就是&e阿比多斯的地址&r；地表上的星门周围没有这种石碑。"
+				"被掩埋的星门埋在地表下几格深的地方，主世界的大部分地形都可能出现。"
+			]
 			hide_dependency_lines: true
 			id: "6925E412FDC9E153"
 			quest_enhance_disable_scroll_paging: false
