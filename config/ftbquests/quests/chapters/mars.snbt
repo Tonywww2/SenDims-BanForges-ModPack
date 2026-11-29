@@ -43,7 +43,6 @@
 			dependencies: ["40B4C6CD28E7DF19"]
 			description: ["二阶火箭可抵达。"]
 			hide_dependent_lines: true
-			hide_until_deps_complete: true
 			id: "3F43656AE6F116CB"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
@@ -59,7 +58,6 @@
 		}
 		{
 			dependencies: ["3F43656AE6F116CB"]
-			hide_until_deps_complete: true
 			id: "2E0B8635A864C99E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -145,7 +143,6 @@
 				"196B8B560D6681EC"
 			]
 			dependency_requirement: "one_completed"
-			hide_until_deps_visible: true
 			id: "154580144376D976"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

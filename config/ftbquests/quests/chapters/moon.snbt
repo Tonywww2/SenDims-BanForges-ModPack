@@ -56,7 +56,6 @@
 				"注意：前往此维度需要推进&b后勤准备-工业章节&r的进度。"
 			]
 			hide_dependent_lines: true
-			hide_until_deps_complete: true
 			icon: "ad_astra:moon_globe"
 			id: "5D5BA71C5348297D"
 			quest_enhance_disable_scroll_paging: false
@@ -73,7 +72,6 @@
 		}
 		{
 			dependencies: ["5D5BA71C5348297D"]
-			hide_until_deps_complete: true
 			id: "1650B4334A8E0786"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -98,7 +96,6 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["月石+空地图可以制作月球地牢的结构羽毛笔。"]
-			hide_until_deps_complete: true
 			id: "5D98E7EA6A1E56FC"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -138,7 +135,6 @@
 		{
 			dependencies: ["5D5BA71C5348297D"]
 			description: ["月球村民拥有一些特殊交易，你也可以和普通村民一样捕捉他们。"]
-			hide_until_deps_complete: true
 			icon: "ad_astra:lunarian_spawn_egg"
 			id: "1C5BA781B3774E75"
 			quest_enhance_disable_scroll_paging: false
@@ -155,7 +151,6 @@
 		}
 		{
 			dependencies: ["5D5BA71C5348297D"]
-			hide_until_deps_complete: true
 			id: "6EA2DE0DEBD7A693"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -222,7 +217,6 @@
 				"74C39C2A8B73986F"
 			]
 			dependency_requirement: "one_completed"
-			hide_until_deps_complete: true
 			id: "44DD7148C7185A28"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

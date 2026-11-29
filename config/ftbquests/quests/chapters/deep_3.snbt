@@ -56,7 +56,6 @@
 			dependency_requirement: "one_completed"
 			description: ["需要使用激活的&b裂隙放置器&r（请查看合成配方）。"]
 			hide_dependent_lines: true
-			hide_until_deps_complete: true
 			icon: "midnight:shadowroot_leaves"
 			id: "2E482B871B147DC6"
 			quest_enhance_disable_scroll_paging: false
@@ -399,7 +398,6 @@
 				"5A5D5E71A6C8851E"
 			]
 			dependency_requirement: "one_completed"
-			hide_until_deps_visible: true
 			id: "6E39BB8C6B65D2B6"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"

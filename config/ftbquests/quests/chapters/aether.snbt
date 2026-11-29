@@ -46,7 +46,6 @@
 			dependencies: ["0364B88DD91B2181"]
 			description: ["使用萤石作为门框材料，并用水桶点亮......"]
 			hide_dependent_lines: true
-			hide_until_deps_visible: true
 			id: "0F8DC1AEBBC762C1"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
@@ -63,7 +62,6 @@
 		{
 			dependencies: ["0F8DC1AEBBC762C1"]
 			description: ["速沙+空地图可以制作青铜地牢的结构羽毛笔。"]
-			hide_until_deps_complete: true
 			id: "4B49B929B1C14728"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -204,7 +202,6 @@
 				""
 				"[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
 			]
-			hide_until_deps_complete: true
 			icon: "aether_redux:golden_swet_ball"
 			id: "0D2277AA594698BF"
 			quest_enhance_disable_scroll_paging: false
@@ -288,7 +285,6 @@
 		}
 		{
 			dependencies: ["0F8DC1AEBBC762C1"]
-			hide_until_deps_complete: true
 			id: "465AFA19A305AB81"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -371,7 +367,6 @@
 		}
 		{
 			dependencies: ["0F8DC1AEBBC762C1"]
-			hide_until_deps_complete: true
 			id: "6543C211F987A5FF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -384,7 +379,6 @@
 		}
 		{
 			dependencies: ["0F8DC1AEBBC762C1"]
-			hide_until_deps_complete: true
 			id: "01604A3C5394A6B9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

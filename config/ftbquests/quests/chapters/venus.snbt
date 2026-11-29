@@ -47,7 +47,6 @@
 				"&c警告：需要太空耐火附魔或者抗火药水效果。&r"
 			]
 			hide_dependent_lines: true
-			hide_until_deps_visible: true
 			id: "51A9FF63F9F3E125"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
@@ -126,7 +125,6 @@
 		}
 		{
 			dependencies: ["2C6833FA2E31DFF1"]
-			hide_until_deps_visible: true
 			id: "5FDD83613CC8DBB5"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

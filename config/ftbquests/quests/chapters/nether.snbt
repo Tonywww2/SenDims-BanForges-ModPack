@@ -36,7 +36,6 @@
 			dependency_requirement: "one_completed"
 			description: ["需要使用&b基岩破坏者&r。"]
 			hide_dependent_lines: true
-			hide_until_deps_complete: true
 			id: "5251AFEDB9C97974"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
@@ -52,7 +51,6 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
-			hide_until_deps_complete: true
 			id: "188D639DFD113F3D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -65,7 +63,6 @@
 		}
 		{
 			dependencies: ["0F5A08067624B75C"]
-			hide_until_deps_complete: true
 			id: "477A42CD53645E08"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -127,7 +124,6 @@
 				"1F9B9C1CBB5B9659"
 			]
 			dependency_requirement: "one_completed"
-			hide_until_deps_complete: true
 			icon: "minecraft:nether_bricks"
 			id: "43F1C6E6DEF9378A"
 			quest_enhance_disable_scroll_paging: false
@@ -143,7 +139,6 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
-			hide_until_deps_complete: true
 			id: "3BE7D32A56D6FB44"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -157,7 +152,6 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
-			hide_until_deps_complete: true
 			id: "0F5A08067624B75C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -183,7 +177,6 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
-			hide_until_deps_complete: true
 			icon: "terra_entity:demon_spawn_egg"
 			id: "7A229A04D3AFE10F"
 			quest_enhance_disable_scroll_paging: false
@@ -212,7 +205,6 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
-			hide_until_deps_complete: true
 			id: "18E165437CBA9864"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

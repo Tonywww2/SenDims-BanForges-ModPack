@@ -79,6 +79,19 @@ ServerEvents.recipes(event => {
         .id("sdbf:doutanuki_s2")
 
     event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "R",
+        "B",
+        "I"
+    ], {
+        "R": "minecraft:rotten_flesh",
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance().build()
+        ),
+        "I": "#forge:ingots/iron"
+    }, "slashblade:sabigatana")
+        .id("sdbf:sabigatana_from_nameless")
+
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
         "  P",
         " P ",
         "B  "

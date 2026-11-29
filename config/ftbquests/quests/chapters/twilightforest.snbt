@@ -69,7 +69,6 @@
 				"&c特别是巫妖之后的敌人。&r"
 			]
 			hide_dependent_lines: true
-			hide_until_deps_visible: true
 			icon: "twilightforest:twilight_portal_miniature_structure"
 			id: "3C1CB82ADF4FBBC1"
 			quest_enhance_disable_scroll_paging: false
@@ -105,7 +104,6 @@
 		}
 		{
 			dependencies: ["222D394D6FDDC479"]
-			hide_until_deps_complete: true
 			id: "14E282F8699E935B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -132,7 +130,6 @@
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
-			hide_until_deps_complete: true
 			id: "222D394D6FDDC479"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -167,7 +164,6 @@
 				""
 				"娜迦的刷怪笼要在击败九头蛇之后才会生效。击败娜迦后，可以进入&b黑暗森林&r。"
 			]
-			hide_until_deps_complete: true
 			id: "20FDE881446DF8AF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -207,7 +203,6 @@
 				""
 				"击败巫妖后，可以进入&b积雪森林&r。"
 			]
-			hide_until_deps_complete: true
 			id: "3AA758300110DA33"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -567,7 +562,6 @@
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
-			hide_until_deps_complete: true
 			id: "4E65D683E566049D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -754,7 +748,6 @@
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
-			hide_until_deps_complete: true
 			id: "5B48DD82CE048231"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -785,7 +778,6 @@
 				"5B48DD82CE048231"
 			]
 			dependency_requirement: "one_completed"
-			hide_until_deps_complete: true
 			id: "1E82AFA5EC50F0AC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -812,7 +804,6 @@
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
-			hide_until_deps_complete: true
 			id: "064234E17AB63222"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -839,7 +830,6 @@
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
-			hide_until_deps_complete: true
 			id: "2D5F554083B41C4E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [

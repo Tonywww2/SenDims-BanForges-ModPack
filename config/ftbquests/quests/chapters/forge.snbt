@@ -222,7 +222,6 @@
 				"注意：前期那些&b过于基础的拔刀剑&r并不能进行改造，无铭「无名」是第一把可以被改造的拔刀剑。"
 				"&m或许还有其他的刀&r"
 			]
-			hide_until_deps_visible: true
 			id: "51E136B4E1C27308"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

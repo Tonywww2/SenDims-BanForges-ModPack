@@ -101,7 +101,6 @@
 		{
 			dependencies: ["5748351A76910019"]
 			hide_dependent_lines: true
-			hide_until_deps_complete: true
 			icon: "minecraft:chest"
 			id: "26B66FFB1E5C691C"
 			quest_enhance_disable_scroll_paging: false
@@ -152,7 +151,6 @@
 				""
 				"&b提示：&r简单发展AE后，可以为你提供强大的仓储系统。继续深入也可以为你提供自动化系统。"
 			]
-			hide_until_deps_complete: true
 			id: "6130B752208314B7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [

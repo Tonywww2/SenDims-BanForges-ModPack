@@ -485,7 +485,6 @@
 		}
 		{
 			dependencies: ["05E54DE8EF83C8EB"]
-			hide_until_deps_complete: true
 			id: "682B4755022DFAD3"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

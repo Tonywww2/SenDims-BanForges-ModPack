@@ -103,7 +103,6 @@
 			dependencies: ["6E39BB8C6B65D2B6"]
 			description: ["使用石砖构建一个门槛，然后使用深园催化石开启&b深园传送门&r。"]
 			hide_dependent_lines: true
-			hide_until_deps_complete: true
 			id: "35A8F36675442F8B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -309,7 +308,6 @@
 				"3434AD43BC82144D"
 				"4A5FF776DD643D73"
 			]
-			hide_until_deps_complete: true
 			id: "3ED64EBDF663056D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

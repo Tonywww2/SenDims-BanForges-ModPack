@@ -38,7 +38,6 @@
 				"使用&6变量卡&r右键&6岗哨基石&r激活传送"
 			]
 			hide_dependent_lines: true
-			hide_until_deps_visible: true
 			icon: "integrateddynamics:menril_sapling"
 			id: "3DA6E818573A9A69"
 			quest_enhance_disable_scroll_paging: false
@@ -122,7 +121,6 @@
 		}
 		{
 			dependencies: ["6367E660F1CE8B30"]
-			hide_until_deps_complete: true
 			id: "7465DB175504D0F3"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -135,7 +133,6 @@
 		}
 		{
 			dependencies: ["47820A4E592EE375"]
-			hide_until_deps_complete: true
 			id: "00C6734E62C48C2D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

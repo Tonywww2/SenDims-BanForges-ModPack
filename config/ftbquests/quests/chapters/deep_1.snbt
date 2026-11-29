@@ -574,7 +574,6 @@
 				"使用&6深渊证章&r右键&6红砖块&r激活传送"
 			]
 			hide_dependent_lines: true
-			hide_until_deps_visible: true
 			icon: "minecraft:deepslate"
 			id: "5BB642BD0BE40541"
 			quest_enhance_disable_scroll_paging: false
@@ -674,7 +673,6 @@
 		{
 			dependencies: ["5BB642BD0BE40541"]
 			description: ["骷髅王的召唤需要占用很大的空间"]
-			hide_until_deps_complete: true
 			id: "5CCEAB83DF5ACE81"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

@@ -439,7 +439,6 @@
 		{
 			dependencies: ["02003846DA642A0D"]
 			description: ["提示：手持锋利的燧石片右键"]
-			hide_until_deps_complete: true
 			id: "5A6129A375A1B07E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -499,7 +498,6 @@
 				"&8迈入深境...&r"
 				"&0迈入深境......&r"
 			]
-			hide_until_deps_complete: true
 			id: "52726CE2A2740BF7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
