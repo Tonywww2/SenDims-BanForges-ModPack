@@ -1,0 +1,8 @@
+#Attributes replaced by other mods. Format: "<key> = <attribute id>"
+attributeReplacements = ["crit_chance = attributeslib:crit_chance", "dodge_chance = attributeslib:dodge_chance", "ranged_damage = attributeslib:arrow_damage", "ranged_velocity = attributeslib:arrow_velocity", "armor_penetration = attributeslib:armor_pierce", "magic_damage = confluence_magic_lib:generic.magic_damage"]
+modifyTime = 1796833732890
+version = "1.2.13"
+messageDigest = "$1$tur3m1an$yuzh37bNa8jzW4hbxliG.."
+alarmTimes = 3
+itemGroups = true
+

@@ -1,0 +1,81 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0.4,
+  "effects": {
+    "sky_color": 1928014,
+    "fog_color": 13431028,
+    "water_color": 15222263,
+    "water_fog_color": 13432049,
+    "grass_color": 12777459,
+    "foliage_color": 65513,
+    "ambient_sound": "minecraft:ambient.crimson_forest.loop"
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "confluence:pixie",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 60
+      },
+      {
+        "type": "confluence:unicorn",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 35
+      },
+      {
+        "type": "confluence:gastropod",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 15
+      },
+      {
+        "type": "confluence:chaos_elemental",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 45
+      },
+      {
+        "type": "confluence:luminous_slime",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 35
+      },
+      {
+        "type": "confluence:hallowed_mimic",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 1
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "sdbf:world_tree/hallow/crystal_shards_floor",
+      "sdbf:world_tree/hallow/crystal_shards_ceiling",
+      "sdbf:world_tree/hallow/gelatin_crystal",
+      "sdbf:world_tree/hallow/pearl_tree"
+    ],
+    []
+  ]
+}

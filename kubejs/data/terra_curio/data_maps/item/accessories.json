@@ -1,0 +1,921 @@
+{
+  "replace": false,
+  "values": {
+    "terra_curio:avenger_emblem": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.06,
+          "id": "ce068fc0-f17c-3c72-a625-2725fa4c1635",
+          "name": "avenger_emblem",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.06,
+          "id": "ce068fc0-f17c-3c72-a625-2725fa4c1635",
+          "name": "avenger_emblem",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:generic.soul_damage": {
+          "amount": 0.06,
+          "id": "ce068fc0-f17c-3c72-a625-2725fa4c1635",
+          "name": "avenger_emblem",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.06,
+          "id": "ce068fc0-f17c-3c72-a625-2725fa4c1635",
+          "name": "avenger_emblem",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.06,
+          "id": "ce068fc0-f17c-3c72-a625-2725fa4c1635",
+          "name": "avenger_emblem",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:berserkers_glove": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.aggro": {
+          "amount": 400.0,
+          "id": "a583fe39-5775-3e85-9bd5-2211168c664b",
+          "name": "berserkers_glove",
+          "operation": "add_value"
+        },
+        "forge:entity_reach": {
+          "amount": 0.04,
+          "id": "a583fe39-5775-3e85-9bd5-2211168c664b",
+          "name": "berserkers_glove",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.armor": {
+          "amount": 4.0,
+          "id": "a583fe39-5775-3e85-9bd5-2211168c664b",
+          "name": "berserkers_glove",
+          "operation": "add_value"
+        },
+        "minecraft:generic.attack_knockback": {
+          "amount": 1.0,
+          "id": "a583fe39-5775-3e85-9bd5-2211168c664b",
+          "name": "berserkers_glove",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.12,
+          "id": "a583fe39-5775-3e85-9bd5-2211168c664b",
+          "name": "berserkers_glove",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:black_belt": {
+      "terra_curio:attributes": {
+        "attributeslib:dodge_chance": {
+          "amount": 0.1,
+          "id": "dc0b9f5f-9e4f-3852-87c6-8ffd25094da7",
+          "name": "black_belt",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:celestial_shell": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.02,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.03,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.03,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.armor": {
+          "amount": 4.0,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_value"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.03,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.03,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_multiplied_total"
+        },
+        "portlib:player.block_break_speed": {
+          "amount": 0.15,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_multiplied_total"
+        },
+        "portlib:player.submerged_mining_speed": {
+          "amount": 0.8,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:generic.soul_damage": {
+          "amount": 0.03,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.03,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_knockback": {
+          "amount": 0.5,
+          "id": "d8c29cce-e7bf-39e0-a1f4-fbff20df7450",
+          "name": "celestial_shell",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:celestial_stone": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.02,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.03,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.03,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.armor": {
+          "amount": 4.0,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_value"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.03,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.03,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_multiplied_total"
+        },
+        "portlib:player.block_break_speed": {
+          "amount": 0.15,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:generic.soul_damage": {
+          "amount": 0.03,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.03,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_knockback": {
+          "amount": 0.5,
+          "id": "46405440-9f2b-3340-86c8-c57d667005bf",
+          "name": "celestial_stone",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:cross_necklace": {
+      "terra_curio:invulnerable_ticks_multiplier": 1.5
+    },
+    "terra_curio:destroyer_emblem": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.05,
+          "id": "96a6a774-3beb-3815-9a46-fa7be141304a",
+          "name": "destroyer_emblem",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.05,
+          "id": "96a6a774-3beb-3815-9a46-fa7be141304a",
+          "name": "destroyer_emblem",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.05,
+          "id": "96a6a774-3beb-3815-9a46-fa7be141304a",
+          "name": "destroyer_emblem",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:generic.soul_damage": {
+          "amount": 0.05,
+          "id": "96a6a774-3beb-3815-9a46-fa7be141304a",
+          "name": "destroyer_emblem",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.05,
+          "id": "96a6a774-3beb-3815-9a46-fa7be141304a",
+          "name": "destroyer_emblem",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.05,
+          "id": "96a6a774-3beb-3815-9a46-fa7be141304a",
+          "name": "destroyer_emblem",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:everlasting": {
+      "terra_curio:attributes": {
+        "attributeslib:dodge_chance": {
+          "amount": 0.1,
+          "id": "757d8f73-45d5-39d2-85c0-1b285f6a4f2d",
+          "name": "everlasting",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:eye_of_the_golem": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.1,
+          "id": "60d237b3-d18b-389e-80a2-8738f0aedee2",
+          "name": "eye_of_the_golem",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:fire_gauntlet": {
+      "terra_curio:attributes": {
+        "forge:entity_reach": {
+          "amount": 0.04,
+          "id": "af3d3c94-6431-375d-902e-4f3812104272",
+          "name": "fire_gauntlet",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.04,
+          "id": "af3d3c94-6431-375d-902e-4f3812104272",
+          "name": "fire_gauntlet",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_knockback": {
+          "amount": 1.0,
+          "id": "af3d3c94-6431-375d-902e-4f3812104272",
+          "name": "fire_gauntlet",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.12,
+          "id": "af3d3c94-6431-375d-902e-4f3812104272",
+          "name": "fire_gauntlet",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:magic_quiver": {
+      "terra_curio:attributes": {
+        "attributeslib:arrow_damage": {
+          "amount": 0.1,
+          "id": "e7fedc91-e892-330a-8a42-0b8ce34649d2",
+          "name": "magic_quiver",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_velocity": {
+          "amount": 0.2,
+          "id": "e7fedc91-e892-330a-8a42-0b8ce34649d2",
+          "name": "magic_quiver",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:master_ninja_gear": {
+      "terra_curio:attributes": {
+        "attributeslib:dodge_chance": {
+          "amount": 0.1,
+          "id": "5c28bf70-72d2-31ef-90e5-2e3ebc4779ed",
+          "name": "master_ninja_gear",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:mechanical_glove": {
+      "terra_curio:attributes": {
+        "forge:entity_reach": {
+          "amount": 0.04,
+          "id": "94c26953-ac7f-37d1-b339-3ac27fee8e49",
+          "name": "mechanical_glove",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.04,
+          "id": "94c26953-ac7f-37d1-b339-3ac27fee8e49",
+          "name": "mechanical_glove",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_knockback": {
+          "amount": 1.0,
+          "id": "94c26953-ac7f-37d1-b339-3ac27fee8e49",
+          "name": "mechanical_glove",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.12,
+          "id": "94c26953-ac7f-37d1-b339-3ac27fee8e49",
+          "name": "mechanical_glove",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:molten_quiver": {
+      "terra_curio:attributes": {
+        "attributeslib:arrow_damage": {
+          "amount": 0.1,
+          "id": "09683c7c-5f7f-3045-b344-5ddfe16fdafb",
+          "name": "molten_quiver",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_velocity": {
+          "amount": 0.2,
+          "id": "09683c7c-5f7f-3045-b344-5ddfe16fdafb",
+          "name": "molten_quiver",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:moon_charm": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.02,
+          "id": "e31ad09a-1a34-373a-a38b-bf27622c567b",
+          "name": "moon_charm",
+          "operation": "add_value"
+        },
+        "minecraft:generic.armor": {
+          "amount": 3.0,
+          "id": "e31ad09a-1a34-373a-a38b-bf27622c567b",
+          "name": "moon_charm",
+          "operation": "add_value"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.051,
+          "id": "e31ad09a-1a34-373a-a38b-bf27622c567b",
+          "name": "moon_charm",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.051,
+          "id": "e31ad09a-1a34-373a-a38b-bf27622c567b",
+          "name": "moon_charm",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.movement_speed": {
+          "amount": 0.05,
+          "id": "e31ad09a-1a34-373a-a38b-bf27622c567b",
+          "name": "moon_charm",
+          "operation": "add_multiplied_total"
+        },
+        "portlib:generic.jump_strength": {
+          "amount": 0.1,
+          "id": "e31ad09a-1a34-373a-a38b-bf27622c567b",
+          "name": "moon_charm",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:moon_shell": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.02,
+          "id": "6cb2bf87-3b70-3733-88ef-a4e1defeaef6",
+          "name": "moon_shell",
+          "operation": "add_value"
+        },
+        "minecraft:generic.armor": {
+          "amount": 3.0,
+          "id": "6cb2bf87-3b70-3733-88ef-a4e1defeaef6",
+          "name": "moon_shell",
+          "operation": "add_value"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.051,
+          "id": "6cb2bf87-3b70-3733-88ef-a4e1defeaef6",
+          "name": "moon_shell",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.051,
+          "id": "6cb2bf87-3b70-3733-88ef-a4e1defeaef6",
+          "name": "moon_shell",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.movement_speed": {
+          "amount": 0.05,
+          "id": "6cb2bf87-3b70-3733-88ef-a4e1defeaef6",
+          "name": "moon_shell",
+          "operation": "add_multiplied_total"
+        },
+        "portlib:generic.jump_strength": {
+          "amount": 0.1,
+          "id": "6cb2bf87-3b70-3733-88ef-a4e1defeaef6",
+          "name": "moon_shell",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:moon_stone": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.02,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.03,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.03,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.armor": {
+          "amount": 4.0,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_value"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.03,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.1,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_multiplied_total"
+        },
+        "portlib:player.block_break_speed": {
+          "amount": 0.15,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:generic.soul_damage": {
+          "amount": 0.03,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.03,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_knockback": {
+          "amount": 0.5,
+          "id": "f47a2341-894c-3f61-bfd5-e2a373893812",
+          "name": "moon_stone",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:power_glove": {
+      "terra_curio:attributes": {
+        "forge:entity_reach": {
+          "amount": 0.04,
+          "id": "5cd2835b-d19e-3431-8407-739c9880acb6",
+          "name": "power_glove",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_knockback": {
+          "amount": 1.0,
+          "id": "5cd2835b-d19e-3431-8407-739c9880acb6",
+          "name": "power_glove",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.12,
+          "id": "5cd2835b-d19e-3431-8407-739c9880acb6",
+          "name": "power_glove",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:putrid_scent": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.025,
+          "id": "ba7dff4b-f70d-360e-9159-1e59b43036f0",
+          "name": "putrid_scent",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.025,
+          "id": "ba7dff4b-f70d-360e-9159-1e59b43036f0",
+          "name": "putrid_scent",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:generic.soul_damage": {
+          "amount": 0.025,
+          "id": "ba7dff4b-f70d-360e-9159-1e59b43036f0",
+          "name": "putrid_scent",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.aggro": {
+          "amount": -400.0,
+          "id": "ba7dff4b-f70d-360e-9159-1e59b43036f0",
+          "name": "putrid_scent",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.025,
+          "id": "ba7dff4b-f70d-360e-9159-1e59b43036f0",
+          "name": "putrid_scent",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.025,
+          "id": "ba7dff4b-f70d-360e-9159-1e59b43036f0",
+          "name": "putrid_scent",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:crit_chance": {
+          "amount": 0.05,
+          "id": "ba7dff4b-f70d-360e-9159-1e59b43036f0",
+          "name": "putrid_scent",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:ranger_emblem": {
+      "terra_curio:attributes": {
+        "attributeslib:arrow_damage": {
+          "amount": 0.07,
+          "id": "a3a2474a-d4a8-3e3f-a61e-3a9e6748b3fa",
+          "name": "ranger_emblem",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:recon_scope": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.1,
+          "id": "5c4df19a-d86d-33f6-b2ba-7cb51593d7d2",
+          "name": "recon_scope",
+          "operation": "add_value"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.1,
+          "id": "5c4df19a-d86d-33f6-b2ba-7cb51593d7d2",
+          "name": "recon_scope",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.aggro": {
+          "amount": -400.0,
+          "id": "5c4df19a-d86d-33f6-b2ba-7cb51593d7d2",
+          "name": "recon_scope",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:shark_tooth_necklace": {
+      "terra_curio:attributes": {
+        "attributeslib:armor_pierce": {
+          "amount": 5.0,
+          "id": "6cfe1700-fc81-374d-b8e8-e574f30dd091",
+          "name": "shark_tooth_necklace",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:sniper_scope": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.1,
+          "id": "749fef0a-d660-3e43-8f11-41ffec1418cc",
+          "name": "sniper_scope",
+          "operation": "add_value"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.1,
+          "id": "749fef0a-d660-3e43-8f11-41ffec1418cc",
+          "name": "sniper_scope",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:sorcerer_emblem": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.07,
+          "id": "0021d10e-749e-3820-a74f-1c557b1a5926",
+          "name": "sorcerer_emblem",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:stalkers_quiver": {
+      "terra_curio:attributes": {
+        "attributeslib:arrow_damage": {
+          "amount": 0.1,
+          "id": "5c773424-6494-38e0-b68e-b91ec9767a83",
+          "name": "stalkers_quiver",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_velocity": {
+          "amount": 0.2,
+          "id": "5c773424-6494-38e0-b68e-b91ec9767a83",
+          "name": "stalkers_quiver",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.aggro": {
+          "amount": -400.0,
+          "id": "5c773424-6494-38e0-b68e-b91ec9767a83",
+          "name": "stalkers_quiver",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:stinger_necklace": {
+      "terra_curio:attributes": {
+        "attributeslib:armor_pierce": {
+          "amount": 5.0,
+          "id": "8273cc57-45db-327b-a48a-44463f2025fa",
+          "name": "stinger_necklace",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:sun_stone": {
+      "terra_curio:attributes": {
+        "attributeslib:crit_chance": {
+          "amount": 0.02,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.03,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_multiplied_total"
+        },
+        "attributeslib:arrow_damage": {
+          "amount": 0.03,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.armor": {
+          "amount": 4.0,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_value"
+        },
+        "minecraft:generic.attack_damage": {
+          "amount": 0.03,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_speed": {
+          "amount": 0.1,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_multiplied_total"
+        },
+        "portlib:player.block_break_speed": {
+          "amount": 0.15,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:generic.soul_damage": {
+          "amount": 0.03,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.03,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_knockback": {
+          "amount": 0.5,
+          "id": "e2dc5446-c9ed-38e4-b65a-82943e6d8699",
+          "name": "sun_stone",
+          "operation": "add_value"
+        }
+      }
+    },
+    "terra_curio:titan_glove": {
+      "terra_curio:attributes": {
+        "forge:entity_reach": {
+          "amount": 0.04,
+          "id": "0483e6a7-6355-36cf-8fd5-cc7372aa8f6f",
+          "name": "titan_glove",
+          "operation": "add_multiplied_total"
+        },
+        "minecraft:generic.attack_knockback": {
+          "amount": 1.0,
+          "id": "0483e6a7-6355-36cf-8fd5-cc7372aa8f6f",
+          "name": "titan_glove",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:warrior_emblem": {
+      "terra_curio:attributes": {
+        "minecraft:generic.attack_damage": {
+          "amount": 0.07,
+          "id": "445dc9c6-eee8-36e2-ad6f-505a1844d540",
+          "name": "warrior_emblem",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "terra_curio:worm_scarf": {
+      "terra_curio:injury_free": 0.01
+    },
+    "confluence:celestial_emblem": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:generic.magic_damage": {
+          "amount": 0.07,
+          "id": "d9a3660c-431c-303b-bb2b-20bd8215a3bf",
+          "name": "celestial_emblem",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "confluence:summoner_emblem": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.07,
+          "id": "b4bdfcd3-09d0-32f1-8e23-9c35e1bd0194",
+          "name": "summoner_emblem",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "confluence:hercules_beetle": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.07,
+          "id": "7868dbfa-5731-327c-aa69-864c139d3773",
+          "name": "hercules_beetle",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_knockback": {
+          "amount": 2.0,
+          "id": "7868dbfa-5731-327c-aa69-864c139d3773",
+          "name": "hercules_beetle",
+          "operation": "add_value"
+        }
+      }
+    },
+    "confluence:papyrus_scarab": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.minion_capacity": {
+          "amount": 1.0,
+          "id": "7b44cc45-01f2-39c3-a73d-4bd6bce94d6e",
+          "name": "papyrus_scarab",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.07,
+          "id": "7b44cc45-01f2-39c3-a73d-4bd6bce94d6e",
+          "name": "papyrus_scarab",
+          "operation": "add_multiplied_total"
+        },
+        "confluence_magic_lib:player.summon_knockback": {
+          "amount": 2.0,
+          "id": "7b44cc45-01f2-39c3-a73d-4bd6bce94d6e",
+          "name": "papyrus_scarab",
+          "operation": "add_value"
+        }
+      }
+    },
+    "confluence:apprentices_scarf": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.sentry_capacity": {
+          "amount": 1.0,
+          "id": "59020850-2cd7-3c15-9fe7-af213fff55dd",
+          "name": "apprentices_scarf",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.05,
+          "id": "59020850-2cd7-3c15-9fe7-af213fff55dd",
+          "name": "apprentices_scarf",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "confluence:huntresss_buckler": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.sentry_capacity": {
+          "amount": 1.0,
+          "id": "e163ab4b-cd66-3f47-a875-6b7162672232",
+          "name": "huntresss_buckler",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.05,
+          "id": "e163ab4b-cd66-3f47-a875-6b7162672232",
+          "name": "huntresss_buckler",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "confluence:monks_belt": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.sentry_capacity": {
+          "amount": 1.0,
+          "id": "70d809dd-af4c-317a-8819-4a9aebb3ecff",
+          "name": "monks_belt",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.05,
+          "id": "70d809dd-af4c-317a-8819-4a9aebb3ecff",
+          "name": "monks_belt",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "confluence:squires_shield": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.sentry_capacity": {
+          "amount": 1.0,
+          "id": "466d656c-4029-3ba9-b1b2-aaf99d634c00",
+          "name": "squires_shield",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.05,
+          "id": "466d656c-4029-3ba9-b1b2-aaf99d634c00",
+          "name": "squires_shield",
+          "operation": "add_multiplied_total"
+        }
+      }
+    },
+    "confluence:necromantic_scroll": {
+      "terra_curio:attributes": {
+        "confluence_magic_lib:player.minion_capacity": {
+          "amount": 1.0,
+          "id": "1261c7d6-a321-33a0-8f3c-53560572c749",
+          "name": "necromantic_scroll",
+          "operation": "add_value"
+        },
+        "confluence_magic_lib:player.summon_damage": {
+          "amount": 0.05,
+          "id": "1261c7d6-a321-33a0-8f3c-53560572c749",
+          "name": "necromantic_scroll",
+          "operation": "add_multiplied_total"
+        }
+      }
+    }
+  }
+}

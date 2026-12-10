@@ -97,6 +97,12 @@
 			x: 12.0d
 			y: 21.0d
 		}
+		{
+			id: "77B302EA9A984C7E"
+			linked_quest: "4EE3168189F1FDAB"
+			x: 6.0d
+			y: 27.0d
+		}
 	]
 	quests: [
 		{
@@ -476,7 +482,7 @@
 			shape: "diamond"
 			tasks: [{
 				id: "190986061E2CBA32"
-				item: "slashblade_useful_addon:proud_soul_sampling"
+				item: "slashblade_sendims:proud_soul_sampling"
 				type: "item"
 			}]
 			x: 12.0d
@@ -568,7 +574,7 @@
 				item: "nuclearcraft:neutronium_ingot"
 				type: "item"
 			}]
-			x: -6.0d
+			x: -7.0d
 			y: 4.0d
 		}
 		{
@@ -625,7 +631,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "2CC70B4514353415"
-				item: "slashblade_useful_addon:proud_soul_sampling"
+				item: "slashblade_sendims:proud_soul_sampling"
 				type: "item"
 			}]
 			x: -2.0d
@@ -702,6 +708,69 @@
 			}]
 			x: -4.0d
 			y: 6.0d
+		}
+		{
+			dependencies: ["35A8F36675442F8B"]
+			description: [
+				"·陆地层和海洋层都有丛林：丛林草方块、泥块"
+				"·会刷 Confluence 的丛林生物"
+			]
+			hide_dependency_lines: true
+			icon: "confluence:jungle_grass_block"
+			id: "0C89D465C723995A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2AC18B73C0748172"
+				type: "checkmark"
+			}]
+			title: "深园丛林"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0C89D465C723995A"]
+			description: [
+				"·叶绿矿长在丛林的泥块里"
+				"·粗叶绿在精金熔炉或钛金熔炉里熔成叶绿锭"
+			]
+			id: "15170744CF1055C8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "139497CB4023ED4C"
+				item: "confluence:raw_chlorophyte"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0C89D465C723995A"]
+			description: [
+				"·击败毁灭者或双子魔眼后，丛林草上开始长生命果"
+				"·只长在海洋层岸边的丛林草上"
+				"·使用后基础最大生命永久增加 0.5%，最多 20 个；要先用满 15 个生命水晶"
+			]
+			id: "58160638E10AE220"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1F9219D49B00B85B"
+				item: "confluence:life_fruit"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["35A8F36675442F8B"]
+			id: "5697E371C23F0154"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "575A686896659507"
+				item: "confluence:chlorophyte_ingot"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
 		}
 	]
 	title: "[VII] &e深园与废土"

@@ -1,0 +1,10 @@
+{
+  "item.tetra.forged_description": "Found in structures deep underground on the Moon",
+  "tetra.advancements.spelunking.ancient_ruins.description": "Find ancient ruins deep underground on the Moon",
+  "tetra.improvement.head_hone/pickaxe_tier.name": "Hone: Fine Pick Point",
+  "tetra.improvement.head_hone/pickaxe_tier.description": "Increases mining efficiency by 3",
+  "tetra/schematic/double/shared_head/hone_pickaxe_tier_1.name": "Hone: Fine Pick Point",
+  "tetra/schematic/double/shared_head/hone_pickaxe_tier_1.description": "Hone the module to increase mining efficiency by 3.",
+  "tetra.improvement.stonecutter_hone/tier.name": "Hone: Fine Pick Point",
+  "tetra.improvement.stonecutter_hone/tier.description": "Increases mining efficiency by 3"
+}

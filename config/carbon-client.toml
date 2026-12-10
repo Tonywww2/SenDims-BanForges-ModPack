@@ -7,4 +7,6 @@ skipVisibilityChecks = true
 cacheUpdateBudgetMs = 2.0
 #Optimize GUI items. Disabled by default because gains are usually small. Keep per-item draw boundaries; custom buffers and shader packs retain native GUI rendering.
 optimizeGuiItems = false
+#Skip EntityCulling for dropped items batched by Carbon.
+skipEntityCullingForBatchedItems = true
 

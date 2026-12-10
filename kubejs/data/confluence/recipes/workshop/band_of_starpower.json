@@ -1,0 +1,21 @@
+{
+  "type": "terra_curio:workshop",
+  "environment": {
+    "graveyard": true
+  },
+  "ingredients": [
+    {
+      "item": "confluence:falling_star"
+    },
+    {
+      "item": "confluence:bottled_water"
+    },
+    {
+      "item": "terra_curio:panic_necklace"
+    }
+  ],
+  "result": {
+    "Count": 1,
+    "id": "confluence:band_of_starpower"
+  }
+}

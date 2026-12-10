@@ -1,6 +1,7 @@
 {
   "replace": true,
   "values": [
-    "sdbf:world_tree_roots"
+    "sdbf:world_tree_roots",
+    "sdbf:world_tree_hallow_roots"
   ]
 }

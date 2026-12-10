@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 3
+        }
+    ],
+    "name": "slashblade_sendims:cf_breaker_blade",
+    "properties": {
+        "attack_base": 14.0,
+        "max_damage": 150,
+        "slash_art": "slashblade:ground_pound",
+        "special_effects": [
+            "slashblade_sendims:cf_breaker"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "ninja",
+        "model": "sdbf:model/confluence_blades/cf_breaker_blade.obj",
+        "texture": "confluence:textures/item/sword/breaker_blade.png",
+        "summon_sword_color": 9187119
+    }
+}

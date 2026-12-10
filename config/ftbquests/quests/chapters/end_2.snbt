@@ -49,6 +49,18 @@
 			x: 18.0d
 			y: 3.0d
 		}
+		{
+			id: "6EEB0AD1C85B6F81"
+			linked_quest: "2FCF0BACA8CCD68D"
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			id: "0C1D6D67E6D02390"
+			linked_quest: "5EE24DB22B000D74"
+			x: 6.0d
+			y: 24.0d
+		}
 	]
 	quests: [
 		{
@@ -117,7 +129,14 @@
 						]
 						baseAttackModifier: 25.0f
 						currentCombo: "slashblade:none"
+						defaultSwordTypes: [ ]
+						destructable: 0b
 						fallDecreaseRate: 0.0f
+						firstPersonOffsetXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
 						isBroken: 1b
 						isDefaultBewitched: 0b
 						isSealed: 1b
@@ -150,7 +169,14 @@
 						]
 						baseAttackModifier: 25.0f
 						currentCombo: "slashblade:none"
+						defaultSwordTypes: [ ]
+						destructable: 0b
 						fallDecreaseRate: 0.0f
+						firstPersonOffsetXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
 						isBroken: 1b
 						isDefaultBewitched: 0b
 						isSealed: 1b
@@ -844,6 +870,18 @@
 			}]
 			x: -4.0d
 			y: 7.0d
+		}
+		{
+			dependencies: ["0A68F5EE8F25F036"]
+			id: "2FBD4D56AB035B07"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1BA8D8ED917B321D"
+				item: "quark:dragon_scale"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
 		}
 	]
 	title: "[VIII] &e末地"

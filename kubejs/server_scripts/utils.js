@@ -39,9 +39,6 @@ const $SDUtils = Java.loadClass("com.tonywww.slashblade_sendims.utils.SlashBlade
 const $SuperSlashArtsReleaseEvent = Java.loadClass("com.tonywww.slashblade_sendims.events.SuperSlashArtsReleaseEvent");
 const $RecipeRemovalHelper = Java.loadClass("com.tonywww.slashblade_sendims.api.RecipeRemovalHelper");
 
-// ---- Tetra ----
-const $SAModuleRegister = Java.loadClass("net.yiran.sbtetra.api.SAModuleRegister");
-
 // ---- GeoTetraArmor ----
 const $ModularArmorItem = Java.loadClass("ovo.yiran.geotetraarmor.items.ModularArmorItem");
 

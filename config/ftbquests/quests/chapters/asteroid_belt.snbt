@@ -516,6 +516,39 @@
 			x: -4.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["77DC6770CC08AEF6"]
+			description: [
+				"·小行星带会出现飞龙"
+				"·掉落大量&b飞翔之魂&r，在困难模式砧上合成翅膀（配方见 JEI）"
+			]
+			hide_dependency_lines: true
+			icon: "terra_curio:angel_wings"
+			id: "0308AECB33891370"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "飞翔"
+			tasks: [{
+				entity: "confluence:wyvern"
+				id: "1CDB1DD980DC948A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "飞龙"
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["77DC6770CC08AEF6"]
+			id: "18388C1B6E91AA47"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0B16D91C3E467F64"
+				item: "confluence:soul_of_flight"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.0d
+		}
 	]
 	title: "[IX] 小行星带"
 }

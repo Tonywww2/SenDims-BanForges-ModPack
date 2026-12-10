@@ -3,25 +3,23 @@
 Run from the Minecraft instance root with:
     python docs/tools/render_nameless_previews.py
 
-This is a small CPU rasterizer so previews can be regenerated without Blender.
-World previews show the blade and sheath. A separate sheet checks the three
-inventory render states at their actual GUI framing.
+This CPU rasterizer draws the applied blade, scabbard and item OBJ groups.
 """
 
 from pathlib import Path
 import math
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 
 ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "kubejs/assets/sdbf/model/nameless"
-OUTPUT = Path(__file__).resolve().parent / "preview"
+OUTPUT = ROOT / "docs/model-previews/nameless.png"
+CROWNLESS_DETAIL = OUTPUT.with_name("crownless-detail.png")
 STAGES = ("faded", "lone", "thunder", "judgement", "king")
-TITLES = ("Faded", "Lone", "Thunder", "Judgement", "King")
-ACCENTS = ((135, 142, 151), (162, 153, 129), (177, 150, 89),
-           (203, 164, 78), (231, 189, 73))
+TITLES = ("褪名", "孤高", "雷霆", "天罚", "无冠")
+ACCENTS = ("#B3B9C4", "#91AA94", "#8BCCF3", "#BC9AD8", "#E5BF78")
 
 
 def load_obj(path):
@@ -122,8 +120,8 @@ def render_group(vertices, uvs, faces, texture, size, yaw, pitch,
         uv = uvs[ti]
         uu = np.clip(w0 * uv[0, 0] + w1 * uv[1, 0] + w2 * uv[2, 0], 0, 1)
         vv = np.clip(w0 * uv[0, 1] + w1 * uv[1, 1] + w2 * uv[2, 1], 0, 1)
-        tx = np.minimum((uu * (tw - 1)).astype(np.int32), tw - 1)
-        ty = np.minimum(((1 - vv) * (th - 1)).astype(np.int32), th - 1)
+        tx = np.minimum((uu * tw).astype(np.int32), tw - 1)
+        ty = np.minimum(((1 - vv) * th).astype(np.int32), th - 1)
         sampled = tex[ty, tx]
         inside &= sampled[:, :, 3] > 16
         if not inside.any():
@@ -140,110 +138,117 @@ def render_group(vertices, uvs, faces, texture, size, yaw, pitch,
     return Image.fromarray(pixels, "RGBA")
 
 
-def font(size, bold=False):
-    name = "segoeuib.ttf" if bold else "segoeui.ttf"
+def font(size):
+    name = "msyh.ttc"
     path = Path("C:/Windows/Fonts") / name
     return ImageFont.truetype(str(path), size) if path.exists() else ImageFont.load_default()
 
 
-def panel(canvas, box, label, accent):
-    draw = ImageDraw.Draw(canvas)
-    draw.rounded_rectangle(box, radius=22, fill=(24, 29, 35),
-                           outline=(70, 75, 80), width=2)
-    x0, y0, x1, _ = box
-    draw.line((x0 + 26, y0 + 28, x0 + 95, y0 + 28), fill=accent, width=3)
-    draw.text((x0 + 110, y0 + 11), label, fill=(209, 211, 212),
-              font=font(22))
-
-
-def composite_model(canvas, rendered, xy, accent):
-    shadow = Image.new("RGBA", rendered.size, accent + (0,))
-    shadow.putalpha(rendered.getchannel("A").filter(ImageFilter.GaussianBlur(14))
-                    .point(lambda value: round(value * 0.28)))
-    canvas.alpha_composite(shadow, (xy[0] + 4, xy[1] + 8))
-    canvas.alpha_composite(rendered, xy)
-
-
-def make_preview(name, title, number, accent):
-    model = ASSETS / f"nameless_{name}.obj"
-    texture_path = ASSETS / f"nameless_{name}.png"
-    vertices, uvs, groups = load_obj(model)
-    texture = Image.open(texture_path)
-    for required in ("blade", "sheath"):
-        if not groups.get(required):
-            raise ValueError(f"Missing {required} group in {model}")
-
-    width, height = 1920, 1080
-    gradient = np.empty((height, width, 4), dtype=np.uint8)
-    rows = np.arange(height, dtype=np.float32)[:, None]
-    gradient[:, :, 0] = 14 + rows * 0.006
-    gradient[:, :, 1] = 18 + rows * 0.007
-    gradient[:, :, 2] = 23 + rows * 0.008
-    gradient[:, :, 3] = 255
-    canvas = Image.fromarray(gradient, "RGBA")
-    draw = ImageDraw.Draw(canvas)
-    draw.text((60, 42), f"NAMELESS KING  /  {number:02d} OF 05",
-              fill=accent, font=font(26, True))
-    draw.text((60, 78), title.upper(), fill=(241, 238, 228),
-              font=font(48, True))
-    panel(canvas, (60, 160, 1860, 570), "UNSHEATHED BLADE  ·  textured 3D", accent)
-    panel(canvas, (60, 610, 1190, 1020), "SHEATH", accent)
-    panel(canvas, (1230, 610, 1860, 1020), "GUARD DETAIL  ·  angled view", accent)
-
-    blade = render_group(vertices, uvs, groups["blade"], texture,
-                         (1750, 340), yaw=9, pitch=13)
-    sheath = render_group(vertices, uvs, groups["sheath"], texture,
-                          (1080, 330), yaw=8, pitch=11)
-    guard = render_group(vertices, uvs, groups["blade"], texture,
-                         (580, 330), yaw=28, pitch=23,
-                         view=(-58, 25, -33, 24), margin=8)
-    composite_model(canvas, blade, (85, 205), accent)
-    composite_model(canvas, sheath, (85, 675), accent)
-    composite_model(canvas, guard, (1255, 675), accent)
-
-    OUTPUT.mkdir(parents=True, exist_ok=True)
-    target = OUTPUT / f"nameless_{name}_3d.png"
-    canvas.convert("RGB").save(target, optimize=True)
-    print(f"{target.relative_to(ROOT)}: blade {len(groups['blade'])} triangles, "
-          f"sheath {len(groups['sheath'])} triangles")
-    return canvas
-
-
-def make_inventory_sheet():
-    sheet = Image.new("RGBA", (1000, 1500), (20, 25, 32, 255))
+def crownless_detail():
+    sheet = Image.new("RGBA", (1520, 1010), "#242830")
     draw = ImageDraw.Draw(sheet)
-    for column, label in enumerate(("ITEM / JEI", "NO SHEATH", "BROKEN")):
-        draw.text((240 + column * 250, 20), label, font=font(20), fill="white")
-    for row, stage in enumerate(STAGES):
-        vertices, uvs, groups = load_obj(ASSETS / f"nameless_{stage}.obj")
-        texture = Image.open(ASSETS / f"nameless_{stage}.png")
-        draw.text((20, row * 280 + 160), stage.upper(), font=font(20), fill="white")
-        for column, group in enumerate(("item_blade", "item_bladens", "item_damaged")):
-            xy = (210 + column * 250, 60 + row * 280)
-            draw.rectangle((*xy, xy[0] + 230, xy[1] + 230), fill=(38, 43, 48, 255))
-            rendered = render_group(vertices, uvs, groups[group], texture,
-                                    (230, 230), 0, 0,
-                                    view=(-62.5, 62.5, -62.5, 62.5), margin=0)
-            sheet.alpha_composite(rendered, xy)
-    target = OUTPUT / "nameless_inventory_contact_sheet.png"
-    sheet.convert("RGB").save(target, optimize=True)
-    print(f"{target.relative_to(ROOT)}")
+    draw.text((35, 20), "无名王者「无冠」", font=font(31), fill="#E5E6DF")
+    stem = ASSETS / "nameless_king"
+    vertices, uvs, groups = load_obj(stem.with_suffix(".obj"))
+    with Image.open(OUTPUT.with_name("crownless-reference.png")) as reference:
+        strip = reference.crop((0, 22, 1672, 264)).resize((1452,210), Image.Resampling.LANCZOS)
+        sheet.paste(strip,(34,64))
+        draw.text((48,74), "确认图", font=font(18), fill="#B5BCC7")
+    with Image.open(stem.with_suffix(".png")) as texture:
+        for label, group, box, angles, view in (
+            ("模型 · 同向侧视", "blade", (34,282,1452,211), (0,180), (-300,48,-31,19)),
+            ("刀鞘", "sheath", (34,503,1452,175), (0,180), (-305,-30,-33,18)),
+            ("护手与叠鳞 · 斜视", "blade", (34,690,1070,295), (14,151), (-126,44,-36,30)),
+            ("物品栏", "item_blade", (1186,690,289,295), (0,0), (-62.5,62.5,-62.5,62.5)),
+        ):
+            x,y,w,h = box
+            draw.rectangle((x,y,x+w,y+h), fill="#2C3039")
+            model = render_group(vertices, uvs, groups[group], texture,
+                                 (w,h), *angles, view=view, margin=6)
+            sheet.alpha_composite(model,(x,y))
+            draw.text((x+13,y+11), label, font=font(18), fill="#B5BCC7")
+    sheet.convert("RGB").save(CROWNLESS_DETAIL, optimize=True)
+    print(CROWNLESS_DETAIL.relative_to(ROOT))
+
+
+def stage_comparison():
+    """Show matching broadside views and the actual crossed inventory group."""
+    rows = (
+        ((101,42,993,137), (1063,51,1734,137)),
+        ((76,174,992,311), (1064,212,1742,297)),
+        ((77,330,992,484), (1064,370,1743,464)),
+        ((70,486,994,667), (1060,535,1746,640)),
+    )
+    sheet = Image.new("RGBA",(1660,1044),"#242830")
+    draw = ImageDraw.Draw(sheet)
+    draw.text((25,16),"无名系列",font=font(32),fill="#E5E6DF")
+    for x,label in ((140,"原设定"),(806,"模型 · 同向侧视"),(1480,"物品栏")):
+        draw.text((x,60),label,font=font(20),fill="#BFc3CD")
+    with Image.open(OUTPUT.with_name("nameless-series-reference.png")) as reference:
+        for i,(blade_box,sheath_box) in enumerate(rows):
+            y = 96 + 235*i
+            draw.rectangle((18,y,1642,y+226),fill="#2C3039")
+            draw.text((35,y+92),TITLES[i],font=font(26),fill=ACCENTS[i])
+            stem = ASSETS / f"nameless_{STAGES[i]}"
+            vertices,uvs,groups = load_obj(stem.with_suffix(".obj"))
+            with Image.open(stem.with_suffix(".png")) as texture:
+                concept_scale = min(640/(blade_box[2]-blade_box[0]),128/(blade_box[3]-blade_box[1]))
+                projected = rotated(vertices,0,180)
+                limits = {}
+                for group in ("blade","sheath"):
+                    ids = np.fromiter((i for face in groups[group] for i,_ in face),dtype=np.int32)
+                    coords = projected[ids,:2]
+                    limits[group] = coords.min(axis=0),coords.max(axis=0)
+                span = limits["blade"][1]-limits["blade"][0]
+                mesh_scale = min(640/span[0],128/span[1])
+                for group,box,top,h in (("blade",blade_box,2,132),("sheath",sheath_box,135,90)):
+                    crop = reference.crop(box)
+                    if i == 3 and group == "blade":
+                        # The adjacent design's two wing tips enter the bottom corners.
+                        for left,right in ((0,707),(750,crop.width)):
+                            ImageDraw.Draw(crop).rectangle((left,169,right,crop.height),fill=crop.getpixel((0,167)))
+                    sprite = crop.resize((round(crop.width*concept_scale),round(crop.height*concept_scale)),
+                                         Image.Resampling.LANCZOS)
+                    sheet.paste(sprite,(137+(650-sprite.width)//2,y+top+(h-sprite.height)//2))
+                    cx,cy = (limits[group][0]+limits[group][1])/2
+                    view = (cx-325/mesh_scale,cx+325/mesh_scale,cy-h/(2*mesh_scale),cy+h/(2*mesh_scale))
+                    model = render_group(vertices,uvs,groups[group],texture,(650,h),0,180,view=view,margin=0)
+                    sheet.alpha_composite(model,(802,y+top))
+                icon = render_group(vertices,uvs,groups["item_blade"],texture,
+                                    (164,170),0,0,view=(-62.5,62.5,-62.5,62.5),margin=4)
+                sheet.alpha_composite(icon,(1468,y+29))
+    out = OUTPUT.with_name("nameless-four-comparison.png")
+    sheet.convert("RGB").save(out,optimize=True)
+    print(out.relative_to(ROOT))
 
 
 def main():
-    previews = [make_preview(name, title, index, accent)
-                for index, (name, title, accent) in
-                enumerate(zip(STAGES, TITLES, ACCENTS), 1)]
-    sheet = Image.new("RGB", (1900, 1650), (14, 18, 23))
-    for index, preview in enumerate(previews):
-        thumb = preview.convert("RGB").resize((900, 506), Image.Resampling.LANCZOS)
-        x = 35 + (index % 2) * 930
-        y = 35 + (index // 2) * 540
-        sheet.paste(thumb, (x, y))
-    target = OUTPUT / "nameless_3d_contact_sheet.png"
-    sheet.save(target, optimize=True)
-    print(f"{target.relative_to(ROOT)}")
-    make_inventory_sheet()
+    sheet = Image.new("RGBA", (1620, 930), "#242830")
+    draw = ImageDraw.Draw(sheet)
+    draw.text((32, 22), "无名系列", font=font(30), fill="#E5E6DF")
+    for x, label in ((415, "刀身"), (1040, "刀鞘"), (1378, "物品栏"), (1510, "断刀")):
+        draw.text((x, 46), label, font=font(19), fill="#ADB3BE")
+    for row, (stage, title, accent) in enumerate(zip(STAGES, TITLES, ACCENTS)):
+        y = 76 + row * 165
+        draw.rectangle((24, y, 1596, y + 154), fill="#2C3039")
+        draw.text((39, y + 59), title, font=font(25), fill=accent)
+        stem = ASSETS / f"nameless_{stage}"
+        vertices, uvs, groups = load_obj(stem.with_suffix(".obj"))
+        with Image.open(stem.with_suffix(".png")) as texture:
+            for group, x, width, view in (
+                ("blade", 133, 650, (-306, 46, -40, 39)),
+                ("sheath", 804, 520, (-314, -30, -41, 29)),
+                ("item_blade", 1350, 123, (-62.5, 62.5, -62.5, 62.5)),
+                ("item_damaged", 1480, 108, (-62.5, 62.5, -62.5, 62.5)),
+            ):
+                yaw, pitch = (0, 0) if group.startswith("item_") else (4, 176)
+                rendered = render_group(vertices, uvs, groups[group], texture,
+                                        (width, 149), yaw, pitch, view=view, margin=3)
+                sheet.alpha_composite(rendered, (x, y + 2))
+    sheet.convert("RGB").save(OUTPUT, optimize=True)
+    print(OUTPUT.relative_to(ROOT))
+    crownless_detail()
+    stage_comparison()
 
 
 if __name__ == "__main__":

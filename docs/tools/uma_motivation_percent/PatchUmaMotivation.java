@@ -50,7 +50,9 @@ public final class PatchUmaMotivation implements Opcodes {
         return b;
     }
     static byte[] patchEvents(byte[] original) throws Exception {
-        check(sha(original).equals("d33af804551dd4380a3299b82caff5cf5e80aa0cdedf6ab3d94bbe0eabab5210"), "exact CommonEvents version");
+        check(Set.of("d33af804551dd4380a3299b82caff5cf5e80aa0cdedf6ab3d94bbe0eabab5210",
+                "e34d94a556ff1b6c1d0a7d916a4777f6ea78912fb0641b4bde27fcee9ed4f35e").contains(sha(original)),
+                "supported CommonEvents version");
         ClassNode n = node(original);
         Map<MethodNode, List<AbstractInsnNode>> inserted = new HashMap<>();
         Map<MethodNode, Integer> maxStacks = new HashMap<>();
@@ -62,7 +64,7 @@ public final class PatchUmaMotivation implements Opcodes {
                     .map(i -> (FieldInsnNode)i).toList();
             check(reads.size() == 1, "one threshold read in " + m.name);
             AbstractInsnNode comparison = reads.get(0);
-            for (int i = 0; i < 4; i++) comparison = comparison.getNext();
+            for (int i = 0; i < 4; i++) comparison = nextCode(comparison);
             check(comparison.getOpcode() == DCMPG, "original damage comparison");
             InsnList scale = new InsnList();
             // Stack: final damage, configured percentage -> final damage, maxHealth * percentage / 100.
@@ -102,7 +104,9 @@ public final class PatchUmaMotivation implements Opcodes {
         return patched;
     }
     static byte[] patchConfig(byte[] original) throws Exception {
-        check(sha(original).equals("424cc1bda63d32b3dd610b9d619c825c9ab921fc49b47afc5ad818ea38923fd2"), "exact config version");
+        check(Set.of("424cc1bda63d32b3dd610b9d619c825c9ab921fc49b47afc5ad818ea38923fd2",
+                "d3f2deb50ae97c3fbc61ce82b602f51286dff81371b34255babdb5c5a2cb5872").contains(sha(original)),
+                "supported config version");
         ClassNode n = node(original);
         MethodNode init = n.methods.stream().filter(m -> m.name.equals("<clinit>")).findFirst().orElseThrow();
         Map<LdcInsnNode, Object> old = new HashMap<>();
@@ -146,7 +150,7 @@ public final class PatchUmaMotivation implements Opcodes {
     public static void main(String[] args) throws Exception {
         Path root = Path.of(args[0]), build = Path.of(args[1]);
         byte[] events, config;
-        try (JarFile jar = new JarFile(root.resolve("mods/umapyoi-1.12.73-1.20.1.jar").toFile())) {
+        try (JarFile jar = new JarFile(root.resolve("mods/umapyoi-1.13.1-1.20.1.jar").toFile())) {
             events = jar.getInputStream(jar.getJarEntry(EVENTS + ".class")).readAllBytes();
             config = jar.getInputStream(jar.getJarEntry(CONFIG + ".class")).readAllBytes();
         }

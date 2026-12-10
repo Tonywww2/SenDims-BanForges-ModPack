@@ -226,6 +226,30 @@
               0.5
             ]
           }
+        },
+        {
+          "biome": "sdbf:undergarden/jungle",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": -2.0,
+            "erosion": 0.0,
+            "humidity": 0.8,
+            "offset": 0.0,
+            "temperature": 0.0,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "sdbf:undergarden/jungle_lake",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 2.0,
+            "erosion": 0.0,
+            "humidity": 0.8,
+            "offset": 0.0,
+            "temperature": 0.0,
+            "weirdness": 0.0
+          }
         }
       ]
     },

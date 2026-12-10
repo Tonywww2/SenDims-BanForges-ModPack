@@ -1,0 +1,7 @@
+forceAllowWipItemsDisplayInCreativeModeTab = false
+brewingStandRecipe = true
+
+[Paints]
+	paintsReplaceTexture = false
+	bannedModForPaints = []
+

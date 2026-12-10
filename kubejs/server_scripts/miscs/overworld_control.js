@@ -166,5 +166,14 @@ ItemEvents.rightClicked('kubejs:anchor_shard', event => {
     player.tell(Text.translatable("info.kubejs.overworld_allowed").aqua());
 
     item.shrink(1);
+    if (global.sdbfAchievementAnchorUnlocked) global.sdbfAchievementAnchorUnlocked(player);
 
 })
+
+BlockEvents.rightClicked('minecraft:beacon', event => {
+    if (event.item != 'botania:gaia_ingot') return;
+    if (event.level.dimensionKey == TARGET_DIM && event.player.stages.has(OVERWORLD_STAGE)) return;
+
+    event.player.tell(Text.translatable('info.kubejs.gaia_ritual_disallowed'));
+    event.cancel();
+});

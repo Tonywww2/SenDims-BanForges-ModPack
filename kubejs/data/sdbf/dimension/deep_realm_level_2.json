@@ -10,7 +10,11 @@
       "layout_seed": 20261004,
       "sea_level": 64,
       "tree_spacing": 360,
-      "crown_radius": 289
+      "crown_radius": 289,
+      "hallow_roots": "sdbf:world_tree_hallow_roots",
+      "hallow_shallows": "sdbf:world_tree_hallow_shallows",
+      "hallow_depths": "sdbf:world_tree_hallow_depths",
+      "hallow_rarity": 8
     },
     "wood": {
       "Name": "integrateddynamics:menril_wood"
@@ -51,6 +55,15 @@
         "axis": "y",
         "facing": "north"
       }
+    },
+    "hallow_soil": {
+      "Name": "confluence:hallow_grass_block"
+    },
+    "hallow_sand": {
+      "Name": "confluence:pearlsand"
+    },
+    "hallow_plant": {
+      "Name": "confluence:hallow_grass"
     }
   }
 }

@@ -190,7 +190,7 @@
 | `slashblade_addon:snow_crow` | item.slashblade_addon.snow_crow | 「雪鸦」 |
 | `slashblade_addon:tachi` | item.slashblade_addon.tachi | 名刀「太刀」 |
 | `slashblade_addon:tboen` | item.slashblade_addon.tboen | 型月刀「空之境界」 |
-| `slashblade_addon:terra_blade` | item.slashblade_addon.terra_blade | 「大地之刃」 |
+| `slashblade_addon:terra_blade` | item.slashblade_addon.terra_blade | 「泰拉魔剑」（原「大地之刃」） |
 | `slashblade_addon:toyako` | item.slashblade_addon.toyako | 洞爷湖 |
 | `slashblade_addon:wanderer` | item.slashblade_addon.wanderer | 「风来之刃」 |
 | `slashblade_addon:wanderer_hf` | item.slashblade_addon.wanderer_hf | 「风来之械刃」 |
@@ -265,7 +265,7 @@
 必胜黄金之剑：基础攻击力 70，锋利 VII、亡灵杀手 V、耐久 V、抢夺 III。
 誓约胜利之剑：基础攻击力 90，锋利 X、亡灵杀手 VII、耐久 VII、抢夺 IV。
 必胜黄金之剑配方：阶段四末期·空岛之下，前置为名刀「金纸竹光」与大太刀，脚本 `s4_overworld.js`，配方 ID `sdbf:caliburn_s4`。
-誓约胜利之剑配方：阶段五初期·土卫六，前置为必胜黄金之剑与「大地之刃」，脚本 `s5_titan.js`，配方 ID `sdbf:excalibur_s5`。
+誓约胜利之剑配方：阶段五初期·土卫六，前置为必胜黄金之剑与「泰拉魔剑」，脚本 `s5_titan.js`，配方 ID `sdbf:excalibur_s5`。
 
 咒王刀「御厨子」：基础攻击力65，锋利V、耐久III、抢夺III；SE为魔虚罗·伪、空间斩、反转术式。
 SA为领域展开·伏魔御厨子：半径16格，上下各6格，持续7.5秒；每0.5秒斩击一次，共15轮，每轮0.5倍物理＋0.5倍真实伤害，总倍率15倍。消耗450＋最大AP的20%。
@@ -292,3 +292,25 @@ SA为领域展开·伏魔御厨子：半径16格，上下各6格，持续7.5秒�
 | 天顶·伪「暗咒」 | `slashblade_sendims:zenith_false_dark_curse` |
 
 研究与配方详见 [天顶系列](zenith-series.md)。
+
+## slashblade_sendims · 汇流系列（新增 15 把）
+
+| ID | 翻译键 | 本地化名 |
+|---|---|---|
+| `slashblade_sendims:cf_starfury` | item.slashblade_sendims.cf_starfury | 「星怒」 |
+| `slashblade_sendims:cf_lights_bane` | item.slashblade_sendims.cf_lights_bane | 「魔光剑」 |
+| `slashblade_sendims:cf_blood_butcherer` | item.slashblade_sendims.cf_blood_butcherer | 「血腥屠刀」 |
+| `slashblade_sendims:cf_blade_of_grass` | item.slashblade_sendims.cf_blade_of_grass | 「草剑」 |
+| `slashblade_sendims:cf_muramasa` | item.slashblade_sendims.cf_muramasa | 「村正」 |
+| `slashblade_sendims:cf_bee_keeper` | item.slashblade_sendims.cf_bee_keeper | 「养蜂人」 |
+| `slashblade_sendims:cf_phaseblade` | item.slashblade_sendims.cf_phaseblade | 「陨石光剑」 |
+| `slashblade_sendims:cf_volcano` | item.slashblade_sendims.cf_volcano | 「火山」 |
+| `slashblade_sendims:cf_nights_edge` | item.slashblade_sendims.cf_nights_edge | 「永夜刃」 |
+| `slashblade_sendims:cf_breaker_blade` | item.slashblade_sendims.cf_breaker_blade | 「毁灭刃」 |
+| `slashblade_sendims:cf_phasesaber` | item.slashblade_sendims.cf_phasesaber | 「晶光刃」 |
+| `slashblade_sendims:cf_excalibur` | item.slashblade_sendims.cf_excalibur | 「断钢剑」 |
+| `slashblade_sendims:cf_true_nights_edge` | item.slashblade_sendims.cf_true_nights_edge | 「真永夜刃」 |
+| `slashblade_sendims:cf_true_excalibur` | item.slashblade_sendims.cf_true_excalibur | 「真断钢剑」 |
+| `slashblade_sendims:cf_terra_blade` | item.slashblade_sendims.cf_terra_blade | 「泰拉刃」 |
+
+还原泰拉瑞亚的一些剑和它们的升级路线，刀定义、配方、SE、SA 详见 [汇流系列](confluence-blades.md)。

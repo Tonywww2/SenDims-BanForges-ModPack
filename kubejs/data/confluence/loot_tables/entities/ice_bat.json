@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "confluence:looting_scaled_chance",
+              "unenchanted_chance": 0.01
+            },
+            {
+              "condition": "minecraft:damage_source_properties",
+              "predicate": {
+                "direct_entity": {
+                  "type": "minecraft:player"
+                },
+                "is_direct": true
+              }
+            }
+          ],
+          "name": "terra_curio:depth_meter"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "confluence:looting_scaled_chance",
+              "unenchanted_chance": 0.003
+            }
+          ],
+          "name": "confluence:bat_bat",
+          "quality": 1
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "name": "confluence:ice_cream"
+              },
+              "percent": 0.6666666666666666
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "count": {
+            "type": "minecraft:uniform",
+            "max": 1.0,
+            "min": 0.0
+          },
+          "function": "minecraft:looting_enchant"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "confluence:entities/ice_bat"
+}

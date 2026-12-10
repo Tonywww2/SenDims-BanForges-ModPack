@@ -7,18 +7,18 @@ ServerEvents.highPriorityData(event => {
 
 	createS4MediumMythicGateway("sdbf_dr2_g1", 0x456c67, {
 		normalWaves: [
-			[["terra_entity:pixie", 3], ["terra_entity:spore_zombie", 3]],
-			[["terra_entity:pixie", 4], ["terra_entity:granite_elemental", 2]],
-			[["terra_entity:spore_skeleton", 4], ["terra_entity:possess_armor", 2]],
-			[["terra_entity:pixie", 5], ["terra_entity:spore_zombie", 5]],
-			[["terra_entity:granite_elemental", 4], ["terra_entity:spore_skeleton", 5]],
-			[["terra_entity:possess_armor", 4], ["terra_entity:pixie", 6]]
+			[["confluence:pixie", 3], ["confluence:spore_zombie", 3]],
+			[["confluence:pixie", 4], ["confluence:granite_elemental", 2]],
+			[["confluence:spore_skeleton", 4], ["confluence:possessed_armor", 2]],
+			[["confluence:pixie", 5], ["confluence:spore_zombie", 5]],
+			[["confluence:granite_elemental", 4], ["confluence:spore_skeleton", 5]],
+			[["confluence:possessed_armor", 4], ["confluence:pixie", 6]]
 		],
 		bossIds: [
-			"sdbf:deep_realm_2/terra_entity_pixie",
-			"sdbf:deep_realm_2/terra_entity_possess_armor",
-			"sdbf:deep_realm_2/terra_entity_granite_elemental",
-			"sdbf:deep_realm_2/terra_entity_possess_armor"
+			"sdbf:deep_realm_2/confluence_pixie",
+			"sdbf:deep_realm_2/confluence_possessed_armor",
+			"sdbf:deep_realm_2/confluence_granite_elemental",
+			"sdbf:deep_realm_2/confluence_possessed_armor"
 		],
 		perWave: {
 			"slashblade:proudsoul": [2, 2, 3, 3, 3, 3, 4, 3, 4, 4],
@@ -37,10 +37,10 @@ ServerEvents.highPriorityData(event => {
 		color: "#456C67",
 		base_wave: {
 			entities: [
-				{ entity: "terra_entity:pixie", count: 2 },
-				{ entity: "terra_entity:granite_elemental", count: 1 },
-				{ entity: "terra_entity:possess_armor", count: 1 },
-				{ entity: "terra_entity:spore_zombie", count: 2 }
+				{ entity: "confluence:pixie", count: 2 },
+				{ entity: "confluence:granite_elemental", count: 1 },
+				{ entity: "confluence:possessed_armor", count: 1 },
+				{ entity: "confluence:spore_zombie", count: 2 }
 			],
 			rewards: [
 				{
@@ -65,8 +65,8 @@ ServerEvents.highPriorityData(event => {
 					max: 12
 				},
 				entities: [
-					{ entity: "terra_entity:pixie", count: 1 },
-					{ entity: "terra_entity:granite_elemental", count: 1 }
+					{ entity: "confluence:pixie", count: 1 },
+					{ entity: "confluence:granite_elemental", count: 1 }
 				]
 			},
 			{
@@ -76,7 +76,7 @@ ServerEvents.highPriorityData(event => {
 					max: 6
 				},
 				entities: [
-					{ entity: "terra_entity:possess_armor", count: 1 }
+					{ entity: "confluence:possessed_armor", count: 1 }
 				],
 				modifiers: [
 					{

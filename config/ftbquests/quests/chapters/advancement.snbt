@@ -1,9 +1,10 @@
 {
-	autofocus_id: "1C7A16CB4CD91DA5"
+	autofocus_id: "5DBFA0017A81D5B7"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "advancement"
 	group: "09172E2BE2B038C0"
+	icon: "twilightforest:trophy_pedestal"
 	id: "6A4583769220C94C"
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
@@ -11,8 +12,8 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3A267848CC75F232"]
 			hide_dependent_lines: true
+			icon: "twilightforest:trophy_pedestal"
 			id: "1C7A16CB4CD91DA5"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
@@ -25,140 +26,351 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1C7A16CB4CD91DA5"]
 			description: [
-				"在任何时间："
-				"·完全按照&e[正道路线]&r探索"
-				"·在完成对应维度章节的&e[正道目标]&r之后，才能进入下一个维度"
-				"·不使用任何游戏漏洞"
+				"正在读取个人成就…"
+				"在深境四层击败米凯拉的王，拉塔恩。"
 			]
-			id: "2527C72C7EB0BB94"
+			icon: "elder_bosses:god_and_lord_remembrance"
+			id: "5DBFA0017A81D5B7"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
-				id: "332F385DC62B9DFD"
-				item: "minecraft:bedrock"
-				type: "item"
+				id: "5DBFA0027A81D5B7"
+				title: "个人成就"
+				type: "custom"
 			}]
-			title: "循序渐进"
+			title: "迟来的安息"
 			x: 0.0d
-			y: 2.5d
+			y: 3.0d
 		}
 		{
-			dependencies: ["1C7A16CB4CD91DA5"]
 			description: [
-				"在任何时间："
-				"·不能使用任何生命偷取相关的物品"
+				"正在读取个人成就…"
+				"以 N0 或更高的主轴难度击败拉塔恩。"
 			]
-			id: "3F9B9616695DC5DB"
+			icon: "slashblade_sendims:deeprealm_certificate"
+			id: "5DBFA001DCC49FC4"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
-				id: "4C8B6CEAB93270F5"
-				item: "minecraft:bedrock"
-				type: "item"
+				id: "5DBFA002DCC49FC4"
+				title: "个人成就"
+				type: "custom"
 			}]
-			title: "反吸血鬼"
-			x: 2.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["1C7A16CB4CD91DA5"]
-			description: [
-				"在某一刻："
-				"·使一把拔刀剑的&b精炼数&r到达&b1000&r"
-				"·使一把拔刀剑的&b杀敌数&r到达&b10000&r"
-			]
-			id: "7311991EFC1D027A"
-			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			tasks: [{
-				id: "1FCBB03EAA4DF5E7"
-				item: "minecraft:bedrock"
-				type: "item"
-			}]
-			title: "千锻万界"
-			x: -2.5d
-			y: 0.0d
-		}
-		{
-			id: "3A267848CC75F232"
-			invisible: true
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "584C42C28B1CC8E5"
-				item: "minecraft:barrier"
-				type: "item"
-			}]
-			title: "临时任务锁"
+			title: "千界万锻"
 			x: 0.0d
-			y: -2.5d
+			y: 6.0d
 		}
 		{
-			dependencies: ["1C7A16CB4CD91DA5"]
 			description: [
-				"在第一次进入任何非主世界的纬度前："
-				"·将整合包难度切换为 困难"
-				"·从此不再切换难度"
-				""
-				"注意：整合包难度不是设置右上角的难度，而是使用/sdbf_difficulty_menu切换的难度。"
+				"正在读取个人成就…"
+				"首次进入豆腐世界前，以 N+5 或更高难度锁定主轴，随后击败拉塔恩。"
 			]
-			id: "69653BD0F8D9E379"
+			icon: "kubejs:difficulty_locker"
+			id: "5DBFA0013165B589"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
-				id: "335B21D8264C07CB"
-				item: "minecraft:bedrock"
-				type: "item"
+				id: "5DBFA0023165B589"
+				title: "个人成就"
+				type: "custom"
 			}]
-			title: "难度：困难"
-			x: -2.5d
-			y: 2.5d
+			title: "逆锋而上"
+			x: 0.0d
+			y: 9.0d
 		}
 		{
-			dependencies: ["1C7A16CB4CD91DA5"]
 			description: [
-				"在第一次进入任何非主世界的纬度前："
-				"·将整合包难度切换为 格斗"
-				"·从此不再切换难度"
-				""
-				"注意：整合包难度不是设置右上角的难度，而是使用/sdbf_difficulty_menu切换的难度。"
+				"正在读取个人成就…"
+				"首次进入豆腐世界前，以 N+10 或更高难度锁定主轴，随后击败拉塔恩。"
 			]
-			id: "6A4550CAA689EBBD"
+			icon: "kubejs:difficulty_locker"
+			id: "5DBFA001189EF814"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
-				id: "62807E6460364D12"
-				item: "minecraft:bedrock"
-				type: "item"
+				id: "5DBFA002189EF814"
+				title: "个人成就"
+				type: "custom"
 			}]
-			title: "难度：格斗"
-			x: 2.5d
-			y: 2.5d
+			title: "百战不退"
+			x: 0.0d
+			y: 12.0d
 		}
 		{
-			dependencies: [
-				"1C7A16CB4CD91DA5"
-				"69653BD0F8D9E379"
-			]
 			description: [
-				"在第一次进入任何非主世界的纬度前："
-				"·将整合包难度切换为 [魂]"
-				"·从此不再切换难度"
-				""
-				"注意：整合包难度不是设置右上角的难度，而是使用/sdbf_difficulty_menu切换的难度。"
+				"正在读取个人成就…"
+				"首次进入豆腐世界前，以 N+15 或更高难度锁定主轴，随后击败拉塔恩。"
 			]
-			id: "482AE8A7E399743D"
+			icon: "kubejs:difficulty_locker"
+			id: "5DBFA001E28C6FAE"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			tasks: [{
-				id: "6D19A077A2DC9B68"
-				item: "minecraft:bedrock"
-				type: "item"
+				id: "5DBFA002E28C6FAE"
+				title: "个人成就"
+				type: "custom"
 			}]
-			title: "难度：[魂]"
-			x: -2.5d
-			y: 5.0d
+			title: "万劫不折"
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			description: [
+				"正在读取个人成就…"
+				"首次进入豆腐世界前，以 N+18 或更高难度锁定主轴，随后击败拉塔恩。"
+			]
+			icon: "kubejs:difficulty_locker"
+			id: "5DBFA0017B291E63"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "5DBFA0027B291E63"
+				title: "个人成就"
+				type: "custom"
+			}]
+			title: "活着的传奇"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			description: [
+				"正在读取个人成就…"
+				"在首次击败拉塔恩之前，个人死亡次数为零。"
+			]
+			icon: "minecraft:totem_of_undying"
+			id: "5DBFA00106EF030A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "5DBFA00206EF030A"
+				title: "个人成就"
+				type: "custom"
+			}]
+			title: "极限模式"
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"正在读取个人成就…"
+				"严格按照清单的顺序推进主线。同一步内的目标可以按任意顺序完成。"
+				"{@pagebreak}"
+				"1. 在主世界获得深境证章"
+				"2. 进入豆腐世界"
+				"3. 获得钻石豆腐锻造模板"
+				"4. 进入深境一层"
+				"5. 击败先驱者、击败骷髅王"
+				"6. 进入暮色森林"
+				"7. 击败冰雪女王"
+				"{@pagebreak}"
+				"8. 进入天境"
+				"9. 击败女武神女王、击败滑行魔石、击败烈阳巨灵、获得云母钢"
+				"10. 进入月球"
+				"11. 获得月球仪"
+				"12. 进入下界"
+				"13. 击败凋零、击败阿萨泻勒、击败血肉墙或血肉山（获得神锤）"
+				"14. 进入火星"
+				"{@pagebreak}"
+				"15. 获得三阶火箭"
+				"16. 进入深境二层"
+				"17. 击败利维坦、击败克拉肯"
+				"18. 进入金星"
+				"19. 获得耐热金属"
+				"20. 进入午夜"
+				"21. 击败龙塔的龙、击败米凯拉的利刃，马莲妮娅"
+				"{@pagebreak}"
+				"22. 进入深园"
+				"23. 击败武士X、击败遗忆守卫、击败荒原之主"
+				"24. 进入末地"
+				"25. 击败末影龙"
+				"26. 击败末影守卫"
+				"27. 进入黄蜂领域"
+				"28. 完成蜜蜂女王试炼并获得蜜蜂精华"
+				"{@pagebreak}"
+				"29. 使用锚之碎片解锁主世界"
+				"30. 进入土星环"
+				"31. 击败沙虫"
+				"32. 进入阿比多斯"
+				"33. 进入土卫六"
+				"34. 击败神明吞噬者"
+				"35. 进入深境四层"
+				"{@pagebreak}"
+				"36. 击败米凯拉的王，拉塔恩"
+			]
+			icon: "kubejs:anchor_shard"
+			id: "5DBFA00163A018C5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "5DBFA00263A018C5"
+				title: "个人成就"
+				type: "custom"
+			}]
+			title: "通天路"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"正在读取个人成就…"
+				"亲手制作任意一把伪·天顶剑。"
+			]
+			icon: "kubejs:zenith_scroll_magic"
+			id: "5DBFA001649AEFA8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "5DBFA002649AEFA8"
+				title: "个人成就"
+				type: "custom"
+			}]
+			title: "触及天顶"
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"正在读取个人成就…"
+				"亲手制作任意一把真天顶剑。"
+			]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						AttackAmplifier: 0.0f
+						ComboRoot: "slashblade:standby"
+						Damage: 0
+						RepairCounter: 0
+						SpecialAttackType: "slashblade:judgement_cut"
+						StandbyRenderType: 0b
+						SummonedSwordColor: -13421569
+						SummonedSwordColorInverse: 0b
+						TargetEntity: 0
+						_onClick: 0b
+						adjustXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						baseAttackModifier: 4.0f
+						currentCombo: "slashblade:none"
+						defaultSwordTypes: [ ]
+						destructable: 0b
+						fallDecreaseRate: 0.0f
+						firstPersonOffsetXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						isBroken: 0b
+						isDefaultBewitched: 0b
+						isSealed: 0b
+						killCount: 0
+						lastActionTime: 0L
+						maxDamage: 40
+						proudSoul: 0
+						translationKey: ""
+					}
+				}
+				id: "slashblade:slashblade"
+				tag: {
+					bladeState: {
+						AttackAmplifier: 0.0f
+						ComboRoot: "slashblade:standby"
+						Damage: 0
+						RepairCounter: 0
+						SpecialAttackType: "slashblade:judgement_cut"
+						StandbyRenderType: 0b
+						SummonedSwordColor: -13421569
+						SummonedSwordColorInverse: 0b
+						TargetEntity: 0
+						_onClick: 0b
+						adjustXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						baseAttackModifier: 4.0f
+						currentCombo: "slashblade:none"
+						defaultSwordTypes: [ ]
+						destructable: 0b
+						fallDecreaseRate: 0.0f
+						firstPersonOffsetXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
+						isBroken: 0b
+						isDefaultBewitched: 0b
+						isSealed: 0b
+						killCount: 0
+						lastActionTime: 0L
+						maxDamage: 40
+						proudSoul: 0
+						translationKey: ""
+					}
+				}
+			}
+			id: "5DBFA00176D4E6EB"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "5DBFA00276D4E6EB"
+				title: "个人成就"
+				type: "custom"
+			}]
+			title: "登峰造极"
+			x: 3.0d
+			y: 15.0d
+		}
+		{
+			description: [
+				"正在读取个人成就…"
+				"搭建完整的聚变反应堆并启动聚变发电。"
+			]
+			icon: "nuclearcraft:fusion_core"
+			id: "5DBFA001672F71C9"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "5DBFA002672F71C9"
+				title: "个人成就"
+				type: "custom"
+			}]
+			title: "点燃太阳"
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"正在读取个人成就…"
+				"搭建完整的黑洞仓并成功生成黑洞。"
+			]
+			icon: "nuclearcraft:chamber_terminal"
+			id: "5DBFA001A36983D7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "5DBFA002A36983D7"
+				title: "个人成就"
+				type: "custom"
+			}]
+			title: "点亮黑洞"
+			x: -3.0d
+			y: 9.0d
 		}
 	]
 	title: "成就"

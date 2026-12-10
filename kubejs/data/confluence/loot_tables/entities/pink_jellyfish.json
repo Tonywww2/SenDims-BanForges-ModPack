@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "confluence:looting_scaled_chance",
+              "unenchanted_chance": 0.01
+            },
+            {
+              "condition": "minecraft:damage_source_properties",
+              "predicate": {
+                "direct_entity": {
+                  "type": "minecraft:player"
+                },
+                "is_direct": true
+              }
+            }
+          ],
+          "name": "terra_curio:jellyfish_necklace"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "confluence:entities/pink_jellyfish"
+}

@@ -49,7 +49,7 @@ P：耀魂材料，各 4 个；S：分支总卷；A：2 个阶段材料；B：�
 |---|---:|---:|---:|---|
 | 龙王铸「雷龙刀」 (`sjap_adder:dragon_steel_lightning`) | 22500 | 200000 | 100 | `slashblade:proudsoul_sphere` |
 | 疾风（ssa_hayate） (`slashblade:ssa_hayate`) | 5000 | 50000 | 50 | `slashblade:proudsoul_sphere` |
-| 「大地之刃」 (`slashblade_addon:terra_blade`) | 2500 | 50000 | 50 | `slashblade:proudsoul_sphere` |
+| 「泰拉魔剑」（原「大地之刃」） (`slashblade_addon:terra_blade`) | 2500 | 50000 | 50 | `slashblade:proudsoul_sphere` |
 | 神威刀「乌卡」 (`slashblade_addon:kamuy_water`) | 22500 | 200000 | 100 | `slashblade:proudsoul_sphere` |
 | 龙王铸「炎龙刀」 (`sjap_adder:dragon_steel_fire`) | 22500 | 200000 | 100 | `slashblade:proudsoul_sphere` |
 
@@ -132,7 +132,7 @@ P：耀魂材料，各 4 个；S：分支总卷；A：2 个阶段材料；B：�
 flowchart LR
   r_sjap_adder_dragon_steel_lightning["龙王铸「雷龙刀」"] --> s_magic["魔剑研究总卷"]
   r_slashblade_ssa_hayate["疾风（ssa_hayate）"] --> s_magic["魔剑研究总卷"]
-  r_slashblade_addon_terra_blade["「大地之刃」"] --> s_magic["魔剑研究总卷"]
+  r_slashblade_addon_terra_blade["「泰拉魔剑」"] --> s_magic["魔剑研究总卷"]
   r_slashblade_addon_kamuy_water["神威刀「乌卡」"] --> s_magic["魔剑研究总卷"]
   r_sjap_adder_dragon_steel_fire["龙王铸「炎龙刀」"] --> s_magic["魔剑研究总卷"]
   s_magic --> z_magic["天顶·伪「魔剑」"]
@@ -183,7 +183,7 @@ flowchart LR
 - 从零制作的泰拉瑞亚天顶剑风格几何：宽刃、弯护手与双面护手宝石；各分支的配色和纹样见上表，不带剑鞘。
 - 剑身 724 三角面，破损模型 692 三角面；各渲染状态独立分组，不会同时绘制所有状态。
 - 四张贴图均直接在 128×128 像素画布绘制，不从大图缩小；全不透明，使用原生渲染与资源缓存，不添加动态材质或额外绘制层。
-- 握持原点位于剑柄中心。物品栏按大地之刃实际 `item_bladens` 的旋转方向、占位与位置摆放；完整、无鞘和破损图标均应用该姿势，刀体置于耐久条平面前方。
+- 握持原点位于剑柄中心。物品栏按泰拉魔剑（原大地之刃）实际 `item_bladens` 的旋转方向、占位与位置摆放；完整、无鞘和破损图标均应用该姿势，刀体置于耐久条平面前方。
 - 重建贴图与预览：`python docs/tools/generate_zenith_model.py --textures-only --preview docs/model-previews/zenith-variants.png`；移除 `--textures-only` 可同时重建模型。
 - 像素绘制源：`docs/tools/zenith_variant_textures.py`。预览：`docs/model-previews/zenith-variants.png`。
 - 外观参考：[天顶剑图示](https://cuboldgaming.com/blogs/gaming/zenith-terraria-recipe-all-swords-you-need-how-to-find-them)。几何与贴图均为本地重新制作。

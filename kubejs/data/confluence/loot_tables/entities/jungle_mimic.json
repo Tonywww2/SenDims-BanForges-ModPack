@@ -1,0 +1,270 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "bonus": 1,
+                    "function": "confluence:looting_bonus_count"
+                  }
+                ],
+                "name": "terra_curio:fart_in_a_jar",
+                "conditions": [
+                  {
+                    "condition": "minecraft:damage_source_properties",
+                    "predicate": {
+                      "direct_entity": {
+                        "type": "minecraft:player"
+                      },
+                      "is_direct": true
+                    }
+                  }
+                ]
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "bonus": 1,
+                    "function": "confluence:looting_bonus_count"
+                  }
+                ],
+                "name": "confluence:golden_shower"
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "bonus": 1,
+                    "function": "confluence:looting_bonus_count"
+                  }
+                ],
+                "name": "confluence:poo"
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "add": false,
+                    "count": 69.0,
+                    "function": "minecraft:set_count"
+                  }
+                ],
+                "name": "confluence:sparkle_slime_balloon"
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "bonus": 1,
+                    "function": "confluence:looting_bonus_count"
+                  }
+                ],
+                "name": "minecraft:coal"
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "add": false,
+          "count": {
+            "type": "minecraft:uniform",
+            "max": 15.0,
+            "min": 5.0
+          },
+          "function": "minecraft:set_count"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "bonus": 1,
+                    "function": "confluence:looting_bonus_count"
+                  }
+                ],
+                "name": "confluence:red_potion"
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "add": false,
+          "count": {
+            "type": "minecraft:uniform",
+            "max": 5.0,
+            "min": 3.0
+          },
+          "function": "minecraft:set_count"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "bonus": 1,
+                    "function": "confluence:looting_bonus_count"
+                  }
+                ],
+                "name": "confluence:stink_potion"
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "add": false,
+          "count": {
+            "type": "minecraft:uniform",
+            "max": 10.0,
+            "min": 5.0
+          },
+          "function": "minecraft:set_count"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "bonus": 1,
+                    "function": "confluence:looting_bonus_count"
+                  }
+                ],
+                "name": "confluence:master_bait"
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "add": false,
+          "count": {
+            "type": "minecraft:uniform",
+            "max": 4.0,
+            "min": 2.0
+          },
+          "function": "minecraft:set_count"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "confluence:entities/jungle_mimic"
+}

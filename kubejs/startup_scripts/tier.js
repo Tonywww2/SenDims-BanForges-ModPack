@@ -1,28 +1,21 @@
 // Java classes for startup scripts belong in utils.js.
 
+// 挖掘等级：原版六档（木、金、石、铁、钻石、下界合金）之上加叶绿、丛林、夜明三档。
+// 三档排在 Tetra 满级锻锤之后，Tetra 等级表里的顺序因此固定（kubejs/data/tetra/tiers/sdbf.json）。
+// 设计见 docs/development/挖掘等级重设计-2026-12-09.md
 SBSDEvents.registerTier(event => {
-//     event.registerTier(4,
-//          "kubejs:mining_tier_4", 'aether_treasure_reforging:valkyrum_ingot', ['aether_treasure_reforging:valkyrum_ingot'],
-//           "kubejs:valkyrum")
-
+    // 叶绿：2.x 材料
     event.registerTier(5,
-         "kubejs:mining_tier_5", "aether_treasure_reforging:valkyrum_ingot", ["minecraft:netherite"],
-          "kubejs:valkyrum")
+         "sdbf:needs_chlorophyte_tool", "confluence:chlorophyte_ingot", ["tetra:maxed_forge_hammer"],
+          "sdbf:chlorophyte")
 
-    // TODO 6
+    // 丛林：3.x 材料
+    event.registerTier(6,
+         "sdbf:needs_jungle_tool", "confluence:lihzahrd_bricks", ["sdbf:chlorophyte"],
+          "sdbf:jungle")
 
+    // 夜明：4.x 材料
     event.registerTier(7,
-         "kubejs:mining_tier_7", "nuclearcraft:thorium_ingot", ["kubejs:enderium"],
-          "kubejs:thorium")
-
-    event.registerTier(8,
-         "kubejs:mining_tier_8", "nuclearcraft:tough_alloy_ingot", ["kubejs:thorium"],
-          "kubejs:tough")
-
-    event.registerTier(9,
-         "kubejs:mining_tier_9", "nuclearcraft:qnp", ["kubejs:tough"],
-          "kubejs:qnp")
-
-    // TODO 10
-
+         "sdbf:needs_luminite_tool", "confluence:luminite_ingot", ["sdbf:jungle"],
+          "sdbf:luminite")
 })

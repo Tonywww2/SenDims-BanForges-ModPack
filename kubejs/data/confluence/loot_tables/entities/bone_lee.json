@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "confluence:difficulty_chance",
+          "expert_chance": 0.15972221,
+          "normal_chance": 0.083333336
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "bonus": 1,
+              "function": "confluence:looting_bonus_count"
+            }
+          ],
+          "name": "terra_curio:black_belt",
+          "conditions": [
+            {
+              "condition": "minecraft:damage_source_properties",
+              "predicate": {
+                "direct_entity": {
+                  "type": "minecraft:player"
+                },
+                "is_direct": true
+              }
+            },
+            {
+              "condition": "minecraft:random_chance",
+              "chance": 0.06
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "confluence:entities/bone_lee"
+}

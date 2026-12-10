@@ -706,6 +706,23 @@
 			x: -2.0d
 			y: 3.0d
 		}
+		{
+			dependencies: ["220AEBF0A8A46F7C"]
+			description: [
+				"·黄蜂领域的箱子有时能开出飞翔之魂"
+				"·永恒圣所的竞技场胜利必得 5～10 个"
+			]
+			hide_dependency_lines: true
+			id: "6BCDD042663664BE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "62869C24E4425871"
+				item: "confluence:soul_of_flight"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -3.0d
+		}
 	]
 	title: "[X] &e黄蜂领域"
 }

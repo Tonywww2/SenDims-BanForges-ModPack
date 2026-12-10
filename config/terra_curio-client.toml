@@ -2,6 +2,9 @@
 ["Speed Shoes"]
 	playSound = true
 	showParticle = true
+	#Range: 0.0 ~ 1.0
+	shoesSoundVolume = 1.0
+	speedUp = true
 
 ["Information HUD"]
 	#finalTop = screenHeight * top
@@ -9,4 +12,8 @@
 	top = 0.5
 	#left or right
 	isLeft = false
+
+[Functional]
+	autoAttack = true
+	rightClickDelay = true
 

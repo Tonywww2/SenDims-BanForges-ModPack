@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#confluence:has_structure/sky_village",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "max_distance_from_center": 128,
+  "size": 7,
+  "spawn_overrides": {
+    "creature": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "confluence:cloud_sheep",
+          "maxCount": 3,
+          "minCount": 2,
+          "weight": 10
+        }
+      ]
+    }
+  },
+  "start_height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": {
+      "absolute": 260
+    },
+    "min_inclusive": {
+      "absolute": 250
+    }
+  },
+  "start_pool": "confluence:sky_village/center",
+  "step": "top_layer_modification",
+  "use_expansion_hack": false
+}

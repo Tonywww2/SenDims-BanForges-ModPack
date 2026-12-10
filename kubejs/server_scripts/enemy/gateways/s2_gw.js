@@ -6,7 +6,7 @@ ServerEvents.highPriorityData(event => {
             2: [["species:ghoul", 2]],
             3: [["species:ghoul", 3], ["minecraft:witch", 2]],
         },
-        bossIds: ["sdbf:deep_realm_1/terra_entity_giant_shelly", "sdbf:deep_realm_1/terra_entity_giant_shelly", "sdbf:deep_realm_1/terra_entity_tomb_crawler"],
+        bossIds: ["sdbf:deep_realm_1/confluence_giant_shelly", "sdbf:deep_realm_1/confluence_giant_shelly", "sdbf:deep_realm_1/confluence_tomb_crawler"],
         rewards: {
             "minecraft:iron_ingot": 20,    // 总量20，自动分配 → [2,2,4,4,8]
             "minecraft:gold_ingot": 20,
@@ -19,8 +19,8 @@ ServerEvents.highPriorityData(event => {
 
     createBossGateway("sdbf_dr1_g2", 0x4d0000, {
         waves: [
-            [["terra_entity:possess_armor", 6], ["cataclysm:the_watcher", 5]],
-            [["terra_entity:possess_armor", 9], ["cataclysm:the_watcher", 8]],
+            [["confluence:possessed_armor", 6], ["cataclysm:the_watcher", 5]],
+            [["confluence:possessed_armor", 9], ["cataclysm:the_watcher", 8]],
             [["cataclysm:the_watcher", 8], ["cataclysm:the_prowler", 1]],
             [["cataclysm:the_watcher", 9], ["cataclysm:the_prowler", 3]],
         ],
@@ -49,7 +49,7 @@ ServerEvents.highPriorityData(event => {
     });
 
     createMythicGateway("sdbf_nether_g1", 0xb01a1a, {
-        normals: ['minecraft:zombified_piglin', 'terra_entity:demon_eye', 'minecraft:blaze'],
+        normals: ['minecraft:zombified_piglin', 'confluence:demon_eye', 'minecraft:blaze'],
         waveCounts: [[5, 3, 2], [7, 5, 3], [10, 7, 4]],
         extras: {
             2: [['minecraft:zoglin', 2]],
@@ -321,7 +321,7 @@ ServerEvents.highPriorityData(event => {
     //     // 僵尸×5  骷髅×3  蜘蛛×2
     //     // 生命+50%  攻击+2  移速+10%
     //     .addWave(wave => {
-    //         wave.addEntity('terra_entity:possess_armor', 6);
+    //         wave.addEntity('confluence:possessed_armor', 6);
     //         wave.addEntity('cataclysm:the_watcher', 5);
 
     //         wave.addAttribute("minecraft:generic.max_health", 1.0, "multiply_total");
@@ -336,7 +336,7 @@ ServerEvents.highPriorityData(event => {
     //     // 僵尸×7  骷髅×5  蜘蛛×3 
     //     // 生命+100%  攻击+3  移速+10%
     //     .addWave(wave => {
-    //         wave.addEntity('terra_entity:possess_armor', 9);
+    //         wave.addEntity('confluence:possessed_armor', 9);
     //         wave.addEntity('cataclysm:the_watcher', 8);
 
     //         wave.addAttribute("minecraft:generic.max_health", 2.0, "multiply_total");

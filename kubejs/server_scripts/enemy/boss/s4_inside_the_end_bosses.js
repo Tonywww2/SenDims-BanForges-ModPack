@@ -30,9 +30,9 @@ ServerEvents.highPriorityData(event => {
         boss.build();
     };
 
-    iEndBoss('terra_entity:wyvern');
-    iEndBoss('terra_entity:possess_armor');
-    iEndBoss('terra_entity:ghost');
+    iEndBoss('confluence:wyvern');
+    iEndBoss('confluence:possessed_armor');
+    iEndBoss('confluence:ghost');
     iEndBoss('minecraft:shulker');
     iEndBoss('minecraft:evoker');
     iEndBoss('minecraft:vindicator');

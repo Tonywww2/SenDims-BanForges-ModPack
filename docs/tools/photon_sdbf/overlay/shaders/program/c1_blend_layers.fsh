@@ -67,6 +67,10 @@ uniform sampler2D colortex1; // distant water gbuffer
 uniform sampler2D colortex1; // gbuffer 0（只用来判断有没有不透明表面）
 #endif
 
+#if defined SDBF_FOLDER && !defined LOD_MOD_ACTIVE
+uniform sampler2D colortex15; // SDBF 发光层（spidereyes），见 gbuffers_all_translucent.fsh
+#endif
+
 #ifdef VOXY
 uniform sampler2D colortex16; // distant water gbuffer 0
 #endif
@@ -453,6 +457,34 @@ void main() {
             fragment_color
                 = fragment_color * clouds_and_aurora.w + clouds_and_aurora.xyz;
         }
+    }
+#endif
+
+#if defined SDBF_FOLDER && !defined LOD_MOD_ACTIVE
+    // SDBF：发光层（生物眼睛、拔刀剑刀光等，见 gbuffers_all_translucent.fsh）。
+    // 它们不写深度，又在水面、玻璃之前画；留在半透明层里会被后画的水面整片盖住。
+    // 这里在半透明层混合之后再加上去，按记录的距离决定前面的东西要不要挡它
+    vec4 sdbf_glow = texelFetch(colortex15, texel, 0);
+    if (!back_is_hand && sdbf_glow.rgb != vec3(0.0)) {
+        float glow_weight = sdbf_glow.r + sdbf_glow.g + sdbf_glow.b;
+        float glow_distance
+            = abs(glow_weight) > 1e-4 ? 64.0 * sdbf_glow.a / glow_weight : 0.0;
+        vec3 glow = sdbf_glow.rgb;
+
+        // 最前面的表面比发光层近：是比它后画的水面、玻璃、血条等半透明东西挡在前面
+        // （不透明的东西在它之前画，深度测试已经挡掉了），按半透明层的不透明度减弱
+        if (view_distance < glow_distance * 0.98 - 0.1) {
+            glow *= 1.0 - translucent_color.a;
+        }
+
+#if defined WORLD_OVERWORLD
+        // 云挡在它前面
+        if (clouds_apparent_distance < glow_distance) {
+            glow *= clouds_and_aurora.w;
+        }
+#endif
+
+        fragment_color += glow;
     }
 #endif
 

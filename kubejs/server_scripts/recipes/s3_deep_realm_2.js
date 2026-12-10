@@ -296,4 +296,60 @@ ServerEvents.recipes(event => {
         }
     }).id("sdbf:goldenbamboo_s3")
 
+    // 汇流系列拔刀剑：晶光刃（绿色）
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "CCC",
+        "CBC",
+        "CCC"
+    ], {
+        "C": 'confluence:crystal_shards',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_phaseblade")
+                .killCount(1000)
+                .proudSoul(10000)
+                .refineCount(15)
+                .build()
+        )
+    }, "slashblade_sendims:cf_phasesaber")
+        .id("sdbf:cf_phasesaber_s3")
+
+    // 汇流系列拔刀剑：断钢剑
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "HSH",
+        "HBH",
+        "HSH"
+    ], {
+        "H": 'confluence:hallowed_ingot',
+        "S": 'slashblade:proudsoul_sphere',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .killCount(1000)
+                .proudSoul(15000)
+                .refineCount(15)
+                .build()
+        )
+    }, "slashblade_sendims:cf_excalibur")
+        .id("sdbf:cf_excalibur_s3")
+
+    // 汇流系列拔刀剑：真永夜刃（恐惧之魂换成暗影之魂）
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "MSM",
+        "NBN",
+        "MSM"
+    ], {
+        "M": 'confluence:soul_of_might',
+        "S": 'confluence:soul_of_sight',
+        "N": 'confluence:soul_of_night',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_nights_edge")
+                .killCount(1500)
+                .proudSoul(20000)
+                .refineCount(20)
+                .build()
+        )
+    }, "slashblade_sendims:cf_true_nights_edge")
+        .id("sdbf:cf_true_nights_edge_s3")
+
 })

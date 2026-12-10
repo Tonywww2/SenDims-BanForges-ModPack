@@ -1,0 +1,39 @@
+{
+    "parent": "confluence:achievements/new_world",
+    "criteria": {
+        "requirement": {
+            "conditions": {
+                "items": [
+                    {
+                        "type": "slashblade:slashblade",
+                        "requestBlade": {
+                            "name": "slashblade_sendims:zenith_final"
+                        }
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "display": {
+        "announce_to_chat": false,
+        "description": {
+            "translate": "achievements.confluence.infinity_1_sword.description"
+        },
+        "frame": "challenge",
+        "hidden": false,
+        "icon": {
+            "item": "confluence:zenith"
+        },
+        "show_toast": true,
+        "title": {
+            "translate": "achievements.confluence.infinity_1_sword.title"
+        }
+    },
+    "requirements": [
+        [
+            "requirement"
+        ]
+    ],
+    "sends_telemetry_event": false
+}

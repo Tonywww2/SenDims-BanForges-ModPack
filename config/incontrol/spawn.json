@@ -1,13 +1,13 @@
 [
   {
-    "mob": "terra_entity:harpy",
+    "mob": "confluence:harpy",
     "result": "deny"
   },
   {
-    "mod": "terra_entity",
+    "mod": "confluence",
     "mincount": {
       "amount": 30,
-      "mod": "terra_entity",
+      "mod": "confluence",
       "perplayer": true
     },
     "result": "deny"

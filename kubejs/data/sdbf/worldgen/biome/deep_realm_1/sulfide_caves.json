@@ -81,91 +81,91 @@
         "weight": 15
       },
       {
-        "type": "terra_entity:giant_worm",
+        "type": "confluence:giant_worm",
         "minCount": 1,
         "maxCount": 4,
         "weight": 15
       },
       {
-        "type": "terra_entity:nymph",
+        "type": "confluence:nymph",
         "minCount": 1,
         "maxCount": 4,
         "weight": 10
       },
       {
-        "type": "terra_entity:cave_bat",
+        "type": "confluence:cave_bat",
         "minCount": 1,
         "maxCount": 4,
         "weight": 25
       },
       {
-        "type": "terra_entity:spore_bat",
+        "type": "confluence:spore_bat",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:hat_spore_zombie",
+        "type": "confluence:hat_spore_zombie",
         "minCount": 1,
         "maxCount": 4,
         "weight": 15
       },
       {
-        "type": "terra_entity:desert_slime",
+        "type": "confluence:desert_slime",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:yellow_slime",
+        "type": "confluence:yellow_slime",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:red_slime",
+        "type": "confluence:red_slime",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:blue_slime",
+        "type": "confluence:blue_slime",
         "minCount": 1,
         "maxCount": 4,
         "weight": 25
       },
       {
-        "type": "terra_entity:black_slime",
+        "type": "confluence:black_slime",
         "minCount": 1,
         "maxCount": 4,
         "weight": 15
       },
       {
-        "type": "terra_entity:dungeon_slime",
+        "type": "confluence:dungeon_slime",
         "minCount": 1,
         "maxCount": 4,
         "weight": 10
       },
       {
-        "type": "terra_entity:hornet",
+        "type": "confluence:hornet",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:giant_antlion",
+        "type": "confluence:antlion",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:antlion_swarmer",
+        "type": "confluence:antlion_swarmer",
         "minCount": 1,
         "maxCount": 4,
         "weight": 25
       },
       {
-        "type": "terra_entity:tomb_crawler",
+        "type": "confluence:tomb_crawler",
         "minCount": 1,
         "maxCount": 4,
         "weight": 15

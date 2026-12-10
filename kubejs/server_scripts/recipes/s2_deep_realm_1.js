@@ -4,6 +4,7 @@ ServerEvents.recipes(event => {
     sqRecipe(event, "cavernous:lush_village", '#minecraft:dirt', 0, "s2");
     sqRecipe(event, "cavernous:stone_village", '#forge:cobblestone', 0, "s2");
     sqRecipe(event, "dungeons_arise:plague_asylum", 'kubejs:capacitor', 0, "s2");
+    sqRecipe(event, "sdbf:deep_realm_1/dungeon", 'minecraft:bone', 0, "s2");
 
     // 一体机按八个固定槽位匹配，六份火药需分别放入六个输入槽。
     event.custom({
@@ -158,5 +159,59 @@ ServerEvents.recipes(event => {
             { "count": 2, "item": "sakura:alkaline" }
         ]
     }).id("sdbf:alkaline_s2")
+
+    // 汇流系列拔刀剑：魔光剑
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "SMS",
+        "MBM",
+        "SMS"
+    ], {
+        "M": 'confluence:demonite_ingot',
+        "S": 'confluence:shadow_scale',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .killCount(100)
+                .proudSoul(5000)
+                .refineCount(5)
+                .build()
+        )
+    }, "slashblade_sendims:cf_lights_bane")
+        .id("sdbf:cf_lights_bane_s2")
+
+    // 汇流系列拔刀剑：血腥屠刀
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "SMS",
+        "MBM",
+        "SMS"
+    ], {
+        "M": 'confluence:crimtane_ingot',
+        "S": 'confluence:tissue_sample',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .killCount(100)
+                .proudSoul(5000)
+                .refineCount(5)
+                .build()
+        )
+    }, "slashblade_sendims:cf_blood_butcherer")
+        .id("sdbf:cf_blood_butcherer_s2")
+
+    // 汇流系列拔刀剑：草剑
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "SJS",
+        "JBJ",
+        "SJS"
+    ], {
+        "J": 'confluence:jungle_spore',
+        "S": 'confluence:stinger',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .killCount(100)
+                .proudSoul(5000)
+                .refineCount(5)
+                .build()
+        )
+    }, "slashblade_sendims:cf_blade_of_grass")
+        .id("sdbf:cf_blade_of_grass_s2")
 
 })

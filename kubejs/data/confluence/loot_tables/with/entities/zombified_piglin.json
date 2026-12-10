@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "name": "terra_curio:energy_bar"
+              },
+              "percent": 1.0
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:damage_source_properties",
+          "predicate": {
+            "direct_entity": {
+              "type": "minecraft:player"
+            },
+            "is_direct": true
+          }
+        }
+      ]
+    }
+  ],
+  "random_sequence": "confluence:with/entities/zombified_piglin"
+}

@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 1
+        }
+    ],
+    "name": "slashblade_sendims:cf_blood_butcherer",
+    "properties": {
+        "attack_base": 5.0,
+        "max_damage": 80,
+        "slash_art": "slashblade:circle_slash",
+        "special_effects": [
+            "slashblade_sendims:cf_blood_butcher"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_blood_butcherer.obj",
+        "texture": "confluence:textures/item/projectile/zenith/blood_butcherer.png",
+        "summon_sword_color": 11542570
+    }
+}

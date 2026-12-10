@@ -1,0 +1,9 @@
+[
+  {
+    "matchItems": [
+      "nuclearcraft:salt",
+      "sakura:salt"
+    ],
+    "resultItems": "tofucraft:salt"
+  }
+]

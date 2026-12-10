@@ -21,7 +21,8 @@
         "special_effects":
         [
             "slashblade_addon:mana_burst",
-            "slashblade_addon:mana_repair"
+            "slashblade_addon:mana_repair",
+            "slashblade_sendims:cf_terra_light"
         ],
         "sword_type":
         [

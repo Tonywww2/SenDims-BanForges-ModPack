@@ -224,6 +224,36 @@
 			x: 18.0d
 			y: 6.0d
 		}
+		{
+			id: "21A193E93D8CC060"
+			linked_quest: "70E69C784F4A8D09"
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			id: "5704BDA5691D17C4"
+			linked_quest: "65E7DD9439A37CE1"
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			id: "667FD3451E057B27"
+			linked_quest: "7D33C38DE854952F"
+			x: 6.0d
+			y: 24.0d
+		}
+		{
+			id: "43248EC59610F49F"
+			linked_quest: "14E000AC12443992"
+			x: 9.0d
+			y: 24.0d
+		}
+		{
+			id: "1970DCC42467686E"
+			linked_quest: "40A9045B567F2928"
+			x: 12.0d
+			y: 24.0d
+		}
 	]
 	quests: [
 		{
@@ -671,8 +701,13 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["5BB642BD0BE40541"]
-			description: ["骷髅王的召唤需要占用很大的空间"]
+			dependencies: ["0FBB7596ACF679E6"]
+			description: [
+				"·第一次：夜里和门楼前的&b老人&r对话，选「诅咒」"
+				"·之后：&b服装商巫毒娃娃&r（地牢里的骷髅类敌怪掉落）"
+				"·召唤需要很大的空间"
+			]
+			icon: "confluence:clothier_voodoo_doll"
 			id: "5CCEAB83DF5ACE81"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -684,10 +719,12 @@
 			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
-				id: "4B7399053F683820"
-				item: "terra_entity:clothier_voodoo_doll"
-				type: "item"
+				entity: "confluence:skeletron"
+				id: "5C0CE09B87CB64C6"
+				type: "kill"
+				value: 1L
 			}]
+			title: "骷髅王"
 			x: 9.0d
 			y: -9.0d
 		}
@@ -1062,7 +1099,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 6.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1074,7 +1111,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 6.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1086,7 +1123,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 6.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1098,7 +1135,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 7.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1159,6 +1196,380 @@
 			}]
 			x: -1.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			description: [
+				"深境一层的部分洞穴被&5腐化&r或&c猩红&r侵蚀："
+				"·上层：腐化草、猩红草，乌木、暗影木"
+				"·下层：黑檀石、猩红石，魔矿、猩红矿"
+				"·&b恶魔祭坛&r、&b猩红祭坛&r：右键放入材料，合成召唤物（配方见 JEI）"
+				"·&c祭坛要用神锤才能拆&r，用别的工具拆会受重伤"
+				"·&b暗影珠&r、&b猩红之心&r：每打碎第 3 个召唤一次首领"
+			]
+			hide_dependency_lines: true
+			icon: "confluence:demon_altar"
+			id: "52C6440CF8BCB90D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "信息"
+			tasks: [{
+				id: "09A57195B6213204"
+				type: "checkmark"
+			}]
+			title: "腐化与猩红"
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52C6440CF8BCB90D"]
+			description: [
+				"·召唤：&b可疑眼球&r（祭坛合成），夜里在深境一层或空岛使用"
+				"·空岛的夜里也可能自然出现"
+			]
+			icon: "confluence:suspicious_looking_eye"
+			id: "0007D3B0C6E51824"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "confluence:eye_of_cthulhu"
+				id: "443AA3121E46AAD5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "克苏鲁之眼"
+			x: 30.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["52C6440CF8BCB90D"]
+			description: [
+				"·召唤：&b蠕虫诱饵&r（祭坛合成），在腐化洞穴使用"
+				"·或打碎第 3 个暗影珠"
+			]
+			icon: "confluence:worm_food"
+			id: "3F3EDA1660CCA1AB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "confluence:eater_of_worlds"
+				id: "09897D57DCDCF262"
+				type: "kill"
+				value: 1L
+			}]
+			title: "世界吞噬怪"
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52C6440CF8BCB90D"]
+			description: [
+				"·召唤：&b血腥脊椎&r（祭坛合成），在猩红洞穴使用"
+				"·或打碎第 3 个猩红之心"
+			]
+			icon: "confluence:bloody_spine"
+			id: "7A41294C03BB5885"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "confluence:brain_of_cthulhu"
+				id: "428E73BBEE4835B8"
+				type: "kill"
+				value: 1L
+			}]
+			title: "克苏鲁之脑"
+			x: 30.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			description: [
+				"·召唤：&b憎恶之蜂&r（重型工作台合成），在繁茂洞穴使用"
+				"·丛林蜂巢里也能遇到"
+			]
+			hide_dependency_lines: true
+			icon: "confluence:abeemination"
+			id: "4912D14D54DE5438"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "confluence:queen_bee"
+				id: "3FA00F6FE4D7DFB7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "蜂王"
+			x: 27.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			description: [
+				"·深境一层洞穴的地面上，比较少见"
+				"·使用后最大生命永久 +1，最多 15 个"
+				"·暮色森林的地下洞穴里也有"
+			]
+			hide_dependency_lines: true
+			id: "4CE41491AFA922DC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4BA721EB947CB60A"
+				item: "confluence:life_crystal"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			description: ["可以制作地牢的结构羽毛笔。"]
+			hide_dependency_lines: true
+			id: "5C6643AD302B9CFB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "68F88470CC89F765"
+				item: {
+					Count: 1
+					id: "slashblade_sendims:structure_quill"
+					tag: {
+						skipKnown: 1b
+						targetStructure: "sdbf:deep_realm_1/dungeon"
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"5BB642BD0BE40541"
+				"5C6643AD302B9CFB"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"·深境一层只有 3 座，离原点约 1000～2000 格"
+				"·门楼建在洞穴地面上，竖井通往大厅"
+				"·&c骷髅王被击败前&r，进入大厅会召唤地牢守卫"
+			]
+			id: "0FBB7596ACF679E6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2FBED305424BC62D"
+				structure: "sdbf:deep_realm_1/dungeon"
+				type: "structure"
+			}]
+			title: "地牢"
+			x: 9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "71D82A9A5A0A62ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "52C2C50FA28EC8FB"
+				item: "dustandash:tungsten_ingot"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "7104F79A466F08AB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1A20DCD23891807D"
+				item: "confluence:platinum_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "76E40DF66652037D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2D1711043E663A8A"
+				item: "confluence:topaz"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "70C3E4C83A06F69D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "03EC268422E2F85E"
+				item: "thermal:sapphire"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "20CB74F0CE0FF398"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5253CC5C7D6CB074"
+				item: "confluence:demonite_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "66721F8B76626BDD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0E9836834A07C910"
+				item: "confluence:crimtane_ingot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "1583FDBC8599722A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "56AAEA47EBDAA07F"
+				item: "confluence:jade"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "2C790783956787EC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "312A0C7DBA0542B6"
+				item: "thermal:ruby"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "7A2A72650B0F15BD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "499F46536D33D201"
+				item: "confluence:amber"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "1D745AE4D93D040D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2532635B1C78EE9D"
+				item: "confluence:shadow_scale"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "5CABE3290732EA5A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "06039A53DB16BD7D"
+				item: "confluence:tissue_sample"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"10556FC86F67F1AD"
+				"1DE54DDD04540738"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"·泰拉的火把、巨石、雕像等"
+				"·憎恶之蜂、锯木机在这里合成"
+			]
+			id: "5D48518866ABBAEC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "12C30991C90515AE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3CA5A4B8E6B038D3"
+				item: "confluence:heavy_work_bench"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5D48518866ABBAEC"]
+			description: [
+				"·泰拉木材加工"
+				"·织布机在这里合成"
+			]
+			id: "67AAC9AB79D67025"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0AF17E6F26B1F909"
+				item: "confluence:sawmill"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["67AAC9AB79D67025"]
+			description: [
+				"·蛛网 → 丝绸"
+				"·哥布林战旗在这里合成"
+			]
+			id: "169928FA63AE7ADA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4AC0260F8F7556CB"
+				item: "confluence:loom"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "091337CCAFECC648"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "605C880C8843B31D"
+				item: "confluence:jungle_spore"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			id: "7AAB14CA0DE7B79F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "20D2F028516EF258"
+				item: "confluence:stinger"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
 		}
 	]
 	title: "[II] &e深境：深邃洞穴"

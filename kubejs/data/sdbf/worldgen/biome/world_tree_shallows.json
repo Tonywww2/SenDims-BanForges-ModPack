@@ -18,13 +18,13 @@
     "misc": [],
     "monster": [
       {
-        "type": "terra_entity:spore_bat",
+        "type": "confluence:spore_bat",
         "weight": 15,
         "minCount": 1,
         "maxCount": 2
       },
       {
-        "type": "terra_entity:pixie",
+        "type": "confluence:pixie",
         "weight": 12,
         "minCount": 1,
         "maxCount": 2
@@ -34,37 +34,37 @@
     "water_ambient": [],
     "water_creature": [
       {
-        "type": "terra_entity:flying_fish",
+        "type": "confluence:flying_fish",
         "weight": 20,
         "minCount": 1,
         "maxCount": 1
       },
       {
-        "type": "terra_entity:arapaima",
+        "type": "confluence:arapaima",
         "weight": 15,
         "minCount": 1,
         "maxCount": 2
       },
       {
-        "type": "terra_entity:piranha",
+        "type": "confluence:piranha",
         "weight": 25,
         "minCount": 1,
         "maxCount": 2
       },
       {
-        "type": "terra_entity:green_jellyfish",
+        "type": "confluence:green_jellyfish",
         "weight": 15,
         "minCount": 1,
         "maxCount": 2
       },
       {
-        "type": "terra_entity:pink_jellyfish",
+        "type": "confluence:pink_jellyfish",
         "weight": 15,
         "minCount": 1,
         "maxCount": 1
       },
       {
-        "type": "terra_entity:blue_jellyfish",
+        "type": "confluence:blue_jellyfish",
         "weight": 15,
         "minCount": 1,
         "maxCount": 2

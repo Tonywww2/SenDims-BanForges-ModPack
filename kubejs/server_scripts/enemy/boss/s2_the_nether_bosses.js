@@ -19,10 +19,10 @@ ServerEvents.highPriorityData(event => {
         boss.build();
     };
 
-    netherBoss("terra_entity:hell_bat", true);
-    netherBoss("terra_entity:crimera", true);
-    netherBoss("terra_entity:fire_imp", true);
-    netherBoss("terra_entity:drippler", true);
-    netherBoss("terra_entity:wandering_eye_fish", true);
+    netherBoss("confluence:hell_bat", true);
+    netherBoss("confluence:crimera", true);
+    netherBoss("confluence:fire_imp", true);
+    netherBoss("confluence:drippler", true);
+    netherBoss("confluence:wandering_eye_fish", true);
 
 })

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#sdbf:world_tree_water",
+  "features": "sdbf:world_tree/water_chests",
+  "step": "underground_decoration"
+}

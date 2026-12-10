@@ -11,10 +11,10 @@ ServerEvents.recipes(event => {
         // 暮色一侧用巫妖掉落的任意一种权杖（暮色新流程里巨人是第二个首领，巨人镐来得太早）
         A: ['tetra:metal_scrap', 'twilightforest:twilight_scepter', 'twilightforest:lifedrain_scepter', 'twilightforest:zombie_scepter', 'twilightforest:fortification_scepter'],
         B: ['ad_astra:ice_shard', 'twilightforest:giant_cobblestone'],
-        C: 'confluence:obsidian_rose'
+        C: 'terra_curio:obsidian_rose'
     }).id('sdbf:bedrock_breaker_s2')
 
-    event.shaped('confluence:obsidian_rose', [
+    event.shaped('terra_curio:obsidian_rose', [
         'ADA',
         'BEB',
         ' C '
@@ -190,7 +190,7 @@ ServerEvents.recipes(event => {
         ),
         "D": "minecraft:obsidian",
         "E": "slashblade:proudsoul",
-        "F": 'terra_entity:flamarang'
+        "F": 'confluence:hellstone_ingot'
     }, "pseudoedge_break_dawn:magicblade")
         .id("sdbf:magicblade_s2");
 
@@ -245,5 +245,107 @@ ServerEvents.recipes(event => {
         0,
         "s2");
 
+    // 汇流系列拔刀剑：火山
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "HHH",
+        "HBH",
+        "HHH"
+    ], {
+        "H": 'confluence:hellstone_ingot',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        )
+    }, "slashblade_sendims:cf_volcano")
+        .id("sdbf:cf_volcano_s2")
+
+    // 汇流系列拔刀剑：永夜刃（魔光剑）
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "ALA",
+        "GPM",
+        "AVA"
+    ], {
+        "A": 'confluence:hellstone_ingot',
+        "P": 'slashblade:proudsoul_ingot',
+        "L": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_lights_bane")
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        ),
+        "G": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_blade_of_grass")
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        ),
+        "M": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_muramasa")
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        ),
+        "V": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_volcano")
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        )
+    }, "slashblade_sendims:cf_nights_edge")
+        .id("sdbf:cf_nights_edge_lights_bane_s2")
+
+    // 汇流系列拔刀剑：永夜刃（血腥屠刀）
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "ALA",
+        "GPM",
+        "AVA"
+    ], {
+        "A": 'confluence:hellstone_ingot',
+        "P": 'slashblade:proudsoul_ingot',
+        "L": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_blood_butcherer")
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        ),
+        "G": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_blade_of_grass")
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        ),
+        "M": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_muramasa")
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        ),
+        "V": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_volcano")
+                .killCount(300)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        )
+    }, "slashblade_sendims:cf_nights_edge")
+        .id("sdbf:cf_nights_edge_blood_butcherer_s2")
 
 })

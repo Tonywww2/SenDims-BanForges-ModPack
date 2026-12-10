@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 5
+        }
+    ],
+    "name": "slashblade_sendims:cf_true_nights_edge",
+    "properties": {
+        "attack_base": 24.0,
+        "max_damage": 250,
+        "slash_art": "slashblade_sendims:cf_true_night_slash",
+        "special_effects": [
+            "slashblade_sendims:cf_night_beam"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "ninja",
+        "model": "sdbf:model/confluence_blades/cf_true_nights_edge.obj",
+        "texture": "confluence:textures/item/projectile/zenith/true_nights_edge.png",
+        "summon_sword_color": 8191823
+    }
+}

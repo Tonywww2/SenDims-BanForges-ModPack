@@ -1,0 +1,189 @@
+{
+	autofocus_id: "4BD7697D6D72D38E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "terra_guide"
+	group: "70C8850B64AECE42"
+	icon: "confluence:guide_spawn_egg"
+	id: "09C9FFB1BDC76771"
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"·Confluence 带来的城镇、钱币、提炼、微光和钓鱼"
+				"·本章节全部是可选内容"
+			]
+			icon: "confluence:guide_spawn_egg"
+			id: "4BD7697D6D72D38E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "52B60FB935414D49"
+				type: "checkmark"
+			}]
+			title: "泰拉指南"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BD7697D6D72D38E"]
+			description: [
+				"·NPC 要有空房才会搬来"
+				"·房屋要封闭，不能太小也不能太大（至少 3×3）"
+				"·要有椅子或床、桌子或工作台，光线足够亮"
+				"·满足条件的 NPC 会陆续入住"
+			]
+			icon: "minecraft:oak_door"
+			id: "34EDDB7717D6BF29"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "260332241891F02E"
+				type: "checkmark"
+			}]
+			title: "NPC 与住房"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34EDDB7717D6BF29"]
+			description: [
+				"·身上和存钱罐里合计有 50 银币以上时搬来"
+				"·出售各种杂货"
+			]
+			icon: "confluence:merchant_spawn_egg"
+			id: "648E273207B99B82"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "694AE21701006186"
+				observe_type: 5
+				timer: 0L
+				to_observe: "confluence:merchant"
+				type: "observation"
+			}]
+			title: "商人"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["648E273207B99B82"]
+			description: [
+				"·商人在场、最大生命超过 20 时搬来"
+				"·花钱治疗"
+			]
+			icon: "confluence:nurse_spawn_egg"
+			id: "26D28F622B03723C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "565E3EA512AEC92F"
+				observe_type: 5
+				timer: 0L
+				to_observe: "confluence:nurse"
+				type: "observation"
+			}]
+			title: "护士"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BD7697D6D72D38E"]
+			description: [
+				"·铜币、银币、金币、铂金币，每级值 100 倍"
+				"·来源：提炼机、首领宝藏袋"
+				"·用于 NPC 商店和哥布林工匠的重铸"
+			]
+			id: "37DACA7C9EDC5253"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "44E9C707674ABE6C"
+				item: "confluence:copper_coin"
+				type: "item"
+			}]
+			title: "钱币"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4BD7697D6D72D38E"]
+			description: [
+				"·只在主世界地下的箱子里找到"
+				"·放入泥沙、雪泥、海洋沙砾、沙漠化石，提炼出钱币、矿石和宝石"
+			]
+			id: "693E2BF1910E72DF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6CB6EFD9D31358CC"
+				item: "confluence:extractinator"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4BD7697D6D72D38E"]
+			description: [
+				"·主世界地下深处有微光湖"
+				"·物品扔进微光会嬗变，配方见 JEI"
+				"·部分嬗变要先进入困难模式"
+				"·活力水晶、神盾果、仙馔密酒、黏性蠕虫、星系珍珠靠嬗变获得"
+			]
+			icon: "confluence:bottomless_shimmer_bucket"
+			id: "5F72300B55FEB8BF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0854988A32262616"
+				type: "checkmark"
+			}]
+			title: "微光"
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4BD7697D6D72D38E"]
+			description: [
+				"·泰拉的钓竿和鱼饵决定渔力，渔力越高越容易钓到稀有的鱼和宝匣"
+				"·宝匣右键打开"
+			]
+			icon: {
+				Count: 1
+				id: "confluence:wood_fishing_pole"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4754C9363F5D76FC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "12B64DB18F1C81F0"
+				type: "checkmark"
+			}]
+			title: "钓鱼"
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4754C9363F5D76FC"]
+			description: [
+				"·在海边睡着，对话叫醒后会入住"
+				"·每天给一个任务：钓到指定的鱼交给他，换取奖励"
+			]
+			icon: "confluence:angler_spawn_egg"
+			id: "7917E3F0E7DF40BC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "25C7D02ACE9B4FAB"
+				observe_type: 5
+				timer: 0L
+				to_observe: "confluence:angler"
+				type: "observation"
+			}]
+			title: "渔夫"
+			x: 6.0d
+			y: 12.0d
+		}
+	]
+	title: "泰拉指南"
+}

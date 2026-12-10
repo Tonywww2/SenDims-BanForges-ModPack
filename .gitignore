@@ -108,3 +108,7 @@ config/brandon3055/contributors.json.etag
 /config/brandon3055/servers
 config/backpack_side_gui-client.toml
 config/jei_bookmark_group.json
+/.dlc-manager
+/.lightspeed
+/streamsreflowing
+/SDBF_DLC/tmp

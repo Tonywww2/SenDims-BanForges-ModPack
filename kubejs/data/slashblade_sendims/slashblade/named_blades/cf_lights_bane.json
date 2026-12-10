@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 1
+        }
+    ],
+    "name": "slashblade_sendims:cf_lights_bane",
+    "properties": {
+        "attack_base": 5.0,
+        "max_damage": 80,
+        "slash_art": "slashblade:drive_horizontal",
+        "special_effects": [
+            "slashblade_sendims:cf_demon_light"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_lights_bane.obj",
+        "texture": "confluence:textures/item/projectile/zenith/lights_bane.png",
+        "summon_sword_color": 10178047
+    }
+}

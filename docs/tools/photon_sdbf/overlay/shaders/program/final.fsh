@@ -346,3 +346,13 @@ void main() {
 const bool colortex1Clear = true;
 const vec4 colortex1ClearColor = vec4(0.0, 0.0, 0.0, 0.0);
 #endif
+
+#if defined SDBF_FOLDER && !defined LOD_MOD_ACTIVE
+// SDBF：没有 LoD 模组时 colortex15 用不上，改作发光层（spidereyes -> c1，见 c1_blend_layers.fsh）。
+// 格式名不是 GLSL 标识符，跟 buffers.glsl 一样写在注释里给 Iris 读
+/*
+const int colortex15Format = RGBA16F;
+*/
+const bool colortex15Clear = true;
+const vec4 colortex15ClearColor = vec4(0.0, 0.0, 0.0, 0.0);
+#endif

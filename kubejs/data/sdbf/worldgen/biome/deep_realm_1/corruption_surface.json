@@ -1,0 +1,150 @@
+{
+  "temperature": 1.0,
+  "downfall": 0.0,
+  "has_precipitation": false,
+  "effects": {
+    "fog_color": -10726554,
+    "foliage_color": -9030507,
+    "grass_color": -9351806,
+    "sky_color": -10726554,
+    "water_color": -12837542,
+    "water_fog_color": -11055776,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2
+    }
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "confluence:decayeder",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 35
+      },
+      {
+        "type": "confluence:devourer",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 3
+      },
+      {
+        "type": "confluence:world_feeder",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 9
+      },
+      {
+        "type": "confluence:eater_of_souls",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 75
+      },
+      {
+        "type": "confluence:corruptor",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 65
+      },
+      {
+        "type": "confluence:corrupt_slime",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 35
+      },
+      {
+        "type": "confluence:slimer",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 35
+      },
+      {
+        "type": "confluence:corrupt_mimic",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 1
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep"
+    ],
+    [],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_granite_upper",
+      "minecraft:ore_granite_lower",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_diorite_lower",
+      "minecraft:ore_andesite_upper",
+      "minecraft:ore_andesite_lower",
+      "minecraft:ore_tuff",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "minecraft:underwater_magma",
+      "minecraft:disk_sand",
+      "minecraft:disk_clay",
+      "minecraft:disk_gravel",
+      "sdbf:deep_realm_1/generic/delta",
+      "sdbf:deep_realm_1/generic/rock",
+      "sdbf:deep_realm_1/generic/pillar",
+      "sdbf:deep_realm_1/generic/big_pillar",
+      "sdbf:deep_realm_1/generic/small_pillar",
+      "sdbf:deep_realm_1/generic/ores/iron",
+      "sdbf:deep_realm_1/generic/pile",
+      "sdbf:deep_realm_1/generic/ceiling"
+    ],
+    [],
+    [
+      "minecraft:spring_lava"
+    ],
+    [
+      "sdbf:ores/coal",
+      "sdbf:ores/copper",
+      "sdbf:ores/diamond",
+      "sdbf:ores/emerald",
+      "sdbf:ores/gold",
+      "sdbf:ores/iron",
+      "sdbf:ores/lapis",
+      "sdbf:ores/redstone",
+      "sdbf:deep_realm_1/confluence/ebony_tree",
+      "sdbf:deep_realm_1/confluence/corrupt_grass",
+      "sdbf:deep_realm_1/confluence/vile_mushroom",
+      "sdbf:deep_realm_1/confluence/corrupt_drooping_vine",
+      "sdbf:deep_realm_1/confluence/corrupt_cattails"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
+  ]
+}

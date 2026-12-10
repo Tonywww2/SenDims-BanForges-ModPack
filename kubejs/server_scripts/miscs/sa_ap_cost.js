@@ -34,8 +34,8 @@ SACostMap.put("sjap_adder:illusion_drive", [400, 0.2]);
 
 SACostMap.put("slashblade:corpse_piler_start", [300, 0.15]);
 
-// 神威暂沿用极乌卡 SA；连招注册名与 SA 注册名不同，显式记录原默认消耗。
-SACostMap.put("sjap_adder:terrifying_waves", [200, 0.2]);
+// 神威暂沿用极乌卡 SA；连招注册名与 SA 注册名不同，需显式记录。约 15.4 倍，按分档。
+SACostMap.put("sjap_adder:terrifying_waves", [500, 0.25]);
 
 // 帝斯陀：死裁 7 枚；EX 21 枚，并由原生连招施加 7 秒物品冷却。
 SACostMap.put("sjap_adder:dead_ball", [400, 0.2]);
@@ -52,7 +52,7 @@ SACostMap.put("slashblade_sendims:nameless_threefold", [300, 0.15]);
 SACostMap.put("slashblade_sendims:caliburn", [350, 0.15]);
 SACostMap.put("slashblade_sendims:excalibur", [600, 0.25]);
 SACostMap.put("slashblade_sendims:malevolent_shrine", [450, 0.2]);
-// 天顶·裂空「真·次元斩」：固定 400 加 AP 上限的 35%
+
 SACostMap.put("slashblade_sendims:true_judgement_cut", [400, 0.35]);
 
 SACostMap.put("pseudoedge_break_dawn:black_hole", [300, 0.15]);
@@ -61,6 +61,7 @@ SACostMap.put("slashblade:circle_slash", [300, 0.15]);
 
 SACostMap.put("slashblade:storm_bias_start", [400, 0.1]);
 
+SACostMap.put("slashblade:piercing", [300, 0.05]);
 SACostMap.put("slashblade:piercing_just", [300, 0.05]);
 
 SACostMap.put("sjap_adder:explosive_dawn", [300, 0.2]);
@@ -97,7 +98,7 @@ SACostMap.put("slashblade_addon:blistering_terra_swords", [600, 0.3]);
 
 SACostMap.put("slashblade_sendims:chaotic_rapid_blistering_swords", [300, 0.25]);
 
-SACostMap.put("sjap_adder:cold_drive", [300, 0.2]);
+SACostMap.put("sjap_adder:cold_drive", [500, 0.25]);
 
 SACostMap.put("sjap_adder:burning_dance", [600, 0.2]);
 
@@ -129,6 +130,34 @@ SACostMap.put("slashblade_addon:water_drive", [200, 0.15]);
 SACostMap.put("slashblade:gap_moon_shadow_start", [50, 0.01]);
 
 SACostMap.put("slashblade:swallow_return_start", [100, 0.1]);
+
+// 未配置 SA 的消耗：按单目标总倍率分档（<1.5 → 100/2%，1.5–3 → 150/5%，3–6 → 200/10%，6–10 → 300/15%，10–15 → 400/20%，15–20 → 500/25%，20–30 → 600/30%，≥30 → 800/40%）。
+// 周身大范围或长距离穿透比例 +5%，强增益升一档，自损降一档，纯冲刺按 thrust_ex。
+SACostMap.put("slashblade:ground_pound_start", [150, 0.1]);
+SACostMap.put("slashblade:cross_slash_start", [150, 0.05]);
+SACostMap.put("slashblade:cross_wave_slash_start", [200, 0.15]);
+SACostMap.put("slashblade:seppuku_start", [100, 0.02]);
+SACostMap.put("redtassel:xdrive", [500, 0.25]);
+SACostMap.put("foxextra:sakura_end_left_ex", [400, 0.2]);
+SACostMap.put("pseudoedge_break_dawn:thrusteex", [200, 0.05]);
+SACostMap.put("pseudoedge_break_dawn:black_slash", [150, 0.05]);
+SACostMap.put("pseudoedge_break_dawn:thrustslash", [200, 0.1]);
+SACostMap.put("pseudoedge_break_dawn:thrustslash_ex", [150, 0.1]);
+SACostMap.put("sjap_adder:sakura_wave_edge_left", [600, 0.3]);
+SACostMap.put("sjap_adder:lighting_swordsex", [100, 0]);
+SACostMap.put("sjap_adder:for_life", [200, 0.1]);
+SACostMap.put("sjap_adder:for_life_dive", [300, 0.15]);
+SACostMap.put("sjap_adder:rainbow_drive", [100, 0.02]);
+SACostMap.put("sjap_adder:dark_cut", [200, 0.15]);
+SACostMap.put("sjap_adder:dark_cut_ex", [500, 0.3]);
+SACostMap.put("sjap_adder:xross_thunder", [200, 0.15]);
+SACostMap.put("sjap_adder:fire_dance", [400, 0.25]);
+SACostMap.put("sjap_adder:the_x_slash_l", [500, 0.3]);
+SACostMap.put("slashblade_sendims:unendurable_frenzy", [150, 0.1]);
+SACostMap.put("slashblade_sendims:cf_night_slash", [200, 0.15]);
+SACostMap.put("slashblade_sendims:cf_true_night_slash", [300, 0.2]);
+SACostMap.put("slashblade_sendims:cf_holy_rend", [200, 0.15]);
+SACostMap.put("slashblade_sendims:cf_terra_beam", [300, 0.2]);
 
 let defaultCost = [200, 0.2];
 let superSlashArtCost = [400, 0.3];

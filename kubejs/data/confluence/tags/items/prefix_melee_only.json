@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "#slashblade:swords",
+    "slashbladetetra:slashblade",
+    "slashbladetetra_hf:hf"
+  ]
+}

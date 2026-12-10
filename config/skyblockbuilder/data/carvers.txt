@@ -7,6 +7,12 @@ cavernous:flat_cave
 cavernous:flat_ravine
 cavernous:sinkhole
 cavernous:snaking_ravine
+confluence:demonic_cave_carver
+confluence:desert_cave_carver
+confluence:dry_sea_carver
+confluence:glowing_mushroom_cave_carver
+confluence:jungle_cave_carver
+confluence:wavy_cave_carver
 midnight:midnight_cave
 minecraft:canyon
 minecraft:cave

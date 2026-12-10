@@ -1,0 +1,128 @@
+[
+  {
+    "matchItems": [
+      "confluence:raw_tin"
+    ],
+    "resultItems": "thermal:raw_tin"
+  },
+  {
+    "matchItems": [
+      "confluence:tin_ingot"
+    ],
+    "resultItems": "thermal:tin_ingot"
+  },
+  {
+    "matchItems": [
+      "confluence:tin_nugget"
+    ],
+    "resultItems": "thermal:tin_nugget"
+  },
+  {
+    "matchItems": [
+      "confluence:tin_block"
+    ],
+    "resultItems": "thermal:tin_block"
+  },
+  {
+    "matchItems": [
+      "confluence:raw_tin_block"
+    ],
+    "resultItems": "thermal:raw_tin_block"
+  },
+  {
+    "matchItems": [
+      "confluence:raw_lead"
+    ],
+    "resultItems": "thermal:raw_lead"
+  },
+  {
+    "matchItems": [
+      "confluence:lead_ingot"
+    ],
+    "resultItems": "thermal:lead_ingot"
+  },
+  {
+    "matchItems": [
+      "confluence:lead_nugget"
+    ],
+    "resultItems": "thermal:lead_nugget"
+  },
+  {
+    "matchItems": [
+      "confluence:lead_block"
+    ],
+    "resultItems": "thermal:lead_block"
+  },
+  {
+    "matchItems": [
+      "confluence:raw_lead_block"
+    ],
+    "resultItems": "thermal:raw_lead_block"
+  },
+  {
+    "matchItems": [
+      "confluence:raw_silver"
+    ],
+    "resultItems": "thermal:raw_silver"
+  },
+  {
+    "matchItems": [
+      "confluence:silver_ingot"
+    ],
+    "resultItems": "thermal:silver_ingot"
+  },
+  {
+    "matchItems": [
+      "confluence:silver_nugget"
+    ],
+    "resultItems": "thermal:silver_nugget"
+  },
+  {
+    "matchItems": [
+      "confluence:silver_block"
+    ],
+    "resultItems": "thermal:silver_block"
+  },
+  {
+    "matchItems": [
+      "confluence:raw_silver_block"
+    ],
+    "resultItems": "thermal:raw_silver_block"
+  },
+  {
+    "matchItems": [
+      "confluence:tungsten_ingot"
+    ],
+    "resultItems": "dustandash:tungsten_ingot"
+  },
+  {
+    "matchItems": [
+      "confluence:ruby"
+    ],
+    "resultItems": "thermal:ruby"
+  },
+  {
+    "matchItems": [
+      "confluence:ruby_block"
+    ],
+    "resultItems": "thermal:ruby_block"
+  },
+  {
+    "matchItems": [
+      "confluence:sapphire"
+    ],
+    "resultItems": "thermal:sapphire"
+  },
+  {
+    "matchItems": [
+      "confluence:sapphire_block"
+    ],
+    "resultItems": "thermal:sapphire_block"
+  },
+  {
+    "matchItems": [
+      "confluence:amethyst"
+    ],
+    "resultItems": "minecraft:amethyst_shard"
+  }
+]

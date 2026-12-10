@@ -30,7 +30,7 @@ ServerEvents.highPriorityData(event => {
         boss.build();
     };
 
-    deepRealm2Boss("terra_entity:pixie");
-    deepRealm2Boss("terra_entity:possess_armor");
-    deepRealm2Boss("terra_entity:granite_elemental");
+    deepRealm2Boss("confluence:pixie");
+    deepRealm2Boss("confluence:possessed_armor");
+    deepRealm2Boss("confluence:granite_elemental");
 })

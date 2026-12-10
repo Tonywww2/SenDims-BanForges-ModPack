@@ -37,7 +37,7 @@ ServerEvents.tags("entity_type", event => {
         "cataclysm:ancient_remnant",
         "cataclysm:ignited_revenant",
         "cataclysm:ignis",
-        "terra_entity:king_slime",
+        "confluence:king_slime",
         "minecraft:villager",
         "minecraft:camel",
         "minecraft:skeleton",
@@ -46,10 +46,10 @@ ServerEvents.tags("entity_type", event => {
         "minecraft:husk",
         "minecraft:hoglin",
         "minecraft:zoglin",
-        "terra_entity:demon_eye",
-        "terra_entity:meteor_head",
-        "terra_entity:wandering_eye_fish",
-        "terra_entity:wyvern",
+        "confluence:demon_eye",
+        "confluence:meteor_head",
+        "confluence:wandering_eye_fish",
+        "confluence:wyvern",
         "minecraft:zombie",
         "minecraft:creeper",
         "ad_astra:sulfur_creeper",
@@ -80,7 +80,7 @@ ServerEvents.tags("entity_type", event => {
     ]);
 
     event.add("forge:bosses", [
-        "terra_entity:eater_of_worlds_segment",
+        "confluence:boss_worm_segment",
         "dog:devourer_segment",
         "dog:devourer_head",
         "dog:devourer_tail",

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "sdbf:world_tree_hallow_roots",
+    "sdbf:world_tree_hallow_shallows",
+    "sdbf:world_tree_hallow_depths"
+  ]
+}

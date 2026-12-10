@@ -54,4 +54,9 @@ overlayShowTopDirectSource = false
 #Allowed Values: SESSION, LIFETIME
 overlayTopDirectSourceScope = "SESSION"
 overlayShowSessionStatus = false
+#没有进行中的战斗会话时隐藏浮层
+overlayHideWhenIdle = false
+#两次服务端数据之间由客户端自行重算 DPS 与战斗时间的间隔（tick）；有新数据时重新计时
+#Range: 1 ~ 200
+clientRefreshTicks = 10
 

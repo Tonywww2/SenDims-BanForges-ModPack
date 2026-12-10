@@ -1,4 +1,4 @@
-8 possible world-presets found:
+10 possible world-presets found:
 - "minecraft:amplified"
 - "minecraft:debug_all_block_states"
 - "minecraft:flat"
@@ -6,4 +6,6 @@
 - "minecraft:normal"
 - "minecraft:single_biome_surface"
 - "skyblockbuilder:skyblock"
+- "confluence:the_corruption"
+- "confluence:the_crimson"
 - "ultraterraforged:ultraterraforged"

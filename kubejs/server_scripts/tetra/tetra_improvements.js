@@ -251,7 +251,7 @@ ServerEvents.highPriorityData(event => {
 
     new ImprovementBuilder("tetra:sword/throwing_knife")
         .addGroup("slashblade_warforge")
-        .addAttribute("terra_curio:magic_damage", "", 0.1)
+        .addAttribute("confluence_magic_lib:generic.magic_damage", "", 0.1)
         .addAttribute("minecraft:generic.attack_damage", "**", -0.05)
         .setMaterial('slashblade:proudsoul_tiny', 16)
         .setExperienceCost(20)

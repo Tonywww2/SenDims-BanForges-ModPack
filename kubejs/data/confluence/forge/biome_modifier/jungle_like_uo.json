@@ -1,0 +1,21 @@
+{
+  "type": "forge:add_features",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      {
+        "type": "forge:or",
+        "values": [
+          "#c:is_jungle",
+          "#c:is_lush"
+        ]
+      },
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "features": "confluence:chlorophyte_ore",
+  "step": "underground_ores"
+}

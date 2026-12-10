@@ -24,6 +24,24 @@
 			x: 21.0d
 			y: 0.0d
 		}
+		{
+			id: "7C48B81FBD30D5C5"
+			linked_quest: "43814CD64A8A40D8"
+			x: 3.0d
+			y: 21.0d
+		}
+		{
+			id: "2922B3A77DB04B0F"
+			linked_quest: "7189FD671A20C21B"
+			x: 6.0d
+			y: 21.0d
+		}
+		{
+			id: "48FE60388DAB5CBA"
+			linked_quest: "090FE47DAB5A7A55"
+			x: 9.0d
+			y: 21.0d
+		}
 	]
 	quests: [
 		{
@@ -572,7 +590,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
@@ -596,7 +614,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 4.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
@@ -633,7 +651,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 5.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
@@ -646,7 +664,298 @@
 				type: "item"
 			}]
 			x: -4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			description: [
+				"·击败血肉墙或血肉山后，世界进入&c困难模式&r"
+				"·用&b神锤&r砸深境一层的祭坛，困难模式矿会逐步显形（全服共享）"
+				"·秘银或山铜可以做&b困难模式砧&r，召唤机械首领的装置在这里合成"
+				"·深境一层腐化、猩红洞穴的怪掉&b暗影之魂&r，神圣之地的怪掉&b光明之魂&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "confluence:pwnhammer"
+				tag: {
+					Damage: 0
+					Unbreakable: 1b
+				}
+			}
+			id: "50617779BC2604F6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "信息"
+			tasks: [{
+				id: "439AF087D8B59BA9"
+				type: "checkmark"
+			}]
+			title: "困难模式"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["50617779BC2604F6"]
+			description: [
+				"·召唤：&b地震锤&r（困难模式砧合成），夜里在深境二层使用"
+				"·掉落神圣锭、&b力量之魂&r"
+			]
+			icon: "confluence:earthshaker_device"
+			id: "08DF13199BEF191B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "confluence:the_destroyer"
+				id: "54E3F84A8993B889"
+				type: "kill"
+				value: 1L
+			}]
+			title: "毁灭者"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["50617779BC2604F6"]
+			description: [
+				"·召唤：&b“灯塔”装置&r（困难模式砧合成），夜里在深境二层使用"
+				"·激光眼和魔焰眼都要击败"
+				"·掉落神圣锭、&b视域之魂&r"
+			]
+			icon: "confluence:dual_flash_lighthouse"
+			id: "05E1F9DC2178D8C2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					entity: "confluence:retinazer"
+					id: "1CDC394C39B0E5CC"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "confluence:spazmatism"
+					id: "16349D31E2582F90"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "双子魔眼"
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["50617779BC2604F6"]
+			description: [
+				"·大约每 8 棵世界树中有 1 棵被圣化：神圣草、珍珠沙、珍珠树"
+				"·地面和海床上长&b水晶碎块&r，偶尔有&b明胶水晶&r"
+				"·困难模式后刷新神圣生物"
+			]
+			icon: "confluence:hallow_grass_block"
+			id: "226EDB66DAF7DB6D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "74AED7C65E16BD9C"
+				type: "checkmark"
+			}]
+			title: "神圣之地"
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["226EDB66DAF7DB6D"]
+			description: ["·召唤：&b明胶水晶&r，在神圣之地使用"]
+			icon: "confluence:gelatin_crystal"
+			id: "20CD7720AC35A1AC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "confluence:queen_slime"
+				id: "4867898659D64D94"
+				type: "kill"
+				value: 1L
+			}]
+			title: "史莱姆女皇"
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			description: [
+				"·打破过暗影珠或猩红之心后，深境二层有时会来哥布林军队"
+				"·也可以用&b哥布林战旗&r召唤：织布机合成，破布由深境一层的哥布林侦察兵掉落"
+			]
+			hide_dependency_lines: true
+			icon: "confluence:goblin_battle_standard"
+			id: "068361AAA1D9AB0E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "61B6F52F89E89DE5"
+				type: "checkmark"
+			}]
+			title: "哥布林军队"
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["068361AAA1D9AB0E"]
+			description: [
+				"·击败哥布林军队后，在主世界的城镇里出现"
+				"·可以花钱&b重铸&r拔刀剑和饰品，重新随机词缀"
+			]
+			icon: "confluence:goblin_tinkerer_spawn_egg"
+			id: "440528FDF2BFA6E5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02BE0898D23C490B"
+				observe_type: 5
+				timer: 0L
+				to_observe: "confluence:goblin_tinkerer"
+				type: "observation"
+			}]
+			title: "哥布林工匠"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "395CC07559837F33"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "48C94D5496F30E30"
+				item: "confluence:cobalt_ingot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "6110684AD2DC971A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "501832413B218DAF"
+				item: "confluence:palladium_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "32350C586E44B621"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1BB922D90BD251E3"
+				item: "confluence:crystal_shards"
+				type: "item"
+			}]
+			x: -6.0d
 			y: 5.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "309D9EAE137C8511"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3771C92C7E3103EC"
+				item: "confluence:soul_of_light"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "4DAC91DFC5BC75EA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7D47BD525EAD0781"
+				item: "confluence:soul_of_night"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "22629FAEEFBD62C3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5BA3FC40C2F3C5D6"
+				item: "confluence:mythril_ingot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "7DE1DFCB0DFB9D2E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2602A9A32032B3FB"
+				item: "confluence:orichalcum_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "0CA339DF5E89547A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "521E91FF8A31E7B7"
+				item: "confluence:adamantite_ingot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "50BCDDD8F993C874"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4DB4D78F42693BF0"
+				item: "confluence:titanium_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "53C720E4E31F7FC8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4CC43162A7EB8557"
+				item: "confluence:hallowed_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "742BA9DD2E72FE99"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "110897D8123CF020"
+				item: "confluence:soul_of_might"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			id: "057731BFB5A678ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B5EB15D767986EA"
+				item: "confluence:soul_of_sight"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.0d
 		}
 	]
 	title: "[VI] &e深境：巨树之海"

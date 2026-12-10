@@ -54,13 +54,13 @@ ServerEvents.highPriorityData(event => {
             experience: 120
         },
         {
-            boss: "sdbf:asteroid_belt/terra_entity_meteor_head",
+            boss: "sdbf:asteroid_belt/confluence_meteor_head",
             health: 0.5, attack: 2, maxTime: 2800, setupTime: 120,
             rewards: { "slashblade:proudsoul_ingot": 3, "nuclearcraft:platinum_ingot": 1, "apotheosis:gem_dust": 1 },
             experience: 180
         },
         {
-            boss: "sdbf:asteroid_belt/terra_entity_wyvern",
+            boss: "sdbf:asteroid_belt/confluence_wyvern",
             health: 0.75, attack: 3, maxTime: 3200, setupTime: 120,
             rewards: { "slashblade:proudsoul_sphere": 2, "kubejs:bizarre_matter_dust": 1, "apotheosis:gem_dust": 1 },
             experience: 240

@@ -17,6 +17,22 @@ let $EnemyAttrResourceLocation = Java.loadClass('net.minecraft.resources.Resourc
 let FINAL_CASTLE_STRUCTURE_ID = new $EnemyAttrResourceLocation('twilightforest', 'final_castle');
 let TWILIGHT_DIMENSION_ID = 'twilightforest:twilight_forest';
 
+// Confluence 是否已进入困难模式（Confluence 接入 P4a）。类加载或调用失败时当作没进入。
+let $EnemyAttrConfluenceModUtils = null;
+try {
+    $EnemyAttrConfluenceModUtils = Java.loadClass('org.confluence.mod.util.ModUtils');
+} catch (e) {
+    $EnemyAttrConfluenceModUtils = null;
+}
+let isConfluenceHardmode = () => {
+    if (!$EnemyAttrConfluenceModUtils) return false;
+    try {
+        return !!$EnemyAttrConfluenceModUtils.isHardmode();
+    } catch (e) {
+        return false;
+    }
+};
+
 let isInFinalCastle = entity => {
     let level = entity.level;
     let structure = level.registryAccess().registryOrThrow($EnemyAttrRegistries.STRUCTURE).get(FINAL_CASTLE_STRUCTURE_ID);
@@ -56,10 +72,10 @@ let applyMobDifficulty = (entity, forcedPlayer, preserveHealth) => {
     let usedFallback = !context.foundPlayer;
     let dimensionPlayer = forcedPlayer || global.getNearestDifficultyPlayer(entity, 240);
     let dimStage = dimensionStages.get(dim);
-    if (dimensionSpecialRule.has(dim)) {
+    let specialRule = dimensionSpecialRule.get(dim);
+    if (specialRule && specialRule.stageID) {
         if (dimensionPlayer) {
-            let rule = dimensionSpecialRule.get(dim);
-            dimStage = dimensionPlayer.stages.has(rule.stageID) ? rule.activateDifficulty : rule.normalDifficulty;
+            dimStage = dimensionPlayer.stages.has(specialRule.stageID) ? specialRule.activateDifficulty : specialRule.normalDifficulty;
         } else {
             usedFallback = true;
         }
@@ -80,6 +96,16 @@ let applyMobDifficulty = (entity, forcedPlayer, preserveHealth) => {
     if (!mobType) {
         mobType = type0;
         usedFallback = true;
+    }
+    // Confluence 困难模式下限：维度档位加上暮色分区偏移后仍低于下限时，改按下限档算，不再偏移
+    let hardmodeFloor = specialRule ? specialRule.confluenceHardmodeDifficulty : null;
+    if (hardmodeFloor && isConfluenceHardmode()) {
+        let floorIndex = stageOrder.indexOf(hardmodeFloor);
+        let stageIndex = stageOrder.indexOf(dimStage);
+        if (floorIndex >= 0 && stageIndex >= 0 && stageIndex + stageOffset < floorIndex) {
+            dimStage = hardmodeFloor;
+            stageOffset = 0;
+        }
     }
     let mobValues = templateValuesAt(mobType, dimStage, stageOffset);
     if (!mobValues) {

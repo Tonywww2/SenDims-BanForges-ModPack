@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 2
+        }
+    ],
+    "name": "slashblade_sendims:cf_muramasa",
+    "properties": {
+        "attack_base": 6.5,
+        "max_damage": 100,
+        "slash_art": "slashblade:swallow_return",
+        "special_effects": [
+            "slashblade_sendims:cf_blue_blade"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_muramasa.obj",
+        "texture": "confluence:textures/item/sword/muramasa.png",
+        "summon_sword_color": 3832831
+    }
+}

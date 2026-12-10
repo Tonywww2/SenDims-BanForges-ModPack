@@ -205,8 +205,8 @@ function createMythicGateway(id, color, o) {
  * @example
  *   createBossGateway("sdbf_dr1_g2", 0x4d0000, {
  *       waves: [
- *           [["terra_entity:possess_armor", 6], ["cataclysm:the_watcher", 5]],
- *           [["terra_entity:possess_armor", 9], ["cataclysm:the_watcher", 8]],
+ *           [["confluence:possessed_armor", 6], ["cataclysm:the_watcher", 5]],
+ *           [["confluence:possessed_armor", 9], ["cataclysm:the_watcher", 8]],
  *           [["cataclysm:the_watcher", 8],   ["cataclysm:the_prowler", 1]],
  *           [["cataclysm:the_watcher", 9],   ["cataclysm:the_prowler", 3]],
  *       ],

@@ -1,0 +1,18 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [],
+  "spawners": [
+    {
+      "type": "confluence:harpy",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 60
+    },
+    {
+      "type": "confluence:clumsy_balloon_slime",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 1
+    }
+  ]
+}

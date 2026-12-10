@@ -1,4 +1,5 @@
 JEIEvents.hideItems(event => {
+    global.confluenceRemovedItems.forEach(id => event.hide(id));
     event.hide("easy_villagers:farmer");
     event.hide("easy_villagers:iron_farm");
     event.hide('nuclearcraft:analyzer');
@@ -36,7 +37,7 @@ JEIEvents.hideItems(event => {
     // event.hide("apotheosis:treasure_shelf");
 
     event.hide('artifacts:vampiric_glove');
-    event.hide('confluence:brain_of_confusion');
+    event.hide('terra_curio:brain_of_confusion');
     
     event.hide('sophisticatedbackpacks:feeding_upgrade');
     event.hide('sophisticatedbackpacks:advanced_feeding_upgrade');
@@ -57,5 +58,4 @@ JEIEvents.hideItems(event => {
 JEIEvents.removeCategories(event => {
     // console.log(event.categoryIds) //log a list of all category ids to logs/kubejs/client.txt
     event.remove('tofucraft:harden')
-    event.remove('terra_entity:npc_trade')
 })

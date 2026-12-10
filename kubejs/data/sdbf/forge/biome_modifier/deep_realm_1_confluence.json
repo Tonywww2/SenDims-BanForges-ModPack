@@ -1,0 +1,19 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#sdbf:in_deep_realm_1",
+  "features": [
+    "sdbf:deep_realm_1/confluence/tin_ore",
+    "sdbf:deep_realm_1/confluence/lead_ore",
+    "sdbf:deep_realm_1/confluence/silver_ore",
+    "sdbf:deep_realm_1/confluence/tungsten_ore",
+    "sdbf:deep_realm_1/confluence/platinum_ore",
+    "sdbf:deep_realm_1/confluence/amethyst_ore",
+    "sdbf:deep_realm_1/confluence/topaz_ore",
+    "sdbf:deep_realm_1/confluence/sapphire_ore",
+    "sdbf:deep_realm_1/confluence/jade_ore",
+    "sdbf:deep_realm_1/confluence/ruby_ore",
+    "sdbf:deep_realm_1/confluence/amber_ore",
+    "sdbf:deep_realm_1/confluence/life_crystal"
+  ],
+  "step": "underground_ores"
+}

@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 3
+        }
+    ],
+    "name": "slashblade_sendims:cf_nights_edge",
+    "properties": {
+        "attack_base": 12.5,
+        "max_damage": 150,
+        "slash_art": "slashblade_sendims:cf_night_slash",
+        "special_effects": [
+            "slashblade_sendims:cf_night_edge"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_nights_edge.obj",
+        "texture": "confluence:textures/item/sword/nights_edge.png",
+        "summon_sword_color": 9059583
+    }
+}

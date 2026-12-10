@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:loot_table",
+                "name": "confluence:gameplay/slime_carry"
+              },
+              "percent": 5.0
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "name": "terra_curio:compass"
+              },
+              "percent": 2.0
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:damage_source_properties",
+          "predicate": {
+            "direct_entity": {
+              "type": "minecraft:player"
+            },
+            "is_direct": true
+          }
+        }
+      ]
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "name": "confluence:slime_staff"
+              },
+              "percent": 0.014285714285714285
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "confluence:with/entities/slime"
+}

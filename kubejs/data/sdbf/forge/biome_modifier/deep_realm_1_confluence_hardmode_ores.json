@@ -1,0 +1,25 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#sdbf:in_deep_realm_1",
+  "features": [
+    "sdbf:deep_realm_1/confluence/hardmode/cobalt_step_0",
+    "sdbf:deep_realm_1/confluence/hardmode/cobalt_step_1",
+    "sdbf:deep_realm_1/confluence/hardmode/cobalt_step_2",
+    "sdbf:deep_realm_1/confluence/hardmode/palladium_step_0",
+    "sdbf:deep_realm_1/confluence/hardmode/palladium_step_1",
+    "sdbf:deep_realm_1/confluence/hardmode/palladium_step_2",
+    "sdbf:deep_realm_1/confluence/hardmode/mythril_step_0",
+    "sdbf:deep_realm_1/confluence/hardmode/mythril_step_1",
+    "sdbf:deep_realm_1/confluence/hardmode/mythril_step_2",
+    "sdbf:deep_realm_1/confluence/hardmode/orichalcum_step_0",
+    "sdbf:deep_realm_1/confluence/hardmode/orichalcum_step_1",
+    "sdbf:deep_realm_1/confluence/hardmode/orichalcum_step_2",
+    "sdbf:deep_realm_1/confluence/hardmode/adamantite_step_0",
+    "sdbf:deep_realm_1/confluence/hardmode/adamantite_step_1",
+    "sdbf:deep_realm_1/confluence/hardmode/adamantite_step_2",
+    "sdbf:deep_realm_1/confluence/hardmode/titanium_step_0",
+    "sdbf:deep_realm_1/confluence/hardmode/titanium_step_1",
+    "sdbf:deep_realm_1/confluence/hardmode/titanium_step_2"
+  ],
+  "step": "underground_ores"
+}

@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 1
+        }
+    ],
+    "name": "slashblade_sendims:cf_bee_keeper",
+    "properties": {
+        "attack_base": 5.0,
+        "max_damage": 80,
+        "slash_art": "slashblade:circle_slash",
+        "special_effects": [
+            "slashblade_sendims:cf_bee_swarm"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_bee_keeper.obj",
+        "texture": "confluence:textures/item/sword/bee_keeper.png",
+        "summon_sword_color": 16103470
+    }
+}

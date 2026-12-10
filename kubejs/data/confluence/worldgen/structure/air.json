@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "max_distance_from_center": 116,
+  "size": 7,
+  "spawn_overrides": {},
+  "start_height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": {
+      "absolute": 80
+    },
+    "min_inclusive": {
+      "absolute": 64
+    }
+  },
+  "start_pool": "confluence:air/air",
+  "step": "surface_structures",
+  "use_expansion_hack": false
+}

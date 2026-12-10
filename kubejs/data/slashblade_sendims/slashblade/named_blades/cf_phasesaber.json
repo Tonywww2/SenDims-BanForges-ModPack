@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 4
+        }
+    ],
+    "name": "slashblade_sendims:cf_phasesaber",
+    "properties": {
+        "attack_base": 20.0,
+        "max_damage": 200,
+        "slash_art": "slashblade:cross_slash",
+        "special_effects": [
+            "slashblade_sendims:cf_crystal_saber"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_phasesaber.obj",
+        "texture": "confluence:textures/item/phasesaber/green_phasesaber_item.png",
+        "summon_sword_color": 7077786
+    }
+}

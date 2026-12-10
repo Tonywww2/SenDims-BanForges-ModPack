@@ -113,7 +113,7 @@ ServerEvents.recipes(event => {
     }, "slashblade:mahakala_fortune")
         .id("sdbf:mahakala_fortune_s5")
 
-    // 圣剑系列：必胜黄金之剑 + 大地之刃 → 誓约胜利之剑（阶段五初期·土卫六）
+    // 圣剑系列：必胜黄金之剑 + 泰拉魔剑 → 誓约胜利之剑（阶段五初期·土卫六）
     event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
         "CHC",
         "BET",

@@ -12,11 +12,22 @@
 
 #include "/include/global.glsl"
 
+#if defined SDBF_FOLDER && !defined LOD_MOD_ACTIVE && defined PROGRAM_GBUFFERS_SPIDEREYES
+// SDBF：发光层（生物眼睛、拔刀剑刀光、SenDims 的发光特效）单独写进 colortex15，
+// 由 c1 在水面、玻璃等半透明层混合之后再加上去。它们不写深度，又在水面之前画；
+// 留在半透明层里会被后画的水面整片盖住。见 c1_blend_layers.fsh
+#define SDBF_GLOW_LAYER
+#endif
+
 #ifdef PROGRAM_GBUFFERS_WATER
 layout(location = 0) out vec4 refraction_data;
 layout(location = 1) out vec4 fragment_color;
 
 /* RENDERTARGETS: 3,13 */
+#elif defined SDBF_GLOW_LAYER
+layout(location = 0) out vec4 fragment_color;
+
+/* RENDERTARGETS: 15 */
 #else
 layout(location = 0) out vec4 fragment_color;
 
@@ -734,7 +745,11 @@ void main() {
     // 原版是往画面上加光。这里的输出是预乘颜色，半透明层的混合是 ONE, ONE_MINUS_SRC_ALPHA，
     // alpha 输出 0 就等于加法：只加光，不挡住后面的东西，也不抹掉先画进半透明层的血条、文字。
     // 雾的散射光也不再额外加一份
+#if defined SDBF_GLOW_LAYER
+    const bool sdbf_additive = true;
+#else
     bool sdbf_additive = blendFunc.y == 1;
+#endif
     fragment_color.rgb = fragment_color.rgb * fog.a
         + (sdbf_additive ? vec3(0.0) : fog.rgb);
 #else
@@ -746,7 +761,13 @@ void main() {
     fragment_color.rgb
         = purkinje_shift(fragment_color.rgb, adjusted_light_levels);
 
-#if defined SDBF_FOLDER
+#if defined SDBF_GLOW_LAYER
+    // 发光层整层按加法叠加（与 Iris 对 spidereyes 的默认混合一致）。
+    // alpha 存按亮度加权的视距（以 64 格为单位，免得半精度溢出），c1 用
+    // 64 × alpha ÷ (r+g+b) 还原出这个像素上发光层的大致距离，判断前面有没有水面、玻璃或云
+    fragment_color.a = (fragment_color.r + fragment_color.g + fragment_color.b)
+        * (length(position_view) * (1.0 / 64.0));
+#elif defined SDBF_FOLDER
     if (sdbf_additive) fragment_color.a = 0.0;
 #endif
 

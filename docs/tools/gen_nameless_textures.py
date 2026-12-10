@@ -1,184 +1,69 @@
-# -*- coding: utf-8 -*-
-"""
-无名王者系列 (sdbf:nameless_*) 贴图生成器
-=========================================
+"""Bake reference art into opaque, edge-padded texture atlases."""
 
-美术基准：《黑暗之魂3》无名王者 (Nameless King)
-- 龙猎枪剑 (Swordspear) 轮廓
-- 灰烬铁 / 暗青铜 / 雷蓝白 / 风化暗金 / 黑金 配色梯度
-
-做法（与本包 / last_smith 官方 `murasama_kagura.png` 一致的技法）：
-    取 `last_smith` 的大太刀基础贴图 odachi.png (256x512)，
-    按 HSL 色相重映射 + 饱和度/明度调整，生成 5 张同 UV 布局的改色图。
-
-用法：
-    python docs/tools/gen_nameless_textures.py
-"""
-
-import colorsys
-import glob
-import io
-import os
-import struct
-import zipfile
-
-try:
-    from PIL import Image
-except ImportError:  # pragma: no cover
-    raise SystemExit("需要 Pillow：pip install pillow")
-
-# ---------------------------------------------------------------------------
-# 路径
-# ---------------------------------------------------------------------------
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-MODS_DIR = os.path.join(ROOT, "mods")
-OUT_DIR = os.path.join(ROOT, "kubejs", "assets", "sdbf", "model", "nameless")
-
-SRC_JAR_GLOB = "last_smith-*.jar"
-SRC_IN_JAR = "assets/last_smith/model/named/odachi/odachi.png"
-
-# ---------------------------------------------------------------------------
-# 五把刀的配色配方
-#   hue    : 目标色相（度，None = 保持原色相）
-#   hue_mix: 向目标色相混合的比例 0~1
-#   sat    : 饱和度倍率
-#   val    : 明度倍率
-#   gamma  : 明度曲线 gamma（<1 提亮暗部，>1 压暗中间调）
-#   tint   : 向该颜色整体混合（None = 不混），tint_amt 为比例
-# ---------------------------------------------------------------------------
-VARIANTS = [
-    {
-        "file": "nameless_faded.png",
-        "cn": "无名「褪名」",
-        "note": "灰烬铁 —— 被抹去的名字，冷灰的无铭之刃",
-        "hue": 215, "hue_mix": 0.85,
-        "sat": 0.10, "val": 0.96, "gamma": 1.00,
-        "tint": (0x86, 0x8D, 0x93), "tint_amt": 0.18,
-    },
-    {
-        "file": "nameless_lone.png",
-        "cn": "无名「孤高」",
-        "note": "暗青铜 + 铜绿 —— 古王的甲色，寂静的孤高",
-        "hue": 34, "hue_mix": 0.80,
-        "sat": 0.72, "val": 0.72, "gamma": 1.05,
-        "tint": (0x6E, 0x8A, 0x6B), "tint_amt": 0.12,
-    },
-    {
-        "file": "nameless_thunder.png",
-        "cn": "无名「雷霆」",
-        "note": "雷蓝白 —— 王者夺回的第一道权柄",
-        "hue": 205, "hue_mix": 0.85,
-        "sat": 0.62, "val": 1.05, "gamma": 0.88,
-        "tint": (0xCF, 0xE8, 0xFF), "tint_amt": 0.14,
-    },
-    {
-        "file": "nameless_judgement.png",
-        "cn": "无名「天罚」",
-        "note": "风化暗金 + 紫电 —— 审判之雷自云中落下",
-        "hue": 42, "hue_mix": 0.90,
-        "sat": 0.92, "val": 0.86, "gamma": 0.92,
-        "tint": (0x5A, 0x3F, 0x8C), "tint_amt": 0.08,
-    },
-    {
-        "file": "nameless_king.png",
-        "cn": "无名王者「无冠」",
-        "note": "黑金 + 龙王双翼 —— 加冕之时，龙王俯首",
-        "hue": 45, "hue_mix": 0.92,
-        "sat": 1.12, "val": 0.80, "gamma": 1.22,
-        "tint": (0xF0, 0xD0, 0x71), "tint_amt": 0.16,
-    },
-]
+import numpy as np
+from PIL import Image, ImageDraw, ImageEnhance
+from scipy.ndimage import distance_transform_edt
 
 
-def load_source() -> Image.Image:
-    """从 last_smith 模组 jar 中读取基础贴图。"""
-    jars = sorted(glob.glob(os.path.join(MODS_DIR, SRC_JAR_GLOB)))
-    if not jars:
-        raise SystemExit(f"未找到模组 jar：{os.path.join(MODS_DIR, SRC_JAR_GLOB)}")
-    jar = jars[-1]
-    with zipfile.ZipFile(jar) as z:
-        data = z.read(SRC_IN_JAR)
-    im = Image.open(io.BytesIO(data)).convert("RGBA")
-    print(f"基础贴图: {os.path.basename(jar)} :: {SRC_IN_JAR}  {im.size}")
-    return im
+def section_outline(sections):
+    return [(x, top) for x, top, _ in sections] + [
+        (x, bottom) for x, _, bottom in reversed(sections)
+    ]
 
 
-def remap(im: Image.Image, cfg: dict) -> Image.Image:
-    """色相重映射 + 饱和度/明度调整 + 整体染色。"""
-    out = Image.new("RGBA", im.size)
-    src = im.load()
-    dst = out.load()
-    w, h = im.size
+def extend_colors(pixels, valid):
+    nearest = distance_transform_edt(~valid, return_distances=False, return_indices=True)
+    return pixels[tuple(nearest)]
 
-    th = (cfg["hue"] / 360.0) if cfg["hue"] is not None else None
-    hm = cfg["hue_mix"]
-    sat_m = cfg["sat"]
-    val_m = cfg["val"]
-    gamma = cfg["gamma"]
-    tr, tg, tb = cfg["tint"] if cfg["tint"] else (None, None, None)
-    ta = cfg["tint_amt"]
 
-    for y in range(h):
-        for x in range(w):
-            r, g, b, a = src[x, y]
-            if a == 0:
-                dst[x, y] = (r, g, b, a)
+def clean_surface(patch, color_sigma):
+    """Even out nearby shades without mixing the metal with inlaid colors."""
+    radius = 6
+    spatial_sigma = 2.8
+    pixels = np.asarray(patch, dtype=np.float32)
+    height, width, _ = pixels.shape
+    padded = np.pad(pixels, ((radius, radius), (radius, radius), (0, 0)), mode="edge")
+    colors = np.zeros_like(pixels)
+    weights = np.zeros((height, width), dtype=np.float32)
+    for y in range(-radius, radius+1):
+        for x in range(-radius, radius+1):
+            distance = x*x + y*y
+            if distance > radius*radius:
                 continue
-
-            hh, ss, vv = colorsys.rgb_to_hsv(r / 255.0, g / 255.0, b / 255.0)
-
-            # --- 色相重映射（走环形最短路径） ---
-            if th is not None and ss > 0.02:
-                d = (th - hh) % 1.0
-                if d > 0.5:
-                    d -= 1.0
-                hh = (hh + d * hm) % 1.0
-
-            # --- 饱和度 / 明度 ---
-            ss = min(1.0, max(0.0, ss * sat_m))
-            vv = min(1.0, max(0.0, vv * val_m))
-            vv = pow(vv, gamma)
-
-            nr, ng, nb = colorsys.hsv_to_rgb(hh, ss, vv)
-
-            # --- 整体染色（提升色调整体协调度） ---
-            if tr is not None:
-                nr = nr * (1 - ta) + (tr / 255.0) * ta
-                ng = ng * (1 - ta) + (tg / 255.0) * ta
-                nb = nb * (1 - ta) + (tb / 255.0) * ta
-
-            dst[x, y] = (
-                min(255, max(0, int(round(nr * 255)))),
-                min(255, max(0, int(round(ng * 255)))),
-                min(255, max(0, int(round(nb * 255)))),
-                a,
-            )
-    return out
+            neighbor = padded[radius+y:radius+y+height, radius+x:radius+x+width]
+            color_distance = np.mean((neighbor-pixels)**2, axis=2)
+            weight = np.exp(-distance/(2*spatial_sigma**2) - color_distance/(2*color_sigma**2))
+            colors += neighbor * weight[:, :, None]
+            weights += weight
+    return Image.fromarray(np.round(colors / weights[:, :, None]).astype(np.uint8))
 
 
-def main() -> None:
-    os.makedirs(OUT_DIR, exist_ok=True)
-    base = load_source()
+def bake_atlas(reference, patches, size, outlines):
+    width, height = size
+    atlas = np.zeros((height, width, 3), dtype=np.uint8)
+    filled = np.zeros((height, width), dtype=bool)
+    with Image.open(reference) as image:
+        source = image.convert("RGB")
+        for part, (crop, (left, top, right, bottom)) in patches.items():
+            patch = source.crop(crop)
+            mask = Image.new("1", patch.size)
+            silhouette = [(x-crop[0], y-crop[1]) for x, y in outlines[part]]
+            ImageDraw.Draw(mask).polygon(silhouette, fill=1)
+            # Ignore the antialiased edge of the concept art before resampling.
+            interior = distance_transform_edt(np.asarray(mask)) >= 3
+            solid = Image.fromarray(extend_colors(np.asarray(patch), interior))
+            solid = solid.resize((right-left, bottom-top), Image.Resampling.BOX)
+            # Keep the narrower wrap seams and bevel highlights legible.
+            color_sigma = 12.0 if part in ("guard", "grip") else 19.0
+            solid = clean_surface(solid, color_sigma)
+            # Account for normal-based shading of the opaque model material.
+            solid = ImageEnhance.Brightness(solid).enhance(1.07)
+            atlas[top:bottom, left:right] = np.asarray(solid)
+            filled[top:bottom, left:right] = True
+    # Use all available gutters for dilation, keeping UV positions unchanged.
+    return Image.fromarray(extend_colors(atlas, filled))
 
-    made = []
-    for cfg in VARIANTS:
-        img = remap(base, cfg)
-        path = os.path.join(OUT_DIR, cfg["file"])
-        img.save(path)
-        made.append((cfg, img))
-        print(f"  -> {cfg['file']}  {cfg['cn']}")
 
-    # 拼接预览图（1 行 5 张，横向）
-    w, h = base.size
-    strip = Image.new("RGBA", (w * len(made), h), (24, 24, 28, 255))
-    for i, (_, img) in enumerate(made):
-        strip.alpha_composite(img, (i * w, 0))
-    preview_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "preview")
-    os.makedirs(preview_dir, exist_ok=True)
-    preview = os.path.join(preview_dir, "nameless_preview.png")
-    strip.save(preview)
-    print(f"预览: {preview}")
-
-
-if __name__ == "__main__":
-    main()
+def atlas_uv(patch, size, x, y):
+    (a,b,c,d),(u,v,r,t) = patch
+    return ((u+(x-a)*(r-u)/(c-a))/size[0], 1-(v+(y-b)*(t-v)/(d-b))/size[1])

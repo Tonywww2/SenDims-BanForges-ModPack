@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 4
+        }
+    ],
+    "name": "slashblade_sendims:cf_excalibur",
+    "properties": {
+        "attack_base": 21.0,
+        "max_damage": 200,
+        "slash_art": "slashblade_sendims:cf_holy_rend",
+        "special_effects": [
+            "slashblade_sendims:cf_holy_light"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_excalibur.obj",
+        "texture": "confluence:textures/item/projectile/zenith/excalibur.png",
+        "summon_sword_color": 16769126
+    }
+}

@@ -1,0 +1,130 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:loot_table",
+                "name": "confluence:gameplay/slime_carry"
+              },
+              "percent": 5.0
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:all_of",
+                  "terms": [
+                    {
+                      "condition": "confluence:difficulty_chance",
+                      "expert_chance": 0.0,
+                      "normal_chance": 1.0
+                    },
+                    {
+                      "condition": "confluence:looting_scaled_chance",
+                      "unenchanted_chance": 0.0001
+                    }
+                  ]
+                },
+                {
+                  "condition": "minecraft:all_of",
+                  "terms": [
+                    {
+                      "condition": "confluence:difficulty_chance",
+                      "expert_chance": 1.0,
+                      "normal_chance": 0.0
+                    },
+                    {
+                      "condition": "confluence:looting_scaled_chance",
+                      "unenchanted_chance": 0.00014285714
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "name": "confluence:slime_staff",
+          "quality": 1
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "confluence:gel"
+        }
+      ],
+      "functions": [
+        {
+          "count": {
+            "type": "minecraft:uniform",
+            "max": 1.0,
+            "min": 0.0
+          },
+          "function": "minecraft:looting_enchant"
+        },
+        {
+          "add": false,
+          "count": {
+            "type": "minecraft:uniform",
+            "max": 2.0,
+            "min": 1.0
+          },
+          "function": "minecraft:set_count"
+        },
+        {
+          "function": "minecraft:set_nbt",
+          "tag": "{\"portlib:data_components\":{\"confluence_magic_lib:nbt\":{color:-7697782}}}"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "confluence:looting_scaled_chance",
+              "unenchanted_chance": 0.01
+            },
+            {
+              "condition": "minecraft:damage_source_properties",
+              "predicate": {
+                "direct_entity": {
+                  "type": "minecraft:player"
+                },
+                "is_direct": true
+              }
+            }
+          ],
+          "name": "terra_curio:compass"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "confluence:entities/black_slime"
+}

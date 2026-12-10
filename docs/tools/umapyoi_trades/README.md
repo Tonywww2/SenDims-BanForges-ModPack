@@ -1,6 +1,6 @@
 # 马娘村民交易的 HotAI 补丁
 
-适用：`umapyoi-1.12.73-1.20.1.jar`（SHA-256 `bb85ab88709e592f371aa00bbe296e50fb1b6ffd9345c6f3c219c0de22319756`），客户端和服务端都要装。
+适用于 `umapyoi-1.13.1-1.20.1.jar`（SHA-256 `e180ced9af598e0109ef5678b48df6883faffc9bbc9cc116ab49dd5c40a98628`），客户端和服务端都要装。
 
 ## 修改
 
@@ -10,7 +10,7 @@
 - `net.tracen.umapyoi.villager.itemlisting.*` 5 个交易条目类：
   - 交易者或随机源为空时不再抛异常。数量和价格取区间中值，随机物品、技能书、比赛取第一项，比赛券从服务器主世界读取比赛注册表。Advanced Loot Info（JEI 交易页）用空参数取样，补丁后能显示这些交易。
   - `RandomPriceOrderItemListing` 新增显式价格区间的构造器；原有构造器保留，语义不变（基础价 + 5~19）。
-  - 技能书价格改为 16 × 技能等级 + 2 ~ + 6；比赛券价格改为 5 × 村民等级 − 2 ~ 5 × 村民等级。
+  - 技能书价格为 16 × 技能等级 + 2 到 + 6。技能书使用新版全局技能注册表，有交易者时使用其世界的注册表，缺少交易者时用服务器主世界。比赛券价格为 5 × 村民等级 − 2 到 5 × 村民等级。
 
 原有的公开构造器和方法全部保留。
 
@@ -20,7 +20,7 @@
 & ./docs/tools/umapyoi_trades/Build-And-Verify.ps1
 ```
 
-先核对 umapyoi JAR 的 SHA-256，再编译并用 ASM 的 `CheckClassAdapter` 校验。产物在 `docs/archive/umapyoi-trades-2026-11-17/hotai/`，目录结构与游戏根目录的 `hotai/` 相同。脚本只构建，不安装。
+先核对 umapyoi JAR 的 SHA-256，再编译并用 ASM 的 `CheckClassAdapter` 校验。产物在 `docs/archive/umapyoi-trades-2026-12-04/hotai/`，目录结构与游戏根目录的 `hotai/` 相同。脚本只构建。
 
 ## 安装与回退
 

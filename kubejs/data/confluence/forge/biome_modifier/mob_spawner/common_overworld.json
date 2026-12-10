@@ -1,0 +1,129 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded"
+      }
+    ]
+  },
+  "spawners": [
+    {
+      "type": "confluence:nymph",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 3
+    },
+    {
+      "type": "confluence:armored_skeleton",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 40
+    },
+    {
+      "type": "confluence:rock_golem",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 3
+    },
+    {
+      "type": "confluence:giant_bat",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 40
+    },
+    {
+      "type": "confluence:werewolf",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 40
+    },
+    {
+      "type": "confluence:angler_fish",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 20
+    },
+    {
+      "type": "confluence:corrupt_goldfish",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 20
+    },
+    {
+      "type": "confluence:vicious_goldfish",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 20
+    },
+    {
+      "type": "confluence:blood_jelly",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 20
+    },
+    {
+      "type": "confluence:fungo_fish",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 20
+    },
+    {
+      "type": "confluence:fungi_bulb",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 10
+    },
+    {
+      "type": "confluence:giant_fungi_bulb",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 10
+    },
+    {
+      "type": "confluence:clinger",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 15
+    },
+    {
+      "type": "confluence:ghost",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 5
+    },
+    {
+      "type": "confluence:fairy",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 3
+    },
+    {
+      "type": "confluence:old_shaking_chest",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 1
+    },
+    {
+      "type": "confluence:goldfish",
+      "maxCount": 3,
+      "minCount": 1,
+      "weight": 10
+    },
+    {
+      "type": "confluence:bunny",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 2
+    },
+    {
+      "type": "confluence:squirrel",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 2
+    }
+  ]
+}

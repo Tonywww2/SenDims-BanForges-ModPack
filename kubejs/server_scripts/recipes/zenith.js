@@ -59,7 +59,7 @@ ServerEvents.recipes(event => {
         }
     ).id('sdbf:zenith/research/slashblade_ssa_hayate');
 
-    // 研究：「大地之刃」
+    // 研究：「泰拉魔剑」（原「大地之刃」）
     event.custom(
         {
             'type': 'last_smith:research',

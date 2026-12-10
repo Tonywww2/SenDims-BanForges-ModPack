@@ -52,7 +52,10 @@
 		grinderCacheMiB = 2
 		#Reuse OBJ face math scratch data. Live vertices, UV, light and render override events are preserved.
 		slashbladeObjSubmission = true
-		#SlashBlade visuals: OFF, TEXTURE, NAME_ONLY.
+		#Client only. Restart Minecraft after changing this setting.
+		#OFF loads and renders the normal models. TEXTURE and NAME_ONLY skip loading SlashBlade OBJ models.
+		#TEXTURE shows flat items and blade names. NAME_ONLY shows blade names in place of blade sprites.
+		#Allowed Values: OFF, TEXTURE, NAME_ONLY
 		slashbladeVisualMode = "OFF"
 		#Campfires farther than this many blocks from the camera spawn no smoke. Vanilla campfire smoke ignores particle distance. Zero keeps vanilla.
 		#Range: 0 ~ 512
@@ -166,4 +169,32 @@
 	#Template pool prefix for themed pedestals. <prefix><namespace>/<path> is used for that dimension when it exists;
 	#otherwise the Stargate Journey pedestal, or the Pegasus Stargate for Pegasus-only systems.
 	themePoolPrefix = "sdbf:stargate/autogen/"
+
+[bladeVfx]
+	#New blade trails, hit feedback, slash crescents and Slash Art effects for the named blades listed in
+	#assets/slashblade_sendims/blade_vfx/blades.json. Other blades keep SlashBlade's original effects.
+	#On a server this also decides whether SlashBlade's original hit particles are removed for those blades.
+	enabled = true
+	#Ribbon trail that follows the blade during attacks. Client only.
+	trails = true
+	#Hit flash, sparks and embers. Client only.
+	hits = true
+	#Redrawn slash crescents (the SlashBlade slash effect entity). Client only.
+	slashes = true
+	#New Slash Art effects. Client only.
+	slashArts = true
+	#Impact frames and screen flashes of late Slash Arts. Client only.
+	screenEffects = true
+	#Overall brightness of the new blade effects. Client only.
+	#Range: 0.25 ~ 1.5
+	intensity = 1.0
+	#Camera shake on critical hits, combo finishers and Slash Art impacts; 0 turns it off. Client only.
+	#Range: 0.0 ~ 2.0
+	cameraShake = 1.0
+	#Maximum live hit particles. Client only.
+	#Range: 200 ~ 6000
+	particleBudget = 1500
+	#Trails, slashes and hits farther than this from the camera are skipped. Client only.
+	#Range: 16 ~ 160
+	maxDistance = 64
 

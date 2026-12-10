@@ -75,85 +75,85 @@
         "weight": 5
       },
       {
-        "type": "terra_entity:undead_viking",
+        "type": "confluence:undead_viking",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:dark_caster",
+        "type": "confluence:dark_caster",
         "minCount": 1,
         "maxCount": 4,
         "weight": 15
       },
       {
-        "type": "terra_entity:cursed_skull",
+        "type": "confluence:cursed_skull",
         "minCount": 1,
         "maxCount": 4,
         "weight": 10
       },
       {
-        "type": "terra_entity:big_helmet_anger_bones",
+        "type": "confluence:big_helmet_anger_bones",
         "minCount": 1,
         "maxCount": 4,
         "weight": 25
       },
       {
-        "type": "terra_entity:big_muscle_anger_bones",
+        "type": "confluence:big_muscle_anger_bones",
         "minCount": 1,
         "maxCount": 4,
         "weight": 25
       },
       {
-        "type": "terra_entity:big_anger_bones",
+        "type": "confluence:big_anger_bones",
         "minCount": 1,
         "maxCount": 4,
         "weight": 25
       },
       {
-        "type": "terra_entity:big_bones",
+        "type": "confluence:big_bones",
         "minCount": 1,
         "maxCount": 4,
         "weight": 30
       },
       {
-        "type": "terra_entity:short_bones",
+        "type": "confluence:short_bones",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:anger_bones",
+        "type": "confluence:anger_bones",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:giant_shelly",
+        "type": "confluence:giant_shelly",
         "minCount": 1,
         "maxCount": 4,
         "weight": 15
       },
       {
-        "type": "terra_entity:ghost",
+        "type": "confluence:ghost",
         "minCount": 1,
         "maxCount": 4,
         "weight": 10
       },
       {
-        "type": "terra_entity:spore_skeleton",
+        "type": "confluence:spore_skeleton",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:spore_zombie",
+        "type": "confluence:spore_zombie",
         "minCount": 1,
         "maxCount": 4,
         "weight": 20
       },
       {
-        "type": "terra_entity:demon_eye",
+        "type": "confluence:demon_eye",
         "minCount": 1,
         "maxCount": 4,
         "weight": 15

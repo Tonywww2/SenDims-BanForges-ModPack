@@ -863,6 +863,62 @@
 			x: 0.0d
 			y: 3.0d
 		}
+		{
+			dependencies: ["713CA11C25A8A2E2"]
+			description: [
+				"·空岛之下是完整的泰拉大陆：腐化、猩红、发光蘑菇、丛林等"
+				"·Confluence 的结构：地牢、金字塔、生命树、微光湖、地下小屋等"
+				"·困难模式后，大地上会出现神圣与邪恶的条带"
+			]
+			hide_dependency_lines: true
+			icon: "confluence:hallow_grass_block"
+			id: "15A185332C0674F3"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "泰拉大陆"
+			tasks: [{
+				id: "048F55AEF61DDF54"
+				type: "checkmark"
+			}]
+			title: "泰拉大陆"
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["15A185332C0674F3"]
+			description: [
+				"·离原点 2400 格以外"
+				"·骷髅王被击败后，地牢里刷骷髅类敌怪"
+			]
+			icon: "confluence:clothier_voodoo_doll"
+			id: "2EBC9D9A6C836226"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6160326BD7F26CB1"
+				structure: "confluence:dungeon"
+				type: "structure"
+			}]
+			title: "地牢"
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["15A185332C0674F3"]
+			description: [
+				"·地下深处的微光湖"
+				"·微光的用法见「泰拉指南」"
+			]
+			icon: "confluence:bottomless_shimmer_bucket"
+			id: "7C07F831521706FF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15DDBB2409D75524"
+				structure: "confluence:shimmer_lake"
+				type: "structure"
+			}]
+			title: "微光湖"
+			x: 6.0d
+			y: 15.0d
+		}
 	]
 	title: "[XI] &e空岛之下"
 }

@@ -22,10 +22,10 @@ LootJS.modifiers(event => {
         })
         .pool(p => {
             p.randomChance(0.4);
-            p.addLoot(LootEntry.of('slashblade_useful_addon:proud_soul_sampling').limitCount([1, 2]));
+            p.addLoot(LootEntry.of('slashblade_sendims:proud_soul_sampling').limitCount([1, 2]));
         });
 
-    event.addEntityLootModifier("terra_entity:skeletron")
+    event.addEntityLootModifier("confluence:skeletron")
         .addLoot('midnight:rift_placer')
 
     event.addEntityLootModifier("twilightforest:lich")
@@ -61,10 +61,10 @@ LootJS.modifiers(event => {
 
 
     event.addEntityLootModifier([
-        'terra_entity:pixie',
-        'terra_entity:possess_armor',
-        'terra_entity:granite_elemental',
-        'terra_entity:pink_jellyfish'
+        'confluence:pixie',
+        'confluence:possessed_armor',
+        'confluence:granite_elemental',
+        'confluence:pink_jellyfish'
     ])
         .anyDimension(['sdbf:deep_realm_level_2'])
         .pool(p => {

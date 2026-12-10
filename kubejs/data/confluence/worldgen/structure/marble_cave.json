@@ -1,0 +1,27 @@
+{
+  "type": "confluence:marble_cave",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "type": "confluence:hoplite",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 30
+        }
+      ]
+    }
+  },
+  "step": "local_modifications"
+}

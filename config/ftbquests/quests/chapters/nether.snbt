@@ -29,6 +29,24 @@
 			x: 21.0d
 			y: 3.0d
 		}
+		{
+			id: "157396B753333609"
+			linked_quest: "7EF76B1F3BBCC5EE"
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			id: "1D929F4DF37167B2"
+			linked_quest: "334874B5D62A9CB7"
+			x: 6.0d
+			y: 24.0d
+		}
+		{
+			id: "3290B99187FBC6FB"
+			linked_quest: "1A0616AED29D2A27"
+			x: 9.0d
+			y: 24.0d
+		}
 	]
 	quests: [
 		{
@@ -177,11 +195,11 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
-			icon: "terra_entity:demon_spawn_egg"
+			icon: "confluence:demon_spawn_egg"
 			id: "7A229A04D3AFE10F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				entity: "terra_entity:voodoo_demon"
+				entity: "confluence:voodoo_demon"
 				id: "7D2C93540271C005"
 				type: "kill"
 				value: 1L
@@ -197,7 +215,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "233D0CA45FEB90D8"
-				item: "terra_entity:guide_voodoo_doll_hill"
+				item: "confluence:guide_voodoo_doll"
 				type: "item"
 			}]
 			x: 6.0d
@@ -417,22 +435,28 @@
 		}
 		{
 			dependencies: ["32F557E18C00B7A1"]
-			description: ["肉山掉落"]
+			description: [
+				"·把&b向导巫毒娃娃&r扔进下界的岩浆召唤"
+				"·长按使用娃娃，可以切换成&b血肉山&r"
+				"·击败任意一个，世界进入&c困难模式&r"
+				"·宝藏袋里必定有&b神锤&r"
+			]
+			icon: "confluence:wall_of_flesh_treasure_bag"
 			id: "1821196043044105"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "60D88E6F31C221C6"
+				id: "0F4E31201ABD5A45"
 				item: {
 					Count: 1
-					id: "terra_entity:flamarang"
+					id: "confluence:pwnhammer"
 					tag: {
 						Damage: 0
-						"cafelib:boolean": "true"
-						"terra_entity:effect_strategy": "[{\"amplifier_min\":0,\"amplifier_max\":0,\"possibility\":1.0,\"name\":\"hell_fire_5_sec\",\"effect\":\"terra_entity:hellfire\",\"duration\":100,\"type\":\"terra_entity:time_possibility_amplifier_effect\"},{\"name\":\"set_fire_5_sec\",\"effect\":\"terra_entity:set_fire_5_sec\",\"type\":\"terra_entity:prefab_effect\"}]"
+						Unbreakable: 1b
 					}
 				}
 				type: "item"
 			}]
+			title: "血肉墙"
 			x: 9.0d
 			y: 15.0d
 		}
@@ -742,7 +766,7 @@
 				item: "thermal:basalz_rod"
 				type: "item"
 			}]
-			x: -5.0d
+			x: -6.0d
 			y: 4.0d
 		}
 		{
@@ -778,7 +802,36 @@
 				item: "minecraft:nether_star"
 				type: "item"
 			}]
-			x: -6.0d
+			x: -7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5251AFEDB9C97974"]
+			description: [
+				"·下界塔里能找到"
+				"·粗狱石矿在这里熔成狱石矿锭"
+				"·困难模式的钴、钯金、秘银、山铜也在这里熔炼"
+			]
+			id: "4A8DF460435F5176"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1BAF3DDB543EFF5D"
+				item: "confluence:hellforge"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["5251AFEDB9C97974"]
+			id: "4911051F5A0E8389"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7DAF26A09706E266"
+				item: "confluence:hellstone_ingot"
+				type: "item"
+			}]
+			x: -5.0d
 			y: 4.0d
 		}
 	]

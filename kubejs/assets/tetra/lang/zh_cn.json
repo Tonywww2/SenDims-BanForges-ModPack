@@ -1,4 +1,6 @@
 {
+  "item.tetra.forged_description": "可在月球的地下深处找到",
+  "tetra.advancements.spelunking.ancient_ruins.description": "在月球的地下深处找到远古遗迹",
   "tetra.holo.quick_access.snooze_on": "暂停\n§7扫掠器",
   "tetra.holo.quick_access.snooze_off": "重新启用\n§7扫掠器",
   "tetra.stats.holo.sweeperRange": "扫掠范围",
@@ -84,5 +86,11 @@
   "tetra.material.storm_hydrogen_crystal": "风暴氢晶",
   "tetra.material.storm_hydrogen_crystal.prefix": "风暴氢晶",
   "tetra.material.gate_fragment": "神门残片",
-  "tetra.material.gate_fragment.prefix": "神之门"
+  "tetra.material.gate_fragment.prefix": "神之门",
+  "tetra.improvement.head_hone/pickaxe_tier.name": "打磨：精修镐尖",
+  "tetra.improvement.head_hone/pickaxe_tier.description": "提高 3 点掘矿效率",
+  "tetra/schematic/double/shared_head/hone_pickaxe_tier_1.name": "打磨：精修镐尖",
+  "tetra/schematic/double/shared_head/hone_pickaxe_tier_1.description": "打磨该部件来提高 3 点掘矿效率。",
+  "tetra.improvement.stonecutter_hone/tier.name": "打磨：精修镐尖",
+  "tetra.improvement.stonecutter_hone/tier.description": "提高 3 点掘矿效率"
 }

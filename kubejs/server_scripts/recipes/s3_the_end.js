@@ -250,9 +250,10 @@ ServerEvents.recipes(event => {
 
     event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
         "ZCO",
-        " BG",
+        "NBG",
         "Q X"
     ], {
+        "N": 'kubejs:terra_blade_research', // 泰拉刃研究笔记
         "Z": "botania:vine_ball",          // 藤蔓球
         "C": "botania:thorn_chakram",      // 带刺环刃
         "O": "botania:terrasteel_ingot",
@@ -267,5 +268,63 @@ ServerEvents.recipes(event => {
         )
     }, "slashblade_addon:terra_blade")
         .id("sdbf:terra_blade_s3")
+
+    // 汇流系列拔刀剑：泰拉刃（断裂英雄剑换成龙鳞）
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "DSD",
+        "NPE",
+        "DSD"
+    ], {
+        "D": 'quark:dragon_scale',
+        "S": 'slashblade:proudsoul_sphere',
+        "N": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_true_nights_edge")
+                .killCount(3000)
+                .proudSoul(30000)
+                .refineCount(35)
+                .build()
+        ),
+        "E": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_true_excalibur")
+                .killCount(3000)
+                .proudSoul(30000)
+                .refineCount(35)
+                .build()
+        ),
+        "P": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .refineCount(10)
+                .build()
+        )
+    }, "slashblade_sendims:cf_terra_blade")
+        .id("sdbf:cf_terra_blade_s3")
+
+    // 汇流系列拔刀剑：泰拉刃研究笔记（刀本体保留），用于「泰拉魔剑」（原「大地之刃」）的配方
+    event.custom(
+        {
+            'type': 'last_smith:research',
+            'blade': {
+                'type': 'slashblade:blade',
+                'item': 'slashblade:slashblade',
+                'request': {
+                    'name': 'slashblade_sendims:cf_terra_blade',
+                    'kill': 2000,
+                    'proud_soul': 30000,
+                    'refine': 35
+                }
+            },
+            'paper': {
+                'item': 'last_smith:scroll_named'
+            },
+            'ink': {
+                'item': 'slashblade:proudsoul_sphere'
+            },
+            'output': {
+                'item': 'kubejs:terra_blade_research'
+            }
+        }
+    ).id('sdbf:cf_terra_blade_research_s3')
 
 })

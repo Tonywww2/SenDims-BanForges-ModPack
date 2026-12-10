@@ -1402,6 +1402,57 @@
 			x: 18.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["3C1CB82ADF4FBBC1"]
+			description: [
+				"·地下洞穴的地面上，比较少见"
+				"·使用后最大生命永久 +1，最多 15 个"
+				"·深境一层的洞穴里也有"
+			]
+			hide_dependency_lines: true
+			id: "426840C1DE6DCF94"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4AAA9C2B00CAC28D"
+				item: "confluence:life_crystal"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["46D7551ADB56C59D"]
+			description: [
+				"·积雪森林的树下会刷&b小雪怪&r，掉落小雪怪皮毛"
+				"·在深境一层的祭坛合成：小雪怪皮毛 + 蠕虫毒牙、椎骨等邪恶材料"
+				"·只能在暮色森林的积雪森林里使用"
+			]
+			id: "73458A1E4638B8C5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "241E1318BEFEC5EC"
+				item: "confluence:deer_thing"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["73458A1E4638B8C5"]
+			description: ["·在积雪森林使用&b鹿华&r召唤"]
+			icon: "confluence:deerclops_treasure_bag"
+			id: "6F05ED7FBCB64A3E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "confluence:deerclops"
+				id: "026FDC3413941F76"
+				type: "kill"
+				value: 1L
+			}]
+			title: "独眼巨鹿"
+			x: 39.0d
+			y: 6.0d
+		}
 	]
 	title: "[III] &e暮色秘境"
 }

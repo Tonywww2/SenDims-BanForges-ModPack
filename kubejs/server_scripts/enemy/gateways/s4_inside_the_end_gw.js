@@ -9,11 +9,11 @@ ServerEvents.highPriorityData(event => {
     // S4 五波守军战：两波甲卫与末影螨，后三波依次挑战近战、突击与驻守首领。
     createS4SmallMythicGateway('sdbf_inside_end_g1', 0x8b74c6, {
         normalWaves: [
-            [['terra_entity:possess_armor', 3], ['minecraft:endermite', 3]],
-            [['terra_entity:possess_armor', 4], ['minecraft:endermite', 4]]
+            [['confluence:possessed_armor', 3], ['minecraft:endermite', 3]],
+            [['confluence:possessed_armor', 4], ['minecraft:endermite', 4]]
         ],
         bossIds: [
-            'terra_entity:possess_armor', 'minecraft:vindicator', 'minecraft:shulker'
+            'confluence:possessed_armor', 'minecraft:vindicator', 'minecraft:shulker'
         ].map(bossId),
         perWave: {
             'slashblade:proudsoul_ingot': [3, 4, 0, 0, 0],
@@ -35,15 +35,15 @@ ServerEvents.highPriorityData(event => {
     // S4 十波远征：幽灵与甲卫混编，第 5/7/9/10 波依次为螨、幽灵、唤魔者、飞龙首领。
     createS4MediumMythicGateway('sdbf_inside_end_g2', 0x34c5ba, {
         normalWaves: [
-            [['minecraft:endermite', 5], ['terra_entity:ghost', 2]],
-            [['terra_entity:possess_armor', 4], ['terra_entity:ghost', 2]],
-            [['minecraft:endermite', 6], ['terra_entity:ghost', 3]],
-            [['terra_entity:possess_armor', 4], ['terra_entity:ghost', 4]],
-            [['minecraft:endermite', 4], ['terra_entity:ghost', 3], ['minecraft:evoker', 1]],
-            [['minecraft:endermite', 4], ['terra_entity:ghost', 4], ['minecraft:vindicator', 4]]
+            [['minecraft:endermite', 5], ['confluence:ghost', 2]],
+            [['confluence:possessed_armor', 4], ['confluence:ghost', 2]],
+            [['minecraft:endermite', 6], ['confluence:ghost', 3]],
+            [['confluence:possessed_armor', 4], ['confluence:ghost', 4]],
+            [['minecraft:endermite', 4], ['confluence:ghost', 3], ['minecraft:evoker', 1]],
+            [['minecraft:endermite', 4], ['confluence:ghost', 4], ['minecraft:vindicator', 4]]
         ],
         bossIds: [
-            'minecraft:endermite', 'terra_entity:ghost', 'minecraft:evoker', 'terra_entity:wyvern'
+            'minecraft:endermite', 'confluence:ghost', 'minecraft:evoker', 'confluence:wyvern'
         ].map(bossId),
         perWave: {
             'slashblade:proudsoul_ingot': [2, 2, 3, 3, 0, 0, 0, 0, 0, 0],

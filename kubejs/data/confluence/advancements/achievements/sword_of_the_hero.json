@@ -1,0 +1,39 @@
+{
+    "parent": "confluence:achievements/new_world",
+    "criteria": {
+        "requirement": {
+            "conditions": {
+                "items": [
+                    {
+                        "type": "slashblade:slashblade",
+                        "requestBlade": {
+                            "name": "slashblade_sendims:cf_terra_blade"
+                        }
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "display": {
+        "announce_to_chat": false,
+        "description": {
+            "translate": "achievements.confluence.sword_of_the_hero.description"
+        },
+        "frame": "challenge",
+        "hidden": false,
+        "icon": {
+            "item": "minecraft:barrier"
+        },
+        "show_toast": true,
+        "title": {
+            "translate": "achievements.confluence.sword_of_the_hero.title"
+        }
+    },
+    "requirements": [
+        [
+            "requirement"
+        ]
+    ],
+    "sends_telemetry_event": false
+}

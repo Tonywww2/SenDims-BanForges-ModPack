@@ -1,0 +1,16 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:deep_realm_1/dungeon",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "count": 3,
+    "distance": 23,
+    "preferred_biomes": "#sdbf:in_deep_realm_1",
+    "salt": 0,
+    "spread": 3
+  }
+}

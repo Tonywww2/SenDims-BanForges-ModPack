@@ -77,17 +77,6 @@
         "value": 1
       }
     },
-    "terra_curio:crit_chance": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
     "tetra:ability_damage": {
       "enabled": false,
       "min": {
@@ -99,6 +88,17 @@
         "value": 2048
       }
     },
+    "terra_curio:crit_chance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "attributeslib:armor_pierce": {
       "enabled": false,
       "min": {
@@ -108,6 +108,39 @@
       "max": {
         "default": 1000,
         "value": 1000
+      }
+    },
+    "portlib:player.block_break_speed": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
+    "confluence_magic_lib:player.mark_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
+    "confluence_magic_lib:generic.soul_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
       }
     },
     "minecraft:generic.luck": {
@@ -141,6 +174,39 @@
       "max": {
         "default": 1024,
         "value": 1024
+      }
+    },
+    "confluence_magic_lib:generic.additional_soul": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 2147483647,
+        "value": 2147483647
+      }
+    },
+    "portlib:player.sneaking_speed": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
+      }
+    },
+    "confluence_magic_lib:player.minion_capacity": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 128,
+        "value": 128
       }
     },
     "terra_entity:player.whip_range": {
@@ -187,6 +253,17 @@
         "value": 1024
       }
     },
+    "portlib:generic.jump_strength": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 32,
+        "value": 32
+      }
+    },
     "terra_entity:player.sentry_capacity": {
       "enabled": false,
       "min": {
@@ -207,6 +284,28 @@
       "max": {
         "default": 512,
         "value": 512
+      }
+    },
+    "confluence_magic_lib:player.mob_spawn_speed_multiplier": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
+    "portlib:player.sweeping_damage_ratio": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
       }
     },
     "slashblade_sendims:frenzy_resistance": {
@@ -264,6 +363,17 @@
         "value": 1000000
       }
     },
+    "portlib:generic.safe_fall_distance": {
+      "enabled": false,
+      "min": {
+        "default": -1024,
+        "value": -1024
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "legendreliclib:independent_damage_bonus": {
       "enabled": false,
       "min": {
@@ -295,6 +405,17 @@
       "max": {
         "default": 1024,
         "value": 1024
+      }
+    },
+    "confluence_magic_lib:player.aggro": {
+      "enabled": false,
+      "min": {
+        "default": -10000,
+        "value": -10000
+      },
+      "max": {
+        "default": 10000,
+        "value": 10000
       }
     },
     "terra_entity:player.minion_capacity": {
@@ -363,6 +484,17 @@
         "value": 34
       }
     },
+    "confluence_magic_lib:generic.void_erosion_delta": {
+      "enabled": false,
+      "min": {
+        "default": -1024,
+        "value": -1024
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "slashblade_sendims:ap_gain_percentage": {
       "enabled": false,
       "min": {
@@ -385,6 +517,17 @@
         "value": 512
       }
     },
+    "confluence_magic_lib:generic.ranged_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "minecraft:generic.flying_speed": {
       "enabled": true,
       "min": {
@@ -394,6 +537,17 @@
       "max": {
         "default": 1024,
         "value": 1024
+      }
+    },
+    "portlib:generic.scale": {
+      "enabled": false,
+      "min": {
+        "default": 0.0625,
+        "value": 0.0625
+      },
+      "max": {
+        "default": 16,
+        "value": 16
       }
     },
     "slashblade_sendims:ap_gain_amount": {
@@ -429,6 +583,17 @@
         "value": 1
       }
     },
+    "portlib:generic.fall_damage_multiplier": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 100,
+        "value": 100
+      }
+    },
     "botania:pixie_spawn_chance": {
       "enabled": false,
       "min": {
@@ -449,6 +614,17 @@
       "max": {
         "default": 1024,
         "value": 200000000
+      }
+    },
+    "portlib:generic.burning_time": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "minecraft:horse.jump_strength": {
@@ -506,17 +682,6 @@
         "value": 10
       }
     },
-    "terra_curio:aggro": {
-      "enabled": false,
-      "min": {
-        "default": -10000,
-        "value": -10000
-      },
-      "max": {
-        "default": 10000,
-        "value": 10000
-      }
-    },
     "umapyoi:sprint_speed": {
       "enabled": false,
       "min": {
@@ -526,6 +691,17 @@
       "max": {
         "default": 1024,
         "value": 1024
+      }
+    },
+    "terra_curio:aggro": {
+      "enabled": false,
+      "min": {
+        "default": -10000,
+        "value": -10000
+      },
+      "max": {
+        "default": 10000,
+        "value": 10000
       }
     },
     "terra_curio:dodge_chance": {
@@ -539,17 +715,6 @@
         "value": 1
       }
     },
-    "terra_curio:ranged_damage": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
     "block_factorys_bosses:roll_count": {
       "enabled": false,
       "min": {
@@ -559,6 +724,17 @@
       "max": {
         "default": 9,
         "value": 9
+      }
+    },
+    "terra_curio:ranged_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
       }
     },
     "attributeslib:overheal": {
@@ -583,6 +759,17 @@
         "value": 100
       }
     },
+    "portlib:generic.explosion_knockback_resistance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
+      }
+    },
     "attributeslib:healing_received": {
       "enabled": false,
       "min": {
@@ -592,6 +779,28 @@
       "max": {
         "default": 1000,
         "value": 1000
+      }
+    },
+    "confluence_magic_lib:generic.artifact_cooldown_reduction": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
+      }
+    },
+    "confluence_magic_lib:player.summon_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 2048,
+        "value": 2048
       }
     },
     "forge:entity_gravity": {
@@ -625,6 +834,39 @@
       "max": {
         "default": 512,
         "value": 512
+      }
+    },
+    "portlib:generic.max_absorption": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 2048,
+        "value": 2048
+      }
+    },
+    "portlib:generic.oxygen_bonus": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
+    "confluence_magic_lib:generic.magic_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
       }
     },
     "elder_bosses:scarlet_rot_capacity": {
@@ -682,6 +924,17 @@
         "value": 10
       }
     },
+    "portlib:generic.water_movement_efficiency": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
+      }
+    },
     "confluence:ranged_damage": {
       "enabled": false,
       "min": {
@@ -704,15 +957,26 @@
         "value": 64
       }
     },
-    "terra_entity:player.mark_damage": {
+    "portlib:generic.movement_efficiency": {
       "enabled": false,
       "min": {
         "default": 0,
         "value": 0
       },
       "max": {
-        "default": 1024,
-        "value": 1024
+        "default": 1,
+        "value": 1
+      }
+    },
+    "confluence_magic_lib:generic.critical_chance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
       }
     },
     "tetra:draw_strength": {
@@ -724,6 +988,17 @@
       "max": {
         "default": 2048,
         "value": 2048
+      }
+    },
+    "terra_entity:player.mark_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "slashblade_sendims:knockback_dealt": {
@@ -803,6 +1078,17 @@
         "value": 1000000
       }
     },
+    "confluence_magic_lib:player.pickup_range": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 64,
+        "value": 64
+      }
+    },
     "slashblade_sendims:madness_reduce": {
       "enabled": false,
       "min": {
@@ -823,6 +1109,17 @@
       "max": {
         "default": 1024,
         "value": 1024
+      }
+    },
+    "confluence_magic_lib:generic.dodge_chance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
       }
     },
     "tetra:draw_speed": {
@@ -869,6 +1166,17 @@
         "value": 100
       }
     },
+    "confluence_magic_lib:generic.armor_penetration": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10000,
+        "value": 10000
+      }
+    },
     "forge:nametag_distance": {
       "enabled": false,
       "min": {
@@ -889,6 +1197,17 @@
       "max": {
         "default": 10,
         "value": 10
+      }
+    },
+    "confluence_magic_lib:player.fishing_power": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10000,
+        "value": 10000
       }
     },
     "terra_curio:mining_speed": {
@@ -924,6 +1243,17 @@
         "value": 30
       }
     },
+    "portlib:player.mining_efficiency": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "terra_curio:pickup_range": {
       "enabled": false,
       "min": {
@@ -957,6 +1287,17 @@
         "value": 4
       }
     },
+    "confluence_magic_lib:player.summon_knockback": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 5,
+        "value": 5
+      }
+    },
     "ftbultimine:exhaustion_modifier": {
       "enabled": false,
       "min": {
@@ -966,6 +1307,17 @@
       "max": {
         "default": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
         "value": 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      }
+    },
+    "confluence_magic_lib:player.mob_spawn_count_multiplier": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     },
     "minecraft:generic.armor": {
@@ -1012,6 +1364,17 @@
         "value": 100
       }
     },
+    "confluence_magic_lib:generic.ranged_velocity": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "attributeslib:current_hp_damage": {
       "enabled": false,
       "min": {
@@ -1021,6 +1384,17 @@
       "max": {
         "default": 1,
         "value": 1
+      }
+    },
+    "confluence_magic_lib:player.sentry_capacity": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 128,
+        "value": 128
       }
     },
     "terra_entity:player.summon_knockback": {
@@ -1056,6 +1430,28 @@
         "value": 512
       }
     },
+    "confluence_magic_lib:player.whip_range": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 64,
+        "value": 64
+      }
+    },
+    "portlib:player.submerged_mining_speed": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 20,
+        "value": 20
+      }
+    },
     "attributeslib:arrow_damage": {
       "enabled": false,
       "min": {
@@ -1067,7 +1463,7 @@
         "value": 10
       }
     },
-    "terra_curio:ranged_velocity": {
+    "attributeslib:arrow_velocity": {
       "enabled": false,
       "min": {
         "default": 0,
@@ -1078,7 +1474,7 @@
         "value": 10
       }
     },
-    "attributeslib:arrow_velocity": {
+    "terra_curio:ranged_velocity": {
       "enabled": false,
       "min": {
         "default": 0,
@@ -1109,6 +1505,17 @@
       "max": {
         "default": 10,
         "value": 10
+      }
+    },
+    "confluence_magic_lib:player.max_mana": {
+      "enabled": false,
+      "min": {
+        "default": 1,
+        "value": 1
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
       }
     }
   }

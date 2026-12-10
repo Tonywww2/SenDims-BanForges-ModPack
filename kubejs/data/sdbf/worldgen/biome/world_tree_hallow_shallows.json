@@ -1,0 +1,87 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0.4,
+  "effects": {
+    "sky_color": 1928014,
+    "fog_color": 13431028,
+    "water_color": 15222263,
+    "water_fog_color": 13432049,
+    "grass_color": 12777459,
+    "foliage_color": 65513,
+    "ambient_sound": "minecraft:ambient.crimson_forest.loop"
+  },
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "confluence:pixie",
+        "weight": 12,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": [
+      {
+        "type": "confluence:flying_fish",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "confluence:arapaima",
+        "weight": 15,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "confluence:piranha",
+        "weight": 25,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "confluence:green_jellyfish",
+        "weight": 15,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "confluence:pink_jellyfish",
+        "weight": 15,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "confluence:blue_jellyfish",
+        "weight": 15,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "sdbf:world_tree/hallow/crystal_shards_floor",
+      "sdbf:world_tree/hallow/crystal_shards_ceiling",
+      "sdbf:world_tree/hallow/gelatin_crystal"
+    ],
+    []
+  ]
+}

@@ -1,0 +1,20 @@
+{
+    "name": "slashblade_sendims:cf_starfury",
+    "properties": {
+        "attack_base": 3.0,
+        "max_damage": 70,
+        "slash_art": "slashblade:drive_vertical",
+        "special_effects": [
+            "slashblade_sendims:cf_starfall"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_starfury.obj",
+        "texture": "confluence:textures/item/sword/starfury.png",
+        "summon_sword_color": 15909198
+    }
+}

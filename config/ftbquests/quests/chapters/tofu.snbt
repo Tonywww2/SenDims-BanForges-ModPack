@@ -365,7 +365,14 @@
 						]
 						baseAttackModifier: 9.0f
 						currentCombo: "slashblade:none"
+						defaultSwordTypes: [ ]
+						destructable: 0b
 						fallDecreaseRate: 0.0f
+						firstPersonOffsetXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
 						isBroken: 0b
 						isDefaultBewitched: 0b
 						isSealed: 0b

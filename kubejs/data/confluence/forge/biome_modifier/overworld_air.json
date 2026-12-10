@@ -1,0 +1,15 @@
+{
+  "type": "portlib:add_carvers",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "carvers": "confluence:wavy_cave_carver",
+  "step": "air"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "twilightforest:underground",
+  "features": "sdbf:twilight/life_crystal",
+  "step": "underground_decoration"
+}

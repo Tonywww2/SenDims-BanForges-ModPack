@@ -1,0 +1,33 @@
+{
+  "type": "confluence:granite_cave",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "type": "confluence:granite_elemental",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 30
+        },
+        {
+          "type": "confluence:granite_golem",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 30
+        }
+      ]
+    }
+  },
+  "step": "local_modifications"
+}

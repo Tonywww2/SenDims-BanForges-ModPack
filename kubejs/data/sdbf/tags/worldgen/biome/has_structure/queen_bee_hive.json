@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:jungle",
+    "cavernous:tropical_caves",
+    "minecraft:lush_caves",
+    "sdbf:deep_realm_1/jungle_surface"
+  ]
+}

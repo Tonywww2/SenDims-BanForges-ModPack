@@ -1,8 +1,17 @@
 ServerEvents.recipes(event => {
 
     event.shapeless('2x slashblade:proudsoul', [
-        'terra_entity:king_slime_spawn_egg'
+        'confluence:king_slime_spawn_egg'
     ]).id("sdbf:king_slime_spawn_egg_to_proudsoul_s2")
+
+    event.shaped('terra_curio:rocket_boots', [
+        '#I#',
+        'i#i'
+    ], {
+        '#': 'minecraft:fire_charge',
+        I: 'minecraft:iron_boots',
+        i: 'minecraft:iron_ingot'
+    }).id("sdbf:rocket_boots_s2")
 
     event.smelting('ad_astra:moon_cobblestone', ['dustandash:cobblestone_with_moss'], 0, 200).id("sdbf:moon_cobblestone_s2")
 
@@ -30,7 +39,7 @@ ServerEvents.recipes(event => {
         T: 'ad_astra:desh_tank'
     }).id('sdbf:desh_engine_2_s2')
 
-    event.shaped('terra_entity:slime_crown', [
+    event.shaped('confluence:slime_crown', [
         'A A',
         'AAA',
         'BCB'
@@ -112,7 +121,7 @@ ServerEvents.recipes(event => {
         "A": ['ad_astra:moon_sand', 'nuclearcraft:wasteland_earth'],
         "B": 'ad_astra:rocket_nose_cone',
         "D": 'ad_astra:moon_stone',
-        "E": 'confluence:rocket_boots',
+        "E": 'terra_curio:rocket_boots',
         "F": "minecraft:obsidian",
         "C": SlashBladeIngredient.of(
             SlashBladeRequestDefinition.newInstance()
@@ -152,5 +161,23 @@ ServerEvents.recipes(event => {
         "ad_astra:desh_ingot",
         1,
         's2');
+
+    // 汇流系列拔刀剑：陨石光剑（绿色）
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "MJM",
+        "MBM",
+        "MMM"
+    ], {
+        "M": 'confluence:meteorite_ingot',
+        "J": 'confluence:jade',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .killCount(200)
+                .proudSoul(10000)
+                .refineCount(10)
+                .build()
+        )
+    }, "slashblade_sendims:cf_phaseblade")
+        .id("sdbf:cf_phaseblade_s2")
 
 })

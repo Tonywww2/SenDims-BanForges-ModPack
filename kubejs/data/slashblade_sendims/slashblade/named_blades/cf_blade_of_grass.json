@@ -1,0 +1,26 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 1
+        }
+    ],
+    "name": "slashblade_sendims:cf_blade_of_grass",
+    "properties": {
+        "attack_base": 4.5,
+        "max_damage": 80,
+        "slash_art": "slashblade:wave_edge",
+        "special_effects": [
+            "slashblade_sendims:cf_poison_thorn"
+        ],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_blade_of_grass.obj",
+        "texture": "confluence:textures/item/sword/blade_of_grass.png",
+        "summon_sword_color": 6274874
+    }
+}

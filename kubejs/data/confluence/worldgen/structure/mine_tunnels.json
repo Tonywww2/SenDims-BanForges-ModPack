@@ -1,0 +1,15 @@
+{
+  "type": "confluence:mine_tunnels",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#confluence:has_structure/mine_tunnels",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "spawn_overrides": {},
+  "step": "underground_structures"
+}

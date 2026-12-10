@@ -339,6 +339,12 @@
 			x: 12.0d
 			y: 6.0d
 		}
+		{
+			id: "0B9183551DF5CAA1"
+			linked_quest: "6A28B4BA8709E586"
+			x: 10.0d
+			y: 10.0d
+		}
 	]
 	quests: [
 		{
@@ -648,34 +654,23 @@
 		}
 		{
 			dependencies: ["5748351A76910019"]
-			description: ["原始空岛有极小概率刷新恶魔眼。"]
-			icon: "terra_entity:suspicious_looking_eye"
-			id: "76DEBD32F9E5F5C5"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "2E29D37BE4A9DAF4"
-				item: "minecraft:enchanted_golden_apple"
-				type: "item"
-			}]
-			subtitle: "小boss"
-			tasks: [
-				{
-					id: "7E904C356AA48F12"
-					item: "terra_entity:suspicious_looking_eye"
-					type: "item"
-				}
-				{
-					id: "16F8789096D0BDA0"
-					item: "terra_entity:worm_food"
-					type: "item"
-				}
-				{
-					id: "124141045A596872"
-					item: "terra_entity:bloody_spine"
-					type: "item"
-				}
+			description: [
+				"·进入主世界时出现在附近"
+				"·右键对话"
+				"·住所的要求见「泰拉指南」"
 			]
-			title: "boss召唤器！"
+			icon: "confluence:guide_spawn_egg"
+			id: "10556FC86F67F1AD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "泰拉入门"
+			tasks: [{
+				id: "0E5343EEAE48E251"
+				observe_type: 5
+				timer: 0L
+				to_observe: "confluence:guide"
+				type: "observation"
+			}]
+			title: "向导"
 			x: 6.0d
 			y: 4.0d
 		}

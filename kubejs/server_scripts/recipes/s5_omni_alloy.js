@@ -2883,8 +2883,8 @@ ServerEvents.recipes(event => {
             }
         ],
         "result": {
-            "item": "kubejs:omni_precision_05",
-            "count": 1
+            "id": "kubejs:omni_precision_05",
+            "Count": 1
         }
     }).id('sdbf:omni_alloy/precision_05');
 

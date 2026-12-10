@@ -10,11 +10,11 @@
       "required": false
     },
     {
-      "id": "terra_entity:dungeon_guardian",
+      "id": "confluence:dungeon_guardian",
       "required": false
     },
     {
-      "id": "terra_entity:deerclops",
+      "id": "confluence:deerclops",
       "required": false
     },
     {
@@ -55,6 +55,30 @@
     },
     {
       "id": "elder_bosses:promised_consort_clone",
+      "required": false
+    },
+    {
+      "id": "confluence:the_destroyer",
+      "required": false
+    },
+    {
+      "id": "confluence:retinazer",
+      "required": false
+    },
+    {
+      "id": "confluence:spazmatism",
+      "required": false
+    },
+    {
+      "id": "confluence:queen_slime",
+      "required": false
+    },
+    {
+      "id": "confluence:skeletron_prime",
+      "required": false
+    },
+    {
+      "id": "confluence:plantera",
       "required": false
     }
   ]

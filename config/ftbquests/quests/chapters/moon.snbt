@@ -46,6 +46,12 @@
 			x: 15.0d
 			y: 0.0d
 		}
+		{
+			id: "1F30D6017C79E807"
+			linked_quest: "50DB7AAA12B5B389"
+			x: 3.0d
+			y: 12.0d
+		}
 	]
 	quests: [
 		{
@@ -339,7 +345,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "18D89B6DFB9924A5"
-				item: "terra_entity:slime_crown"
+				item: "confluence:slime_crown"
 				type: "item"
 			}]
 			x: 15.0d
@@ -502,6 +508,39 @@
 			}]
 			x: -2.0d
 			y: 5.0d
+		}
+		{
+			dependencies: ["58D261B5FA944C08"]
+			description: ["·在月球使用&b史莱姆王冠&r召唤"]
+			hide_dependency_lines: true
+			icon: "confluence:king_slime_treasure_bag"
+			id: "1FFFBB08BE5D2D70"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "confluence:king_slime"
+				id: "0A758107296FA7E6"
+				type: "kill"
+				value: 1L
+			}]
+			title: "史莱姆王"
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5D5BA71C5348297D"]
+			description: [
+				"·月球地表的陨石坑里有陨石矿，用熔炉烧成陨铁锭"
+				"·站在陨石矿上会着火"
+			]
+			id: "1F8AEE05DB050C58"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "153F07E357A51A8D"
+				item: "confluence:meteorite_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
 		}
 	]
 	title: "[III] 月球"

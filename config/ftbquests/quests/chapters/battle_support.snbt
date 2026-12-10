@@ -1434,6 +1434,43 @@
 			x: 18.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["319D8C539D81926B"]
+			description: [
+				"·工匠作坊可以合成大部分泰拉饰品，配方见 JEI"
+				"·怪物、宝箱、宝藏袋也会掉落饰品"
+				"·饰品放进饰品栏才生效"
+			]
+			icon: "terra_curio:band_of_regeneration"
+			id: "65CE602AA2A11812"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "泰拉饰品"
+			tasks: [{
+				id: "70C20F5E53B9F69B"
+				type: "checkmark"
+			}]
+			title: "泰拉饰品"
+			x: 0.0d
+			y: 42.0d
+		}
+		{
+			dependencies: ["65CE602AA2A11812"]
+			description: [
+				"·拔刀剑和饰品会带随机词缀，显示在名字前面"
+				"·哥布林工匠可以花钱重铸，换一个随机词缀"
+				"·饰品的词缀加护甲、暴击、伤害、攻速或移速"
+			]
+			icon: "confluence:goblin_tinkerer_spawn_egg"
+			id: "22BCF53E9756BDA2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "57527BCFC2D15889"
+				type: "checkmark"
+			}]
+			title: "重铸"
+			x: 3.0d
+			y: 42.0d
+		}
 	]
 	title: "战斗辅助"
 }

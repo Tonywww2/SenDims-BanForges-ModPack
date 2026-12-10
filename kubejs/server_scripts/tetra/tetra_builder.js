@@ -5,6 +5,9 @@ let tetraMaterialTagEvent = null;
 let tetraMaterialTagValues = {};
 let activeTetraMaterialStage = null;
 
+// 挖掘等级：阶段 3/4/5 的材料按阶段定档，写数字等级不生效（docs/development/挖掘等级重设计-2026-12-09.md）
+let tetraStageToolLevels = { 3: "sdbf:chlorophyte", 4: "sdbf:jungle", 5: "sdbf:luminite" };
+
 let withTetraMaterialStage = (stage, buildMaterials) => {
     let previousStage = activeTetraMaterialStage;
     activeTetraMaterialStage = stage;
@@ -59,7 +62,7 @@ let tetraMaterialBuilder = (event, id, stage) => {
     let integrityCost = 0;
     let integrityGain = 0;
     let magicCapacity = 0;
-    let toolLevel = "minecraft:netherite";
+    let toolLevel = tetraStageToolLevels[stage] || "minecraft:netherite";
     let toolEfficiency = 0;
     let experienceCost = 0;
     let replace = true;
@@ -92,7 +95,7 @@ let tetraMaterialBuilder = (event, id, stage) => {
         setIntegrityCost(int) { integrityCost = int; return builder; },
         setIntegrityGain(int) { integrityGain = int; return builder; },
         setMagicCapacity(int) { magicCapacity = int; return builder; },
-        setToolLevel(str) { toolLevel = str; return builder; },
+        setToolLevel(str) { if (!(tetraStageToolLevels[stage] && typeof str === "number")) toolLevel = str; return builder; },
         setToolEfficiency(int) { toolEfficiency = int; return builder; },
         setTints(glyph, texture) { tints.glyph = glyph; tints.texture = texture; return builder; },
         addTexture(texture) { textures.push(texture); return builder; },

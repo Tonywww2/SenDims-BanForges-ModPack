@@ -1,0 +1,27 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded"
+      }
+    ]
+  },
+  "spawners": [
+    {
+      "type": "confluence:firefly",
+      "maxCount": 5,
+      "minCount": 1,
+      "weight": 5
+    },
+    {
+      "type": "confluence:lightning_bug",
+      "maxCount": 5,
+      "minCount": 1,
+      "weight": 5
+    }
+  ]
+}

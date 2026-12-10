@@ -975,6 +975,9 @@ ItemEvents.rightClicked('kubejs:difficulty_locker', event => {
     }
 
     player.stages.add(DIFFICULTY_LOCK_STAGE);
+    if (global.sdbfAchievementDifficultyLocked) {
+        global.sdbfAchievementDifficultyLocked(player, getPlayerDifficulty(player).level);
+    }
     player.tell(Text.translatable(
         'kubejs.difficulty.lock_success',
         getAxisLabel(getPlayerDifficulty(player).level)

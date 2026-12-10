@@ -88,7 +88,7 @@ global.materialReplaceRules.put('minecraft:iron_ingot', {
         'ad_astra:space_pants',
         'ad_astra:space_boots',
         'artifacts:vampiric_glove',
-        'confluence:brain_of_confusion',
+        'terra_curio:brain_of_confusion',
         "botania:manasteel_ingot"
     ]
 });
@@ -165,7 +165,6 @@ let removeWhitelist = new Set([
     'aether:valkyrie_helmet',
     'aether:valkyrie_gloves',
     'aether:valkyrie_lance',
-    'aether:valkyrie_pickaxe',
     'aether:valkyrie_axe',
     'aether:valkyrie_shovel',
     'aether:neptune_gloves',
@@ -189,32 +188,25 @@ global.materialRemoveRule = ItemFilter.and(
         ItemFilter.WEAPON,
 
         'minecraft:shield',
-        'terra_entity:wooden_yoyo',
-        'terra_entity:valor',
-        'terra_entity:rally',
-        'terra_entity:malaise',
-        'terra_entity:hive_five',
-        'terra_entity:code_1',
-        'terra_entity:cascade',
-        'terra_entity:artery',
-        'terra_entity:amazon',
-        'terra_entity:summon_netherite_sword_staff',
-        'terra_entity:summon_diamond_sword_staff',
-        'terra_entity:summon_golden_sword_staff',
-        'terra_entity:summon_iron_sword_staff',
-        'terra_entity:summon_stone_sword_staff',
-        'terra_entity:summon_wooden_sword_staff',
+        'confluence:wooden_yoyo',
+        'confluence:valor',
+        'confluence:rally',
+        'confluence:malaise',
+        'confluence:hive_five',
+        'confluence:code_1',
+        'confluence:cascade',
+        'confluence:artery',
+        'confluence:amazon',
 
-        'terra_entity:finch_staff',
-        'terra_entity:hornet_staff',
-        'terra_entity:slime_staff',
-        'terra_entity:snow_flinx_staff',
-        'terra_entity:imp_staff',
-        'terra_entity:sculk_wisp_staff',
-        'terra_entity:iron_golem_staff',
+        'confluence:finch_staff',
+        'confluence:slime_staff',
+        'confluence:snow_flinx_staff',
+        'confluence:imp_staff',
+        'confluence:sculk_wisp_staff',
+        'confluence:iron_golem_staff',
 
-        'terra_entity:swamp_whip',
-        'terra_entity:slimy_saddle'
+        'confluence:swamp_whip',
+        'confluence:slimy_saddle'
     )
 );
 

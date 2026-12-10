@@ -30,10 +30,10 @@ ServerEvents.highPriorityData(event => {
         boss.build();
     };
 
-    abBoss('terra_entity:demon_eye');
-    abBoss('terra_entity:meteor_head');
-    abBoss('terra_entity:wandering_eye_fish');
-    abBoss('terra_entity:wyvern');
+    abBoss('confluence:demon_eye');
+    abBoss('confluence:meteor_head');
+    abBoss('confluence:wandering_eye_fish');
+    abBoss('confluence:wyvern');
     abBoss('minecraft:zombie');
     abBoss('minecraft:skeleton');
     abBoss('minecraft:creeper');

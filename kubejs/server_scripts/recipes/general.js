@@ -471,8 +471,22 @@ ServerEvents.recipes(event => {
     event.blasting('thermal:steel_ingot', 'kubejs:high_carbon_iron_dust', 0, 600)
         .id('sdbf:steel_ingot_from_high_carbon_iron_dust')
 
+    // 白鞘的普通铁锭路线，保留拔刀剑有序合成的刀身继承。
+    event.custom({
+        type: 'slashblade:shaped_blade',
+        category: 'equipment',
+        pattern: ['  L', ' L ', 'BG '],
+        key: {
+            B: { item: 'slashblade:slashblade_wood' },
+            G: { tag: 'forge:ingots/gold' },
+            L: { tag: 'forge:ingots/iron' }
+        },
+        result: { item: 'slashblade:slashblade_white' },
+        show_notification: true
+    }).id('sdbf:slashblade_white_from_iron')
+
     event.blasting('slashblade:proudsoul_tiny', [
-        'slashblade_useful_addon:proud_soul_log'
+        'slashblade_sendims:proud_soul_log'
     ], 0, 1200).id("sdbf:proudsoul_tiny_from_log")
 
     event.recipes.thermal.refinery([

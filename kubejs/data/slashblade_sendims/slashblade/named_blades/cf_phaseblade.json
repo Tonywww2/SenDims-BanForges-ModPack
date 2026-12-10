@@ -1,0 +1,24 @@
+{
+    "enchantments": [
+        {
+            "id": "minecraft:sharpness",
+            "lvl": 2
+        }
+    ],
+    "name": "slashblade_sendims:cf_phaseblade",
+    "properties": {
+        "attack_base": 8.0,
+        "max_damage": 100,
+        "slash_art": "slashblade:drive_vertical",
+        "special_effects": [],
+        "sword_type": [
+            "bewitched"
+        ]
+    },
+    "render": {
+        "carry_type": "default",
+        "model": "sdbf:model/confluence_blades/cf_phaseblade.obj",
+        "texture": "confluence:textures/item/phaseblade/green_phaseblade_item.png",
+        "summon_sword_color": 3800938
+    }
+}

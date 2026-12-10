@@ -112,4 +112,23 @@ ServerEvents.recipes(event => {
         "s3"
     )
 
+    // 汇流系列拔刀剑：真断钢剑
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "CSC",
+        "CBC",
+        "CSC"
+    ], {
+        "C": 'confluence:chlorophyte_ingot',
+        "S": 'slashblade:proudsoul_sphere',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade_sendims:cf_excalibur")
+                .killCount(2000)
+                .proudSoul(30000)
+                .refineCount(25)
+                .build()
+        )
+    }, "slashblade_sendims:cf_true_excalibur")
+        .id("sdbf:cf_true_excalibur_s3")
+
 })

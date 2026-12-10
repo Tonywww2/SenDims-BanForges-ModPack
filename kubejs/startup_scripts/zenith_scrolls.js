@@ -17,7 +17,7 @@ StartupEvents.registry('item', event => {
         .tag('last_smith:scroll')
         .tag('kubejs:zenith_research_scrolls');
 
-    // 「大地之刃」
+    // 「泰拉魔剑」（原「大地之刃」）
     event.create('zenith_research_slashblade_addon_terra_blade')
         .rarity('rare')
         .fireResistant()

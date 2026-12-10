@@ -1,0 +1,27 @@
+{
+  "type": "confluence:shimmer_lake",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "spawn_overrides": {
+    "creature": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "type": "confluence:fealing",
+          "maxCount": 5,
+          "minCount": 2,
+          "weight": 30
+        }
+      ]
+    }
+  },
+  "step": "vegetal_decoration"
+}

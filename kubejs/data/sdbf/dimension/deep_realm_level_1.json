@@ -260,6 +260,96 @@
 						"weirdness": 0,
 						"offset": 0.3
 					}
+				},
+				{
+					"biome": "sdbf:deep_realm_1/corruption_surface",
+					"parameters": {
+						"temperature": 0.7,
+						"humidity": 0.4,
+						"depth": [
+							0.2,
+							0.8
+						],
+						"erosion": 0,
+						"continentalness": 0,
+						"weirdness": 0,
+						"offset": 0
+					}
+				},
+				{
+					"biome": "sdbf:deep_realm_1/corruption_underground",
+					"parameters": {
+						"temperature": 0.7,
+						"humidity": 0.4,
+						"depth": [
+							1.2,
+							2
+						],
+						"erosion": 0,
+						"continentalness": 0,
+						"weirdness": 0,
+						"offset": 0
+					}
+				},
+				{
+					"biome": "sdbf:deep_realm_1/crimson_surface",
+					"parameters": {
+						"temperature": -0.7,
+						"humidity": -0.45,
+						"depth": [
+							0.2,
+							0.8
+						],
+						"erosion": 0,
+						"continentalness": 0,
+						"weirdness": 0,
+						"offset": 0
+					}
+				},
+				{
+					"biome": "sdbf:deep_realm_1/crimson_underground",
+					"parameters": {
+						"temperature": -0.7,
+						"humidity": -0.45,
+						"depth": [
+							1.2,
+							2
+						],
+						"erosion": 0,
+						"continentalness": 0,
+						"weirdness": 0,
+						"offset": 0
+					}
+				},
+				{
+					"biome": "sdbf:deep_realm_1/jungle_surface",
+					"parameters": {
+						"temperature": 0.3,
+						"humidity": 0.2,
+						"depth": [
+							0.2,
+							0.8
+						],
+						"erosion": 0,
+						"continentalness": 0,
+						"weirdness": 0,
+						"offset": 0.2
+					}
+				},
+				{
+					"biome": "sdbf:deep_realm_1/jungle_underground",
+					"parameters": {
+						"temperature": 0.3,
+						"humidity": 0.2,
+						"depth": [
+							1.2,
+							2
+						],
+						"erosion": 0,
+						"continentalness": 0,
+						"weirdness": 0,
+						"offset": 0.2
+					}
 				}
 			]
 		}

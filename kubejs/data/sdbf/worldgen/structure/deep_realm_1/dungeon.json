@@ -1,0 +1,102 @@
+{
+  "type": "confluence:dungeon",
+  "biomes": "#sdbf:in_deep_realm_1",
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "type": "confluence:anger_bones",
+          "maxCount": 9,
+          "minCount": 8,
+          "weight": 240
+        },
+        {
+          "type": "confluence:big_anger_bones",
+          "maxCount": 9,
+          "minCount": 8,
+          "weight": 240
+        },
+        {
+          "type": "confluence:big_bones",
+          "maxCount": 9,
+          "minCount": 8,
+          "weight": 240
+        },
+        {
+          "type": "confluence:big_helmet_anger_bones",
+          "maxCount": 9,
+          "minCount": 8,
+          "weight": 240
+        },
+        {
+          "type": "confluence:big_muscle_anger_bones",
+          "maxCount": 9,
+          "minCount": 8,
+          "weight": 240
+        },
+        {
+          "type": "confluence:short_bones",
+          "maxCount": 9,
+          "minCount": 8,
+          "weight": 240
+        },
+        {
+          "type": "confluence:dark_caster",
+          "maxCount": 3,
+          "minCount": 2,
+          "weight": 240
+        },
+        {
+          "type": "confluence:water_bolt_mimic",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 15
+        },
+        {
+          "type": "confluence:cursed_skull",
+          "maxCount": 4,
+          "minCount": 3,
+          "weight": 200
+        },
+        {
+          "type": "confluence:dungeon_slime",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 120
+        },
+        {
+          "type": "confluence:paladin",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 30
+        },
+        {
+          "type": "confluence:bone_lee",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 80
+        },
+        {
+          "type": "confluence:necromancer",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 80
+        },
+        {
+          "type": "confluence:diabolist",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 80
+        },
+        {
+          "type": "confluence:ragged_caster",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 80
+        }
+      ]
+    }
+  },
+  "step": "top_layer_modification"
+}

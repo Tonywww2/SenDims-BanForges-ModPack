@@ -1,0 +1,424 @@
+{
+  "replace": true,
+  "values": {
+    "#confluence:silt_block": [
+      {
+        "entries": [
+          {
+            "item": "confluence:platinum_coin",
+            "weight": 73
+          },
+          {
+            "item": "confluence:gold_coin",
+            "max_count": 2,
+            "weight": 1017
+          },
+          {
+            "item": "confluence:silver_coin",
+            "max_count": 4,
+            "weight": 13534
+          },
+          {
+            "item": "confluence:copper_coin",
+            "max_count": 15,
+            "weight": 642145
+          },
+          {
+            "item": "minecraft:amethyst_shard",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "thermal:sapphire",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:topaz",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:amber",
+            "max_count": 2,
+            "weight": 9598
+          },
+          {
+            "item": "thermal:ruby",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:jade",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "minecraft:diamond",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "thermal:raw_tin",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "thermal:raw_lead",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "thermal:raw_silver",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "confluence:raw_tungsten",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "confluence:raw_platinum",
+            "max_count": 2,
+            "weight": 39192
+          }
+        ]
+      }
+    ],
+    "#confluence:slush": [
+      {
+        "entries": [
+          {
+            "item": "confluence:platinum_coin",
+            "weight": 73
+          },
+          {
+            "item": "confluence:gold_coin",
+            "max_count": 2,
+            "weight": 1017
+          },
+          {
+            "item": "confluence:silver_coin",
+            "max_count": 4,
+            "weight": 13534
+          },
+          {
+            "item": "confluence:copper_coin",
+            "max_count": 15,
+            "weight": 642145
+          },
+          {
+            "item": "minecraft:amethyst_shard",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "thermal:sapphire",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:topaz",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:amber",
+            "max_count": 2,
+            "weight": 9598
+          },
+          {
+            "item": "thermal:ruby",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:jade",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "minecraft:diamond",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "thermal:raw_tin",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "thermal:raw_lead",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "thermal:raw_silver",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "confluence:raw_tungsten",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "confluence:raw_platinum",
+            "max_count": 2,
+            "weight": 39192
+          }
+        ]
+      },
+      {
+        "entries": [
+          {
+            "item": "minecraft:snowball"
+          },
+          {
+            "weight": 9
+          }
+        ]
+      }
+    ],
+    "#confluence:marine_gravel": [
+      {
+        "entries": [
+          {
+            "item": "confluence:platinum_coin",
+            "weight": 73
+          },
+          {
+            "item": "confluence:gold_coin",
+            "max_count": 2,
+            "weight": 1017
+          },
+          {
+            "item": "confluence:silver_coin",
+            "max_count": 4,
+            "weight": 13534
+          },
+          {
+            "item": "confluence:copper_coin",
+            "max_count": 15,
+            "weight": 642145
+          },
+          {
+            "item": "minecraft:amethyst_shard",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "thermal:sapphire",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:topaz",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:amber",
+            "max_count": 2,
+            "weight": 9598
+          },
+          {
+            "item": "thermal:ruby",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:jade",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "minecraft:diamond",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "thermal:raw_tin",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "thermal:raw_lead",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "thermal:raw_silver",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "confluence:raw_tungsten",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "confluence:raw_platinum",
+            "max_count": 2,
+            "weight": 39192
+          }
+        ]
+      },
+      {
+        "entries": [
+          {
+            "item": "minecraft:prismarine_shard"
+          },
+          {
+            "weight": 19
+          }
+        ]
+      },
+      {
+        "entries": [
+          {
+            "item": "minecraft:prismarine_crystals"
+          },
+          {
+            "weight": 19
+          }
+        ]
+      },
+      {
+        "entries": [
+          {
+            "item": "minecraft:nautilus_shell"
+          },
+          {
+            "weight": 19
+          }
+        ]
+      },
+      {
+        "entries": [
+          {
+            "item": "minecraft:sniffer_egg"
+          },
+          {
+            "weight": 99
+          }
+        ]
+      },
+      {
+        "entries": [
+          {
+            "item": "confluence:heim"
+          },
+          {
+            "weight": 9
+          }
+        ]
+      }
+    ],
+    "#confluence:desert_fossil": [
+      {
+        "entries": [
+          {
+            "item": "confluence:platinum_coin",
+            "weight": 73
+          },
+          {
+            "item": "confluence:gold_coin",
+            "max_count": 2,
+            "weight": 1017
+          },
+          {
+            "item": "confluence:silver_coin",
+            "max_count": 4,
+            "weight": 13534
+          },
+          {
+            "item": "confluence:copper_coin",
+            "max_count": 15,
+            "weight": 642145
+          },
+          {
+            "item": "minecraft:amethyst_shard",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "thermal:sapphire",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:topaz",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:amber",
+            "max_count": 2,
+            "weight": 9598
+          },
+          {
+            "item": "thermal:ruby",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "confluence:jade",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "minecraft:diamond",
+            "max_count": 2,
+            "weight": 3333
+          },
+          {
+            "item": "thermal:raw_tin",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "thermal:raw_lead",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "thermal:raw_silver",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "confluence:raw_tungsten",
+            "max_count": 2,
+            "weight": 39192
+          },
+          {
+            "item": "confluence:raw_platinum",
+            "max_count": 2,
+            "weight": 39192
+          }
+        ]
+      },
+      {
+        "entries": [
+          {
+            "item": "confluence:sturdy_fossil"
+          },
+          {
+            "weight": 9
+          }
+        ]
+      }
+    ],
+    "confluence:jungle_hive_block": [
+      {
+        "entries": [
+          {
+            "item": "minecraft:honey_block"
+          }
+        ]
+      }
+    ]
+  }
+}

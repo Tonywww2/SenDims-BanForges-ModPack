@@ -1,0 +1,46 @@
+{
+  "type": "forge:add_features",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "features": [
+    "confluence:deepslate_adamantite_ore_step_0",
+    "confluence:deepslate_adamantite_ore_step_1",
+    "confluence:deepslate_adamantite_ore_step_2",
+    "confluence:deepslate_mythril_ore_step_0",
+    "confluence:deepslate_mythril_ore_step_1",
+    "confluence:deepslate_mythril_ore_step_2",
+    "confluence:deepslate_orichalcum_ore_step_0",
+    "confluence:deepslate_orichalcum_ore_step_1",
+    "confluence:deepslate_orichalcum_ore_step_2",
+    "confluence:deepslate_cobalt_ore_step_0",
+    "confluence:deepslate_cobalt_ore_step_1",
+    "confluence:deepslate_cobalt_ore_step_2",
+    "confluence:deepslate_palladium_ore_step_0",
+    "confluence:deepslate_palladium_ore_step_1",
+    "confluence:deepslate_palladium_ore_step_2",
+    "confluence:deepslate_titanium_ore_step_0",
+    "confluence:deepslate_titanium_ore_step_1",
+    "confluence:deepslate_titanium_ore_step_2",
+    "confluence:demonite_ore",
+    "confluence:crimtane_ore",
+    "confluence:platinum_ore",
+    "confluence:tungsten_ore",
+    "confluence:silver_ore",
+    "confluence:lead_ore",
+    "confluence:tin_ore",
+    "confluence:ruby_ore",
+    "confluence:topaz_ore",
+    "confluence:amethyst_ore",
+    "confluence:jade_ore",
+    "confluence:sapphire_ore"
+  ],
+  "step": "underground_ores"
+}

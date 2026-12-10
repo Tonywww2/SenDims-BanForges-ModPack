@@ -2,7 +2,22 @@ let LIMIT_DIMENSTION_KEY = "sdbf.use_in";
 
 let GLOBAL_BAN_LIST = new $HashSet();
 
-GLOBAL_BAN_LIST.add('terra_entity:king_slime_spawn_egg');
+GLOBAL_BAN_LIST.add('confluence:king_slime_spawn_egg');
+
+// 按物品 ID 限制可用维度（Confluence 接入 P3）：召唤物与事件物品；右键使用和放置时检查
+let LIMIT_ITEM_DIMENSIONS = {
+    'confluence:suspicious_looking_eye': ['sdbf:deep_realm_level_1', 'minecraft:overworld'],
+    'confluence:worm_food': ['sdbf:deep_realm_level_1'],
+    'confluence:bloody_spine': ['sdbf:deep_realm_level_1'],
+    'confluence:abeemination': ['sdbf:deep_realm_level_1'],
+    'confluence:clothier_voodoo_doll': ['sdbf:deep_realm_level_1'],
+    'confluence:slime_crown': ['ad_astra:moon'],
+    'confluence:deer_thing': ['twilightforest:twilight_forest'],
+    'confluence:gelatin_crystal': ['sdbf:deep_realm_level_2'],
+    'confluence:goblin_battle_standard': ['sdbf:deep_realm_level_2'],
+    'confluence:earthshaker_device': ['sdbf:deep_realm_level_2'],
+    'confluence:dual_flash_lighthouse': ['sdbf:deep_realm_level_2']
+};
 
 let limitUseDimension = (event) => {
     let item = event.getItem();
@@ -15,6 +30,22 @@ let limitUseDimension = (event) => {
             Text.translatable("info.kubejs.banned"));
         event.cancel(true);
         return;
+    }
+
+    let allowedDimensions = LIMIT_ITEM_DIMENSIONS[String(item.getId())];
+    if (allowedDimensions) {
+        let currentDimension = String(event.getLevel().getDimension());
+        if (allowedDimensions.indexOf(currentDimension) < 0) {
+            let player = event.player;
+
+            player.addItemCooldown(item, 20);
+            player.tell(
+                Text.translatable("info.kubejs.dimension_limit").append(
+                    Text.of(allowedDimensions.join(", "))
+                ).color(Color.WHITE));
+            event.cancel(true);
+            return;
+        }
     }
 
     if (!item.hasNBT()) return;

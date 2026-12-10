@@ -391,11 +391,22 @@ let templateValuesAt = (template, stage, offset) => {
     return [ratio(lower[0], upper[0]), ratio(lower[1], upper[1]), linear(lower[2], upper[2]), linear(lower[3], upper[3])];
 };
 
+/**
+ * 维度特殊规则：
+ * stageID / normalDifficulty / activateDifficulty：玩家有该阶段时用 activateDifficulty，否则用 normalDifficulty（只有主世界用）。
+ * confluenceHardmodeDifficulty：Confluence 进入困难模式后，该维度新生成的怪难度最低按这一档算（Confluence 接入 P4a）。
+ */
 let dimensionSpecialRule = new Map([
     ["minecraft:overworld", {
         stageID: OVERWORLD_STAGE,
         normalDifficulty: "0_1",
-        activateDifficulty: "3_3"
-    }]
+        activateDifficulty: "3_3",
+        confluenceHardmodeDifficulty: "1_3"
+    }],
+    ["tofucraft:tofu_world", { confluenceHardmodeDifficulty: "1_3" }],
+    ["sdbf:deep_realm_level_1", { confluenceHardmodeDifficulty: "1_3" }],
+    ["twilightforest:twilight_forest", { confluenceHardmodeDifficulty: "1_3" }],
+    ["aether:the_aether", { confluenceHardmodeDifficulty: "1_3" }],
+    ["ad_astra:moon", { confluenceHardmodeDifficulty: "1_3" }]
 ]);
 

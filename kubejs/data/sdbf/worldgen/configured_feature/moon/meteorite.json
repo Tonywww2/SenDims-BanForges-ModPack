@@ -1,0 +1,9 @@
+{
+  "type": "confluence:meteorite",
+  "config": {
+    "radius": 7,
+    "sparse": 0.4,
+    "lavaCount": 0,
+    "fire": 0.0
+  }
+}

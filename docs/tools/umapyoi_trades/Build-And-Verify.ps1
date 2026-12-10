@@ -4,11 +4,11 @@ param(
     [string]$PrismLibraries = (Join-Path $env:APPDATA 'PrismLauncher/libraries')
 )
 $ErrorActionPreference = 'Stop'
-$output = Join-Path $MinecraftRoot 'docs/archive/umapyoi-trades-2026-11-17'
+$output = Join-Path $MinecraftRoot 'docs/archive/umapyoi-trades-2026-12-04'
 $classes = Join-Path $output 'hotai'
 $builder = Join-Path $output 'builder'
-$umapyoi = Join-Path $MinecraftRoot 'mods/umapyoi-1.12.73-1.20.1.jar'
-$expectedJar = 'bb85ab88709e592f371aa00bbe296e50fb1b6ffd9345c6f3c219c0de22319756'
+$umapyoi = Join-Path $MinecraftRoot 'mods/umapyoi-1.13.1-1.20.1.jar'
+$expectedJar = 'e180ced9af598e0109ef5678b48df6883faffc9bbc9cc116ab49dd5c40a98628'
 $asm = @('asm', 'asm-tree', 'asm-analysis', 'asm-util') | ForEach-Object {
     Join-Path $PrismLibraries "org/ow2/asm/$_/9.9.1/$_-9.9.1.jar"
 }

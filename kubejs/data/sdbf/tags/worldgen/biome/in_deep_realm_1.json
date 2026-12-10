@@ -17,6 +17,12 @@
     "sdbf:deep_realm_1/deeprock_caverns",
     "sdbf:deep_realm_1/molten_caves",
     "sdbf:deep_realm_1/sulfide_caves",
-    "yungscavebiomes:frosted_caves"
+    "yungscavebiomes:frosted_caves",
+    "sdbf:deep_realm_1/corruption_surface",
+    "sdbf:deep_realm_1/corruption_underground",
+    "sdbf:deep_realm_1/crimson_surface",
+    "sdbf:deep_realm_1/crimson_underground",
+    "sdbf:deep_realm_1/jungle_surface",
+    "sdbf:deep_realm_1/jungle_underground"
   ]
 }

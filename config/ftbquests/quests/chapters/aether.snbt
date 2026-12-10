@@ -1148,6 +1148,23 @@
 			x: -1.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["0F8DC1AEBBC762C1"]
+			description: [
+				"·天境里会刷鸟妖"
+				"·鸟妖之羽是部分翅膀的材料"
+			]
+			id: "08CD38E8A84A936E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "034A02E436B56300"
+				item: "confluence:harpy_feather"
+				type: "item"
+			}]
+			title: "鸟妖"
+			x: 0.0d
+			y: -3.0d
+		}
 	]
 	title: "[III] &e天境"
 }

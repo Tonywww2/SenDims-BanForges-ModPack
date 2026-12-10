@@ -34,25 +34,25 @@
     "misc": [],
     "monster": [
       {
-        "type": "terra_entity:demon_eye",
+        "type": "confluence:demon_eye",
         "weight": 6,
         "minCount": 1,
         "maxCount": 2
       },
       {
-        "type": "terra_entity:meteor_head",
+        "type": "confluence:meteor_head",
         "weight": 6,
         "minCount": 1,
         "maxCount": 2
       },
       {
-        "type": "terra_entity:wandering_eye_fish",
+        "type": "confluence:wandering_eye_fish",
         "weight": 4,
         "minCount": 1,
         "maxCount": 2
       },
       {
-        "type": "terra_entity:wyvern",
+        "type": "confluence:wyvern",
         "weight": 2,
         "minCount": 1,
         "maxCount": 1

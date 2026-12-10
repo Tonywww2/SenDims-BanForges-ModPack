@@ -36,7 +36,12 @@
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
-	quest_links: [ ]
+	quest_links: [{
+		id: "3DCDB13B489DEF75"
+		linked_quest: "1498BB469C25AD67"
+		x: 7.5d
+		y: 32.5d
+	}]
 	quests: [
 		{
 			dependencies: ["5748351A76910019"]
@@ -529,7 +534,14 @@
 						]
 						baseAttackModifier: 2.0f
 						currentCombo: "slashblade:none"
+						defaultSwordTypes: [ ]
+						destructable: 0b
 						fallDecreaseRate: 0.0f
+						firstPersonOffsetXYZ: [
+							0.0d
+							0.0d
+							0.0d
+						]
 						isBroken: 0b
 						isDefaultBewitched: 0b
 						isSealed: 0b
@@ -915,7 +927,14 @@
 							]
 							baseAttackModifier: 4.0f
 							currentCombo: "slashblade:none"
+							defaultSwordTypes: [ ]
+							destructable: 0b
 							fallDecreaseRate: 0.0f
+							firstPersonOffsetXYZ: [
+								0.0d
+								0.0d
+								0.0d
+							]
 							isBroken: 0b
 							isDefaultBewitched: 0b
 							isSealed: 0b
@@ -1720,6 +1739,400 @@
 			title: "重要信息"
 			x: 5.0d
 			y: -2.5d
+		}
+		{
+			description: [
+				"还原泰拉瑞亚的一些剑和它们的升级路线，从&b星怒&r一路到&b泰拉刃&r。"
+				""
+				"·&b星怒&r、&b村正&r、&b养蜂人&r、&b毁灭刃&r：在汇流原本掉落这些武器的宝箱、宝藏袋里获得"
+				"·其余的用汇流的材料合成，配方见JEI"
+				"·每把刀只有自己的&bSE&r，升级后不保留前一把的&bSE&r"
+			]
+			id: "40B32D26487B5984"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			subtitle: "泰拉瑞亚"
+			tasks: [{
+				id: "6885355CA19490C8"
+				type: "checkmark"
+			}]
+			title: "汇流系列"
+			x: -7.5d
+			y: 25.0d
+		}
+		{
+			dependencies: ["62C0631125654B3D"]
+			description: [
+				"·天岛的宝箱"
+				"·钓到的天空匣、天蓝匣"
+			]
+			id: "6A28B4BA8709E586"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "06ED71CD0EEEF45F"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_starfury\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_starfury\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 27.5d
+		}
+		{
+			dependencies: [
+				"20CB74F0CE0FF398"
+				"1D745AE4D93D040D"
+			]
+			id: "70E69C784F4A8D09"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2583EE5619E687B9"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_lights_bane\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_lights_bane\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"66721F8B76626BDD"
+				"5CABE3290732EA5A"
+			]
+			id: "65E7DD9439A37CE1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0FC8BB841DC94F42"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_blood_butcherer\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_blood_butcherer\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"091337CCAFECC648"
+				"7AAB14CA0DE7B79F"
+			]
+			id: "7D33C38DE854952F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1140ED5F26EC62F7"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_blade_of_grass\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_blade_of_grass\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 35.0d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			description: ["·地牢里上锁的金箱子，用金钥匙打开"]
+			id: "14E000AC12443992"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7195C36DD1107F39"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_muramasa\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_muramasa\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 37.5d
+		}
+		{
+			dependencies: ["4911051F5A0E8389"]
+			id: "7EF76B1F3BBCC5EE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C18277FD133D0C5"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_volcano\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_volcano\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 40.0d
+		}
+		{
+			dependencies: [
+				"70E69C784F4A8D09"
+				"65E7DD9439A37CE1"
+				"7D33C38DE854952F"
+				"14E000AC12443992"
+				"7EF76B1F3BBCC5EE"
+				"4911051F5A0E8389"
+			]
+			dependency_requirement: "one_completed"
+			description: ["·&b魔光剑&r、&b血腥屠刀&r任选一把"]
+			id: "334874B5D62A9CB7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2BB07146C2EE8243"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_nights_edge\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_nights_edge\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"334874B5D62A9CB7"
+				"742BA9DD2E72FE99"
+				"057731BFB5A678ED"
+				"4DAC91DFC5BC75EA"
+			]
+			id: "090FE47DAB5A7A55"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6AF27F5228142D1E"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_true_nights_edge\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_true_nights_edge\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 35.0d
+		}
+		{
+			dependencies: ["53C720E4E31F7FC8"]
+			id: "7189FD671A20C21B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "73F5EB959376835C"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_excalibur\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_excalibur\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"7189FD671A20C21B"
+				"5697E371C23F0154"
+			]
+			id: "4EE3168189F1FDAB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1F0DE74A341D509B"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_true_excalibur\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_true_excalibur\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"090FE47DAB5A7A55"
+				"4EE3168189F1FDAB"
+				"2FBD4D56AB035B07"
+			]
+			id: "2FCF0BACA8CCD68D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "51D2D3C01B300E57"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_terra_blade\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_terra_blade\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"1F8AEE05DB050C58"
+				"1583FDBC8599722A"
+			]
+			id: "50DB7AAA12B5B389"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1AE7AE3697D19B6B"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_phaseblade\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_phaseblade\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 42.5d
+		}
+		{
+			dependencies: [
+				"50DB7AAA12B5B389"
+				"32350C586E44B621"
+			]
+			id: "43814CD64A8A40D8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "33E0AA50AE9EA6A8"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_phasesaber\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_phasesaber\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: 42.5d
+		}
+		{
+			dependencies: ["5BB642BD0BE40541"]
+			description: ["·蜂王的宝藏袋"]
+			id: "40A9045B567F2928"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1FD619A549D22C46"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_bee_keeper\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_bee_keeper\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 45.0d
+		}
+		{
+			dependencies: ["5251AFEDB9C97974"]
+			description: ["·血肉墙、血肉山的宝藏袋"]
+			id: "1A0616AED29D2A27"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "64C21C02FF55076D"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_breaker_blade\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_breaker_blade\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: 45.0d
+		}
+		{
+			dependencies: ["2FCF0BACA8CCD68D"]
+			description: [
+				"·在研究台研究&b泰拉刃&r得到，刀本身保留"
+				"·用来合成&b泰拉魔剑&r"
+			]
+			id: "5EE24DB22B000D74"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C1255D98EDAFE77"
+				item: "kubejs:terra_blade_research"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 32.5d
 		}
 	]
 	title: "拔刀剑"
