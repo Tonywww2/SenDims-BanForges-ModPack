@@ -43,13 +43,13 @@ lockedOptions = []
     totalMemory = true
 
     # Accepted values are: [LEFT, CENTER, RIGHT]
-    align = "CENTER"
+    align = "LEFT"
 
     # Accepted values are: [TOP, CENTER, BOTTOM]
     verticalAlign = "TOP"
 
     # Value must be greater than 0
-    margin = 0
+    margin = 12
 
     # Value must be greater than 0
     verticalMargin = 12
@@ -141,10 +141,10 @@ lockedOptions = []
 
   # Settings screen style
   # Accepted values are: [SODIUM, CHLORIDE, VANILLA, TEXTRUE, POPULI]
-  settingsScreen = "CHLORIDE"
+  settingsScreen = "SODIUM"
 
   # Shows item id and durability on tooltips without F3+H
-  advancedTooltips = false
+  advancedTooltips = true
 
   # Keeps the shift+F3 profiler pie chart always visible
   profilerPie = false

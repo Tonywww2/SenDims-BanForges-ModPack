@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let sgJourneyBoss = (id, dimension, path) => {
+    let sgJourneyBoss = (id, dimension, path, size) => {
         let boss = bossMaterialBuilder(event, id, `sgjourney/${path}`)
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet("#the_end").addDimension(dimension)
             .setMinRarity("epic").setMaxRarity("mythic");
         boss.forRarity("epic")
@@ -36,56 +36,73 @@ ServerEvents.highPriorityData(event => {
             "minecraft:spider",
             "cataclysm:koboleton",
             "undergarden:sploogie",
-            "cataclysm:wadjet"
+            "cataclysm:wadjet",
+            "confluence:mummy",
+            "confluence:basilisk",
+            "confluence:antlion_charger"
         ],
         athos: [
             "minecraft:zombie",
             "minecraft:skeleton",
             "twilightforest:hostile_wolf",
             "species:leaf_hanger",
-            "minecraft:witch"
+            "minecraft:witch",
+            ["confluence:werewolf", [0.9, 2.2]],
+            "confluence:goblin_warrior"
         ],
         chulak: [
             "minecraft:zombie",
             "twilightforest:redcap",
             "minecraft:pillager",
             "twilightforest:lower_goblin_knight",
-            "species:ghoul"
+            "species:ghoul",
+            "confluence:goblin_warrior",
+            "confluence:anger_goblin"
         ],
         lantea: [
             "minecraft:drowned",
             "cataclysm:deepling",
             "minecraft:guardian",
             "cataclysm:deepling_angler",
-            "cataclysm:deepling_brute"
+            "cataclysm:deepling_brute",
+            "confluence:zombie_merman",
+            "confluence:crawdad",
+            "confluence:pirate_corsair",
+            "confluence:pirate_deadeye"
         ],
         rima: [
             "minecraft:skeleton",
             "minecraft:enderman",
             "species:cliff_hanger",
             "darkerdepths:body_snatcher",
-            "species:quake"
+            "species:quake",
+            ["confluence:rock_golem", [1.5, 2.0]]
         ],
         tollan: [
             "minecraft:magma_cube",
             "minecraft:blaze",
             "minecraft:wither_skeleton",
             "thermal:basalz",
-            "ad_astra:sulfur_creeper"
+            "ad_astra:sulfur_creeper",
+            "confluence:lava_slime"
         ],
         unitas: [
             "minecraft:husk",
             "ad_astra:sulfur_creeper",
             "midnight:nova",
             "midnight:crystal_bug",
-            "species:quake"
+            "species:quake",
+            "confluence:ghoul",
+            "confluence:mummy"
         ]
     };
 
     for (let [path, entities] of Object.entries(bossPools)) {
         let dimension = `sgjourney:${path}`;
         for (let entity of entities) {
-            sgJourneyBoss(entity, dimension, path);
+            // 带尺寸的写成 [id, [宽, 高]]
+            if (Array.isArray(entity)) sgJourneyBoss(entity[0], dimension, path, entity[1]);
+            else sgJourneyBoss(entity, dimension, path);
         }
     }
 })

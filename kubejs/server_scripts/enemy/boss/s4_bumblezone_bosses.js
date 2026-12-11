@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let bumblezoneBoss = (id) => {
+    let bumblezoneBoss = (id, size) => {
         let boss = bossMaterialBuilder(event, id, "the_bumblezone")
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet("#the_end").addDimension("the_bumblezone:the_bumblezone")
             .setMinRarity("epic").setMaxRarity("mythic");
         boss.forRarity("epic")
@@ -34,5 +34,12 @@ ServerEvents.highPriorityData(event => {
     bumblezoneBoss('the_bumblezone:honey_slime');
     bumblezoneBoss('the_bumblezone:beehemoth');
     bumblezoneBoss('minecraft:evoker');
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    bumblezoneBoss('confluence:sweet_slime');
+    bumblezoneBoss('confluence:jungle_slime');
+    bumblezoneBoss('confluence:spiked_jungle_slime');
+    bumblezoneBoss('confluence:jungle_creeper', [1.8, 1.2]);
+    bumblezoneBoss('confluence:derpling', [2.0, 2.0]);
+    bumblezoneBoss('confluence:giant_tortoise', [2.25, 1.85]);
 
 })

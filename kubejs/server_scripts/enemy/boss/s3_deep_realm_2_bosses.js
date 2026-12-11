@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let midnightBoss = (id) => {
+    let midnightBoss = (id, size) => {
         let boss = bossMaterialBuilder(event, id, "midnight")
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet("#the_end").addDimension("midnight:the_midnight")
             .setMinRarity("rare").setMaxRarity("epic");
         boss.forRarity("rare")
@@ -34,5 +34,11 @@ ServerEvents.highPriorityData(event => {
     midnightBoss("midnight:nightstag");
     midnightBoss("midnight:nova");
     midnightBoss("midnight:stinger");
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    midnightBoss("confluence:werewolf", [0.9, 2.2]);
+    midnightBoss("confluence:dark_mummy");
+    midnightBoss("confluence:dark_lamia");
+    midnightBoss("confluence:vile_ghoul");
+    midnightBoss("confluence:black_recluse", [1.8, 1.2]);
 
 })

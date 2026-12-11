@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let undergardenBoss = (id, gearSet) => {
+    let undergardenBoss = (id, gearSet, size) => {
         let boss = bossMaterialBuilder(event, id, "undergarden")
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet(gearSet).addDimension("undergarden:undergarden")
             .setMinRarity("rare").setMaxRarity("mythic");
         boss.forRarity("rare")
@@ -51,5 +51,11 @@ ServerEvents.highPriorityData(event => {
     undergardenBoss("undergarden:sploogie", "#the_nether");
     undergardenBoss("undergarden:nargoyle", "#the_nether");
     undergardenBoss("undergarden:muncher", "#the_nether");
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    undergardenBoss("confluence:spore_zombie", "#the_nether");
+    undergardenBoss("confluence:hat_spore_zombie", "#the_nether");
+    undergardenBoss("confluence:spore_skeleton", "#the_nether");
+    undergardenBoss("confluence:undead_miner", "#the_nether");
+    undergardenBoss("confluence:rock_golem", "#the_nether", [1.5, 2.0]);
 
 })

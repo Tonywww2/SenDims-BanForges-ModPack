@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let iEndBoss = (id) => {
+    let iEndBoss = (id, size) => {
         let boss = bossMaterialBuilder(event, id, "inside_the_end")
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet("#the_end").addDimension("sdbf:inside_the_end")
             .setMinRarity("epic").setMaxRarity("mythic");
         boss.forRarity("epic")
@@ -30,14 +30,17 @@ ServerEvents.highPriorityData(event => {
         boss.build();
     };
 
-    iEndBoss('confluence:wyvern');
+    // iEndBoss('confluence:wyvern');
     iEndBoss('confluence:possessed_armor');
-    iEndBoss('confluence:ghost');
+    // iEndBoss('confluence:ghost');
     iEndBoss('minecraft:shulker');
     iEndBoss('minecraft:evoker');
     iEndBoss('minecraft:vindicator');
     // iEndBoss('minecraft:enderman');
     // iEndBoss('minecraft:phantom');
     iEndBoss('minecraft:endermite');
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    iEndBoss('confluence:paladin', [1.2, 2.4]);
+    iEndBoss('confluence:bone_lee');
 
 })

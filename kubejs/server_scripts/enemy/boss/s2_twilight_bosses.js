@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let twilightBoss = (id, gearSet) => {
+    let twilightBoss = (id, gearSet, size) => {
         let boss = bossMaterialBuilder(event, id, "twilight")
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet(gearSet).addDimension("twilightforest:twilight_forest")
             .setMinRarity("uncommon").setMaxRarity("rare");
         boss.forRarity("uncommon")
@@ -62,5 +62,12 @@ ServerEvents.highPriorityData(event => {
     twilightBoss("twilightforest:snow_guardian", "#twilight_2");
     twilightBoss("twilightforest:stable_ice_core", "#twilight_2_bow");
     twilightBoss("twilightforest:unstable_ice_core", "#twilight_2_bow");
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    twilightBoss("confluence:werewolf", "#twilight", [0.9, 2.2]);
+    twilightBoss("confluence:zombie", "#twilight");
+    twilightBoss("confluence:raincoat_zombie", "#twilight");
+    twilightBoss("confluence:gnome", "#twilight");
+    twilightBoss("confluence:nymph", "#twilight");
+    twilightBoss("confluence:wooden_mimic", "#twilight");
 
 })

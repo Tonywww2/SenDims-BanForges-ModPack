@@ -41,5 +41,9 @@ ServerEvents.highPriorityData(event => {
     aetherBoss("aether:zephyr");
     aetherBoss("deep_aether:venomite");
     aetherBoss("aether_redux:vanilla_swet");
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    aetherBoss("confluence:golden_slime");
+    aetherBoss("confluence:pink_slime");
+    aetherBoss("confluence:angry_tumbler");
 
 })

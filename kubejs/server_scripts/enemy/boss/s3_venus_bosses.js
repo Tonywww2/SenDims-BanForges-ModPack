@@ -34,5 +34,10 @@ ServerEvents.highPriorityData(event => {
     venusBoss("ad_astra:pygro_brute");
     venusBoss("ad_astra:zombified_pygro");
     venusBoss("ad_astra:zombified_mogler");
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    venusBoss("confluence:lava_slime");
+    venusBoss("confluence:blood_mummy");
+    venusBoss("confluence:tainted_ghoul");
+    venusBoss("confluence:flesh_slime");
 
 })

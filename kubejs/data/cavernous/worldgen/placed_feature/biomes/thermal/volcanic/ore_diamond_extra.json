@@ -37,7 +37,7 @@
 					"above_bottom": 4
 				},
 				"max_inclusive": {
-					"absolute": 0
+					"above_bottom": 64
 				}
 			}
 		},

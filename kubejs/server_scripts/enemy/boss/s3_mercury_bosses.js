@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let mercuryBoss = (id) => {
+    let mercuryBoss = (id, size) => {
         let boss = bossMaterialBuilder(event, id, "mercury")
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet("#the_nether").addDimension("ad_astra:mercury")
             .setMinRarity("rare").setMaxRarity("epic");
         boss.forRarity("rare")
@@ -32,5 +32,12 @@ ServerEvents.highPriorityData(event => {
 
     mercuryBoss("minecraft:magma_cube");
     mercuryBoss("ad_astra:zombified_mogler");
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    mercuryBoss("confluence:mummy");
+    mercuryBoss("confluence:basilisk");
+    mercuryBoss("confluence:ghoul");
+    mercuryBoss("confluence:antlion_charger");
+    mercuryBoss("confluence:sand_poacher", [1.8, 1.2]);
+    mercuryBoss("confluence:desert_slime");
 
 })

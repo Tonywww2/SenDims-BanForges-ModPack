@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let deepRealm2Boss = id => {
+    let deepRealm2Boss = (id, size) => {
         let boss = bossMaterialBuilder(event, id, "deep_realm_2")
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet("#the_nether").addDimension("sdbf:deep_realm_level_2")
             .setMinRarity("rare").setMaxRarity("epic");
         boss.forRarity("rare")
@@ -30,7 +30,14 @@ ServerEvents.highPriorityData(event => {
         boss.build();
     };
 
-    deepRealm2Boss("confluence:pixie");
+    // deepRealm2Boss("confluence:pixie");
     deepRealm2Boss("confluence:possessed_armor");
-    deepRealm2Boss("confluence:granite_elemental");
+    // deepRealm2Boss("confluence:granite_elemental");
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    deepRealm2Boss("confluence:unicorn", [1.4, 2.25]);
+    deepRealm2Boss("confluence:luminous_slime");
+    deepRealm2Boss("confluence:light_mummy");
+    deepRealm2Boss("confluence:light_lamia");
+    deepRealm2Boss("confluence:dreamer_ghoul");
+    deepRealm2Boss("confluence:armored_skeleton");
 })

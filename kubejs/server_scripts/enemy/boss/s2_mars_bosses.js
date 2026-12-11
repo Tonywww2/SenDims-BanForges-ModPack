@@ -1,8 +1,8 @@
 // priority: 100
 ServerEvents.highPriorityData(event => {
-    let marsBoss = (id) => {
+    let marsBoss = (id, size) => {
         let boss = bossMaterialBuilder(event, id, "mars")
-            .setWeight(75).setQuality(2).setSize(1, 1)
+            .setWeight(75).setQuality(2).setSize(size ? size[0] : 1, size ? size[1] : 1)
             .addValidGearSet("#the_nether").addDimension("ad_astra:mars")
             .setMinRarity("rare").setMaxRarity("rare");
         boss.forRarity("rare")
@@ -21,5 +21,11 @@ ServerEvents.highPriorityData(event => {
 
     marsBoss('ad_astra:martian_raptor');
     marsBoss('ad_astra:star_crawler');
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    marsBoss('confluence:gray_grunt');
+    marsBoss('confluence:brain_scrambler');
+    marsBoss('confluence:ray_gunner');
+    marsBoss('confluence:gigazapper');
+    marsBoss('confluence:scutlix', [1.8, 1.7]);
 
 })

@@ -17,6 +17,23 @@ ServerEvents.highPriorityData(event => {
         {
             entity: "titan_moon:tholin_weaver", size: [1.4, 0.7], weight: 90,
             health: 0.35, attack: 0.06, speed: 0.12, armor: 8, knockback: 0.80
+        },
+        // 2026-12-10：汇流的冰雪地面生物（docs/development/汇流首领-2026-12-10.md）
+        {
+            entity: "confluence:ice_golem", size: [3.0, 8.0], weight: 60,
+            health: 0.45, attack: 0.08, speed: 0.04, armor: 16, knockback: 1.0
+        },
+        {
+            entity: "confluence:icy_merman", size: [0.8, 2.1], weight: 75,
+            health: 0.30, attack: 0.08, speed: 0.10, armor: 8, knockback: 0.85
+        },
+        {
+            entity: "confluence:ice_tortoise", size: [2.25, 1.85], weight: 75,
+            health: 0.45, attack: 0.05, speed: 0.04, armor: 18, knockback: 1.0
+        },
+        {
+            entity: "confluence:spiked_ice_slime", size: [1, 1], weight: 75,
+            health: 0.30, attack: 0.06, speed: 0.08, armor: 4, knockback: 0.80
         }
     ];
 

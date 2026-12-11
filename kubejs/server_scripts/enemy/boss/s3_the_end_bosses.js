@@ -36,6 +36,9 @@ ServerEvents.highPriorityData(event => {
     };
 
     endBoss("minecraft:husk");
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    endBoss("confluence:possessed_armor");
+    endBoss("confluence:armored_skeleton");
 
 
 })

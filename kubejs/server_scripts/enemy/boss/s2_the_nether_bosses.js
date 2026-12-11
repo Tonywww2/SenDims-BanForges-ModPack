@@ -19,10 +19,15 @@ ServerEvents.highPriorityData(event => {
         boss.build();
     };
 
-    netherBoss("confluence:hell_bat", true);
-    netherBoss("confluence:crimera", true);
-    netherBoss("confluence:fire_imp", true);
-    netherBoss("confluence:drippler", true);
-    netherBoss("confluence:wandering_eye_fish", true);
+    // netherBoss("confluence:hell_bat", true);
+    // netherBoss("confluence:crimera", true);
+    // netherBoss("confluence:fire_imp", true);
+    // netherBoss("confluence:drippler", true);
+    // netherBoss("confluence:wandering_eye_fish", true);
+    // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
+    netherBoss("confluence:lava_slime");
+    netherBoss("confluence:shadow_mimic");
+    netherBoss("confluence:face_monster");
+    netherBoss("confluence:herpling");
 
 })

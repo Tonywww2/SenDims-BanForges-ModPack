@@ -49,7 +49,7 @@ lockedOptions = []
     verticalAlign = "TOP"
 
     # Value must be greater than 0
-    margin = 0
+    margin = 12
 
     # Value must be greater than 0
     verticalMargin = 12
@@ -141,7 +141,7 @@ lockedOptions = []
 
   # Settings screen style
   # Accepted values are: [SODIUM, CHLORIDE, VANILLA, TEXTRUE, POPULI]
-  settingsScreen = "CHLORIDE"
+  settingsScreen = "TEXTRUE"
 
   # Shows item id and durability on tooltips without F3+H
   advancedTooltips = true
