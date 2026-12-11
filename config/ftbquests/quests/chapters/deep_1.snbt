@@ -1135,7 +1135,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 10.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1364,7 +1364,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "52C2C50FA28EC8FB"
-				item: "dustandash:tungsten_ingot"
+				item: "confluence:tungsten_ingot"
 				type: "item"
 			}]
 			x: -6.0d
@@ -1408,6 +1408,7 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
+			hide_dependent_lines: true
 			id: "20CB74F0CE0FF398"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1416,10 +1417,11 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 9.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
+			hide_dependent_lines: true
 			id: "66721F8B76626BDD"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1428,7 +1430,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 9.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1468,6 +1470,7 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
+			hide_dependent_lines: true
 			id: "1D745AE4D93D040D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1475,11 +1478,12 @@
 				item: "confluence:shadow_scale"
 				type: "item"
 			}]
-			x: -7.0d
+			x: -5.0d
 			y: 9.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
+			hide_dependent_lines: true
 			id: "5CABE3290732EA5A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1487,7 +1491,7 @@
 				item: "confluence:tissue_sample"
 				type: "item"
 			}]
-			x: -6.0d
+			x: -4.0d
 			y: 9.0d
 		}
 		{
@@ -1549,6 +1553,7 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
+			hide_dependent_lines: true
 			id: "091337CCAFECC648"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1561,6 +1566,7 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
+			hide_dependent_lines: true
 			id: "7AAB14CA0DE7B79F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

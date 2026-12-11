@@ -6,6 +6,15 @@
 	group: "49FC4157519361C1"
 	icon: "minecraft:netherrack"
 	id: "21FDCDE620C842AA"
+	images: [{
+		height: 2.0d
+		image: "ad_astra:block/flag/warning_flag"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 2.0d
+		x: 3.0d
+		y: 15.0d
+	}]
 	order_index: 4
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -195,20 +204,6 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
-			icon: "confluence:demon_spawn_egg"
-			id: "7A229A04D3AFE10F"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				entity: "confluence:voodoo_demon"
-				id: "7D2C93540271C005"
-				type: "kill"
-				value: 1L
-			}]
-			x: 3.0d
-			y: 15.0d
-		}
-		{
-			dependencies: ["7A229A04D3AFE10F"]
 			description: ["警告：肉山会破坏大范围的方块，请确保周围半径6的区块内没有重要的东西。"]
 			id: "32F557E18C00B7A1"
 			quest_enhance_disable_scroll_paging: false
@@ -218,7 +213,7 @@
 				item: "confluence:guide_voodoo_doll"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 3.0d
 			y: 15.0d
 		}
 		{
@@ -444,6 +439,7 @@
 			icon: "confluence:wall_of_flesh_treasure_bag"
 			id: "1821196043044105"
 			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
 			tasks: [{
 				id: "0F4E31201ABD5A45"
 				item: {
@@ -824,6 +820,7 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
+			hide_dependent_lines: true
 			id: "4911051F5A0E8389"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

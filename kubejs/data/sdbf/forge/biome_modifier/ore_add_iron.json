@@ -17,7 +17,13 @@
     "sdbf:deep_realm_1/sulfide_caves",
     "minecraft:lush_caves",
     "sdbf:deep_realm_1/deeprock_caverns",
-    "sdbf:deep_realm_1/deep_dark"
+    "sdbf:deep_realm_1/deep_dark",
+    "sdbf:deep_realm_1/corruption_surface",
+    "sdbf:deep_realm_1/corruption_underground",
+    "sdbf:deep_realm_1/crimson_surface",
+    "sdbf:deep_realm_1/crimson_underground",
+    "sdbf:deep_realm_1/jungle_surface",
+    "sdbf:deep_realm_1/jungle_underground"
   ],
   "features": "sdbf:ores/iron",
   "step": "vegetal_decoration"

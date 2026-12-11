@@ -339,12 +339,6 @@
 			x: 12.0d
 			y: 6.0d
 		}
-		{
-			id: "0B9183551DF5CAA1"
-			linked_quest: "6A28B4BA8709E586"
-			x: 10.0d
-			y: 10.0d
-		}
 	]
 	quests: [
 		{
@@ -1414,6 +1408,31 @@
 			}]
 			x: 6.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["62C0631125654B3D"]
+			description: [
+				"·天岛的宝箱"
+				"·钓到的天空匣、天蓝匣"
+			]
+			id: "6A28B4BA8709E586"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "06ED71CD0EEEF45F"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.cf_starfury\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_starfury\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
 		}
 	]
 	title: "[I] 起始空岛"

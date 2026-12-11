@@ -91,12 +91,6 @@
   },
   {
     "matchItems": [
-      "confluence:tungsten_ingot"
-    ],
-    "resultItems": "dustandash:tungsten_ingot"
-  },
-  {
-    "matchItems": [
       "confluence:ruby"
     ],
     "resultItems": "thermal:ruby"

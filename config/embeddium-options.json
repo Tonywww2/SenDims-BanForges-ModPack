@@ -14,7 +14,7 @@
     "use_modern_gl_paths": false,
     "disable_incompatible_mod_warnings": false,
     "cpu_render_ahead_limit": 3,
-    "share_chunk_sections_in_singleplayer": true
+    "share_chunk_sections_in_singleplayer": false
   },
   "performance": {
     "chunk_builder_threads": 0,

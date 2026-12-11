@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block_pile",
+  "config": {
+    "state_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "weight": 2,
+          "data": {
+            "Name": "confluence:crimsand"
+          }
+        },
+        {
+          "weight": 2,
+          "data": {
+            "Name": "confluence:cobbled_crimstone"
+          }
+        },
+        {
+          "weight": 2,
+          "data": {
+            "Name": "confluence:crimstone"
+          }
+        }
+      ]
+    }
+  }
+}

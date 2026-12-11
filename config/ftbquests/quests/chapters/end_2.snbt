@@ -53,13 +53,13 @@
 			id: "6EEB0AD1C85B6F81"
 			linked_quest: "2FCF0BACA8CCD68D"
 			x: 3.0d
-			y: 24.0d
+			y: 21.0d
 		}
 		{
 			id: "0C1D6D67E6D02390"
 			linked_quest: "5EE24DB22B000D74"
 			x: 6.0d
-			y: 24.0d
+			y: 21.0d
 		}
 	]
 	quests: [
@@ -217,7 +217,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 21.0d
+			y: 18.0d
 		}
 		{
 			dependencies: [
@@ -873,6 +873,7 @@
 		}
 		{
 			dependencies: ["0A68F5EE8F25F036"]
+			hide_dependent_lines: true
 			id: "2FBD4D56AB035B07"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

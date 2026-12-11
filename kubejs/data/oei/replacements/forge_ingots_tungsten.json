@@ -1,8 +1,9 @@
 [
   {
     "matchItems": [
+      "dustandash:tungsten_ingot",
       "nuclearcraft:tungsten_ingot"
     ],
-    "resultItems": "dustandash:tungsten_ingot"
+    "resultItems": "confluence:tungsten_ingot"
   }
 ]

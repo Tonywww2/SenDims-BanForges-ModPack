@@ -39,8 +39,8 @@
 	quest_links: [{
 		id: "3DCDB13B489DEF75"
 		linked_quest: "1498BB469C25AD67"
-		x: 7.5d
-		y: 32.5d
+		x: 10.0d
+		y: 22.5d
 	}]
 	quests: [
 		{
@@ -1741,51 +1741,6 @@
 			y: -2.5d
 		}
 		{
-			description: [
-				"还原泰拉瑞亚的一些剑和它们的升级路线，从&b星怒&r一路到&b泰拉刃&r。"
-				""
-				"·&b星怒&r、&b村正&r、&b养蜂人&r、&b毁灭刃&r：在汇流原本掉落这些武器的宝箱、宝藏袋里获得"
-				"·其余的用汇流的材料合成，配方见JEI"
-				"·每把刀只有自己的&bSE&r，升级后不保留前一把的&bSE&r"
-			]
-			id: "40B32D26487B5984"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			subtitle: "泰拉瑞亚"
-			tasks: [{
-				id: "6885355CA19490C8"
-				type: "checkmark"
-			}]
-			title: "汇流系列"
-			x: -7.5d
-			y: 25.0d
-		}
-		{
-			dependencies: ["62C0631125654B3D"]
-			description: [
-				"·天岛的宝箱"
-				"·钓到的天空匣、天蓝匣"
-			]
-			id: "6A28B4BA8709E586"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "06ED71CD0EEEF45F"
-				item: {
-					Count: 1
-					id: "ftbfiltersystem:smart_filter"
-					tag: {
-						display: {
-							Name: "{\"translate\":\"item.slashblade_sendims.cf_starfury\"}"
-						}
-						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.cf_starfury\"}})"
-					}
-				}
-				type: "item"
-			}]
-			x: -5.0d
-			y: 27.5d
-		}
-		{
 			dependencies: [
 				"20CB74F0CE0FF398"
 				"1D745AE4D93D040D"
@@ -1806,8 +1761,8 @@
 				}
 				type: "item"
 			}]
-			x: -5.0d
-			y: 30.0d
+			x: 0.0d
+			y: 22.5d
 		}
 		{
 			dependencies: [
@@ -1830,8 +1785,8 @@
 				}
 				type: "item"
 			}]
-			x: -5.0d
-			y: 32.5d
+			x: -2.5d
+			y: 22.5d
 		}
 		{
 			dependencies: [
@@ -1854,8 +1809,8 @@
 				}
 				type: "item"
 			}]
-			x: -5.0d
-			y: 35.0d
+			x: -2.5d
+			y: 25.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1876,8 +1831,8 @@
 				}
 				type: "item"
 			}]
-			x: -5.0d
-			y: 37.5d
+			x: -2.5d
+			y: 27.5d
 		}
 		{
 			dependencies: ["4911051F5A0E8389"]
@@ -1897,8 +1852,8 @@
 				}
 				type: "item"
 			}]
-			x: -5.0d
-			y: 40.0d
+			x: 0.0d
+			y: 27.5d
 		}
 		{
 			dependencies: [
@@ -1927,8 +1882,8 @@
 				}
 				type: "item"
 			}]
-			x: -2.5d
-			y: 35.0d
+			x: 0.0d
+			y: 25.0d
 		}
 		{
 			dependencies: [
@@ -1953,8 +1908,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 35.0d
+			x: 2.5d
+			y: 25.0d
 		}
 		{
 			dependencies: ["53C720E4E31F7FC8"]
@@ -1974,8 +1929,8 @@
 				}
 				type: "item"
 			}]
-			x: -2.5d
-			y: 30.0d
+			x: 0.0d
+			y: 20.0d
 		}
 		{
 			dependencies: [
@@ -1998,8 +1953,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 30.0d
+			x: 2.5d
+			y: 20.0d
 		}
 		{
 			dependencies: [
@@ -2023,8 +1978,8 @@
 				}
 				type: "item"
 			}]
-			x: 2.5d
-			y: 32.5d
+			x: 5.0d
+			y: 22.5d
 		}
 		{
 			dependencies: [
@@ -2047,8 +2002,8 @@
 				}
 				type: "item"
 			}]
-			x: -5.0d
-			y: 42.5d
+			x: -7.5d
+			y: 20.0d
 		}
 		{
 			dependencies: [
@@ -2071,8 +2026,8 @@
 				}
 				type: "item"
 			}]
-			x: -2.5d
-			y: 42.5d
+			x: -5.0d
+			y: 20.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -2093,8 +2048,8 @@
 				}
 				type: "item"
 			}]
-			x: -5.0d
-			y: 45.0d
+			x: -7.5d
+			y: 22.5d
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
@@ -2115,8 +2070,8 @@
 				}
 				type: "item"
 			}]
-			x: -2.5d
-			y: 45.0d
+			x: -5.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["2FCF0BACA8CCD68D"]
@@ -2131,8 +2086,8 @@
 				item: "kubejs:terra_blade_research"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 32.5d
+			x: 7.5d
+			y: 22.5d
 		}
 	]
 	title: "拔刀剑"

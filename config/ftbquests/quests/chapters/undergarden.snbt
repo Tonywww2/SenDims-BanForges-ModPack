@@ -77,7 +77,7 @@
 			id: "3618B87CF1004199"
 			linked_quest: "154580144376D976"
 			x: 6.0d
-			y: 24.0d
+			y: 15.0d
 		}
 		{
 			id: "250B91A9C9B98ED2"
@@ -100,8 +100,8 @@
 		{
 			id: "77B302EA9A984C7E"
 			linked_quest: "4EE3168189F1FDAB"
-			x: 6.0d
-			y: 27.0d
+			x: 3.0d
+			y: 15.0d
 		}
 	]
 	quests: [
@@ -762,6 +762,7 @@
 		}
 		{
 			dependencies: ["35A8F36675442F8B"]
+			hide_dependent_lines: true
 			id: "5697E371C23F0154"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

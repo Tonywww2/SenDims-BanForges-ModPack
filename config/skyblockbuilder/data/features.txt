@@ -1454,6 +1454,16 @@ sdbf:deep_realm_1/ancient_delta/patch_floor
 sdbf:deep_realm_1/ancient_delta/vegetation
 sdbf:deep_realm_1/confluence/crimson_heart
 sdbf:deep_realm_1/confluence/shadow_orb
+sdbf:deep_realm_1/corruption/ceiling
+sdbf:deep_realm_1/corruption/delta
+sdbf:deep_realm_1/corruption/ores/iron
+sdbf:deep_realm_1/corruption/pile
+sdbf:deep_realm_1/corruption/rock
+sdbf:deep_realm_1/crimson/ceiling
+sdbf:deep_realm_1/crimson/delta
+sdbf:deep_realm_1/crimson/ores/iron
+sdbf:deep_realm_1/crimson/pile
+sdbf:deep_realm_1/crimson/rock
 sdbf:deep_realm_1/deep_dark/patch_floor
 sdbf:deep_realm_1/deeprock_caverns/cobwebs
 sdbf:deep_realm_1/deeprock_caverns/patch_ceiling
@@ -1471,6 +1481,7 @@ sdbf:deep_realm_1/generic/pile
 sdbf:deep_realm_1/generic/pillar
 sdbf:deep_realm_1/generic/rock
 sdbf:deep_realm_1/generic/small_pillar
+sdbf:deep_realm_1/jungle_extra/mud_disk
 sdbf:deep_realm_1/molten_caves/delta
 sdbf:deep_realm_1/molten_caves/patch_ceiling
 sdbf:deep_realm_1/molten_caves/patch_floor

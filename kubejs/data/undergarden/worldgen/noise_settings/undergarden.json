@@ -19,7 +19,7 @@
     },
     "noise_router": {
         "barrier": 0,
-        "continents": "minecraft:overworld/continents",
+        "continents": "sdbf:undergarden/continents",
         "depth": {
             "type": "minecraft:range_choice",
             "input": "minecraft:y",
@@ -35,7 +35,7 @@
                 "when_out_of_range": 0
             }
         },
-        "erosion": "minecraft:overworld/erosion",
+        "erosion": "sdbf:undergarden/erosion",
         "final_density": {
             "type": "minecraft:squeeze",
             "argument": {
@@ -118,14 +118,14 @@
         "fluid_level_spread": 0,
         "initial_density_without_jaggedness": 0,
         "lava": 0,
-        "ridges": "minecraft:overworld/ridges",
+        "ridges": "sdbf:undergarden/ridges",
         "temperature": {
             "type": "minecraft:shifted_noise",
             "noise": "minecraft:temperature",
             "shift_x": "minecraft:shift_x",
             "shift_y": 0,
             "shift_z": "minecraft:shift_z",
-            "xz_scale": 0.25,
+            "xz_scale": 0.5,
             "y_scale": 0
         },
         "vegetation": {
@@ -134,7 +134,7 @@
             "shift_x": "minecraft:shift_x",
             "shift_y": 0,
             "shift_z": "minecraft:shift_z",
-            "xz_scale": 0.25,
+            "xz_scale": 0.5,
             "y_scale": 0
         },
         "vein_gap": 0,

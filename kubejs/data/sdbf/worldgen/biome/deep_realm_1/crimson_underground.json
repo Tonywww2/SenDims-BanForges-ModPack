@@ -90,22 +90,10 @@
     ],
     [],
     [],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
-      "minecraft:ore_dirt",
-      "minecraft:ore_gravel",
-      "minecraft:ore_granite_upper",
-      "minecraft:ore_granite_lower",
-      "minecraft:ore_diorite_upper",
-      "minecraft:ore_diorite_lower",
-      "minecraft:ore_andesite_upper",
-      "minecraft:ore_andesite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_iron_upper",
       "minecraft:ore_iron_middle",
       "minecraft:ore_iron_small",
@@ -118,18 +106,11 @@
       "minecraft:ore_diamond_buried",
       "minecraft:ore_lapis",
       "minecraft:ore_lapis_buried",
-      "minecraft:underwater_magma",
-      "minecraft:disk_sand",
-      "minecraft:disk_clay",
-      "minecraft:disk_gravel",
-      "sdbf:deep_realm_1/generic/delta",
-      "sdbf:deep_realm_1/generic/rock",
-      "sdbf:deep_realm_1/generic/pillar",
-      "sdbf:deep_realm_1/generic/big_pillar",
-      "sdbf:deep_realm_1/generic/small_pillar",
-      "sdbf:deep_realm_1/generic/ores/iron",
-      "sdbf:deep_realm_1/generic/pile",
-      "sdbf:deep_realm_1/generic/ceiling",
+      "sdbf:deep_realm_1/crimson/delta",
+      "sdbf:deep_realm_1/crimson/rock",
+      "sdbf:deep_realm_1/crimson/ores/iron",
+      "sdbf:deep_realm_1/crimson/pile",
+      "sdbf:deep_realm_1/crimson/ceiling",
       "sdbf:deep_realm_1/confluence/crimtane_ore"
     ],
     [
@@ -142,16 +123,7 @@
     [
       "minecraft:spring_lava"
     ],
-    [
-      "sdbf:ores/coal",
-      "sdbf:ores/copper",
-      "sdbf:ores/diamond",
-      "sdbf:ores/emerald",
-      "sdbf:ores/gold",
-      "sdbf:ores/iron",
-      "sdbf:ores/lapis",
-      "sdbf:ores/redstone"
-    ],
+    [],
     [
       "minecraft:freeze_top_layer"
     ]

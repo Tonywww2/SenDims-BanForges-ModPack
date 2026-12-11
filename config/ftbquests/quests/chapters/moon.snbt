@@ -532,6 +532,7 @@
 				"·月球地表的陨石坑里有陨石矿，用熔炉烧成陨铁锭"
 				"·站在陨石矿上会着火"
 			]
+			hide_dependent_lines: true
 			id: "1F8AEE05DB050C58"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

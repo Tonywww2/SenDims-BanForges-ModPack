@@ -63,7 +63,8 @@
 | 活力水晶 | 受到的所有治疗 ×1.2 | ×1.05 | 受到的治疗永久增加5% |
 
 - 修饰符 ID 不变，旧存档的玩家登录时按新数值替换，不需要迁移。
-- 活力水晶作用于全部治疗，包括 SenDims 持刀回血、药水、再生。红心灯笼的 ×1.2 不变。
+- 活力水晶作用于全部治疗，包括 SenDims 持刀回血、药水、再生。
+- 增益方块：红心灯笼 ×1.2 → ×1.05，生命篝火 ×1.1 → ×1.025，和活力水晶相乘；利器站的锋利，近战无视护甲 12 → 2 点。范围、持续时间、回血速度不变。
 - 物品说明放在 `kubejs/assets/confluence/lang/zh_cn.json`、`en_us.json`，覆盖 Confluence 原文。
 
 ## 四、原素瓶
@@ -94,6 +95,8 @@ SenDims（`src/main/java/com/tonywww/slashblade_sendims/`）：
 | `mixin/confluence/PrefixTypeMixin.java` | 词缀池去掉奥秘、作祟 |
 | `mixin/confluence/PermanentUpgradeMixin.java` | 生命水晶、生命果、神盾果数值 |
 | `mixin/confluence/VitalCrystalMixin.java` | 活力水晶倍率 |
+| `mixin/confluence/HealBuffBlockMixin.java` | 红心灯笼、生命篝火的治疗倍率 |
+| `mixin/confluence/SharpenedPenetrationMixin.java` | 利器站的护甲穿透 |
 | `mixin/confluence/GameEventSystemMixin.java`（原有） | 事件刷怪高度修正，从深境二层扩到深境一层 |
 | `registeries/SBSDItems.java` | 原素瓶数值 |
 
@@ -106,3 +109,4 @@ SenDims（`src/main/java/com/tonywww/slashblade_sendims/`）：
 5. 夜里（19:30～04:30）用 `/confluence gameEvent start confluence:blood_moon` 开始血月后，深境一层的血月怪刷在玩家附近、不在上层洞穴；结束时深境一层的血月怪消失。
 6. `/confluence gameEvent start confluence:slime_rain` 后暮色森林、天境有史莱姆从空中落下；击杀 150 只以上不出现史莱姆王；主世界没人时击杀史莱姆不报错。
 7. 原素瓶各级冷却和回复量符合上表。
+8. 红心灯笼、生命篝火旁，治疗量约 ×1.05、×1.025；利器站的锋利只无视 2 点护甲。

@@ -111,6 +111,19 @@ ServerEvents.highPriorityData(event => {
             .setRequiredTool("hammer_dig", 1)
             .build();
 
+        // 坚固化石（1.1.4）：强于同期材料，额外特性为护甲和护甲韧性
+        tetraMaterialBuilder(event, "sturdy_fossil").setCategory("stone")
+            .setPrimary(3.4).setSecondary(3.2).setTertiary(1.6)
+            .setDurability(420).setIntegrityCost(2).setIntegrityGain(4)
+            .setMagicCapacity(120).setToolLevel(5).setToolEfficiency(7)
+            .addAttributes("minecraft:generic.armor", 0.5)
+            .addAttributes("minecraft:generic.armor_toughness", 0.5)
+            .setTints("c9b98f", "e6dcbc")
+            .addTexture("crude").addTexture("grainy")
+            .addItemMaterial('confluence:sturdy_fossil')
+            .setRequiredTool("hammer_dig", 1)
+            .build();
+
         // 暗影鳞片（1.1.4）
         tetraMaterialBuilder(event, "shadow_scale").setCategory("scale")
             .setPrimary(2.7).setSecondary(3.4).setTertiary(1.6)

@@ -6,7 +6,12 @@
       "thermal_and_space:mars_sapphire_ore",
       "thermal_and_space:mercury_sapphire_ore",
       "thermal_and_space:moon_sapphire_ore",
-      "thermal_and_space:venus_sapphire_ore"
+      "thermal_and_space:venus_sapphire_ore",
+      "confluence:sapphire_ore",
+      "confluence:deepslate_sapphire_ore",
+      "confluence:corruption_sapphire_ore",
+      "confluence:fleshification_sapphire_ore",
+      "confluence:sanctification_sapphire_ore"
     ],
     "resultItems": "thermal:deepslate_sapphire_ore"
   }

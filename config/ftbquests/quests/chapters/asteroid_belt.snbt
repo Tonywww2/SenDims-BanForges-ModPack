@@ -526,6 +526,7 @@
 			icon: "terra_curio:angel_wings"
 			id: "0308AECB33891370"
 			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
 			subtitle: "飞翔"
 			tasks: [{
 				entity: "confluence:wyvern"
@@ -534,8 +535,8 @@
 				value: 1L
 			}]
 			title: "飞龙"
-			x: 6.0d
-			y: 12.0d
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]

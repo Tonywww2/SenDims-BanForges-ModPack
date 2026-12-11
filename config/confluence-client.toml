@@ -21,7 +21,7 @@
 		soulcererBackgroundMagic = true
 
 [HUD]
-	leftEffectIcon = true
+	leftEffectIcon = false
 	#Range: -256 ~ 256
 	extraInventoryButtonOffsetX = 0
 	#Range: -256 ~ 256
@@ -62,7 +62,7 @@
 		soulcererQuickSkillStyle = "ROULETTE_WHEEL_SMALL"
 
 	[HUD.Armor]
-		terraStyleArmor = true
+		terraStyleArmor = false
 		#Allowed Values: LEGACY_HORIZONTAL, LEGACY_DIAGONAL, LEGACY_VERTICAL, OVERLAY
 		armorStyle = "OVERLAY"
 

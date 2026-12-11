@@ -5,23 +5,7 @@
       {
         "entries": [
           {
-            "item": "confluence:platinum_coin",
-            "weight": 73
-          },
-          {
-            "item": "confluence:gold_coin",
-            "max_count": 2,
-            "weight": 1017
-          },
-          {
-            "item": "confluence:silver_coin",
-            "max_count": 4,
-            "weight": 13534
-          },
-          {
-            "item": "confluence:copper_coin",
-            "max_count": 15,
-            "weight": 642145
+            "weight": 656769
           },
           {
             "item": "minecraft:amethyst_shard",
@@ -90,23 +74,7 @@
       {
         "entries": [
           {
-            "item": "confluence:platinum_coin",
-            "weight": 73
-          },
-          {
-            "item": "confluence:gold_coin",
-            "max_count": 2,
-            "weight": 1017
-          },
-          {
-            "item": "confluence:silver_coin",
-            "max_count": 4,
-            "weight": 13534
-          },
-          {
-            "item": "confluence:copper_coin",
-            "max_count": 15,
-            "weight": 642145
+            "weight": 656769
           },
           {
             "item": "minecraft:amethyst_shard",
@@ -185,23 +153,7 @@
       {
         "entries": [
           {
-            "item": "confluence:platinum_coin",
-            "weight": 73
-          },
-          {
-            "item": "confluence:gold_coin",
-            "max_count": 2,
-            "weight": 1017
-          },
-          {
-            "item": "confluence:silver_coin",
-            "max_count": 4,
-            "weight": 13534
-          },
-          {
-            "item": "confluence:copper_coin",
-            "max_count": 15,
-            "weight": 642145
+            "weight": 656769
           },
           {
             "item": "minecraft:amethyst_shard",
@@ -320,23 +272,7 @@
       {
         "entries": [
           {
-            "item": "confluence:platinum_coin",
-            "weight": 73
-          },
-          {
-            "item": "confluence:gold_coin",
-            "max_count": 2,
-            "weight": 1017
-          },
-          {
-            "item": "confluence:silver_coin",
-            "max_count": 4,
-            "weight": 13534
-          },
-          {
-            "item": "confluence:copper_coin",
-            "max_count": 15,
-            "weight": 642145
+            "weight": 656769
           },
           {
             "item": "minecraft:amethyst_shard",

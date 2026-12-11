@@ -6,7 +6,12 @@
       "thermal_and_space:mars_ruby_ore",
       "thermal_and_space:mercury_ruby_ore",
       "thermal_and_space:moon_ruby_ore",
-      "thermal_and_space:venus_ruby_ore"
+      "thermal_and_space:venus_ruby_ore",
+      "confluence:ruby_ore",
+      "confluence:deepslate_ruby_ore",
+      "confluence:corruption_ruby_ore",
+      "confluence:fleshification_ruby_ore",
+      "confluence:sanctification_ruby_ore"
     ],
     "resultItems": "thermal:deepslate_ruby_ore"
   }

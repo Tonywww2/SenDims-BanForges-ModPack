@@ -1,0 +1,14 @@
+{
+  "block.titan_moon.meteor_fragment": "异化陨铁碎块",
+  "chemical.titan_moon.clean_meteoric_iron": "纯净异化陨铁浆液",
+  "chemical.titan_moon.dirty_meteoric_iron": "污浊异化陨铁浆液",
+  "item.titan_moon.dirty_meteoric_iron_dust": "污浊异化陨铁粉",
+  "item.titan_moon.meteoric_iron_back_frame": "异化陨铁背架",
+  "item.titan_moon.meteoric_iron_clump": "异化陨铁团块",
+  "item.titan_moon.meteoric_iron_crystal": "异化陨铁晶体",
+  "item.titan_moon.meteoric_iron_dust": "异化陨铁粉",
+  "item.titan_moon.meteoric_iron_ingot": "异化陨铁锭",
+  "item.titan_moon.meteoric_iron_shard": "异化陨铁碎片",
+  "slurry.titan_moon.clean_meteoric_iron": "纯净异化陨铁浆液",
+  "slurry.titan_moon.dirty_meteoric_iron": "污浊异化陨铁浆液"
+}

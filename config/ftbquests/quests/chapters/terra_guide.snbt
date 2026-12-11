@@ -3,17 +3,17 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "terra_guide"
-	group: "70C8850B64AECE42"
+	group: "6900D4BA6E5FB142"
 	icon: "confluence:guide_spawn_egg"
 	id: "09C9FFB1BDC76771"
-	order_index: 3
+	order_index: 2
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"·Confluence 带来的城镇、钱币、提炼、微光和钓鱼"
+				"·汇流来世带来的城镇、钱币、提炼、微光和钓鱼系统"
 				"·本章节全部是可选内容"
 			]
 			icon: "confluence:guide_spawn_egg"
@@ -92,7 +92,6 @@
 			dependencies: ["4BD7697D6D72D38E"]
 			description: [
 				"·铜币、银币、金币、铂金币，每级值 100 倍"
-				"·来源：提炼机、首领宝藏袋"
 				"·用于 NPC 商店和哥布林工匠的重铸"
 			]
 			id: "37DACA7C9EDC5253"
@@ -104,13 +103,13 @@
 			}]
 			title: "钱币"
 			x: 3.0d
-			y: 3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["4BD7697D6D72D38E"]
 			description: [
-				"·只在主世界地下的箱子里找到"
-				"·放入泥沙、雪泥、海洋沙砾、沙漠化石，提炼出钱币、矿石和宝石"
+				"·只在主世界地下、深境一层的箱子里找到"
+				"·放入泥沙、雪泥、海洋沙砾、沙漠化石，提炼出矿石和各种材料"
 			]
 			id: "693E2BF1910E72DF"
 			quest_enhance_disable_scroll_paging: false
@@ -120,7 +119,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["4BD7697D6D72D38E"]
@@ -139,7 +138,7 @@
 			}]
 			title: "微光"
 			x: 3.0d
-			y: 9.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["4BD7697D6D72D38E"]
@@ -162,7 +161,7 @@
 			}]
 			title: "钓鱼"
 			x: 3.0d
-			y: 12.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["4754C9363F5D76FC"]
@@ -182,7 +181,7 @@
 			}]
 			title: "渔夫"
 			x: 6.0d
-			y: 12.0d
+			y: 9.0d
 		}
 	]
 	title: "泰拉指南"

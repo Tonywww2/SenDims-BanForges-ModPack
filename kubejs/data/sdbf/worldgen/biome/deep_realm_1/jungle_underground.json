@@ -157,7 +157,9 @@
       "sdbf:deep_realm_1/generic/small_pillar",
       "sdbf:deep_realm_1/generic/ores/iron",
       "sdbf:deep_realm_1/generic/pile",
-      "sdbf:deep_realm_1/generic/ceiling"
+      "sdbf:deep_realm_1/generic/ceiling",
+      "sdbf:deep_realm_1/jungle_extra/mud_disk",
+      "sdbf:deep_realm_1/jungle_extra/life_crystal"
     ],
     [
       "sdbf:deep_realm_1/confluence/jungle_pot",
@@ -167,14 +169,6 @@
       "minecraft:spring_lava"
     ],
     [
-      "sdbf:ores/coal",
-      "sdbf:ores/copper",
-      "sdbf:ores/diamond",
-      "sdbf:ores/emerald",
-      "sdbf:ores/gold",
-      "sdbf:ores/iron",
-      "sdbf:ores/lapis",
-      "sdbf:ores/redstone",
       "sdbf:deep_realm_1/confluence/jungle_tree",
       "sdbf:deep_realm_1/confluence/jungle_bush",
       "sdbf:deep_realm_1/confluence/jungle_grass",
@@ -182,7 +176,18 @@
       "sdbf:deep_realm_1/confluence/jungle_natures_gift",
       "sdbf:deep_realm_1/confluence/jungle_moonglow",
       "sdbf:deep_realm_1/confluence/jungle_drooping_vine",
-      "sdbf:deep_realm_1/confluence/jungle_cattails"
+      "sdbf:deep_realm_1/confluence/jungle_cattails",
+      "sdbf:deep_realm_1/jungle_extra/moss_ceiling",
+      "sdbf:deep_realm_1/jungle_extra/cave_vines",
+      "sdbf:deep_realm_1/jungle_extra/lush_clay",
+      "sdbf:deep_realm_1/jungle_extra/moss_floor",
+      "sdbf:deep_realm_1/jungle_extra/rooted_azalea",
+      "sdbf:deep_realm_1/jungle_extra/spore_blossom",
+      "sdbf:deep_realm_1/jungle_extra/wall_vines",
+      "sdbf:deep_realm_1/jungle_extra/bamboo",
+      "sdbf:deep_realm_1/jungle_extra/melon",
+      "sdbf:deep_realm_1/jungle_extra/large_fern",
+      "sdbf:deep_realm_1/jungle_extra/grass"
     ],
     [
       "minecraft:freeze_top_layer"

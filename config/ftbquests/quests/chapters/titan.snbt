@@ -122,7 +122,7 @@
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
-			description: ["陨铁可以在撞击陨坑荒原发现。"]
+			description: ["异化陨铁可以在撞击陨坑荒原发现。"]
 			id: "432FF7D115B1787E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

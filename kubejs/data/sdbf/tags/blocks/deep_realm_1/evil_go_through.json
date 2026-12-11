@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#sdbf:deep_realm_1/pillar_go_through",
+    "confluence:ebonstone",
+    "confluence:crimstone",
+    "confluence:ebonsand",
+    "confluence:crimsand"
+  ]
+}

@@ -28,19 +28,19 @@
 			id: "7C48B81FBD30D5C5"
 			linked_quest: "43814CD64A8A40D8"
 			x: 3.0d
-			y: 21.0d
+			y: 12.5d
 		}
 		{
 			id: "2922B3A77DB04B0F"
 			linked_quest: "7189FD671A20C21B"
 			x: 6.0d
-			y: 21.0d
+			y: 12.5d
 		}
 		{
 			id: "48FE60388DAB5CBA"
 			linked_quest: "090FE47DAB5A7A55"
-			x: 9.0d
-			y: 21.0d
+			x: 6.0d
+			y: 18.0d
 		}
 	]
 	quests: [
@@ -839,6 +839,7 @@
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
+			hide_dependent_lines: true
 			id: "32350C586E44B621"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -863,6 +864,7 @@
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
+			hide_dependent_lines: true
 			id: "4DAC91DFC5BC75EA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -923,6 +925,7 @@
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
+			hide_dependent_lines: true
 			id: "53C720E4E31F7FC8"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -935,6 +938,7 @@
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
+			hide_dependent_lines: true
 			id: "742BA9DD2E72FE99"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -947,6 +951,7 @@
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
+			hide_dependent_lines: true
 			id: "057731BFB5A678ED"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
