@@ -207,6 +207,9 @@
 				"使用&b宝石加工剂&r，让&b宝石&r显露出真实的样貌。"
 				""
 				"使用&b纸&r，让&b真实的宝石&r成为你的助力。"
+				""
+				"{\"text\":\"演示 · 从宝石到填充物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder deeprealm_4th:base_container\"}}"
+				"{\"text\":\"实操 · 加工宝石与装入躯体\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:astral_body\"}}"
 			]
 			hide_dependent_lines: true
 			id: "0DCACD0AACE10A1E"
@@ -230,6 +233,9 @@
 				"将&b星界躯体&r放上&b锻造皮革垫&r，与&b卢恩残片&r、&b神门残片&r等材料组合锻造。"
 				""
 				"躯体中已有的填充物会一并迁入。6×6 的密集格盘，四邻完整的格子更多。"
+				""
+				"{\"text\":\"演示 · 6×6 星界卢恩\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:astral_rune\"}}"
+				"{\"text\":\"实操 · 锻造星界卢恩\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:forge_astral_rune\"}}"
 			]
 			id: "07C0937F6FDE318B"
 			quest_enhance_disable_scroll_paging: false
@@ -250,6 +256,9 @@
 				"将&b星界躯体&r放上&b锻造皮革垫&r，与&b投影框架&r、&b透星片&r、&b神门残片&r等材料组合锻造。"
 				""
 				"躯体中已有的填充物会一并迁入。两条十格长轴加中央汇流区，适合直线与边界类填充物。"
+				""
+				"{\"text\":\"演示 · 双长轴星界框架\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:astral_frame\"}}"
+				"{\"text\":\"实操 · 锻造星界框架\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:forge_astral_frame\"}}"
 			]
 			id: "5DAF8DD2570465F3"
 			quest_enhance_disable_scroll_paging: false

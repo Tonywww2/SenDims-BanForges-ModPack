@@ -1,0 +1,76 @@
+{
+  "far": {
+    "status": {
+      "minecraft:full": 289
+    },
+    "total_starts": 3,
+    "ids": {
+      "confluence:mine_tunnels": 1,
+      "confluence:underground_cabins": 1,
+      "confluence:dungeon_altar": 1
+    }
+  },
+  "route": {
+    "status": {
+      "minecraft:full": 289
+    },
+    "total_starts": 20,
+    "ids": {
+      "apotheosis:tower_spruce": 1,
+      "minecraft:mineshaft": 2,
+      "confluence:underground_cabins": 5,
+      "sdbf:apron_1": 3,
+      "confluence:mine_tunnels": 1,
+      "confluence:glowing_mushroom_underground_cabins": 2,
+      "explorify:dark_forest_settlement": 1,
+      "terralith:underground/oak_cabin": 1,
+      "structory:abandoned_chapel": 1,
+      "confluence:dungeon_altar": 1,
+      "confluence:heaven_islands": 1,
+      "explorify:supply_cache/dark": 1
+    }
+  },
+  "far2": {
+    "status": {
+      "minecraft:full": 289
+    },
+    "total_starts": 7,
+    "ids": {
+      "underwater_village:temple_ruins": 1,
+      "underwater_village:temple": 1,
+      "minecraft:shipwreck": 1,
+      "minecraft:ruined_portal": 1,
+      "confluence:dungeon_altar": 1,
+      "minecraft:mineshaft": 1,
+      "sdbf:apron_1": 1
+    }
+  },
+  "batch": {
+    "status": {
+      "minecraft:full": 1089
+    },
+    "total_starts": 60,
+    "ids": {
+      "sdbf:apron_1": 5,
+      "confluence:dungeon_altar": 2,
+      "confluence:shimmer_lake": 1,
+      "confluence:marble_cave": 1,
+      "dungeons_arise:bathhouse": 1,
+      "apotheosis:tower_spruce": 1,
+      "confluence:spider_nest": 3,
+      "minecraft:mineshaft": 2,
+      "ati_structures:underwater_dungeon": 2,
+      "confluence:underground_cabins": 19,
+      "terralith:underground/mining_outpost": 1,
+      "ati_structures:underground_monument": 1,
+      "dungeons_arise:mining_system": 1,
+      "terralith:rubble_taiga": 1,
+      "confluence:ice_underground_cabins": 11,
+      "confluence:mine_tunnels": 3,
+      "confluence:enchanted_sword_shrine": 2,
+      "sgjourney:cartouche/stone_cartouche_monument": 1,
+      "aether:ruined_portal": 1,
+      "minecraft:village_snowy": 1
+    }
+  }
+}

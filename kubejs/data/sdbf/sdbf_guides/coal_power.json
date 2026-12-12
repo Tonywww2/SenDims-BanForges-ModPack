@@ -1,0 +1,112 @@
+{
+  "title": {
+    "zh_cn": "发电与充电槽",
+    "en_us": "Generating and charging"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "open",
+      "text": {
+        "zh_cn": "打开 Ad Astra 的燃煤发电机。",
+        "en_us": "Open the Ad Astra Coal Generator."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:generator"
+      },
+      "anchor": "block:ad_astra:coal_generator"
+    },
+    {
+      "id": "fuel",
+      "text": {
+        "zh_cn": "放煤或木炭到燃料槽。已经开始燃烧可继续。　已核对可按 →",
+        "en_us": "Add coal or charcoal to the fuel slot. Continue if already burning.  → if checked"
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:generator"
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "slot_item",
+                    "slot": 1,
+                    "item": "minecraft:coal"
+                  },
+                  {
+                    "type": "slot_item",
+                    "slot": 1,
+                    "item": "minecraft:charcoal"
+                  }
+                ]
+              },
+              {
+                "type": "key",
+                "key": "key.keyboard.right"
+              }
+            ]
+          }
+        ]
+      },
+      "anchor": "slot:1",
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:generator"
+      }
+    },
+    {
+      "id": "charge",
+      "text": {
+        "zh_cn": "把可充电物品放在充电槽，例如扫描器。只给相邻机器供电可跳过。　已核对可按 →",
+        "en_us": "Put a rechargeable item such as a scanner in the charging slot, or power an adjacent machine.  → if checked"
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:generator"
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "slot_item",
+                "slot": 0,
+                "item": "*"
+              },
+              {
+                "type": "key",
+                "key": "key.keyboard.right"
+              }
+            ]
+          }
+        ]
+      },
+      "anchor": "slot:0",
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:generator"
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "看电量是否上升。取回充好电的物品，或把电力送往高炉。",
+        "en_us": "Watch the energy bar rise. Collect your item or supply the furnace."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

@@ -358,6 +358,9 @@
 				"初期的压缩铁锭只能通过引爆土星环合金锭获得，之后可以通过压力室合成。"
 				""
 				"&m或者？&r"
+				""
+				"{\"text\":\"演示 · 压缩铁与压力室\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder pneumaticcraft:ingot_iron_compressed\"}}"
+				"{\"text\":\"实操 · 压力室加工压缩铁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:pressure_steel\"}}"
 			]
 			hide_dependent_lines: true
 			id: "6E5EFB146C17C916"

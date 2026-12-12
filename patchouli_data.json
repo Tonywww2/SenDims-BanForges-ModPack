@@ -2,6 +2,13 @@
   "bookGuiScale": 0,
   "clickedVisualize": true,
   "bookData": {
+    "apotheosis:apoth_chronicle": {
+      "viewedEntries": [
+        "apotheosis:enchanting/utility/cobwebs"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
     "last_smith:smith_guide": {
       "viewedEntries": [
         "last_smith:category_1/page_4"

@@ -1,0 +1,53 @@
+// Sample only chunks already present on the client. getChunk(...,false) never requests missing chunks.
+let scTick=0, scHadError=false, scFull=null, scFrame=-1, scTarget='', scFlags={}, scRing=[]
+ClientEvents.tick(event=>{
+    if (++scTick % 5) return
+    let mc=Java.loadClass('net.minecraft.client.Minecraft').getInstance()
+    let req=JsonIO.read('mem-ctl.json')
+    if (!req) return
+    let action=String(req.action)
+    if (action === 'stop') {mc.stop();return}
+    if (!mc.player || !mc.level) return
+    if (mc.screen && !mc.getOverlay()) mc.setScreen(null)
+    try {
+        if (action !== scTarget) {scTarget=action;scFlags={};scRing=[]}
+        let source=mc.level.getChunkSource()
+        let data={action:action,now:Date.now(),tick:scTick,x:Number(mc.player.x),z:Number(mc.player.z),count:Number(source.getLoadedChunksCount()),fps:Number(mc.getFps())}
+        if (!scHadError && (action==='home'||action==='far'||action==='route'||action==='far2') && Math.abs(data.x-Number(req.x))<2 && Math.abs(data.z-Number(req.z))<2) {
+            try {
+                if(!scFull) scFull = Java.loadClass('net.minecraft.world.level.chunk.ChunkStatus').FULL
+                let ox=Math.floor(Number(req.x)/16), oz=Math.floor(Number(req.z)/16)
+                if(source.getChunk(ox+10000,oz+10000,scFull,false)!=null) throw new Error('Unloaded sentinel failed')
+                let core=0, n=0
+                for(let x=-8;x<=8;x++) for(let z=-8;z<=8;z++){
+                    if(source.getChunk(ox+x,oz+z,scFull,false)!=null){
+                        n++
+                        if(Math.abs(x)<=2 && Math.abs(z)<=2) core++
+                    }
+                }
+                data.core=core; data.square=n
+                if(!scFlags.pos) scFlags.pos=data.now
+                if(core===25 && !scFlags.core) scFlags.core=data.now
+                if(n>=275 && !scFlags.p95) scFlags.p95=data.now
+                if(n===289 && !scFlags.done) scFlags.done=data.now
+            }catch(e){scHadError=true; JsonIO.write('square-error.json',{e:String(e)})}
+        }
+        data.flags=scFlags
+        try {
+            let timer=mc.getFrameTimer(), end=Number(timer.getLogEnd()), logs=timer.getLog()
+            if(scFrame<0) scFrame=end
+            let total=0,slow=0,worst=0
+            while(scFrame!==end && total<logs.length){
+                let dt=Number(logs[scFrame])/1000000
+                total++
+                if(dt>50) slow++
+                if(dt>worst) worst=dt
+                scFrame=(scFrame+1)%logs.length
+            }
+            scRing.push([data.now,total,slow,worst])
+            if(scRing.length>10)scRing.shift()
+            data.frames=scRing
+        }catch(ignored){}
+        JsonIO.write('mem-client.json',data)
+    }catch(e){JsonIO.write('client-error.json',{e:String(e)})}
+})

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "roots-paths.txt",
+    "realRoots": false,
+    "skipField": null,
+    "found": 15,
+    "missing": 0
+  },
+  {
+    "file": "roots-real.txt",
+    "realRoots": true,
+    "skipField": null,
+    "found": 15,
+    "missing": 0
+  },
+  {
+    "file": "roots-skip.txt",
+    "realRoots": false,
+    "skipField": "PlayerGeoAnimatable\\.reloadCallbacks$|GeckoLibNetwork\\.SYNCED_ANIMATABLES$|AnvilHelper\\.ANVIL_MENU$|BiomeBlendCalculator\\.original$",
+    "found": 15,
+    "missing": 0
+  },
+  {
+    "file": "roots-skip2.txt",
+    "realRoots": false,
+    "skipField": "PlayerGeoAnimatable\\.reloadCallbacks$|GeckoLibNetwork\\.SYNCED_ANIMATABLES$|AnvilHelper\\.ANVIL_MENU$|BiomeBlendCalculator\\.original$|GeckoLibHelper\\.runners$",
+    "found": 5,
+    "missing": 10
+  },
+  {
+    "file": "roots-skip3.txt",
+    "realRoots": false,
+    "skipField": "PlayerGeoAnimatable\\.reloadCallbacks$|GeckoLibNetwork\\.SYNCED_ANIMATABLES$|AnvilHelper\\.ANVIL_MENU$|BiomeBlendCalculator\\.original$|GeckoLibHelper\\.runners$|GrindstoneHelper\\.GRINDSTONE_MENU$",
+    "found": 5,
+    "missing": 10
+  },
+  {
+    "file": "roots-skip4.txt",
+    "realRoots": false,
+    "skipField": "PlayerGeoAnimatable\\.reloadCallbacks$|GeckoLibNetwork\\.SYNCED_ANIMATABLES$|AnvilHelper\\.ANVIL_MENU$|BiomeBlendCalculator\\.original$|GeckoLibHelper\\.runners$|GrindstoneHelper\\.GRINDSTONE_MENU$|RecipeTransferManager\\.unsupportedContainers$",
+    "found": 3,
+    "missing": 12
+  }
+]

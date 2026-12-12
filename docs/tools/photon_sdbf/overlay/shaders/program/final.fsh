@@ -340,6 +340,16 @@ void main() {
 
 #include "/include/buffers.glsl"
 
+// SDBF: normals use XY. Specular data, parallax shadows and TAAU need Z/W.
+// Keep the original layout for external renderers and all stock entry points.
+#if defined SDBF_FOLDER && !defined SPECULAR_MAPPING && !defined TAAU \
+    && !(defined POM && defined POM_SHADOW) && !defined LOD_MOD_ACTIVE \
+    && !defined COLORWHEEL && !defined PHOTONICS_IN_USE
+/*
+const int colortex2Format = RG16;
+*/
+#endif
+
 #if defined SDBF_FOLDER
 // SDBF：每帧把 gbuffer 0 清零，deferred 用它判断像素上有没有不透明表面
 // （见 include/sdbf/opaque_depth.glsl）。写在 buffers.glsl 之后，Iris 取后出现的设置

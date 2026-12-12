@@ -1,0 +1,72 @@
+{
+  "title": {
+    "zh_cn": "蜂王的召唤条件",
+    "en_us": "Summoning Queen Bee"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "prepare",
+      "text": {
+        "zh_cn": "在重型工作台合成憎恶之蜂并手持。　已核对可按 →",
+        "en_us": "Craft an Abeemination at a Heavy Work Bench and hold it.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "holding",
+            "item": "confluence:abeemination"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "place",
+      "text": {
+        "zh_cn": "进入深境一层，找到繁茂洞穴。",
+        "en_us": "Find a lush cave in Deep Realm I."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:deep_one"
+      }
+    },
+    {
+      "id": "use",
+      "text": {
+        "zh_cn": "进入深境一层，找到繁茂洞穴。确认位置并准备好后按 {bind:key.use}。　已核对可按 →",
+        "en_us": "Find a lush cave in Deep Realm I. Press {bind:key.use} when ready.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "key",
+            "key": "key.use"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "探索丛林蜂巢时也可能遇到蜂王。",
+        "en_us": "You can also encounter her in a jungle hive."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

@@ -6,5 +6,12 @@
   "tetra/schematic/double/shared_head/hone_pickaxe_tier_1.name": "Hone: Fine Pick Point",
   "tetra/schematic/double/shared_head/hone_pickaxe_tier_1.description": "Hone the module to increase mining efficiency by 3.",
   "tetra.improvement.stonecutter_hone/tier.name": "Hone: Fine Pick Point",
-  "tetra.improvement.stonecutter_hone/tier.description": "Increases mining efficiency by 3"
+  "tetra.improvement.stonecutter_hone/tier.description": "Increases mining efficiency by 3",
+  "tetra.tool.hammer_dig.craft_requirement": "Requires a tier %d hammer. Matching hammer heads grant one extra tier.",
+  "tetra.improvement.head_hone/hammer_tier.name": "Hone: Refined Hammer Head",
+  "tetra.improvement.head_hone/hammer_tier.description": "Adds 50 maximum durability and 0.05 attack speed.",
+  "tetra/schematic/double/shared_head/hone_hammer_tier_1.name": "Hone: Refined Hammer Head",
+  "tetra/schematic/double/shared_head/hone_hammer_tier_1.description": "Hone the hammer head to add 50 maximum durability and 0.05 attack speed.",
+  "tetra/schematic/double/basic_hammer/basic_hammer.description": "Craft a hammer head from wood, stone, metal or gems for crafting and salvaging.\n\nEach head is one tier below its material. Two identical hammer heads restore the full tier. With different heads, the higher hammer tier applies.\n\nMatching stone, iron and diamond heads give tiers 3, 4 and 5 respectively.",
+  "tetra.module.double/basic_hammer.description": "Each hammer head is one tier below its material. Matching hammer heads restore the full tier.\n\nA socketed Nether Star grants hammers an extra 100 maximum durability and 0.1 attack speed."
 }

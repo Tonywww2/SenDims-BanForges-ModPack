@@ -232,7 +232,11 @@
 		}
 		{
 			dependencies: ["6130B752208314B7"]
-			description: ["消耗能量或者网络中的能量，通过压印的方式加工物品。"]
+			description: [
+				"消耗能量或者网络中的能量，通过压印的方式加工物品。"
+				""
+				"{\"text\":\"实操 · 压印器的输入与输出\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:inscriber\"}}"
+			]
 			id: "2C5FD8E929D9EFE2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -323,6 +327,8 @@
 				"使用&b逻辑线缆&r和&b物品接口&r将容器（箱子等）连接起来，就可以使用&b存储终端&r访问了。"
 				""
 				"提示：&b存储终端&r拥有两种合成方法，其中一种可以在游戏的早期制作。"
+				""
+				"{\"text\":\"演示 · 物品接口、线缆和存储终端\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder integratedterminals:part_terminal_storage\"}}"
 			]
 			id: "54651F3B69334CF1"
 			quest_enhance_disable_scroll_paging: false
@@ -1068,6 +1074,8 @@
 				"使用红石火把和木桶合成。"
 				""
 				"可以使用铜、铁、金、钻石等材料升级。"
+				""
+				"{\"text\":\"实操 · 制作与升级精妙木桶\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:storage_barrel\"}}"
 			]
 			id: "65DE58C03568F5D7"
 			quest_enhance_disable_scroll_paging: false
@@ -1107,6 +1115,8 @@
 				"使用红石火把和箱子合成。"
 				""
 				"可以使用铜、铁、金、钻石等材料升级。"
+				""
+				"{\"text\":\"实操 · 制作与升级精妙箱子\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:storage_chest\"}}"
 			]
 			id: "0E2694C5E6E1B504"
 			quest_enhance_disable_scroll_paging: false
@@ -1144,6 +1154,8 @@
 				"能量单元除了可以放置在世界中存取能量以外，还可以将其放置于背包中充能护甲与手中的物品！"
 				""
 				"手持能量单元对着空气潜行+右键就可以切换模式。"
+				""
+				"{\"text\":\"实操 · 切换能量电池模式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:portable_power\"}}"
 			]
 			id: "4DD041FA7A7FC14D"
 			quest_enhance_disable_scroll_paging: false
@@ -1196,6 +1208,9 @@
 				""
 				"&e终端：&rME终端是最基础的访问终端，玩家可以从中访问AE网络中的存储内容。"
 				"ME合成终端还拥有一个工作台，可以帮助你更快捷的合成。"
+				""
+				"{\"text\":\"演示 · 最小 ME 仓储网络\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ae2:storage_bus\"}}"
+				"{\"text\":\"实操 · 验证 ME 网络读写\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:ae_access\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "566E7823AD05EC32"

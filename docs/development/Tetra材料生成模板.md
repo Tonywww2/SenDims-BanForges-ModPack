@@ -37,7 +37,7 @@ tetraMaterialBuilder(event, "material_id")
   - 稀有材料：80-120
   - 珍贵材料：120-160
 - `setToolLevel(数值|字符串)` - 工具等级
-  - 数字：0-4
+  - 前期材料按实际等级填写数字，石、铁、钻石、下界合金分别为 3、4、5、6。锤头和镐头共用此值。
   - 阶段 3–5 的材料（s3、s4、s5 和按阶段参数建的异格材料）不要写这一项，按阶段自动定为叶绿、丛林、夜明档，写数字也不生效，见 `挖掘等级重设计-2026-12-09.md`
 - `setToolEfficiency(数值)` - 工具效率（3-8）
   - 低效材料：1-3
@@ -64,7 +64,7 @@ tetraMaterialBuilder(event, "material_id")
   - 如果没有提供来源的id，则填入一个注释：addItemMaterial(/** 材料ID */)
 
 ### 8. 工具要求
-- `setRequiredTool("hammer_dig", 1)` - 固定值
+- `setRequiredTool("hammer_dig", 1)` 指定起始要求。凡是设置了锤子要求的材料，无论能否用作锤头，都会按工具等级提高基础加工要求。单独指定的更高值会保留。只需要裁切或无需工具时，省略该调用。详见[锤子等级与加工要求](挖掘等级重设计-2026-12-09.md)。
 
 ### 9. 特殊属性
 - addAttributes("属性ID", 数值)

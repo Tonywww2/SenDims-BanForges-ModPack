@@ -43,7 +43,6 @@ def _():
 @reg('item/omni_bio_09','烹饪构件')
 def _():
     c=I('SLICES',['cook'],extra={'x':('sear',2)})
-    for row,pts in ((0,[(9,0),(10,1)]),(1,[(12,0)])): pass
     H(c,[(1,4),(2,3),(1,2),(4,2),(5,1),(4,0)],'eef1ee')
     H(c,[(2,2),(5,0)],'c9cfcc')
     return fin(c)

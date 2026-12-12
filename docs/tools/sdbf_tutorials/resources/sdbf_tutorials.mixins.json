@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.tonywww.sdbftutorials.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["GuideLifecycle", "GuideStart"],
+  "client": ["LessonText", "StepAccess", "NetworkView", "ContainerMarker", "GuidePause", "HideGuide"],
+  "injectors": { "defaultRequire": 1 }
+}

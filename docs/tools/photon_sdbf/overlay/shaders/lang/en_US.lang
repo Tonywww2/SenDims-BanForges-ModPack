@@ -1,0 +1,9 @@
+screen.generated_normals = Generated Normal Settings
+option.GENERATED_NORMALS = Generated Normals
+option.GENERATED_NORMALS.comment = Derive relief from the base texture without a PBR resource pack. Enable Normal Mapping to give resource pack normals priority.
+option.GENERATED_NORMAL_MULT = Generated Normal Strength
+option.GENERATED_NORMAL_MULT.comment = Higher values give texture edges more relief. The default is 100.
+option.GENERATED_NORMAL_RES = Generated Normal Resolution
+option.GENERATED_NORMAL_RES.comment = Higher values produce finer bevels. Try 128 for vanilla 16× textures.
+option.GENERATED_NORMAL_ENTITIES = Entities and Held Items
+option.GENERATED_NORMAL_ENTITIES.comment = Generate normals for mobs and first-person items. Player models, including YSM, are excluded.

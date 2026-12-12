@@ -1,0 +1,119 @@
+TARGET net.minecraft.client.player.LocalPlayer@id001 (1 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91075_ -> net.minecraft.client.player.LocalPlayer@id001
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id003 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [1078] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id058
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id059
+   .animatable -> com.benji.netherman.entity.GhastlyEntity@id060
+   .f_19853_ -> net.minecraft.client.multiplayer.ClientLevel@id003
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id010 (1 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91073_ -> net.minecraft.client.multiplayer.ClientLevel@id010
+
+TARGET net.irisshaders.iris.pipeline.IrisRenderingPipeline@id011 (1 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class net.irisshaders.iris.compat.flywheel.IrisFlwPrograms@id012
+   .static owner -> net.irisshaders.iris.pipeline.IrisRenderingPipeline@id011
+
+TARGET net.minecraft.client.player.LocalPlayer@id013 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [516] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id061
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id062
+   .animatable -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id063
+   .player -> net.minecraft.client.player.LocalPlayer@id013
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id016 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [517] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id064
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id065
+   .animatable -> org.confluence.mod.common.entity.npc.SimpleNPC@id066
+   .f_19853_ -> net.minecraft.client.multiplayer.ClientLevel@id016
+
+TARGET net.minecraft.client.player.LocalPlayer@id017 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [885] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id067
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id068
+   .animatable -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id022
+   .player -> net.minecraft.client.player.LocalPlayer@id017
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id023 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [889] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id069
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id070
+   .animatable -> org.confluence.mod.common.block.natural.LifeCrystalBlock$BEntity@id071
+   .f_58857_ -> net.minecraft.client.multiplayer.ClientLevel@id023
+
+TARGET net.minecraft.client.player.LocalPlayer@id028 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [1074] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id072
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id073
+   .animatable -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id030
+   .player -> net.minecraft.client.player.LocalPlayer@id028
+
+TARGET net.minecraft.client.player.LocalPlayer@id031 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [995] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id074
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id075
+   .animatable -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id033
+   .player -> net.minecraft.client.player.LocalPlayer@id031
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id034 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [996] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id076
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id077
+   .animatable -> org.confluence.mod.common.block.natural.LifeCrystalBlock$BEntity@id078
+   .f_58857_ -> net.minecraft.client.multiplayer.ClientLevel@id034
+
+TARGET net.minecraft.client.player.LocalPlayer@id036 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [974] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id079
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id080
+   .animatable -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id038
+   .player -> net.minecraft.client.player.LocalPlayer@id036
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id039 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [975] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id052
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id053
+   .animatable -> com.benji.netherman.entity.GhastlyEntity@id054
+   .f_19853_ -> net.minecraft.client.multiplayer.ClientLevel@id039
+
+TARGET net.minecraft.client.player.LocalPlayer@id040 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [830] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id081
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id082
+   .animatable -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id042
+   .player -> net.minecraft.client.player.LocalPlayer@id040
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id043 (6 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [831] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id055
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id056
+   .animatable -> com.benji.netherman.entity.GhastlyEntity@id057
+   .f_19853_ -> net.minecraft.client.multiplayer.ClientLevel@id043

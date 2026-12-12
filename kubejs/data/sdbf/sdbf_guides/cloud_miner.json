@@ -1,0 +1,90 @@
+{
+  "title": {
+    "zh_cn": "登云寻找巨人矿工",
+    "en_us": "Reaching the Giant Miner"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "arrive",
+      "text": {
+        "zh_cn": "进入暮色森林。",
+        "en_us": "Enter Twilight Forest."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:twilight"
+      }
+    },
+    {
+      "id": "beans",
+      "text": {
+        "zh_cn": "从巨魔或宝箱取得魔豆，在云下肥沃泥土上种植。　已核对可按 →",
+        "en_us": "Find beans on trolls or in chests. Plant in Uberous Soil below a cloud.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "has_item",
+                "item": "twilightforest:magic_beans"
+              },
+              {
+                "type": "has_item",
+                "item": "twilightforest:giant_pickaxe"
+              }
+            ]
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "block:twilightforest:uberous_soil"
+    },
+    {
+      "id": "climb",
+      "text": {
+        "zh_cn": "沿豆茎登上云上楼阁，击败巨人矿工，拾取巨人镐。　已核对可按 →",
+        "en_us": "Climb the stalk to the cloud cottage. Defeat the Giant Miner and pick up his pickaxe.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "has_item",
+                "item": "twilightforest:giant_pickaxe"
+              },
+              {
+                "type": "advancement",
+                "id": "twilightforest:giants"
+              }
+            ]
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "留好巨人镐，下一步要用它制作迷宫破坏者。",
+        "en_us": "Keep the Giant’s Pickaxe for the Mazebreaker."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

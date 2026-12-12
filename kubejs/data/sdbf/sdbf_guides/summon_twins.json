@@ -1,0 +1,92 @@
+{
+  "title": {
+    "zh_cn": "双子魔眼的召唤条件",
+    "en_us": "Summoning The Twins"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "prepare",
+      "text": {
+        "zh_cn": "在秘银砧或山铜砧合成「灯塔」装置并手持。　已核对可按 →",
+        "en_us": "Craft and hold the Dual Flash Lighthouse at a hardmode anvil.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "holding",
+            "item": "confluence:dual_flash_lighthouse"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "place",
+      "text": {
+        "zh_cn": "进入深境二层，留出移动空间。",
+        "en_us": "Go to Deep Realm II and leave room to move."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:deep_two"
+      }
+    },
+    {
+      "id": "time",
+      "text": {
+        "zh_cn": "需要夜间。等天黑再准备召唤。　已核对可按 →",
+        "en_us": "Wait until night before summoning.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:night"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "use",
+      "text": {
+        "zh_cn": "进入深境二层，留出移动空间。确认位置并准备好后按 {bind:key.use}。　已核对可按 →",
+        "en_us": "Go to Deep Realm II and leave room to move. Press {bind:key.use} when ready.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "key",
+            "key": "key.use"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "激光眼与魔焰眼都要击败，再收集神圣锭和视域之魂。",
+        "en_us": "Defeat both eyes and collect Hallowed Bars and Souls of Sight."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

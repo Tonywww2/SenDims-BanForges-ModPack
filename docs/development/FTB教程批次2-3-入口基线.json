@@ -1,0 +1,1203 @@
+{
+  "release": "sdbf_tutorials-1.0.0",
+  "quests": [
+    {
+      "batch": 2,
+      "id": "630C033031F00877",
+      "chapter": "begin",
+      "title": "采集资源",
+      "topic": "第一棵树与空岛采集",
+      "before": [
+        "这看岛起来有点小，不过还是有少量资源的",
+        "",
+        "竹子可以分解成竹材，但不要一次性用完哦，记得补种！"
+      ],
+      "quest_sha256": "af0991e8924050c2af93617a3171fcf0517767a1798b4ea4fc605bd0c5c81363",
+      "links": [
+        "/sdbfguide open sdbf:island_harvest"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "10556FC86F67F1AD",
+      "chapter": "begin",
+      "title": "向导",
+      "topic": "泰拉城镇、住房与钱币",
+      "before": [
+        "·进入主世界时出现在附近",
+        "·右键对话",
+        "·住所的要求见「泰拉指南」"
+      ],
+      "quest_sha256": "68fb7d92d416bfd0fb6429660b77bfbc4eca5c817b232da23ff980e963422a19",
+      "links": [
+        "/ponder confluence:guide_spawn_egg",
+        "/sdbfguide open sdbf:town_guide"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "5142DCD34AFA1CC0",
+      "chapter": "begin",
+      "title": "盆栽盆",
+      "topic": "盆栽自动伐木",
+      "before": [
+        "往盆栽盆中放入&b斧头&r后，可以全自动砍伐（直到斧头损坏）。",
+        "放入&b漏斗&r后，可以将产物自动输出到下方的容器之中（箱子）。"
+      ],
+      "quest_sha256": "2fdaa4c0eb7cb6c4f717b92516313a242bb11324570cd051188001cc0d4d4a12",
+      "links": [
+        "/ponder bonsaitrees3:bonsaipot"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "6E4D6662243ED7F6",
+      "chapter": "begin",
+      "title": "简易村民",
+      "topic": "村民收纳、交易与繁殖",
+      "before": [
+        "&e&l蹲下身右键村民即可拿起，压榨奸商！&r",
+        "",
+        "这是前期获得&a绿宝石&r与&d附魔书&r的最好方法",
+        "",
+        "&b绿宝石象征幸运，以其为材料的工具自带时运效果！"
+      ],
+      "quest_sha256": "20c619ab1c2cd9a6346fba3e539ae85c62f71079a9046e135938b3acf960dca8",
+      "links": [
+        "/ponder easy_villagers:villager",
+        "/sdbfguide open sdbf:villager_pickup"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "03324A922C738F3E",
+      "chapter": "begin",
+      "title": "村民交易所",
+      "topic": "村民收纳、交易与繁殖",
+      "before": [
+        "C键刷新交易",
+        "制箭师可以木棍换绿宝石",
+        "图书管理员交换附魔书"
+      ],
+      "quest_sha256": "3dc25d9dcfa1bf30458c0245b8c6a52f063b2b26742621d02901aada0b598eb9",
+      "links": [
+        "/ponder easy_villagers:trader",
+        "/sdbfguide open sdbf:trade_cycle"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "6A7DADE65BB55882",
+      "chapter": "begin",
+      "title": "繁殖所",
+      "topic": "村民收纳、交易与繁殖",
+      "before": [
+        "放入食物后就会开始繁衍村民",
+        "",
+        "&m感觉不如直接去拐卖"
+      ],
+      "quest_sha256": "d53d1ca54450e9149e724720a41492adfd4adec7de7a9f3ffcef1b19fd2e896a",
+      "links": [
+        "/ponder easy_villagers:breeder",
+        "/sdbfguide open sdbf:breeder"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "1CABE32AC23C7BDE",
+      "chapter": "begin",
+      "title": "烤豆腐块",
+      "topic": "豆腐压制与开局材料",
+      "before": [
+        "使用一个任意的种子、一个苔藓块、一个苔藓复合圆石，可以制作一块苔藓毛豆石豆腐块。",
+        "",
+        "可以在熔炉内将苔藓毛豆石豆腐块烧制成烤豆腐块。"
+      ],
+      "quest_sha256": "020db6cc77054696efc6c88804958168a06ad6a012748dd3fed91a83cf3c2637",
+      "links": [
+        "/sdbfguide open sdbf:grilled_tofu"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "3CE4450A5B3933BB",
+      "chapter": "begin",
+      "title": "深境证章省流",
+      "topic": "深境证章填充与突破",
+      "before": [
+        "TL;DR",
+        "",
+        "&b深境证章&r除了用于进入深境一层以外，还是本整合包&b最为重要的饰品&r。",
+        "",
+        "通过持续的使用材料强化它，可以为你提供&a巨额的基础生命值&r与大量的拔刀剑增伤。",
+        "",
+        "如果你发现怪物的伤害过高了，&a请优先强化深境证章&r。"
+      ],
+      "quest_sha256": "53fa22e9e469a7e7b36cc878a584d6ed51d1e32bd2bb845ea4715c16a690f5ad",
+      "links": [
+        "/sdbfguide open sdbf:certificate_basics"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "032BDE012A2E0222",
+      "chapter": "begin",
+      "title": "苔藓毛豆石豆腐块",
+      "topic": "豆腐压制与开局材料",
+      "before": [
+        "使用一个任意的种子、一个苔藓块、一个苔藓复合圆石，可以制作一块苔藓毛豆石豆腐块。",
+        "",
+        "可以在熔炉内将苔藓毛豆石豆腐块烧制成烤豆腐块。",
+        "",
+        "&b提示：对着苔藓块使用骨粉可以让苔藓块长草。&r"
+      ],
+      "quest_sha256": "afd782026802ae9c5e8301a7f8f0feec17c5ed0296dd63d30eb3e89a90154c09",
+      "links": [
+        "/sdbfguide open sdbf:moss_tofu"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "2BF3D5C780608F8D",
+      "chapter": "begin",
+      "title": "工业平台",
+      "topic": "工业平台扩建",
+      "before": [
+        "哪怕有建筑手杖，扩建空岛还是太慢太累了。",
+        "现在，你可以使用&b工业平台&r方块来快速扩建！",
+        "",
+        "你可以使用一个破碎的耀魂兑换一个&e样品&r。",
+        "",
+        "将&b工业平台&r方块放置在地上，然后使用&b木棍&r或&b扳手&r右击/潜行右击调整模式，最后使用&b石头类&r方块右击它，就可以快速的构建平台了！",
+        "",
+        "&c注意&r：平台会生成在工业方块同一平面上，被替换的方块&c将会被破坏&r！",
+        "棋盘格平台的厚度只有&b一层&r，而工业平台的厚度有&b六层&r，可以根据自己的喜好选择。",
+        "平台自带的光照&b可能不充足&r，请&c小心刷怪&r！"
+      ],
+      "quest_sha256": "c58faa9e2aa9fa96e6c6e1b0bed47d5a23d907e03b596f6c778871e22d699d43",
+      "links": [
+        "/ponder industrial_platform:industrial_platform"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "5AE24126BBBEAC66",
+      "chapter": "begin",
+      "title": "搜索附近容器的物品",
+      "topic": "任务书与附近容器搜索",
+      "before": [
+        "在背包内对着一种物品按y键时，会搜索玩家周围一定范围内的容器，然后将存在这种物品的容器标记。",
+        "",
+        "",
+        "{quest_enhance_gif:quest_enhance:textures/ftb/y_search.gif}"
+      ],
+      "quest_sha256": "fb97a4bfdb810f2fa9829dbef106614d5a88225c67370b26f822c17ee9ce6a27",
+      "links": [
+        "/sdbfguide open sdbf:find_items"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "6140B0BCEB7F9D64",
+      "chapter": "tofu",
+      "title": "豆腐世界",
+      "topic": "前两座传送平台",
+      "before": [
+        "使用&6烤豆腐块&r建造3x3平台，在中心放置&6苔藓块&r。",
+        "使用&6豆腐魔杖&r右键&6苔藓块&r激活传送。",
+        "",
+        "",
+        "注意：烤豆腐块可以使用特殊的配方合成。",
+        "",
+        "{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"
+      ],
+      "quest_sha256": "d6656cde3b451930fb120e778b60eb7cdfb437f5befaaea4d4b4fb121432db50",
+      "links": [
+        "/ponder tofucraft:tofustick"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "64402F8CC5046FCE",
+      "chapter": "tofu",
+      "title": "压制准备",
+      "topic": "豆腐压制与开局材料",
+      "before": [
+        "砍下一颗豆腐树，然后压制石豆腐块。",
+        "",
+        "如果你找不到&b石豆腐块&r，可以将&b嫩豆腐块&r或者&b豆腐块&r放入&b加工台&r锻打。"
+      ],
+      "quest_sha256": "5afee34ec13c0c471f43d5b8e8ed38d3a5734cc53dde7461eedf5ea67dc015b9",
+      "links": [
+        "/ponder tofucraft:blocktofuishi",
+        "/sdbfguide open sdbf:tofu_stone"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "3376AE50BC0EB9A5",
+      "chapter": "tofu",
+      "title": "钢豆腐",
+      "topic": "豆腐压制与开局材料",
+      "before": [
+        "将&b石豆腐块&r放入&b加工台&r锻打。"
+      ],
+      "quest_sha256": "fb6d5a4c63bb83bba08e6ec54d4939df14fced86f17761bf856d2657a396173f",
+      "links": [
+        "/ponder tofucraft:blocktofuishi",
+        "/sdbfguide open sdbf:tofu_metal"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "4BD7697D6D72D38E",
+      "chapter": "terra_guide",
+      "title": "泰拉指南",
+      "topic": "泰拉城镇、住房与钱币",
+      "before": [
+        "·汇流来世带来的城镇、钱币、提炼、微光和钓鱼系统",
+        "·本章节全部是可选内容"
+      ],
+      "quest_sha256": "4d8958e54ddcc7c7f114513cd3716c30a5577648f353ca5e9a2c013d9b876e69",
+      "links": [
+        "/ponder confluence:guide_spawn_egg",
+        "/sdbfguide open sdbf:terra_intro"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "34EDDB7717D6BF29",
+      "chapter": "terra_guide",
+      "title": "NPC 与住房",
+      "topic": "泰拉城镇、住房与钱币",
+      "before": [
+        "·NPC 要有空房才会搬来",
+        "·房屋要封闭，不能太小也不能太大（至少 3×3）",
+        "·要有椅子或床、桌子或工作台，光线足够亮",
+        "·满足条件的 NPC 会陆续入住"
+      ],
+      "quest_sha256": "1d6c014a5c3c4a9ede6ec048d07ec2f50e43a74bc420384faa736eb23d8d87c2",
+      "links": [
+        "/ponder confluence:guide_spawn_egg",
+        "/sdbfguide open sdbf:vacant_room"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "648E273207B99B82",
+      "chapter": "terra_guide",
+      "title": "商人",
+      "topic": "泰拉城镇、住房与钱币",
+      "before": [
+        "·身上和存钱罐里合计有 50 银币以上时搬来",
+        "·出售各种杂货"
+      ],
+      "quest_sha256": "b887de440b6f1ba7d2bc69e32b8573eb905f802ad69a13358338bb574c04ab79",
+      "links": [
+        "/sdbfguide open sdbf:town_merchant"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "26D28F622B03723C",
+      "chapter": "terra_guide",
+      "title": "护士",
+      "topic": "泰拉城镇、住房与钱币",
+      "before": [
+        "·商人在场、最大生命超过 20 时搬来",
+        "·花钱治疗"
+      ],
+      "quest_sha256": "1c36c0df5289e4ac5889d18a2bf4aee7840679d0869ede766b327c85029acb2f",
+      "links": [
+        "/sdbfguide open sdbf:town_nurse"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "37DACA7C9EDC5253",
+      "chapter": "terra_guide",
+      "title": "钱币",
+      "topic": "泰拉城镇、住房与钱币",
+      "before": [
+        "·铜币、银币、金币、铂金币，每级值 100 倍",
+        "·用于 NPC 商店和哥布林工匠的重铸"
+      ],
+      "quest_sha256": "3bb714951e037741ecef70fa8fc75268234a0187e5265c6abfb4c045f4c262cf",
+      "links": [
+        "/sdbfguide open sdbf:terra_coins"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "222077D4E6F647A3",
+      "chapter": "index",
+      "title": "任务信息",
+      "topic": "任务书与附近容器搜索",
+      "before": [
+        "",
+        "",
+        "{image:sdbf:textures/gui/task_info.png width:195 height:91 align:center}",
+        "",
+        "Ctrl+鼠标滚轮可以缩放任务视图的大小。"
+      ],
+      "quest_sha256": "3d0c18b34d74cc2d22c3fff6e07ebd64bb743ecc2a7fdb1243532b18ca3b385e",
+      "links": [
+        "/sdbfguide open sdbf:quest_book"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "2EA1B384A87A94DA",
+      "chapter": "slashblade",
+      "title": "行动力",
+      "topic": "拔刀行动力、首领与招架",
+      "before": [
+        "&l与其他&m世界&r的拔刀剑不同，这个&m世界&r中的拔刀剑拥有一些特性：",
+        "&r-&b特殊行动&r拥有一定的冷却时间；",
+        "-&bSA&r与部分可以&b招架&r的&b剑技&r会消耗&b行动力&r；",
+        "-&b特殊行动&r闪避成功可以恢复&e中等量&r的&b行动力&r；",
+        "-斩击命中首领可以恢复&e少量&r的&b行动力&r；",
+        "-成功&b招架&r首领的&b特殊攻击&r可以使首领&b失衡&r，大幅提高首领受到的伤害，并恢复一定血量；",
+        "",
+        "&lTL;DR",
+        "&r&c没有马娘之魂为你提供行动力你将寸步难行！&r",
+        "这个任务的奖励包含一个基础的马娘之魂。"
+      ],
+      "quest_sha256": "c71a071f84f7050836db954ea2da47a9d61fcb13561d20e1cf44f75dc8f3207d",
+      "links": [
+        "/sdbfguide open sdbf:blade_stamina"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "57C686A75E491E21",
+      "chapter": "slashblade",
+      "title": "首领",
+      "topic": "拔刀行动力、首领与招架",
+      "before": [
+        "除了一般的&m杂鱼&r小怪，一些怪群中会偶尔出现一些更加强大的个体——&b首领&r。",
+        "",
+        "&b首领&r拥有更高的属性，并且会使用&b特殊攻击&r。拥有红色特效的&b特殊攻击&r可以被一些特殊的&b剑技&r招架。",
+        "",
+        "&b首领&r拥有一些独特的掉落物，例如&c神话的宝石&r，若&b首领&r等级高的话还会&a额外掉宝石&r。",
+        "",
+        "在招架成功后，玩家会恢复大量的生命值，并且&b首领&r会进入硬直状态。&b首领&r在硬直期间受到的伤害&e大幅&r提升。"
+      ],
+      "quest_sha256": "6433683017f1e6b4296046772d518add7b55eef70f885f645118b46dc62e4d64",
+      "links": [
+        "/sdbfguide open sdbf:blade_leader"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "52998D003D502A8A",
+      "chapter": "slashblade",
+      "title": "招架",
+      "topic": "拔刀行动力、首领与招架",
+      "before": [
+        "当&b首领&r出现红色特效时，你可以通过使用一些特殊的&b剑技&r招架接下来的特殊攻击。",
+        "",
+        "可&b招架&r的&b剑技&r：",
+        "-上斩;",
+        "-迅冲斩；",
+        "",
+        "在招架成功后，玩家会恢复大量的生命值，并且&b首领&r会进入硬直状态。&b首领&r在硬直期间受到的伤害&e大幅&r提升。"
+      ],
+      "quest_sha256": "a808d24ac9d82459610dc206e506b0e6d3b4410d054e21d4d207b65842f145ba",
+      "links": [
+        "/sdbfguide open sdbf:blade_parry"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "1CFE15E293B7087E",
+      "chapter": "slashblade",
+      "title": "剑技",
+      "topic": "地面、空中连段与特殊剑技",
+      "before": [
+        "拔刀剑拥有一套类似于鬼泣的出招表，玩家可以通过操作打出不同的招式。"
+      ],
+      "quest_sha256": "cece1c8c18e290d25f63d51b4577a8b399dfdd7e14dc3bc3bfb4d589c12aab99",
+      "links": [
+        "/sdbfguide open sdbf:blade_moves"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "487B3101C7F7A60E",
+      "chapter": "slashblade",
+      "title": "连击A",
+      "topic": "地面、空中连段与特殊剑技",
+      "before": [
+        "连击A是地面连段的起点。",
+        "",
+        "第1-2次攻击为两下横向&e中伤害&r斩击。",
+        "第3次攻击为连续的两下纵向&e中伤害&r斩击。",
+        "第4次攻击为连续的两下斜下&e中伤害&r斩击。",
+        "",
+        "如果在第2次攻击后略微停顿，然后进行攻击，则会进入连击C。",
+        "如果在第3次攻击后略微停顿，然后进行攻击，则会进入连击B。",
+        "",
+        "如果当前拥有力量/饥饿等效果，或者通过其他方式进入强化状态，第4次攻击将会被强化为&e高伤害&r斩击，并且之后可以进行第5次攻击，进行三下&e高伤害&r的斩击。"
+      ],
+      "quest_sha256": "4ec7252aae9248939e549e8cec6a5f8f3c0933105a1b46c9221986f323a107cc",
+      "links": [
+        "/sdbfguide open sdbf:blade_combo_a"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "350841513657EC3F",
+      "chapter": "slashblade",
+      "title": "连击B",
+      "topic": "地面、空中连段与特殊剑技",
+      "before": [
+        "如果在第3次攻击后略微停顿，然后进行攻击，则会进入连击B。",
+        "",
+        "连击B会进行多段的&e中低伤害&r连斩，并且在结束后进行一次两下&e中低伤害&r斩击。",
+        "",
+        "你可以通过在连击B的斩击中有节奏的输入攻击指令，提高连击B的斩击次数。"
+      ],
+      "quest_sha256": "4ec1f20a05ed5544ad481b6c1a7427e4f6e4d0e9d2cba50f5cf84b3c129ec019",
+      "links": [
+        "/sdbfguide open sdbf:blade_combo_b"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "7AF2201386C6149A",
+      "chapter": "slashblade",
+      "title": "连击C",
+      "topic": "地面、空中连段与特殊剑技",
+      "before": [
+        "如果在连击A的第2次攻击后略微停顿，然后进行攻击，则会进入连击C。",
+        "",
+        "连击C的只有一段攻击，造成两下&e高伤害&r的斩击。"
+      ],
+      "quest_sha256": "9af24069e7ae4043f0812701755fb4f4ceac7e1b05e5d9bd012dbebdc26c50bf",
+      "links": [
+        "/sdbfguide open sdbf:blade_combo_c"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "68657E0627F9AD24",
+      "chapter": "slashblade",
+      "title": "特殊行动与幻影剑",
+      "topic": "特殊行动、幻影剑与 SA／SE",
+      "before": [
+        "特殊行动的默认按键为鼠标侧键-前，会消耗少量&b行动力&r，在不同的环境下有不同的表现：",
+        "·前/后/左/右移动+特殊行动：向一个方向闪避，闪避时玩家拥有一瞬间的无敌时间，期间若受到伤害则视为闪避成功，恢复&e中等量&r的&b行动力&r；",
+        "·前进+潜行+特殊移动：瞬移到当前锁定目标前上方，如果没有锁定，则跃起；",
+        "",
+        "幻影剑的默认按键为鼠标侧键-后，要求当前的刀拥有力量附魔，释放时会消耗耀魂值：",
+        "·幻影剑：射出一枚幻影剑；",
+        "·长按幻影剑：在玩家周围召唤圆阵幻影剑；",
+        "·前进+潜行+长按幻影剑：召唤急袭幻影剑，松开按键后射出；",
+        "·后退+潜行+长按幻影剑：在锁定目标周围召唤幻影剑环，一定时间后飞入目标并穿透；",
+        "·潜行+后退，然后潜行+前进+长按幻影剑：在锁定目标头顶召唤五月雨幻影剑，如果没有锁定，则在前方召唤；"
+      ],
+      "quest_sha256": "ade83ae8ca91c9961d65060317ffd064703ed8ed7b2215b48be5f691f9e0ab30",
+      "links": [
+        "/sdbfguide open sdbf:blade_phantom"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "6336CB1635142B6B",
+      "chapter": "slashblade",
+      "title": "SA与SE",
+      "topic": "特殊行动、幻影剑与 SA／SE",
+      "before": [
+        "SA：",
+        "·主动技能；",
+        "·每把刀只能同时拥有一个SA；",
+        "·绝大多数的SA的释放方式都是通过长按右键进行蓄力，当刀鞘亮起后再松开右键键进行释放；",
+        "·释放SA需要消耗行动力；",
+        "·可以对着在&b刀挂台&r上的刀，左键敲击拥有[这把刀拥有的满级附魔（原版等级上限）]的&b耀魂宝珠&r，复制SA；",
+        "",
+        "SE：",
+        "·被动技能；",
+        "·每把刀可以同时拥有若干个，每个SE拥有不同的效果与条件；",
+        "·绝大多数的SE无法复制/转移；",
+        "·如果SE可以被复制，对着在&b刀挂台&r上的刀，左键敲击拥有[这把刀拥有的满级附魔（原版等级上限）]的&b耀魂结晶&r，复制SE；"
+      ],
+      "quest_sha256": "5a1cc7218f544deccffcaa136250a971d66ec92471ccf6f5a58255095d486cc6",
+      "links": [
+        "/sdbfguide open sdbf:blade_arts"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "4A57E4499E188BD7",
+      "chapter": "slashblade",
+      "title": "无铭刀「木偶」",
+      "topic": "研究台、无名与泰拉刃",
+      "before": [
+        "在研究台上不断研发图纸便能进一步合成拔刀剑。"
+      ],
+      "quest_sha256": "d4fa34939bd0f74901a686ebbe87b7236cf3c6e247cf621bef365eddb90ff6a5",
+      "links": [
+        "/sdbfguide open sdbf:blade_research"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "2F8D98125FBF6D66",
+      "chapter": "slashblade",
+      "title": "特殊剑技",
+      "topic": "地面、空中连段与特殊剑技",
+      "before": [
+        "拔刀剑拥有3种特殊剑技：",
+        "",
+        "上斩：潜行+后退+攻击，进行一次可以挑飞并&b招架&r敌人的&e中伤害&r斩击，消耗中等量的行动力。在释放后保持攻击键按下一段时间，则可以越向空中。",
+        "",
+        "迅冲斩：潜行+前进+攻击，向前方突进，并进行若干次可以&b招架&r敌人的&e中伤害&r的斩击，消耗大量行动力。",
+        "升龙斩",
+        "",
+        "空坠斩：在空中时，潜行+后退+攻击，进行4次伤害不同的斩击。"
+      ],
+      "quest_sha256": "ce8e2c4259574acf52865796093ed03003ef3438d83d470d5f64d4f22fe87b11",
+      "links": [
+        "/sdbfguide open sdbf:blade_special"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "40DA4195E4CAFAFC",
+      "chapter": "slashblade",
+      "title": "空中连击",
+      "topic": "地面、空中连段与特殊剑技",
+      "before": [
+        "在空中时，玩家可以使用一套与地面连段相似的空中连击。",
+        "",
+        "空中连击A：",
+        "第1-2次攻击为&e中低伤害&r的快速斩击。",
+        "第3次攻击为两下&e中低伤害&r的快速斩击。",
+        "",
+        "如果在第2次攻击后略微停顿，然后进行攻击，则会进入空中连击B。",
+        "",
+        "空中连击B：",
+        "第1次攻击为两下&e中伤害&r的斩击。",
+        "第2次攻击为两下&e中伤害&r的斩击。"
+      ],
+      "quest_sha256": "3efb8102e7e8023142a5c4bec266f6dc0f319f9356b10488b65f043f5f5d28bc",
+      "links": [
+        "/sdbfguide open sdbf:blade_aerial"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "371880BF8A2A75FC",
+      "chapter": "slashblade",
+      "title": "无铭「无名」",
+      "topic": "研究台、无名与泰拉刃",
+      "before": [
+        "银纸竹光需要被折断。",
+        "",
+        "到这里才是自定义刀剑的开始！",
+        "&7&m并非只有这一种获取方式&r"
+      ],
+      "quest_sha256": "df2e33fccdbb1cc883ec4476845b3e571bacc2234bf360af627fa4baa4a1182b",
+      "links": [
+        "/sdbfguide open sdbf:nameless"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "07002AA10E040874",
+      "chapter": "slashblade",
+      "title": "无名的分支",
+      "topic": "研究台、无名与泰拉刃",
+      "before": [
+        "无名拥有大量的分支，你可以通过各各章节的任务或者JEI查询。",
+        "",
+        "&b提示：&r也可以使用两把封/印/妖刀（少部分的刀不行）合成无名，但是会清空数据。"
+      ],
+      "quest_sha256": "2e2932d5ff2bd79b85a91bda42adadaa296f36b50ef0b7d029c264b314cad8a9",
+      "links": [
+        "/sdbfguide open sdbf:nameless_paths"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "16583AEF17DC8460",
+      "chapter": "slashblade",
+      "title": "护甲与减伤",
+      "topic": "护甲、韧性与选招",
+      "before": [
+        "与原版&m那抽象&r的减伤算法不同，这个世界使用一种“减法公式”作为护甲减伤的基础：",
+        "&c最终受伤&r=&d原始受伤&r-(&a护甲&r*(1+(&b韧性&r*0.02)))",
+        "",
+        "最小的&c最终受伤&r值为0.5。",
+        "",
+        "保护系列附魔的减伤在护甲减伤计算之前计算，每级保护会提供1%的伤害减免（如果你全身有20级保护，就意味着你有25%的减伤）。",
+        "",
+        "这意味着，当你面对不同护甲的敌人时，不同的连击的输出效率也不同：",
+        "·面对低护甲敌人时，哪怕是低伤害倍率的攻击也可以打出较完整的伤害；",
+        "·面对高护甲的敌人时，低伤害的攻击可能会被大量减免，这时使用高伤害倍率的攻击会是更好的选择；",
+        "·当然，你也可以使用幻影剑或者部分SA造成魔法伤害，面对没有魔法抗性的敌人时，这将会是一个比较通用的选择；",
+        "",
+        "原版困难模式的50%怪物增伤已被移除。"
+      ],
+      "quest_sha256": "588c857357bf6a732de71bb29d9d6388e997f365161007db76c3592271b4230f",
+      "links": [
+        "/sdbfguide open sdbf:armor_math"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "4D2B780AFDAB523E",
+      "chapter": "slashblade",
+      "title": "破碎的耀魂",
+      "topic": "铁砧精炼与耀魂上限",
+      "before": [
+        "在铁砧上，可以将&a不同等级的耀魂&r敲入拔刀剑来提高&e锻造数&r，锻造越高武器伤害越高，每种耀魂的锻造上限也不同。"
+      ],
+      "quest_sha256": "b8a264a55d33a984280963dc05dcce8b01e6b168ca5a2a95f51dcff763b661ef",
+      "links": [
+        "/sdbfguide open sdbf:anvil_refine"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "4110B5547F5D8BD8",
+      "chapter": "slashblade",
+      "title": "SA复制",
+      "topic": "刀魂、萃魂和复制",
+      "before": [
+        "复制一把&b拔刀剑&r的&bSA&r：",
+        "1. 获得一个拥有&d附魔&r的&b耀魂宝珠&r",
+        "2. 确保拥有你希望复制的&bSA&r的&b拔刀剑&r拥有该&d附魔&r，并且该&d附魔&r至少达到原版等级上限",
+        "3. 将这把&b拔刀剑&r放置于任意的&b刀挂台&r上",
+        "4. 使用这个&b耀魂宝珠&r左键&b刀挂台&r",
+        "",
+        "注意：确保你使用的是耀魂宝珠，而不是耀魂铁锭"
+      ],
+      "quest_sha256": "cd95f27021ec43a0190889094ef4624f972044343459ad36c6491dbbc3fdec8f",
+      "links": [
+        "/ponder slashblade:proudsoul_sphere",
+        "/sdbfguide open sdbf:copy_sa"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "28AE103E3489DC0A",
+      "chapter": "slashblade",
+      "title": "SE复制",
+      "topic": "刀魂、萃魂和复制",
+      "before": [
+        "和复制&bSA&r类似，如果你希望复制&bSE&r，只需要使用&b耀魂结晶&r替代&b耀魂宝珠&r。",
+        "",
+        "注意：大多数的&bSE&r都无法被复制。"
+      ],
+      "quest_sha256": "fc2b8a95b0097994a46789c8234e10a95183e521e29cbee00081973e630c93b5",
+      "links": [
+        "/ponder slashblade:proudsoul_crystal",
+        "/sdbfguide open sdbf:copy_se"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "6FC818B20EEFCA21",
+      "chapter": "slashblade",
+      "title": "剑技绝艺总纲：SA复制",
+      "topic": "刀魂、萃魂和复制",
+      "before": [
+        "你可以使用&b剑技绝艺总纲&r+&b耀魂宝珠&r制作一个&b特殊的耀魂宝珠&r。",
+        "",
+        "将这个&b特殊的耀魂宝珠&r放入切石机内可以制作&b存储SA的耀魂宝珠&r。",
+        "",
+        "注意，只能制作&b剑技绝艺总纲&r已经吸收的&bSA&r。"
+      ],
+      "quest_sha256": "44b8a5f4cda0fb0c62313246d56cce050e75e1a62e1e180f14a05d026a347ba8",
+      "links": [
+        "/sdbfguide open sdbf:arts_manual"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "5EE24DB22B000D74",
+      "chapter": "slashblade",
+      "title": "「泰拉刃」研究笔记",
+      "topic": "研究台、无名与泰拉刃",
+      "before": [
+        "·在研究台研究&b泰拉刃&r得到，刀本身保留",
+        "·用来合成&b泰拉魔剑&r"
+      ],
+      "quest_sha256": "4e469aeab731930e3b0a0af54a811190afc887a87253d030e67a86bdb4740c5d",
+      "links": [
+        "/sdbfguide open sdbf:terra_blade_notes"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "2C21F5DDCC8B3890",
+      "chapter": "uma",
+      "title": "Umapyoi",
+      "topic": "马娘召唤、育成与技能",
+      "before": [
+        "马儿马儿蹦跳！",
+        "",
+        "培养马娘之魂可以在前期为你提供大量的属性加成！",
+        "但是在培养到大约&bUD&r评级之后，属性的成长速率就会变的微乎其微。",
+        "相比于属性，马娘之魂的技能也十分重要。",
+        "",
+        "简单来说，将马娘之魂培养到大约&bUD&r评级之后，同时如果技能组合适，继续培养马娘之魂的收益就会变的微乎其微。"
+      ],
+      "quest_sha256": "cbe829a1be519c1144a4b560f7e861e7ad3960be00b86caae9099b4bf219c456",
+      "links": [
+        "/sdbfguide open sdbf:uma_intro"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "7D818AD425FC2A9D",
+      "chapter": "uma",
+      "title": "银色马娘召唤基座",
+      "topic": "马娘召唤、育成与技能",
+      "before": [
+        "开始抽卡！",
+        "",
+        "用于抽取褪色马娘之魂，仅能抽到&b普通、金色稀有度。&r",
+        "",
+        "通过手持书 ，右键&a银色马娘召唤基座&r转变&e银色支援相册基座。&r"
+      ],
+      "quest_sha256": "c8d93316b4094ca2cadd31e17b53bf873fded2403874f30e64e192d162147b84",
+      "links": [
+        "/ponder umapyoi:silver_uma_pedestal",
+        "/sdbfguide open sdbf:uma_summon"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "5F0A0C96A6AD7CF1",
+      "chapter": "uma",
+      "title": "三女神像",
+      "topic": "马娘召唤、育成与技能",
+      "before": [
+        "放入顶端等待一段时间后，获得激活后的马娘之魂。",
+        "",
+        "通过置入两个&a马娘的意志&r于两侧槽位，作为因子继承的“父辈”。"
+      ],
+      "quest_sha256": "e4a30700e6492596aa36e3b43d2747b2d47ea7a32c5acdd24d5be034d6c92ded",
+      "links": [
+        "/ponder umapyoi:three_goddess",
+        "/sdbfguide open sdbf:uma_goddess"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "5F5FBCD93EB0B99C",
+      "chapter": "uma",
+      "title": "训练设施终端",
+      "topic": "马娘召唤、育成与技能",
+      "before": [
+        "将支援卡和马娘之魂放入槽位中，即会自动开始训练。",
+        "",
+        "训练的马娘之魂耐久度条降低至0时，无法再进行训练。"
+      ],
+      "quest_sha256": "2a10ad6cc3184fcb98db7eca3c1df3957e67aba4a22157289eb4717dc0b81159",
+      "links": [
+        "/sdbfguide open sdbf:uma_training"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "3B260E8BEBD4BE0D",
+      "chapter": "uma",
+      "title": "育成登记台",
+      "topic": "马娘召唤、育成与技能",
+      "before": [
+        "获取马娘魂，以及提供属性加成。",
+        "",
+        "&7tip：本格化后的马娘之魂将无法再通过任何途径提升属性和学习技能！"
+      ],
+      "quest_sha256": "053b87f3ae8e8847e836a65f16c8c8ed86e870480167dbee23610eeb4ed4d3c2",
+      "links": [
+        "/sdbfguide open sdbf:uma_finalize"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "560791FD0B56E4DC",
+      "chapter": "uma",
+      "title": "技能学习台",
+      "topic": "马娘召唤、育成与技能",
+      "before": [
+        "放入马娘之魂和技能书，智力达标即可学会。"
+      ],
+      "quest_sha256": "77880be4da4a75349a73b5756c1b234ec94ac3b5ee2e4a7bf3952e4a42f82a5f",
+      "links": [
+        "/sdbfguide open sdbf:uma_skill"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "318497B5AECDACE3",
+      "chapter": "uma",
+      "title": "众多技能书",
+      "topic": "马娘召唤、育成与技能",
+      "before": [
+        "技能书能让马娘之魂在技能学习台中学习不同技能。",
+        "训练书能在使用后增加马娘之魂的属性。"
+      ],
+      "quest_sha256": "31af16e3dbaf24b8deb929f5e9f68e2deade9155ccb7d593893cbd9a6f36744c",
+      "links": [
+        "/sdbfguide open sdbf:uma_books"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "124327202B8781FC",
+      "chapter": "uma",
+      "title": "因子拆解台",
+      "topic": "马娘召唤、育成与技能",
+      "before": [
+        "因子中关键的是红色因子——&c体质&r，最高&c体质III&r这关系到训练次数的多少！",
+        "",
+        "其他的的因子也很重要，这些便自行摸索吧。"
+      ],
+      "quest_sha256": "57ac4fced8b8534b53853049c960e7bd0f3a033b392b61e7982375c099163fca",
+      "links": [
+        "/sdbfguide open sdbf:uma_factors"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "77ABEFEE93012F0A",
+      "chapter": "battle_support",
+      "title": "宝石粉",
+      "topic": "神化宝石粉的获取",
+      "before": [
+        "使用铁砧下落砸碎宝石可获得宝石粉",
+        "使用回收台可以更高效的获取宝石粉",
+        "",
+        "&7tip：宝石的获取请查阅拔刀剑篇章的首领部分"
+      ],
+      "quest_sha256": "2c3525b402608e5bab0f54e68d497969605bb1b57247c148c3c945293037e438",
+      "links": [
+        "/ponder apotheosis:gem_dust"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "12CBC73AFDD99F2C",
+      "chapter": "battle_support",
+      "title": "神化刷怪笼",
+      "topic": "神化刷怪笼改造",
+      "before": [
+        "神化刷怪笼，用过了都说好",
+        "",
+        "可以用&4捕捉附魔&r获取刷怪蛋"
+      ],
+      "quest_sha256": "88d27f30bc5e5db474249cc29c965f7988ecb6f98f281426bbe519dc0751c3cf",
+      "links": [
+        "/ponder minecraft:spawner"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "71F1943E6E3FCA17",
+      "chapter": "battle_support",
+      "title": "深境证章的信息",
+      "topic": "深境证章填充与突破",
+      "before": [
+        "注意：本任务的本体以及后续在“战斗辅助”章节",
+        "",
+        "&d深境证章&r是前往&d深境&r的门票，他也可以为你提供大量的常驻属性",
+        "",
+        "你可以消耗一些&b稀有材料&r，填充/填补&d深境证章&r，提高提供的属性",
+        "当你填充了一定数量的&b稀有材料&r之后，你将暂时无法继续填充/填补&d深境证章&r，直到你使用一些更为珍贵的&b突破材料&r突破当前的上限",
+        "&7每个阶段可以填充/填补64个材料&r",
+        "",
+        "每一次突破，都会提高&d深境证章&r的填充/填补上限，并给予一些额外的特殊属性",
+        "",
+        "用对应的材料材料右键&d深境证章&r吧",
+        "",
+        "探索世界，慢慢填补&d深境证章&r吧......",
+        "",
+        "",
+        "{quest_enhance_gif:quest_enhance:textures/ftb/stack.gif}"
+      ],
+      "quest_sha256": "2dda2f896ff895cd96e1a2a30299819a80ba030f7d626b3b72c45fba75d8f5ad",
+      "links": [
+        "/sdbfguide open sdbf:certificate_upgrade"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "4C56CFEEBC74DE9A",
+      "chapter": "battle_support",
+      "title": "原素瓶 +0",
+      "topic": "原素瓶治疗与升级",
+      "before": [
+        "&b原素瓶&r是一系列的治疗道具，使用之后，可以恢复一定的血量。",
+        "",
+        "高级的&b原素瓶&r拥有更高的基础治疗量，更高的已损失生命值百分比治疗量，更快的冷却时间。",
+        "",
+        "可以通过合成升级&b原素瓶&r。"
+      ],
+      "quest_sha256": "915c0940dd00be2b89dda3aa92cfd3668dc015543c905518acf938c7330dff2a",
+      "links": [
+        "/sdbfguide open sdbf:estus"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "65CE602AA2A11812",
+      "chapter": "battle_support",
+      "title": "泰拉饰品",
+      "topic": "泰拉饰品与哥布林重铸",
+      "before": [
+        "·工匠作坊可以合成大部分泰拉饰品，配方见 JEI",
+        "·怪物、宝箱、宝藏袋也会掉落饰品",
+        "·饰品放进饰品栏才生效"
+      ],
+      "quest_sha256": "6c91b40509830dcc34ff862c2a9ada758b9eda530867fe58e7a770e6947342b6",
+      "links": [
+        "/sdbfguide open sdbf:terra_curios"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "22BCF53E9756BDA2",
+      "chapter": "battle_support",
+      "title": "重铸",
+      "topic": "泰拉饰品与哥布林重铸",
+      "before": [
+        "·拔刀剑和饰品会带随机词缀，显示在名字前面",
+        "·哥布林工匠可以花钱重铸，换一个随机词缀",
+        "·饰品的词缀加护甲、暴击、伤害、攻速或移速"
+      ],
+      "quest_sha256": "9f30d05a09eba6a8fa002d0fe7400815015fa08afe5699233ec6dcca4f327f6c",
+      "links": [
+        "/sdbfguide open sdbf:terra_reforge"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "505862F62BE854AC",
+      "chapter": "forge",
+      "title": "腰带",
+      "topic": "护甲改造、腰带与全息球",
+      "before": [
+        "用四个线合成",
+        "可以当作背包",
+        "加工站可以使用存储在腰带里面的工具进行加工"
+      ],
+      "quest_sha256": "319f225d5c72656364d03caffd63b0c74341d097c05c0836ee88fb0eadb2e8cf",
+      "links": [
+        "/sdbfguide open sdbf:toolbelt"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "0624F14486476EA4",
+      "chapter": "forge",
+      "title": "刀魂",
+      "topic": "刀魂、萃魂和复制",
+      "before": [
+        "历经无数的战斗",
+        "你手中的刀似乎更加的具有了灵性",
+        "或许可以将技艺传授予他",
+        "&7具有一千杀敌数的妖刀可以解锁刀魂槽位",
+        "&7使用4个相同的SA宝珠可以合成刀魂"
+      ],
+      "quest_sha256": "432aa625c344d83da8de89af58a965ef8dc62b8f3f6b848ce59eb3144978dae1",
+      "links": [
+        "/sdbfguide open sdbf:blade_soul"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "3EDB392D42EA5AF0",
+      "chapter": "forge",
+      "title": "模块化护甲",
+      "topic": "护甲改造、腰带与全息球",
+      "before": [
+        "将护甲放入&b加工台&r中，可以使用更好的材料&e改造&r护甲。",
+        "",
+        "护甲对你的抗伤能力十分重要。如果你发现怪物的伤害过高，除了强化&b深境证章的生命值加成&r以外，还需要使用更好的材料&e改造&r护甲。"
+      ],
+      "quest_sha256": "550d08f1c53eaaf59bdf608500aa71d16f1c99acff3b02a61a77b0605ab08bb7",
+      "links": [
+        "/sdbfguide open sdbf:tetra_armor"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "16251EC4303A2F66",
+      "chapter": "forge",
+      "title": "萃魂",
+      "topic": "刀魂、萃魂和复制",
+      "before": [
+        "拥有&d刀魂&r的拔刀剑在可打磨状态时，可以选择将将一部分耀魂值&b萃魂&r为破碎的耀魂。",
+        "",
+        "也可以选择额外消耗杀敌数，&b萃魂&r一些拥有附魔的耀魂碎片。",
+        "",
+        "你还可以额外使用破限材料，将全部的耀魂值&b萃魂&r为破碎的耀魂。"
+      ],
+      "quest_sha256": "1fe01f92bae502455c5f16d379599a240337fdac5030f6f272983a05cc46a585",
+      "links": [
+        "/sdbfguide open sdbf:soul_extraction"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "06BB0C2EB2A5B5A1",
+      "chapter": "forge",
+      "title": "全息球",
+      "topic": "护甲改造、腰带与全息球",
+      "before": [
+        "全息球可以帮助你快速的查询所有可用的材料！",
+        "",
+        "以胸甲举例，如果想知道什么材料能制作&b护甲值&r最高的胸甲，首先需要切换到全息球的&bADDON&r标签页。",
+        "",
+        "然后在其中找到&b胸甲分类&r，选择底甲部件，然后选择任意一种盔甲类型（香草/重型）。",
+        "",
+        "接下来，你可以点击下图红框中的按钮：",
+        "",
+        "{image:sdbf:textures/gui/task_holo.png width:172 height:36 align:center}",
+        "",
+        "选择按照护甲值（盔甲）排序。",
+        "",
+        "对于拔刀剑同理。",
+        "",
+        "&7除了基础属性以外，大多数的材料还拥有不同的材料特性。这些材料特性也会影响你的构筑风格。&r"
+      ],
+      "quest_sha256": "14be8ce0f19a22426aa01012a366efbdf1fb6de2041534b5e6218f4f716c4b98",
+      "links": [
+        "/sdbfguide open sdbf:holosphere"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "5BB642BD0BE40541",
+      "chapter": "deep_1",
+      "title": "深境一层",
+      "topic": "前两座传送平台",
+      "before": [
+        "使用&6裂纹砖块&r建造3x3平台，在中心放置&6红砖块&r",
+        "使用&6深渊证章&r右键&6红砖块&r激活传送"
+      ],
+      "quest_sha256": "44a103db9570923102d7e8c22bd1ef2a99d96cb4facad177b95a71efd2c66008",
+      "links": [
+        "/ponder biomemakeover:cracked_bricks"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "440528FDF2BFA6E5",
+      "chapter": "deep_2",
+      "title": "哥布林工匠",
+      "topic": "泰拉饰品与哥布林重铸",
+      "before": [
+        "·击败哥布林军队后，在主世界的城镇里出现",
+        "·可以花钱&b重铸&r拔刀剑和饰品，重新随机词缀"
+      ],
+      "quest_sha256": "15f9776096c5052a65f2d74e67cef8170a232e2896fa9ee7a7223b258a779553",
+      "links": [
+        "/sdbfguide open sdbf:town_goblin"
+      ]
+    },
+    {
+      "batch": 3,
+      "id": "18DE4C7E01A25334",
+      "chapter": "tech_1",
+      "title": "气动套装",
+      "topic": "护甲改造、腰带与全息球",
+      "before": [
+        "气动套装可以作为Tetra护甲的改造材料，可以让Tetra护甲像气动套装一样被改造。"
+      ],
+      "quest_sha256": "4bb0eec5212bf2d2fb4b67f31704b11cc99145cd27b5261cedbd35de4d3a32db",
+      "links": [
+        "/sdbfguide open sdbf:pneumatic_armor"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "54651F3B69334CF1",
+      "chapter": "storage",
+      "title": "存储终端",
+      "topic": "集成动力仓储",
+      "before": [
+        "{image:sdbf:textures/gui/id_simple.png width:199 height:143 align:center fit:true}",
+        "",
+        "使用&b逻辑线缆&r和&b物品接口&r将容器（箱子等）连接起来，就可以使用&b存储终端&r访问了。",
+        "",
+        "提示：&b存储终端&r拥有两种合成方法，其中一种可以在游戏的早期制作。"
+      ],
+      "quest_sha256": "332c97d8bf86524c3f237b23edae69b1d5ece2efd568f8eb91817998ba7fe7bb",
+      "links": [
+        "/ponder integratedterminals:part_terminal_storage"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "65DE58C03568F5D7",
+      "chapter": "storage",
+      "title": "精妙木桶",
+      "topic": "精妙箱桶制作与升级",
+      "before": [
+        "&m它不是经验泵+高炉+喂食机+工作台+灵魂瓶+抽屉&r",
+        "",
+        "使用红石火把和木桶合成。",
+        "",
+        "可以使用铜、铁、金、钻石等材料升级。"
+      ],
+      "quest_sha256": "1a8562d11416949449217de020737bfb1f0a5817104862aa0a5c915ee6e2b265",
+      "links": [
+        "/sdbfguide open sdbf:storage_barrel"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "0E2694C5E6E1B504",
+      "chapter": "storage",
+      "title": "精妙箱子",
+      "topic": "精妙箱桶制作与升级",
+      "before": [
+        "&m它不是经验泵+高炉+喂食机+工作台+灵魂瓶+抽屉&r",
+        "",
+        "使用红石火把和箱子合成。",
+        "",
+        "可以使用铜、铁、金、钻石等材料升级。"
+      ],
+      "quest_sha256": "6edbc5f30c2a85b7ed3e80af036eab913875762bd58d44e420b23e44b7510f7b",
+      "links": [
+        "/sdbfguide open sdbf:storage_chest"
+      ]
+    },
+    {
+      "batch": 2,
+      "id": "566E7823AD05EC32",
+      "chapter": "storage",
+      "title": "基础的AE网络",
+      "topic": "最小 AE 网络",
+      "before": [
+        "",
+        "{image:sdbf:textures/gui/ae_simple.png width:199 height:110 align:center fit:true}",
+        "任何靠在一起的、通过线缆连接的AE设备都可以算在一个AE网络内。",
+        "&7&m除了使用石英纤维连接的，它只能传输AE能量。&r&r",
+        "同一个网络内的设备可以共享能量，也可以在后续进行一些更高级的管理。",
+        "",
+        "制作一个最简单的&b管理仓库的AE网络&r只需要三个部分：",
+        "",
+        "&a能源：&r最简易的能量来源是水晶共振发电机。",
+        "如果还需要额外的能量，则可以使用能源接收器将外部的FE能量加入AE网络之中。",
+        "",
+        "&b存储：&r使用ME存储总线将外部的存储设备（箱子、木桶、抽屉管理器、存储控制器等）接入网络，是最快捷的向AE网络添加存储的方法。",
+        "如果希望更好的性能和拓展性，更建议使用驱动器和磁盘的组合。",
+        "",
+        "&e终端：&rME终端是最基础的访问终端，玩家可以从中访问AE网络中的存储内容。",
+        "ME合成终端还拥有一个工作台，可以帮助你更快捷的合成。"
+      ],
+      "quest_sha256": "ad2158e25402a071bac02988db420774bbc44d5b693addb055ba4759e06b48f0",
+      "links": [
+        "/ponder ae2:storage_bus",
+        "/sdbfguide open sdbf:ae_access"
+      ]
+    }
+  ]
+}

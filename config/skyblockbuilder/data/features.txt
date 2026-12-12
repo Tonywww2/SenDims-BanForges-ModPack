@@ -515,6 +515,7 @@ confluence:marine_gravel
 confluence:meteorite
 confluence:moonglow
 confluence:moonglow_willow_tree
+confluence:moss_patch
 confluence:natures_gift
 confluence:netherrack_hellstone
 confluence:opal_ore

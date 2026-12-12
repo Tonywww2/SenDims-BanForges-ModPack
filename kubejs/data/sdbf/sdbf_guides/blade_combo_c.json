@@ -1,0 +1,66 @@
+{
+  "title": {
+    "zh_cn": "地面连击 C",
+    "en_us": "Ground combo C"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "blade",
+      "text": {
+        "zh_cn": "主手拿起拔刀剑，找一块空地练习。",
+        "en_us": "Hold a SlashBlade in your main hand and find room to practice."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:blade"
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "branch",
+      "text": {
+        "zh_cn": "在地面短按两次 {bind:key.use}，稍停，再按一次。目标是一段两下的高伤斩击。　已核对可按 →",
+        "en_us": "Tap {bind:key.use} twice on the ground, pause briefly and tap again for two heavy cuts.  → if checked"
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:blade"
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "custom",
+                "name": "sdbf:c"
+              },
+              {
+                "type": "key",
+                "key": "key.keyboard.right"
+              }
+            ]
+          }
+        ]
+      },
+      "anchor": "hud:crosshair",
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:blade"
+      }
+    },
+    {
+      "id": "check",
+      "text": {
+        "zh_cn": "如果打出了纵斩，第三次按得太快。如果回到第一击，就缩短停顿。　按 → 继续",
+        "en_us": "A vertical cut means the third tap was early. A fresh opener means the pause was too long.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

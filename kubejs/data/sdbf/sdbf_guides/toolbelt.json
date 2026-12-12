@@ -1,0 +1,77 @@
+{
+  "title": {
+    "zh_cn": "腰带与工具调用",
+    "en_us": "Toolbelt access"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "belt",
+      "text": {
+        "zh_cn": "用四根线合成 Tetra 腰带。先把锤子准备好。　已核对可按 →",
+        "en_us": "Craft a Tetra toolbelt with four strings. Have a hammer ready.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "tetra:modular_toolbelt"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "store",
+      "text": {
+        "zh_cn": "佩戴腰带，按 {bind:tetra.toolbelt.binding.open} 打开，把锤子装入工具位。　按 → 继续",
+        "en_us": "Equip the belt. Open it with {bind:tetra.toolbelt.binding.open} and store a hammer in a tool slot.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "open",
+      "text": {
+        "zh_cn": "右键打开 Tetra 加工台。",
+        "en_us": "Open a Tetra workbench."
+      },
+      "done": {
+        "type": "screen_open",
+        "screen": "tetra:workbench"
+      },
+      "anchor": "block:tetra:basic_workbench|tetra:forged_workbench"
+    },
+    {
+      "id": "check",
+      "text": {
+        "zh_cn": "选择需要锤子的工序，检查工具条件是否亮起。若不满足，检查腰带槽位、工具等级和耐久。　按 → 继续",
+        "en_us": "Choose an operation requiring a hammer. Check tool availability, belt slot, hammer level and durability.  → Next"
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "screen_open",
+            "screen": "tetra:workbench"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "tetra:item",
+      "requires": {
+        "type": "screen_open",
+        "screen": "tetra:workbench"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[
+    {
+        "key": "head_hone/hammer_tier",
+        "integrity": -1,
+        "aspects": {
+            "honed": 1
+        },
+        "durability": 50,
+        "attributes": {
+            "generic.attack_speed": 0.05
+        }
+    }
+]

@@ -15,6 +15,9 @@
 			description: [
 				"·汇流来世带来的城镇、钱币、提炼、微光和钓鱼系统"
 				"·本章节全部是可选内容"
+				""
+				"{\"text\":\"演示 · 为 NPC 搭建住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"实操 · 泰拉城镇入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_intro\"}}"
 			]
 			icon: "confluence:guide_spawn_egg"
 			id: "4BD7697D6D72D38E"
@@ -36,6 +39,9 @@
 				"·房屋要封闭，不能太小也不能太大（至少 3×3）"
 				"·要有椅子或床、桌子或工作台，光线足够亮"
 				"·满足条件的 NPC 会陆续入住"
+				""
+				"{\"text\":\"演示 · 为 NPC 搭建住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"实操 · 检查 NPC 住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:vacant_room\"}}"
 			]
 			icon: "minecraft:oak_door"
 			id: "34EDDB7717D6BF29"
@@ -53,6 +59,8 @@
 			description: [
 				"·身上和存钱罐里合计有 50 银币以上时搬来"
 				"·出售各种杂货"
+				""
+				"{\"text\":\"实操 · 迎接商人\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_merchant\"}}"
 			]
 			icon: "confluence:merchant_spawn_egg"
 			id: "648E273207B99B82"
@@ -73,6 +81,8 @@
 			description: [
 				"·商人在场、最大生命超过 20 时搬来"
 				"·花钱治疗"
+				""
+				"{\"text\":\"实操 · 护士入住与治疗\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_nurse\"}}"
 			]
 			icon: "confluence:nurse_spawn_egg"
 			id: "26D28F622B03723C"
@@ -93,6 +103,8 @@
 			description: [
 				"·铜币、银币、金币、铂金币，每级值 100 倍"
 				"·用于 NPC 商店和哥布林工匠的重铸"
+				""
+				"{\"text\":\"实操 · 钱币换算与用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_coins\"}}"
 			]
 			id: "37DACA7C9EDC5253"
 			quest_enhance_disable_scroll_paging: false
@@ -110,6 +122,8 @@
 			description: [
 				"·只在主世界地下、深境一层的箱子里找到"
 				"·放入泥沙、雪泥、海洋沙砾、沙漠化石，提炼出矿石和各种材料"
+				""
+				"{\"text\":\"演示 · 提炼机投料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:extractinator\"}}"
 			]
 			id: "693E2BF1910E72DF"
 			quest_enhance_disable_scroll_paging: false
@@ -128,6 +142,8 @@
 				"·物品扔进微光会嬗变，配方见 JEI"
 				"·部分嬗变要先进入困难模式"
 				"·活力水晶、神盾果、仙馔密酒、黏性蠕虫、星系珍珠靠嬗变获得"
+				""
+				"{\"text\":\"演示 · 微光嬗变\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:bottomless_shimmer_bucket\"}}"
 			]
 			icon: "confluence:bottomless_shimmer_bucket"
 			id: "5F72300B55FEB8BF"
@@ -145,6 +161,8 @@
 			description: [
 				"·泰拉的钓竿和鱼饵决定渔力，渔力越高越容易钓到稀有的鱼和宝匣"
 				"·宝匣右键打开"
+				""
+				"{\"text\":\"实操 · 鱼饵、渔力与宝匣\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_fishing\"}}"
 			]
 			icon: {
 				Count: 1
@@ -168,6 +186,8 @@
 			description: [
 				"·在海边睡着，对话叫醒后会入住"
 				"·每天给一个任务：钓到指定的鱼交给他，换取奖励"
+				""
+				"{\"text\":\"实操 · 渔夫的每日委托\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:angler_daily\"}}"
 			]
 			icon: "confluence:angler_spawn_egg"
 			id: "7917E3F0E7DF40BC"

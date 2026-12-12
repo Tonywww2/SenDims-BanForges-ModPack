@@ -1,0 +1,63 @@
+{
+  "title": {
+    "zh_cn": "核对 SE 复制条件",
+    "en_us": "Copying SE"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "eligibility",
+      "text": {
+        "zh_cn": "先核对目标 SE 是否支持复制。多数 SE 不可复制。这里使用耀魂结晶。　按 → 继续",
+        "en_us": "Check the SE is copyable. Most are not. Use a crystal.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "catalyst",
+      "text": {
+        "zh_cn": "主手拿附魔的耀魂结晶。刀上必须有同一种附魔，且达到原版等级上限。　已核对可按 →",
+        "en_us": "Hold the enchanted crystal. Match its enchantment to one at the vanilla cap on the blade.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "holding",
+            "item": "slashblade:proudsoul_crystal"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand",
+      "text": {
+        "zh_cn": "将目标刀放在刀挂台上，用耀魂结晶按 {bind:key.attack} 敲击刀挂台。　按 → 继续",
+        "en_us": "Display the blade on a stand. Use {bind:key.attack} with the crystal on the stand.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "result",
+      "text": {
+        "zh_cn": "查看产物上的 SE 名称。没有变化时先检查附魔，再核对技能是否支持复制。　按 → 继续",
+        "en_us": "Inspect the resulting SE. If missing, check the enchantment and whether the art can be copied.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

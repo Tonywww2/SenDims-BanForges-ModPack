@@ -20,19 +20,19 @@ def _():
 @reg('item/omni_thermal_01','有序工作台构件')
 def _():
     c=brick()
-    for (x,y) in [(4,5),(8,5),(3,8),(7,9),(13,8)]: c.set(x,y,'cryo',4)
-    for y in range(4,15):            # iron strap across front-left face & top
-        for x in (5,6):
-            cell=c.get(x,y)
-            if cell and cell[1]>0: c.set(x,y,'ironm',4 if x==5 else 3)
-    for (x,y) in [(5,7),(5,11),(12,9)]: c.set(x,y,'ironm',5)
+    for off in (0,5):
+        for x,y in region(c,'basalt'):
+            lv=c.lv(x,y)
+            if lv>0 and (x in (4+off,5+off) and y>=6+off//2 or y<6+off//2 and x+y in (10+off+off//2,11+off+off//2)):
+                c.set(x,y,'ironm',4 if lv>=4 else 3 if lv>=2 else 1)
+        c.set(4+off,7+off//2,'ironm',5)
     return fin(c)
 
 @reg('item/omni_thermal_02','无序工作台构件')
 def _():
     c=brick()
-    for (x,y) in [(4,5),(8,5),(13,8)]: c.set(x,y,'cryo',4)
-    for (x,y) in [(5,4),(6,5),(9,4),(10,5),(3,9),(4,10),(7,11),(8,10),(11,10),(12,9),(6,13)]: c.set(x,y,'coal',3)
+    for x,y in [(3,5),(7,4),(6,10),(11,8)]:
+        g(c, ['.b.','baa','.ab'],{'a':('coal',2),'b':('coal',4)},x,y)
     return fin(c)
 
 @reg('item/omni_thermal_03','熔炉构件')
@@ -45,8 +45,9 @@ def _():
 @reg('item/omni_thermal_04','高炉构件')
 def _():
     c=brick('steel')
-    for (x,y) in [(6,4),(10,5),(4,9),(8,11),(12,10)]: c.set(x,y,'slag',2)
-    for (x,y) in [(5,3),(7,3)]: c.set(x,y,'steel',5)
+    for x,y in [(3,7),(6,9),(10,8)]:
+        g(c, ['aa','aa','bb'],{'a':('steel',1),'b':('steel',4)},x,y)
+    S(c, [(5,3),(6,3),(7,3),(7,4),(8,4)], 'steel',5)
     return fin(c)
 
 @reg('item/omni_thermal_07','切石机构件')
@@ -91,13 +92,13 @@ def _():
 @reg('item/omni_thermal_11','磨粉机构件')
 def _():
     c=I('DUST',['steel'])
-    Sx(c,[(7,8),(5,11),(10,12),(12,12),(8,10)],'cryo',4)
+    Sx(c,[(7,8),(5,9),(4,8),(6,10),(7,6)],'cryo',4)
     return fin(c)
 
 @reg('item/omni_thermal_12','感应炉构件')
 def _():
     c=I('INGOT',['copper'])
-    for (x,y) in [(4,5),(5,5),(9,6),(10,6),(3,7),(12,7)]: c.set(x,y,'cryo',5)
+    for (x,y) in [(4,5),(5,5),(6,5),(9,6),(10,6),(11,5)]: c.set(x,y,'cryo',5)
     return fin(c)
 
 @reg('item/omni_thermal_13','冲压机构件')
@@ -129,7 +130,7 @@ def _():
         if l>0: c.set(x,y,'soot' if y<9 else 'copper',max(1,l-1) if y>=9 else l)
     for (x,y) in [(5,4),(6,4),(4,5)]: c.set(x,y,'soot',5)
     for (x,y) in [(3,10),(6,11),(10,10),(12,11)]: c.set(x,y,'soot',2)
-    H(c,[(10,0),(11,1),(12,0)],'7a7a7a')
+    H(c,[(10,0),(9,1),(10,2)],'888690')
     return fin(c)
 
 @reg('item/omni_thermal_06','营火构件')
@@ -137,7 +138,7 @@ def _():
     c=I('SHELL',['soot'])
     for (x,y) in [(3,12),(6,13),(9,13),(12,12),(4,11),(11,11)]: c.set(x,y,'ember',4)
     for (x,y) in [(6,12),(9,12)]: c.set(x,y,'ember',5)
-    H(c,[(7,0),(9,1),(6,2)],'8c8c8c')
+    H(c,[(7,0),(8,1),(7,2)],'a5a4aa')
     return fin(c)
 
 @reg('item/omni_thermal_16_precursor','离心分离机原料')
@@ -168,8 +169,9 @@ def _():
 @reg('item/omni_thermal_22','有机灌注机构件')
 def _():
     c=I('SANDWICH',['steel','char'])
-    for (x,y) in [(4,5),(5,4),(6,5),(7,4),(9,3),(10,4),(11,5),(8,6),(12,4),(3,6)]: c.set(x,y,'moss',4 if x%2 else 3)
-    for (x,y) in [(1,8),(1,9),(15,7),(15,8)]: c.set(x,y,'moss',3)
+    g(c, ['...a...ab','..ah..ahb','..ahbahb.','...baa...','....a....'],
+      {'a':('moss',4),'h':('moss',5),'b':('moss',1)}, 3,0)
+    S(c, [(1,8),(1,9),(2,9),(12,8),(13,8),(13,9)],'moss',3)
     return fin(c)
 
 @reg('item/omni_thermal_20_precursor','药水酿造机原料')
@@ -257,7 +259,7 @@ def _():
 @reg('item/omni_engineering_14','流体罐加工构件')
 def _():
     c=I('VIAL',['dglass','cork'],extra={'x':('xp',4),'y':('xp',5),'z':('xp',2)})
-    H(c,[(7,8),(9,10)],'f6ffd0')
+    H(c,[(7,8),(6,9)],'f6ffd0')
     return fin(c)
 
 @reg('item/omni_engineering_assembly_2','灵魂绝缘绕组')

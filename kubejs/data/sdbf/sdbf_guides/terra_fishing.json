@@ -1,0 +1,116 @@
+{
+  "title": {
+    "zh_cn": "鱼饵、渔力与宝匣",
+    "en_us": "Bait, fishing power and crates"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "rod",
+      "text": {
+        "zh_cn": "拿起泰拉钓竿。这里用木钓竿，也可换成更高级的竿。　已核对可按 →",
+        "en_us": "Hold a Confluence rod. A wooden one works.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:terra_rod"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bait",
+      "text": {
+        "zh_cn": "背包里备好鱼饵。钓竿和鱼饵共同决定渔力，渔力越高越容易出宝匣。　按 → 继续",
+        "en_us": "Pack bait. Better bait and rods raise fishing power and improve crate odds.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "cast",
+      "text": {
+        "zh_cn": "瞄准水面按 {bind:key.use} 抛竿。　已核对可按 →",
+        "en_us": "Aim at water and press {bind:key.use} to cast.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:fishing"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "reel",
+      "text": {
+        "zh_cn": "看见浮漂下沉，再按 {bind:key.use} 收线。　已核对可按 →",
+        "en_us": "Press {bind:key.use} again when the float dips.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "not",
+            "of": {
+              "type": "custom",
+              "name": "sdbf:fishing"
+            }
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "crate",
+      "text": {
+        "zh_cn": "钓到宝匣后拿在手上。普通鱼获可留作委托。　已核对可按 →",
+        "en_us": "Hold a crate once caught. Keep quest fish for the Angler.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:terra_crate"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "手持宝匣按 {bind:key.use} 打开，检查背包里的奖励。",
+        "en_us": "Use the crate in hand and check your rewards."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

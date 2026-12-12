@@ -92,5 +92,12 @@
   "tetra/schematic/double/shared_head/hone_pickaxe_tier_1.name": "打磨：精修镐尖",
   "tetra/schematic/double/shared_head/hone_pickaxe_tier_1.description": "打磨该部件来提高 3 点掘矿效率。",
   "tetra.improvement.stonecutter_hone/tier.name": "打磨：精修镐尖",
-  "tetra.improvement.stonecutter_hone/tier.description": "提高 3 点掘矿效率"
+  "tetra.improvement.stonecutter_hone/tier.description": "提高 3 点掘矿效率",
+  "tetra.tool.hammer_dig.craft_requirement": "加工需要 %d 级锤子。用同种材料制作两侧锤头，锤子等级可提高 1 级。",
+  "tetra.improvement.head_hone/hammer_tier.name": "打磨：精修锤头",
+  "tetra.improvement.head_hone/hammer_tier.description": "最大耐久 +50，挥动速度 +0.05。",
+  "tetra/schematic/double/shared_head/hone_hammer_tier_1.name": "打磨：精修锤头",
+  "tetra/schematic/double/shared_head/hone_hammer_tier_1.description": "打磨锤头，使最大耐久提高 50，挥动速度提高 0.05。",
+  "tetra/schematic/double/basic_hammer/basic_hammer.description": "用木材、石材、金属或宝石制作锤头。锤子可用于加工和回收。\n\n单个锤头比材料等级低 1 级。装上两个同种材料的锤头可恢复到材料等级。两侧材料不同时，取较高的锤头等级。\n\n石、铁、钻石双锤头分别为 3、4、5 级。",
+  "tetra.module.double/basic_hammer.description": "单锤头比材料低 1 级，同材双锤头恢复到材料等级。\n\n镶嵌下界之星时，锤子额外获得 100 点最大耐久和 0.1 点挥动速度。"
 }

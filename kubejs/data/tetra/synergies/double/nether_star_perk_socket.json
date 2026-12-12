@@ -46,8 +46,9 @@
             "double_perk_socket_0/socket_nether_star"
         ],
         "visibilityKey": "double_perk_socket_0/socket_nether_star",
-        "tools": {
-            "hammer_dig": 1
+        "durability": 100,
+        "attributes": {
+            "generic.attack_speed": 0.1
         }
     },
     {

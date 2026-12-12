@@ -437,6 +437,8 @@
 				"{image:sdbf:textures/gui/task_info.png width:195 height:91 align:center}"
 				""
 				"Ctrl+鼠标滚轮可以缩放任务视图的大小。"
+				""
+				"{\"text\":\"实操 · 任务书缩放与导航\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:quest_book\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "botania:cosmetic_questgiver_mark"

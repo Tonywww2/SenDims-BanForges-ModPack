@@ -1,0 +1,188 @@
+{
+  "d": {
+    "plates": 18,
+    "active_shapes": 33,
+    "active_compiles": 9,
+    "workers": [
+      "4"
+    ],
+    "conflicting_plates": [],
+    "heap_MiB": {
+      "Min": 6144,
+      "Initial": 6144,
+      "Max": 12288,
+      "Soft Max": 8192
+    },
+    "first_far_request_s": 249.263,
+    "first_far_report_delay_s": 18.126,
+    "destination": [
+      4128.5,
+      210,
+      1024.5
+    ],
+    "interval_s": [
+      251,
+      305
+    ],
+    "diagnostic_gc_in_window": [],
+    "Render thread": {
+      "stalls": 53,
+      "sum_ms": 3524.207,
+      "max_ms": 316.919
+    },
+    "Server thread": {
+      "stalls": 45,
+      "sum_ms": 2564.733,
+      "max_ms": 181.609
+    },
+    "window_covered_by_process_samples": true,
+    "peak_used_MiB": 12288.0,
+    "allocation_MiB_overlapping": {
+      "total": 70887.86,
+      "C2ME_worker": 27076.32,
+      "DfcCompiler_first": 14009.93,
+      "SR_sampler": 31679.03,
+      "SR_sampler_DfcCompiler_first": 13049.8
+    },
+    "allocation_MiB_s": 1312.74
+  },
+  "run12": {
+    "plates": 18,
+    "active_shapes": 0,
+    "active_compiles": 0,
+    "workers": [
+      "4"
+    ],
+    "conflicting_plates": [],
+    "heap_MiB": {
+      "Min": 12288,
+      "Initial": 12288,
+      "Max": 12288,
+      "Soft Max": 8192
+    },
+    "first_far_request_s": 287.07,
+    "first_far_report_delay_s": 16.155,
+    "destination": [
+      4128.5,
+      210,
+      1024.5
+    ],
+    "interval_s": [
+      287.07,
+      341.07
+    ],
+    "diagnostic_gc_in_window": [],
+    "Render thread": {
+      "stalls": 0,
+      "sum_ms": 0,
+      "max_ms": 0
+    },
+    "Server thread": {
+      "stalls": 0,
+      "sum_ms": 0,
+      "max_ms": 0
+    },
+    "window_covered_by_process_samples": true,
+    "peak_used_MiB": 10846.0,
+    "allocation_MiB_overlapping": {
+      "total": 53817.01,
+      "C2ME_worker": 25376.9,
+      "SR_sampler": 17513.32
+    },
+    "allocation_MiB_s": 996.61
+  },
+  "interrupted": {
+    "plates": 17,
+    "active_shapes": 24,
+    "active_compiles": 6,
+    "workers": [
+      "4"
+    ],
+    "conflicting_plates": [],
+    "heap_MiB": {
+      "Min": 12288,
+      "Initial": 12288,
+      "Max": 12288,
+      "Soft Max": 8192
+    },
+    "first_far_request_s": 234.959,
+    "first_far_report_delay_s": 15.154,
+    "destination": [
+      4128.5,
+      210,
+      1024.5
+    ],
+    "interval_s": [
+      234.959,
+      288.959
+    ],
+    "diagnostic_gc_in_window": [],
+    "Render thread": {
+      "stalls": 30,
+      "sum_ms": 1804.751,
+      "max_ms": 229.595
+    },
+    "Server thread": {
+      "stalls": 25,
+      "sum_ms": 1026.345,
+      "max_ms": 144.751
+    },
+    "window_covered_by_process_samples": true,
+    "peak_used_MiB": 12288.0,
+    "allocation_MiB_overlapping": {
+      "total": 75625.81,
+      "C2ME_worker": 26992.68,
+      "DfcCompiler_first": 17611.88,
+      "SR_sampler": 36795.07,
+      "SR_sampler_DfcCompiler_first": 16625.19
+    },
+    "allocation_MiB_s": 1400.48
+  },
+  "final12": {
+    "plates": 18,
+    "active_shapes": 33,
+    "active_compiles": 9,
+    "workers": [
+      "4"
+    ],
+    "conflicting_plates": [],
+    "heap_MiB": {
+      "Min": 12288,
+      "Initial": 12288,
+      "Max": 12288,
+      "Soft Max": 8192
+    },
+    "first_far_request_s": 259.258,
+    "first_far_report_delay_s": 16.155,
+    "destination": [
+      4128.5,
+      210,
+      1024.5
+    ],
+    "interval_s": [
+      259.258,
+      313.258
+    ],
+    "diagnostic_gc_in_window": [],
+    "Render thread": {
+      "stalls": 19,
+      "sum_ms": 792.897,
+      "max_ms": 92.557
+    },
+    "Server thread": {
+      "stalls": 23,
+      "sum_ms": 1052.14,
+      "max_ms": 85.194
+    },
+    "window_covered_by_process_samples": true,
+    "peak_used_MiB": 12288.0,
+    "allocation_MiB_overlapping": {
+      "total": 71860.33,
+      "C2ME_worker": 26676.39,
+      "DfcCompiler_first": 17558.25,
+      "SR_sampler": 34466.69,
+      "SR_sampler_DfcCompiler_first": 16633.1
+    },
+    "allocation_MiB_s": 1330.75
+  }
+}

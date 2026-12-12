@@ -44,7 +44,11 @@
 	quests: [
 		{
 			dependencies: ["0364B88DD91B2181"]
-			description: ["使用萤石作为门框材料，并用水桶点亮......"]
+			description: [
+				"使用萤石作为门框材料，并用水桶点亮......"
+				""
+				"{\"text\":\"演示 · 天境门框\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether:cold_aercloud\"}}"
+			]
 			hide_dependent_lines: true
 			id: "0F8DC1AEBBC762C1"
 			quest_enhance_disable_scroll_paging: false
@@ -201,6 +205,8 @@
 				"{\"text\":\"激活物品 : \",\"extra\":[{\"type\":\"translatable\",\"translate\":\"item.aether_redux.golden_swet_ball\",\"underlined\":true,\"hoverEvent\":{\"action\":\"show_item\",\"contents\":\"aether_redux:golden_swet_ball\"}}]} "
 				""
 				"[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
+				""
+				"{\"text\":\"演示 · 白金地牢仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether:ambrosium_block\"}}"
 			]
 			icon: "aether_redux:golden_swet_ball"
 			id: "0D2277AA594698BF"

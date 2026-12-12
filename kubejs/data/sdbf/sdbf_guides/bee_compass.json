@@ -1,0 +1,62 @@
+{
+  "title": {
+    "zh_cn": "从巢室迷宫到王座尖柱",
+    "en_us": "From maze to Throne Pillar"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "realm",
+      "text": {
+        "zh_cn": "进入黄蜂领域。",
+        "en_us": "Enter the Bumblezone."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:bumble"
+      }
+    },
+    {
+      "id": "maze",
+      "text": {
+        "zh_cn": "手持蜂蜜指南针，核对目标是巢室迷宫，跟随指针。　已核对可按 →",
+        "en_us": "Hold a Honey Compass targeting the Cell Maze and follow it.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "holding",
+            "item": "the_bumblezone:honey_compass"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "throne",
+      "text": {
+        "zh_cn": "搜查迷宫中的容器，换用目标为王座尖柱的指南针。　按 → 继续",
+        "en_us": "Search the maze containers for a compass targeting the Throne Pillar.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "也可以直接制作定位王座尖柱的结构羽毛笔。",
+        "en_us": "A Throne Pillar quill also locates the structure directly."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

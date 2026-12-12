@@ -7,13 +7,9 @@ points to -X and the grip sits on the native SlashBlade hand pivot (0, 0, 0).
 The sprite's lower right side leads a Terraria swing, so it is the cutting edge
 and faces +Y, the edge side of the native SlashBlade blade.
 
-Textures are not copied: the OBJ UVs address the sprite inside Confluence's
-own texture, and each named blade's render.texture points at that file. Animated
-item textures do not work as SlashBlade textures (only the top of the strip is
-sampled in game), so Light's Bane and Blood Butcherer use Confluence's static
-Zenith projectile sprites, which carry the same artwork as the first frame.
-Confluence's projectile/zenith/terra_blade sprite is the Terragrim artwork
-(identical to item/sword/terragrim), so the Terra Blade uses true_terra_blade.
+The OBJ UVs and the named blade's render.texture use the same Confluence sprite.
+The 1.2.14 sword directory includes static *_standalone sprites for the two
+animated blades. The former projectile/zenith textures no longer exist.
 Sheaths are empty by design. Inventory groups use the vanilla sword pose: pommel
 bottom left, tip top right, centred in the slot, 19 pixels across like the other SlashBlade icons.
 """
@@ -21,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import io
+import json
 import math
 from pathlib import Path
 from zipfile import ZipFile
@@ -29,14 +26,15 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]
+DEFINITIONS = ROOT / 'kubejs/data/slashblade_sendims/slashblade/named_blades'
 OUT = ROOT / 'kubejs/assets/sdbf/model/confluence_blades'
 JAR_GLOB = 'ConfluenceOtherworld-forge-*.jar'
 
 # blade id: (sprite under assets/confluence/textures/item/, total length, grip fraction from pommel)
 BLADES = {
     'cf_starfury': ('sword/starfury', 290, .16),
-    'cf_lights_bane': ('projectile/zenith/lights_bane', 300, .14),
-    'cf_blood_butcherer': ('projectile/zenith/blood_butcherer', 310, .12),
+    'cf_lights_bane': ('sword/lights_bane_standalone', 300, .14),
+    'cf_blood_butcherer': ('sword/blood_butcherer_standalone', 310, .12),
     'cf_blade_of_grass': ('sword/blade_of_grass', 310, .12),
     'cf_muramasa': ('sword/muramasa', 300, .12),
     'cf_bee_keeper': ('sword/bee_keeper', 300, .14),
@@ -45,10 +43,10 @@ BLADES = {
     'cf_nights_edge': ('sword/nights_edge', 330, .12),
     'cf_breaker_blade': ('sword/breaker_blade', 380, .10),
     'cf_phasesaber': ('phasesaber/green_phasesaber_item', 320, .16),
-    'cf_excalibur': ('projectile/zenith/excalibur', 320, .14),
-    'cf_true_nights_edge': ('projectile/zenith/true_nights_edge', 350, .10),
-    'cf_true_excalibur': ('projectile/zenith/true_excalibur', 350, .14),
-    'cf_terra_blade': ('projectile/zenith/true_terra_blade', 340, .10),
+    'cf_excalibur': ('sword/excalibur', 320, .14),
+    'cf_true_nights_edge': ('sword/true_nights_edge', 350, .10),
+    'cf_true_excalibur': ('sword/true_excalibur', 350, .14),
+    'cf_terra_blade': ('sword/terra_blade', 340, .10),
 }
 DAMAGED_KEEP = .55  # broken blade keeps this share of the grip-to-tip length
 EDGE_UP = np.diag((1.0, -1.0, -1.0))  # half turn about the blade axis: sprite lower right (edge) to +Y
@@ -179,7 +177,7 @@ def icon(mesh):
     return mesh.transformed(matrix, offset)
 
 
-def write_obj(path, groups, sprite):
+def obj_text(groups, sprite):
     lines = ['# Confluence-series blade: extruded from Confluence item sprite ' + sprite + '.',
              '# Texture is Confluence\'s own file (not copied). Grip pivot: 0 0 0. Tip: -X.',
              '# Empty sheath by design. All native render groups included.']
@@ -197,7 +195,7 @@ def write_obj(path, groups, sprite):
         vo += len(mesh.vertices)
         to += len(mesh.faces) * 3
         no += len(mesh.faces)
-    path.write_text('\n'.join(lines + body) + '\n', encoding='utf-8', newline='\n')
+    return '\n'.join(lines + body) + '\n'
 
 
 def preview(path, meshes, sprites):
@@ -225,23 +223,53 @@ def preview(path, meshes, sprites):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, default=OUT)
-    parser.add_argument('--preview', type=Path)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--preview', type=Path)
+    mode.add_argument('--check', action='store_true', help='Verify named blade resources and generated meshes without writing files')
     parser.add_argument('--jar', type=Path, help='Confluence jar or an extracted copy (defaults to mods/)')
     args = parser.parse_args()
     jar = args.jar or confluence_jar()
-    args.out.mkdir(parents=True, exist_ok=True)
+    errors = []
+    if not args.check:
+        args.out.mkdir(parents=True, exist_ok=True)
     meshes, sprites = {}, {}
     for key, (sprite, length, grip) in BLADES.items():
-        data = load_sprite(jar, sprite)
+        if args.check:
+            definition = DEFINITIONS / f'{key}.json'
+            if not definition.is_file():
+                errors.append(f'{key}: missing named blade definition')
+            else:
+                render = json.loads(definition.read_text(encoding='utf-8-sig')).get('render', {})
+                if render.get('texture') != f'confluence:textures/item/{sprite}.png':
+                    errors.append(f'{key}: unexpected render.texture {render.get("texture")}')
+                if render.get('model') != f'sdbf:model/confluence_blades/{key}.obj':
+                    errors.append(f'{key}: unexpected render.model {render.get("model")}')
+        try:
+            data = load_sprite(jar, sprite)
+        except (KeyError, FileNotFoundError):
+            if not args.check:
+                raise
+            errors.append(f'{key}: missing Confluence sprite {sprite}.png')
+            continue
         blade = build(data, length, grip)
         damaged = build(data, length, grip, DAMAGED_KEEP)
         groups = {'blade': blade, 'blade_damaged': damaged, 'sheath': Mesh(),
                   'item_blade': icon(blade), 'item_bladens': icon(blade), 'item_damaged': icon(damaged)}
-        write_obj(args.out / f'{key}.obj', groups, sprite)
+        output = args.out / f'{key}.obj'
+        text = obj_text(groups, sprite)
+        if args.check:
+            if not output.is_file() or output.read_text(encoding='utf-8') != text:
+                errors.append(f'{key}: missing or outdated OBJ for {sprite}.png')
+            continue
+        output.write_text(text, encoding='utf-8', newline='\n')
         meshes[key] = blade
         sprites[key] = data
         xs = np.asarray(blade.vertices)[:, 0]
         print(key, f'triangles {len(blade.faces)}', f'tip {xs.min():.1f}', f'pommel {xs.max():.1f}')
+    if errors:
+        raise SystemExit('\n'.join(errors))
+    if args.check:
+        print(f'Checked {len(BLADES)} Confluence blade definitions and meshes against {jar.name}')
     if args.preview:
         preview(args.preview, meshes, sprites)
 

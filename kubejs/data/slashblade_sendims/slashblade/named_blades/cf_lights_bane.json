@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_lights_bane.obj",
-        "texture": "confluence:textures/item/projectile/zenith/lights_bane.png",
+        "texture": "confluence:textures/item/sword/lights_bane_standalone.png",
         "summon_sword_color": 10178047
     }
 }

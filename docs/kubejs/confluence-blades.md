@@ -123,7 +123,9 @@ flowchart LR
 ## 模型与刀特效
 
 - 模型 `kubejs/assets/sdbf/model/confluence_blades/cf_*.obj`，由 `docs/tools/generate_confluence_blade_models.py` 生成：取 Confluence 的物品贴图，按物品模型的方式逐像素挤出厚度，转 45° 让刀尖朝 −X，握持点在原点（拔刀剑原版的握刀位置）。贴图右下侧是泰拉瑞亚挥剑时的前缘，即刃口，翻到 +Y 一侧，与拔刀剑原版刀的刃口同侧。物品栏图标是原版剑的摆法：刀柄左下、刀尖右上，居中，大小 19 像素，与其他拔刀剑图标一致。刀长和握持点在脚本开头的表里，调整时改表重跑。
-- 刀定义的 `render.texture` 直接指向 Confluence 的贴图文件，不复制。魔光剑、血腥屠刀的物品贴图是动画条带，拔刀剑在游戏里只取到条带顶部，所以改用 Confluence 天顶剑投射物的静态贴图（与动画第一帧相同）；陨石光剑、晶光刃用扁平的物品贴图（`*_item`）。泰拉刃用 `projectile/zenith/true_terra_blade`：Confluence 的 `projectile/zenith/terra_blade` 和泰拉魔刃（Terragrim）的物品贴图完全相同，不是泰拉刃。没有刀鞘；物品栏图标沿用天顶系列的姿势。没装 Confluence 时显示缺失贴图。
+- 刀定义的 `render.texture` 直接引用汇流资源，不复制 PNG。汇流 1.2.14 中，魔光剑、血腥屠刀用 `sword/*_standalone.png` 静态图，断钢剑、真永夜刃、真断钢剑和泰拉刃用 `sword/` 下的同名物品图。陨石光剑、晶光刃仍用 `*_item.png`。这组刀没有刀鞘。
+- 已有物品会在 `TextureName` 中保留旧路径。`kubejs/client_scripts/confluence_blade_textures.js` 为上面六把刀的旧 `projectile/zenith/` 路径提供客户端别名，其中 `true_terra_blade.png` 对应新版 `sword/terra_blade.png`。无需改写存档。
+- 升级汇流后，在实例根目录运行 `python docs/tools/generate_confluence_blade_models.py --check`，只读检查 15 份刀定义和 OBJ 是否匹配当前 JAR。即使路径不变，轮廓变化也会使模型出现缺口，1.2.14 的村正和永夜刃就是这种情况。确认贴图路径、刀定义和旧路径别名后，去掉 `--check` 重新生成模型。
 - 刀特效：特供模组的 `blade_vfx/blades.json` 加了 14 把（星怒是 0.1 初期刀，不加），风格依次为 shadow、blood、life、water、life、tech、flame、shadow、steel（1.x，档位 1），prism、holy、cursed、holy、jade（2.x，档位 2），颜色用各刀的召唤剑颜色。
 
 ## 任务

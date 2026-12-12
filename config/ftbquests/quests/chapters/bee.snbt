@@ -26,6 +26,8 @@
 				"可以通过在鲜花旁边催熟特定种类的树苗（橡树、白桦、樱花）概率获得。"
 				""
 				"&b注意：本章节为完全可选的支线章节，并且不建议在抵达黄蜂领域前优先推进。&r"
+				""
+				"{\"text\":\"演示 · 花旁催熟树苗\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:bee_nest\"}}"
 			]
 			hide_dependent_lines: true
 			id: "30B600C449451F58"

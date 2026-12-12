@@ -1,0 +1,101 @@
+{
+  "title": {
+    "zh_cn": "用绝艺总纲复制 SA",
+    "en_us": "Copying from the sword manual"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "manual",
+      "text": {
+        "zh_cn": "检查总纲已吸收的 SA 名单。用剑技绝艺总纲和耀魂宝珠合成带名单的特殊宝珠。　已核对可按 →",
+        "en_us": "Check the learned arts in the manual. Combine it with a sphere to make a sphere carrying that list.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "all",
+            "of": [
+              {
+                "type": "has_item",
+                "item": "slashblade_sendims:principle_of_sword_arts"
+              },
+              {
+                "type": "has_item",
+                "item": "slashblade:proudsoul_sphere"
+              }
+            ]
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "station",
+      "text": {
+        "zh_cn": "按配方制好特殊宝珠，打开切石机。",
+        "en_us": "Craft the special sphere and open a stonecutter."
+      },
+      "done": {
+        "type": "screen_open",
+        "screen": "minecraft:stonecutter"
+      },
+      "anchor": "block:minecraft:stonecutter"
+    },
+    {
+      "id": "input",
+      "text": {
+        "zh_cn": "把带名单的宝珠放进左格。普通宝珠没有已吸收的 SA 名单。",
+        "en_us": "Insert the sphere carrying the list. A regular sphere has no learned arts."
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "screen_open",
+            "screen": "minecraft:stonecutter"
+          },
+          {
+            "type": "slot_item",
+            "slot": 0,
+            "item": "slashblade:proudsoul_sphere"
+          }
+        ]
+      },
+      "anchor": "slot:0",
+      "requires": {
+        "type": "screen_open",
+        "screen": "minecraft:stonecutter"
+      }
+    },
+    {
+      "id": "preview",
+      "text": {
+        "zh_cn": "点选一种已吸收的 SA，悬停输出确认名称再取出。无选项时检查总纲记录。　按 → 继续",
+        "en_us": "Select a learned art. Read the output before taking it. No options? Check the original list.  → Next"
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "screen_open",
+            "screen": "minecraft:stonecutter"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "slot:1",
+      "requires": {
+        "type": "screen_open",
+        "screen": "minecraft:stonecutter"
+      }
+    }
+  ]
+}

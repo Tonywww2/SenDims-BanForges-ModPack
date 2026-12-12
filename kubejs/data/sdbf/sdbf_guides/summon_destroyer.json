@@ -1,0 +1,92 @@
+{
+  "title": {
+    "zh_cn": "毁灭者的召唤条件",
+    "en_us": "Summoning The Destroyer"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "prepare",
+      "text": {
+        "zh_cn": "在秘银砧或山铜砧合成地震锤并手持。　已核对可按 →",
+        "en_us": "Craft and hold the Earthshaker Device at a Mythril or Orichalcum Anvil.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "holding",
+            "item": "confluence:earthshaker_device"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "place",
+      "text": {
+        "zh_cn": "进入深境二层，找一片空地。",
+        "en_us": "Find an open area in Deep Realm II."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:deep_two"
+      }
+    },
+    {
+      "id": "time",
+      "text": {
+        "zh_cn": "需要夜间。等天黑再准备召唤。　已核对可按 →",
+        "en_us": "Wait until night before summoning.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:night"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "use",
+      "text": {
+        "zh_cn": "进入深境二层，找一片空地。确认位置并准备好后按 {bind:key.use}。　已核对可按 →",
+        "en_us": "Find an open area in Deep Realm II. Press {bind:key.use} when ready.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "key",
+            "key": "key.use"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "击败后收集神圣锭和力量之魂。",
+        "en_us": "Collect Hallowed Bars and Souls of Might."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

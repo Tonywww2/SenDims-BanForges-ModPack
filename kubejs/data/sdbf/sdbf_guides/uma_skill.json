@@ -1,0 +1,103 @@
+{
+  "title": {
+    "zh_cn": "学习马娘技能",
+    "en_us": "Learning a skill"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "open",
+      "text": {
+        "zh_cn": "带未本格化的马娘之魂和技能书，打开技能学习台。",
+        "en_us": "Bring an unfinished soul and a skill book to the learning table."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:study"
+      },
+      "anchor": "block:umapyoi:skill_learning_table"
+    },
+    {
+      "id": "inputs",
+      "text": {
+        "zh_cn": "放入马娘之魂和技能书。核对技能名称与智力门槛。",
+        "en_us": "Insert the soul and skill book. Compare intelligence with the requirement."
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:study"
+          },
+          {
+            "type": "all",
+            "of": [
+              {
+                "type": "slot_item",
+                "slot": 0,
+                "item": "*"
+              },
+              {
+                "type": "slot_item",
+                "slot": 1,
+                "item": "*"
+              }
+            ]
+          }
+        ]
+      },
+      "anchor": "slot:0",
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:study"
+      }
+    },
+    {
+      "id": "preview",
+      "text": {
+        "zh_cn": "查看结果格。无结果时检查是否已学、本格化或智力不足。　已核对可按 →",
+        "en_us": "Inspect the output. Check for a learned skill, finalization or insufficient intelligence if empty.  → if checked"
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:study"
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "slot_item",
+                "slot": 2,
+                "item": "*"
+              },
+              {
+                "type": "key",
+                "key": "key.keyboard.right"
+              }
+            ]
+          }
+        ]
+      },
+      "anchor": "slot:2",
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:study"
+      }
+    },
+    {
+      "id": "learn",
+      "text": {
+        "zh_cn": "确认要学习再取出结果，最后检查技能列表。保留资源时取回原材料。　按 → 继续",
+        "en_us": "Take the result only to commit. Check the skill list, or recover inputs to keep resources.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

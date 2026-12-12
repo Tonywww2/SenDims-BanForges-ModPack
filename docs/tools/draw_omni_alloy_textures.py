@@ -51,8 +51,8 @@ def main():
         print("No longer generated; delete these files:", *leftover, sep="\n  ")
     output = ROOT / "docs/archive/cache/omni_alloy/material-textures-preview.png"
     preview(reg, K / "assets", output)
-    print(f"Drew {len(reg['items']) - 9} intermediate item sprites, {len(reg['blocks'])} block tiles, "
-          f"{len(reg['fluids']) * 2} animated fluid textures and {len(reg['fluids'])} fluid-container bucket models; kept 9 final sprites.")
+    print(f"Drew {len(reg['items'])} item sprites, {len(reg['blocks'])} block tiles, "
+          f"{len(reg['fluids']) * 2} animated fluid textures and {len(reg['fluids'])} fluid-container bucket models.")
     print(f"Preview: {output}")
 
 

@@ -33,6 +33,8 @@
 				"注意：烤豆腐块可以使用特殊的配方合成。"
 				""
 				"{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"
+				""
+				"{\"text\":\"演示 · 豆腐世界传送平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "tofucraft:blocktofuishi"
@@ -121,6 +123,9 @@
 				"砍下一颗豆腐树，然后压制石豆腐块。"
 				""
 				"如果你找不到&b石豆腐块&r，可以将&b嫩豆腐块&r或者&b豆腐块&r放入&b加工台&r锻打。"
+				""
+				"{\"text\":\"演示 · 豆腐的两段锻打\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:blocktofuishi\"}}"
+				"{\"text\":\"实操 · 压制石豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tofu_stone\"}}"
 			]
 			icon: "tofucraft:blocktofuishi"
 			id: "64402F8CC5046FCE"
@@ -187,7 +192,12 @@
 				"64402F8CC5046FCE"
 			]
 			dependency_requirement: "one_completed"
-			description: ["将&b石豆腐块&r放入&b加工台&r锻打。"]
+			description: [
+				"将&b石豆腐块&r放入&b加工台&r锻打。"
+				""
+				"{\"text\":\"演示 · 豆腐的两段锻打\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:blocktofuishi\"}}"
+				"{\"text\":\"实操 · 锻打钢豆腐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tofu_metal\"}}"
+			]
 			id: "3376AE50BC0EB9A5"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

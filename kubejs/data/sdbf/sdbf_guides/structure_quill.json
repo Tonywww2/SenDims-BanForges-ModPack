@@ -1,0 +1,72 @@
+{
+  "title": {
+    "zh_cn": "使用结构羽毛笔",
+    "en_us": "Using a Structure Quill"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "quill",
+      "text": {
+        "zh_cn": "看说明确认目标结构，进入对应维度，拿起结构羽毛笔。",
+        "en_us": "Check the target structure, enter its dimension and hold the quill."
+      },
+      "done": {
+        "type": "holding",
+        "item": "slashblade_sendims:structure_quill"
+      }
+    },
+    {
+      "id": "search",
+      "text": {
+        "zh_cn": "对空按 {bind:key.use} 搜索，等待结果，期间保留羽毛笔。　已核对可按 →",
+        "en_us": "Press {bind:key.use} in the air and keep the quill until the search ends.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "key",
+            "key": "key.use"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "map",
+      "text": {
+        "zh_cn": "找到时原槽位会换成地图。手持地图查看目标标记。　已核对可按 →",
+        "en_us": "On success, a map replaces the quill. Hold it to see the marker.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "holding",
+            "item": "minecraft:filled_map"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "未找到时核对维度与结构名，移动一段距离再试。",
+        "en_us": "No result? Check the dimension and structure, then move and retry."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+diff --git a/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/HealBuffBlockMixin.java b/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/HealBuffBlockMixin.java
+--- a/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/HealBuffBlockMixin.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/HealBuffBlockMixin.java
+@@ -16,7 +16,10 @@
+ @Mixin(targets = "org.confluence.mod.common.event.game.entity.LivingEntityEvents", remap = false)
+ public abstract class HealBuffBlockMixin {
+     @ModifyConstant(
+-            method = "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++            method = {
++                    "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++                    "heal$Lowest(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V"
++            },
+             constant = @Constant(floatValue = 1.1f),
+             remap = false)
+     private static float sendims$cozyFireMultiplier(float original) {
+@@ -24,7 +27,10 @@
+     }
+ 
+     @ModifyConstant(
+-            method = "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++            method = {
++                    "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++                    "heal$Lowest(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V"
++            },
+             constant = @Constant(floatValue = 1.2f),
+             slice = @Slice(from = @At(value = "FIELD", remap = false,
+                     target = "Lorg/confluence/mod/common/init/ModEffects;HEART_LANTERN:Lnet/minecraftforge/registries/RegistryObject;")),
+diff --git a/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/VitalCrystalMixin.java b/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/VitalCrystalMixin.java
+--- a/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/VitalCrystalMixin.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/VitalCrystalMixin.java
+@@ -7,13 +7,16 @@
+ 
+ /**
+  * 活力水晶：受到的所有治疗 ×1.2 → ×1.05（作用于全部治疗，包括持刀回血、药水、再生）。
+- * LivingEntityEvents.heal 里第一个 1.2f 是活力水晶，第二个是红心灯笼，只改第一个。
++ * LivingEntityEvents 的治疗回调里第一个 1.2f 是活力水晶，第二个是红心灯笼，只改第一个。
+  */
+ @Pseudo
+ @Mixin(targets = "org.confluence.mod.common.event.game.entity.LivingEntityEvents", remap = false)
+ public abstract class VitalCrystalMixin {
+     @ModifyConstant(
+-            method = "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++            method = {
++                    "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++                    "heal$Lowest(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V"
++            },
+             constant = @Constant(floatValue = 1.2f, ordinal = 0),
+             remap = false)
+     private static float sendims$vitalCrystalMultiplier(float original) {

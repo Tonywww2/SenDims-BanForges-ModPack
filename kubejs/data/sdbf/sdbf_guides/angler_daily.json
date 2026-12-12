@@ -1,0 +1,92 @@
+{
+  "title": {
+    "zh_cn": "渔夫的每日委托",
+    "en_us": "Daily Angler quests"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "wake",
+      "text": {
+        "zh_cn": "去海岸找睡着的渔夫，右键交谈叫醒他。已入住就直接找他。　已核对可按 →",
+        "en_us": "Talk to the sleeping Angler on the shore, or visit him at home.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:angler"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "read",
+      "text": {
+        "zh_cn": "记下今天指定的任务鱼和水域。每天换一次委托。　按 → 继续",
+        "en_us": "Note today’s fish and fishing spot. The request changes daily.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "fish",
+      "text": {
+        "zh_cn": "带鱼饵到指定水域抛竿，钓到任务鱼后收线。　已核对可按 →",
+        "en_us": "Cast at that spot with bait, then reel in the quest fish.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:fishing"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "turn_in",
+      "text": {
+        "zh_cn": "带着指定的鱼再次与渔夫交谈，选择交付。　已核对可按 →",
+        "en_us": "Take the requested fish back and choose the turn-in option.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:angler"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "检查奖励。下一天再来领取新的委托。",
+        "en_us": "Check your rewards and return the next day."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

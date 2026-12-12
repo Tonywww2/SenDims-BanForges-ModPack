@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_blood_butcherer.obj",
-        "texture": "confluence:textures/item/projectile/zenith/blood_butcherer.png",
+        "texture": "confluence:textures/item/sword/blood_butcherer_standalone.png",
         "summon_sword_color": 11542570
     }
 }

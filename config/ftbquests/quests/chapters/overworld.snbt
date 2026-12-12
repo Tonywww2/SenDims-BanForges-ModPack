@@ -318,6 +318,9 @@
 				""
 				"如果你因为一些原因失去了DHD，则需要手动拨号："
 				"（TBD，简单来说满级信号是锁定键，14-多少级是顺时针旋转，多少级-1级是逆时针旋转，需要按照石碑上的符号选择，最后选择\"0\"的符号）"
+				""
+				"{\"text\":\"演示 · 石碑和星门拨号\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder sgjourney:sandstone_cartouche\"}}"
+				"{\"text\":\"实操 · 从王名圈到阿比多斯\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:abydos\"}}"
 			]
 			id: "4BABF9CAFF0F35FB"
 			quest_enhance_disable_scroll_paging: false
@@ -377,6 +380,9 @@
 				""
 				"&b被掩埋的星门&r周围会有&b石碑&r（王名圈），上面刻着的就是&e阿比多斯的地址&r；地表上的星门周围没有这种石碑。"
 				"被掩埋的星门埋在地表下几格深的地方，主世界的大部分地形都可能出现。"
+				""
+				"{\"text\":\"演示 · 石碑和星门拨号\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder sgjourney:sandstone_cartouche\"}}"
+				"{\"text\":\"实操 · 从王名圈到阿比多斯\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:abydos\"}}"
 			]
 			hide_dependency_lines: true
 			id: "6925E412FDC9E153"
@@ -675,6 +681,9 @@
 				"·15级/满级信号是锁定键，用于在选取对应的数字符号后选择该地址"
 				"·14-8级信号是顺时针旋转，用于选择数字符号"
 				"·7-1信号是逆时针旋转，用于选择数字符号"
+				""
+				"{\"text\":\"演示 · 石碑和星门拨号\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder sgjourney:sandstone_cartouche\"}}"
+				"{\"text\":\"实操 · 从王名圈到阿比多斯\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:abydos\"}}"
 			]
 			icon: "sgjourney:sandstone_cartouche"
 			id: "0465001EA9A838C3"

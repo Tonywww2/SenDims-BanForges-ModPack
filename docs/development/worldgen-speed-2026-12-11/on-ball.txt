@@ -1,0 +1,30 @@
+by_phase 2669
+1278 batch
+733 far2
+508 route
+150 far
+by_call_path 2669
+1681 LibStructureUtils.ball8 LibStructureUtils.ellipsoid MarbleCaveStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_ lambda.apply Either$Left.map
+477 LibStructureUtils.ball8 LibStructureUtils.ball LibStructureUtils.lineSet ShimmerLakeStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_ lambda.apply
+288 LibStructureUtils.ball8 LibStructureUtils.ellipsoid GraniteCaveStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_ lambda.apply Either$Left.map
+147 LibStructureUtils.ball8 LibStructureUtils.ball LibStructureUtils.lineSet LibStructureUtils.ball CrimsonCaveStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_
+52 LibStructureUtils.ball8 LibStructureUtils.ball LibStructureUtils.lineSet CrimsonCaveStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_ lambda.apply
+12 LibStructureUtils.ball8 LibStructureUtils.ball MineTunnelsStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_ lambda.apply Either$Left.map
+6 LibStructureUtils.ball8 LibStructureUtils.ellipsoid LibStructureUtils.lineSetEllipsoid BaseStructures.stick BaseStructures.livingTree LivingTreeStructure.lambda$findGenerationPoint$0 lambda.accept
+2 LibStructureUtils.ball8 LibStructureUtils.ball LibStructureUtils.lineSet BaseStructures.livingTree LivingTreeStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_
+2 LibStructureUtils.ball8 LibStructureUtils.ball LibStructureUtils.lineSet HeavenIslandsStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_ lambda.apply
+1 LibStructureUtils.ball8 LibStructureUtils.ellipsoid HeavenIslandsStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_ lambda.apply Either$Left.map
+1 LibStructureUtils.ball8 LibStructureUtils.ellipsoid LibStructureUtils.lineSetEllipsoid BaseStructures.livingTree LivingTreeStructure.lambda$findGenerationPoint$0 lambda.accept Structure$GenerationStub.m_226680_
+by_leaf 2669
+1393 bci=100 net.minecraft.core.Vec3i.equals
+811 bci=100 it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap.find
+122 bci=100 it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap.insert
+94 bci=114 it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap.find
+93 bci=114 net.minecraft.core.Vec3i.equals
+64 bci=84 it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap.containsKey
+48 bci=100 org.confluence.lib.util.LibStructureUtils.ball8
+21 bci=100 it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap.rehash
+8 bci=114 org.confluence.lib.util.LibStructureUtils.ball8
+5 bci=95 net.minecraft.core.BlockPos$MutableBlockPos.m_7949_
+3 bci=114 it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap.insert
+2 bci=108 net.minecraft.core.BlockPos$MutableBlockPos.m_7949_

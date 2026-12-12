@@ -1,0 +1,689 @@
+diff --git a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeSlashCrescent.java b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeSlashCrescent.java
+index 72b4e4e..4afd21c 100644
+--- a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeSlashCrescent.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeSlashCrescent.java
+@@ -23,10 +23,8 @@ public final class BladeSlashCrescent {
+     /** 模型单位下的内外半径（原 slash.obj 的环是 54–100）。 */
+     private static final float R_IN = 56.0F, R_OUT = 100.0F;
+     // 刀光头部在模型平面里的角度与弧长见 BladeVfxVariation（头部约 -50°，往角度增大的方向扫）
+-    private static final int SEGMENTS = 28;
+     private static final float[] BODY_V = {0.0F, 0.5F, 0.82F, 0.94F, 1.0F};
+-    private static final float[] BODY_A = {0.0F, 0.24F, 0.46F, 0.62F, 0.38F};
+-    private static final float[] CORE_V = {0.55F, 0.82F, 0.95F, 1.0F};
++    private static final float[] BODY_A = {0.0F, 0.34F, 0.55F, 0.62F, 0.38F};
+ 
+     private BladeSlashCrescent() {
+     }
+@@ -60,7 +58,7 @@ public final class BladeSlashCrescent {
+             pose.mulPose(Axis.YP.rotationDegrees(effect.getRotationOffset() - 135.0F * progress));
+             float s = 1.2F * effect.getBaseSize() * Mth.lerp(progress, 0.03F, 0.035F);
+             pose.scale(s, s, s);
+-            draw(pose.last().pose(), pose.last().normal(), pal, progress, life * rank, buffers,
++            draw(pose.last().pose(), pose.last().normal(), pal, TrailProfile.of(entry), progress, life * rank, buffers,
+                     (float) (Minecraft.getInstance().level == null ? 0 : Minecraft.getInstance().level.getGameTime() % 64) / 64.0F);
+         } finally {
+             pose.popPose();
+@@ -69,12 +67,15 @@ public final class BladeSlashCrescent {
+     }
+ 
+     // 每次绘制复用的数组（只在渲染线程用）
+-    private static final float[] COS = new float[SEGMENTS + 1], SIN = new float[SEGMENTS + 1];
+-    private static final float[] ALONG = new float[SEGMENTS + 1], U = new float[SEGMENTS + 1];
+-    private static final int[] BODY_C = new int[BODY_V.length], CORE_C = new int[CORE_V.length];
++    private static final float[] COS = new float[TrailProfile.MAX_SEGMENTS + 1], SIN = new float[TrailProfile.MAX_SEGMENTS + 1];
++    private static final float[] ALONG = new float[TrailProfile.MAX_SEGMENTS + 1], U = new float[TrailProfile.MAX_SEGMENTS + 1];
++    private static final float[] OUTER = new float[TrailProfile.MAX_SEGMENTS + 1];
++    private static final float[] WIDTH = new float[TrailProfile.MAX_SEGMENTS + 1];
++    private static final int[] BODY_C = new int[BODY_V.length], CORE_C = new int[BODY_V.length - 1];
+ 
+-    private static void draw(Matrix4f m, Matrix3f n, BladeVfxStyle.Palette pal, float progress, float life,
++    private static void draw(Matrix4f m, Matrix3f n, BladeVfxStyle.Palette pal, TrailProfile profile, float progress, float life,
+             MultiBufferSource buffers, float scroll) {
++        int segments = profile.segments;
+         boolean dark = pal.style().darkBody;
+         float intensity = SenDimsConfig.BLADE_VFX_INTENSITY.get().floatValue() * life;
+         // 刀光先快速展开，再从尾部往头部收
+@@ -86,58 +87,63 @@ public final class BladeSlashCrescent {
+         float bodyK = pal.var().bodyAlpha();
+         float uScale = pal.var().uScale();
+         // 弧上各点的角度、亮度、贴图坐标和各层颜色每次只算一遍
+-        for (int i = 0; i <= SEGMENTS; i++) {
+-            float sI = i / (float) SEGMENTS;
++        for (int i = 0; i <= segments; i++) {
++            float sI = i / (float) segments;
+             float t = (float) Math.toRadians(head - span * sI);
+             COS[i] = Mth.cos(t);
+             SIN[i] = Mth.sin(t);
++            OUTER[i] = R_OUT + profile.relief(sI);
++            WIDTH[i] = (R_OUT - R_IN) * profile.width(sI) * smooth(sI * 10) * smooth((1 - sI) * 5);
+             ALONG[i] = along(sI, tailCut);
+             U[i] = sI * uScale + scroll;
+         }
+         for (int b = 0; b < BODY_V.length; b++) BODY_C[b] = bodyColor(b, dark, prim, pal);
+-        for (int b = 0; b < CORE_V.length; b++) CORE_C[b] = coreColor(b, dark, prim, pal);
++        for (int b = 0; b < CORE_C.length; b++) CORE_C[b] = coreColor(b, dark, prim, pal);
+         float darkK = dark ? 1.2F : 1.0F;
+         // 两遍：先半透明主体，再加色白芯（每把刀贴图不同，不能交错写同一个缓冲）
+         VertexConsumer body = buffers.getBuffer(BladeVfxTextures.trailBody(pal));
+-        for (int i = 0; i < SEGMENTS; i++) {
++        for (int i = 0; i < segments; i++) {
+             float f0 = ALONG[i] * bodyK, f1 = ALONG[i + 1] * bodyK;
+             if (f0 + f1 < 0.004F) continue;
+             float c0 = COS[i], z0 = SIN[i], c1 = COS[i + 1], z1 = SIN[i + 1];
+             float u0 = U[i], u1 = U[i + 1];
+             for (int b = 0; b < BODY_V.length - 1; b++) {
+                 float va = BODY_V[b], vb = BODY_V[b + 1];
+-                float ra = Mth.lerp(va, R_IN, R_OUT), rb = Mth.lerp(vb, R_IN, R_OUT);
++                float ra0 = OUTER[i] - WIDTH[i] * (1 - va), rb0 = OUTER[i] - WIDTH[i] * (1 - vb);
++                float ra1 = OUTER[i + 1] - WIDTH[i + 1] * (1 - va), rb1 = OUTER[i + 1] - WIDTH[i + 1] * (1 - vb);
+                 int ca = BODY_C[b], cb = BODY_C[b + 1];
+                 float aa = BODY_A[b] * darkK * life, ab = BODY_A[b + 1] * darkK * life;
+                 if ((aa + ab) * (f0 + f1) < 0.004F) continue;
+-                VfxDraw.alpha(body, m, n, c0 * ra, 0, z0 * ra, u0, va, ca, aa * f0);
+-                VfxDraw.alpha(body, m, n, c1 * ra, 0, z1 * ra, u1, va, ca, aa * f1);
+-                VfxDraw.alpha(body, m, n, c1 * rb, 0, z1 * rb, u1, vb, cb, ab * f1);
+-                VfxDraw.alpha(body, m, n, c0 * rb, 0, z0 * rb, u0, vb, cb, ab * f0);
++                VfxDraw.alpha(body, m, n, c0 * ra0, 0, z0 * ra0, u0, va, ca, aa * f0);
++                VfxDraw.alpha(body, m, n, c1 * ra1, 0, z1 * ra1, u1, va, ca, aa * f1);
++                VfxDraw.alpha(body, m, n, c1 * rb1, 0, z1 * rb1, u1, vb, cb, ab * f1);
++                VfxDraw.alpha(body, m, n, c0 * rb0, 0, z0 * rb0, u0, vb, cb, ab * f0);
+             }
+         }
+         VertexConsumer core = buffers.getBuffer(BladeVfxTextures.trailCore(pal));
+         intensity *= pal.var().coreBoost();
+-        for (int i = 0; i < SEGMENTS; i++) {
++        for (int i = 0; i < segments; i++) {
+             float f0 = ALONG[i], f1 = ALONG[i + 1];
+             if (f0 + f1 < 0.004F) continue;
+             float c0 = COS[i], z0 = SIN[i], c1 = COS[i + 1], z1 = SIN[i + 1];
+             float u0 = U[i], u1 = U[i + 1];
+-            float k0 = intensity * f0 * (i < SEGMENTS * 0.12F ? 1.3F : 1.0F);
+-            float k1 = intensity * f1 * (i + 1 < SEGMENTS * 0.12F ? 1.3F : 1.0F);
+-            for (int b = 0; b < CORE_V.length - 1; b++) {
++            float k0 = intensity * f0 * (i < segments * 0.12F ? 1.3F : 1.0F);
++            float k1 = intensity * f1 * (i + 1 < segments * 0.12F ? 1.3F : 1.0F);
++            // 与随刀轨迹一致，白芯复用主体横截面，跳过最内侧的渐隐区。
++            for (int b = 0; b < CORE_C.length - 1; b++) {
+                 int ca = CORE_C[b], cb = CORE_C[b + 1];
+                 if ((ca | cb) == 0) continue;
+-                float va = CORE_V[b], vb = CORE_V[b + 1];
+-                float ra = Mth.lerp(va, R_IN, R_OUT), rb = Mth.lerp(vb, R_IN, R_OUT);
+-                VfxDraw.add(core, m, n, c0 * ra, 0, z0 * ra, u0, va, ca, k0);
+-                VfxDraw.add(core, m, n, c1 * ra, 0, z1 * ra, u1, va, ca, k1);
+-                VfxDraw.add(core, m, n, c1 * rb, 0, z1 * rb, u1, vb, cb, k1);
+-                VfxDraw.add(core, m, n, c0 * rb, 0, z0 * rb, u0, vb, cb, k0);
+-                VfxDraw.add(core, m, n, c0 * rb, 0, z0 * rb, u0, vb, cb, k0);
+-                VfxDraw.add(core, m, n, c1 * rb, 0, z1 * rb, u1, vb, cb, k1);
+-                VfxDraw.add(core, m, n, c1 * ra, 0, z1 * ra, u1, va, ca, k1);
+-                VfxDraw.add(core, m, n, c0 * ra, 0, z0 * ra, u0, va, ca, k0);
++                float va = BODY_V[b + 1], vb = BODY_V[b + 2];
++                float ra0 = OUTER[i] - WIDTH[i] * (1 - va), rb0 = OUTER[i] - WIDTH[i] * (1 - vb);
++                float ra1 = OUTER[i + 1] - WIDTH[i + 1] * (1 - va), rb1 = OUTER[i + 1] - WIDTH[i + 1] * (1 - vb);
++                VfxDraw.add(core, m, n, c0 * ra0, 0, z0 * ra0, u0, va, ca, k0);
++                VfxDraw.add(core, m, n, c1 * ra1, 0, z1 * ra1, u1, va, ca, k1);
++                VfxDraw.add(core, m, n, c1 * rb1, 0, z1 * rb1, u1, vb, cb, k1);
++                VfxDraw.add(core, m, n, c0 * rb0, 0, z0 * rb0, u0, vb, cb, k0);
++                VfxDraw.add(core, m, n, c0 * rb0, 0, z0 * rb0, u0, vb, cb, k0);
++                VfxDraw.add(core, m, n, c1 * rb1, 0, z1 * rb1, u1, vb, cb, k1);
++                VfxDraw.add(core, m, n, c1 * ra1, 0, z1 * ra1, u1, va, ca, k1);
++                VfxDraw.add(core, m, n, c0 * ra0, 0, z0 * ra0, u0, va, ca, k0);
+             }
+         }
+     }
+@@ -163,8 +169,8 @@ public final class BladeSlashCrescent {
+             case 0 -> s;
+             case 1 -> BladeVfxStyle.mix(s, primary, 0.6F);
+             case 2 -> primary;
+-            case 3 -> BladeVfxStyle.mix(primary, 0xFFFFFF, 0.45F);
+-            default -> s;
++            case 3 -> BladeVfxStyle.mix(primary, pal.core(), 0.35F);
++            default -> primary;
+         };
+     }
+ 
+diff --git a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeTrailClient.java b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeTrailClient.java
+index 926b9cf..a7afc8b 100644
+--- a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeTrailClient.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeTrailClient.java
+@@ -38,8 +38,6 @@ import java.util.Map;
+ public final class BladeTrailClient {
+     /** 轨迹最长保留的时长（tick）；每把刀实际的留存见 {@link BladeVfxVariation#life()}。 */
+     private static final double LIFE = 4.0;
+-    /** 相邻采样至少隔多少 tick。 */
+-    private static final double MIN_GAP = 0.25;
+     /** 刀尖相对持刀者的速度（格/tick）高于这个开始记，低于下一个停止。 */
+     private static final double SWING_START = 0.32, SWING_STOP = 0.16;
+     /** 停下后多久（tick）内再挥动仍接在同一条轨迹上。 */
+@@ -305,7 +303,11 @@ public final class BladeTrailClient {
+         final ArrayDeque<Sample> samples = new ArrayDeque<>();
+         BladeVfxStyle.Palette palette;
+         BladeVfxTable.Entry entry;
++        TrailProfile profile;
+         boolean swinging;
++        /** 固定点间保留一个跟随当前帧的活动刀尖。停顿点、起点永不被替换。 */
++        boolean liveTip;
++        double nextSample;
+         /** 下一个采样必须另起一段（刀进过鞘、断帧、换了刀）。 */
+         boolean pendingCut = true;
+         /** 上一帧刀在不在鞘里。 */
+@@ -325,7 +327,12 @@ public final class BladeTrailClient {
+             if (this.entry != entry) {
+                 this.entry = entry;
+                 this.palette = BladeVfxStyle.Palette.of(entry);
+-                pendingCut = true;
++                profile = TrailProfile.of(entry);
++                // 切刀时旧轨迹不能套用新刀的颜色、形态或采样间隔。
++                samples.clear();
++                swinging = liveTip = false;
++                lastRx = Double.NaN;
++                lastSheathed = pendingCut = true;
+             }
+             lastSeen = now;
+             // 时间倒退（换了存档或服务器）：从头记
+@@ -362,46 +369,40 @@ public final class BladeTrailClient {
+             swinging = attacking && !sheathed && !gap && (was ? speed > SWING_STOP : speed > SWING_START);
+             if (!swinging) {
+                 // 停下：把停下的位置也记上，轨迹一直到刀停住的地方；之后在 JOIN 内再挥动就接着画
+-                if (was && !sheathed && !gap) append(new Sample(now, bx, by, bz, tx, ty, tz, false));
++                if (was && !sheathed && !gap) append(new Sample(now, bx, by, bz, tx, ty, tz, false), true);
+                 return;
+             }
+             Sample last = samples.peekLast();
+             boolean join = !pendingCut && last != null && now - last.time() <= JOIN;
+             if (join) {
+-                append(new Sample(now, bx, by, bz, tx, ty, tz, false));
++                append(new Sample(now, bx, by, bz, tx, ty, tz, false), false);
+             } else {
+                 // 新的一段：上一帧刀还在外面的话，从上一帧的位置起头，不留开头那一截空白
+                 boolean anchor = !was && !prevSheathed && prevTime > 0 && now - prevTime <= 1.0
+                         && (last == null || prevTime > last.time());
++                liveTip = false;
+                 if (anchor) {
+                     samples.addLast(new Sample(prevTime, pbx, pby, pbz, ptx, pty, ptz, true));
+-                    samples.addLast(new Sample(now, bx, by, bz, tx, ty, tz, false));
++                    nextSample = prevTime + profile.gap;
++                    append(new Sample(now, bx, by, bz, tx, ty, tz, false), false);
+                 } else {
+                     samples.addLast(new Sample(now, bx, by, bz, tx, ty, tz, true));
++                    nextSample = now + profile.gap;
+                 }
+                 pendingCut = false;
+             }
+             while (samples.size() > 64) samples.removeFirst();
+         }
+ 
+-        /**
+-         * 接在当前这一段后面。高帧率下不必每帧一个采样：最新的点离它前一个还不到 MIN_GAP tick 时，只把它挪到刀的
+-         * 当前位置，相邻采样因此至少隔 MIN_GAP（留存 4 tick 最多约 16 个），平滑交给 Catmull-Rom 补点。
+-         * 一段的第一个点、停顿前的最后一个点（转折处）不挪。
+-         */
+-        private void append(Sample sample) {
+-            Sample last = samples.peekLast();
+-            if (last != null && !last.cut() && samples.size() >= 2 && sample.time() - last.time() < MIN_GAP
+-                    && last.time() - secondLast().time() < MIN_GAP) {
+-                samples.removeLast();
+-            }
++        /** 只保留真实画过的姿态。按时间推进采样时钟，丢帧不补造同一位置的重复点。 */
++        private void append(Sample sample, boolean stop) {
++            if (liveTip && !samples.isEmpty()) samples.removeLast();
+             samples.addLast(sample);
+-        }
+-
+-        private Sample secondLast() {
+-            java.util.Iterator<Sample> it = samples.descendingIterator();
+-            it.next();
+-            return it.next();
++            liveTip = !stop && sample.time() < nextSample;
++            if (!liveTip) {
++                if (stop || sample.time() - nextSample >= profile.gap) nextSample = sample.time() + profile.gap;
++                else nextSample += profile.gap;
++            }
+         }
+ 
+         void expire(double now) {
+diff --git a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeVfxTextures.java b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeVfxTextures.java
+index 00f4b9f..5ea756c 100644
+--- a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeVfxTextures.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/BladeVfxTextures.java
+@@ -83,8 +83,8 @@ public final class BladeVfxTextures {
+             NativeImage[] images = new NativeImage[kinds.length * 2 + 2];
+             int i = 0;
+             for (BladeVfxStyle.Texture kind : kinds) {
+-                images[i++] = trail(kind, false, 0);
+-                images[i++] = trail(kind, true, 0);
++                images[i++] = trail(kind, false, null);
++                images[i++] = trail(kind, true, null);
+             }
+             images[i++] = atlas(true);
+             images[i] = atlas(false);
+@@ -130,9 +130,8 @@ public final class BladeVfxTextures {
+         java.util.concurrent.CompletableFuture<NativeImage[]> job = PER_BLADE_PENDING.get(id);
+         if (job == null) {
+             BladeVfxStyle.Texture kind = pal.style().texture;
+-            int seed = pal.var().seed();
+             PER_BLADE_PENDING.put(id, java.util.concurrent.CompletableFuture.supplyAsync(
+-                    () -> new NativeImage[]{trail(kind, false, seed), trail(kind, true, seed)},
++                    () -> new NativeImage[]{trail(kind, false, pal), trail(kind, true, pal)},
+                     net.minecraft.Util.backgroundExecutor()));
+             return null;
+         }
+@@ -215,13 +214,70 @@ public final class BladeVfxTextures {
+      * 轨迹贴图 256×64：u 沿轨迹（循环），v 横跨丝带。横向的颜色层次由顶点色给，这里只给细节：
+      * 主体是 alpha 遮罩（RGB 为白），高光是预乘过的亮度（加色用）。
+      */
+-    private static NativeImage trail(BladeVfxStyle.Texture kind, boolean core, int bladeSeed) {
++    private static NativeImage trail(BladeVfxStyle.Texture kind, boolean core, BladeVfxStyle.Palette pal) {
+         int w = 256, h = 64;
+         NativeImage image = new NativeImage(w, h, false);
+         // 主体与白芯用同一个种子，条纹位置对得上
++        int bladeSeed = pal == null ? 0 : pal.var().seed();
++        String id = pal == null ? "" : pal.bladeId();
++        BladeVfxStyle style = pal == null ? null : pal.style();
++        boolean patterned = style != null && !core;
+         int seed = kind.ordinal() * 7919 + bladeSeed;
+         for (int x = 0; x < w; x++) {
+             double u = x / (double) w;
++            // 浅纹只作用于主体，沿轨迹间断出现，不能切开白芯。
++            double t = u + ((bladeSeed >>> 12) & 255) / 256.0;
++            double a = tri(t * 3), b = tri(t * 5), wave = Math.sin(t * Math.PI * 4);
++            double cut = 0, half = 0, second = -1;
++            double accent = Math.max(0, 2 * a - 1);
++            if (patterned) {
++                switch (style) {
++                    case STEEL -> { cut = 0.71; half = 0.018; }
++                    case MOON -> { cut = 0.64 + 0.06 * wave; half = 0.035 + 0.10 * (1 - tri(t)); }
++                    case FROST -> { cut = 0.54 + 0.15 * b; half = 0.12 * a; }
++                    case FLAME -> { cut = 0.5 + 0.12 * wave; half = 0.13 * b * b; }
++                    case MADFLAME -> { cut = 0.46 + 0.23 * a; half = 0.08 * b; second = 0.74 + 0.08 * a; }
++                    case THUNDER -> { cut = 0.6 + 0.23 * (a - b); half = 0.065; }
++                    case SAKURA -> { cut = 0.6 + 0.07 * wave; half = 0.12 * Math.sqrt(4 * b * (1 - b)); }
++                    case BLOOD -> { cut = 0.53 + 0.22 * a * a; half = 0.09 * (1 - a); }
++                    case VOID -> { cut = 0.62; half = 0.18 * (1 - wave * wave); }
++                    case HOLY -> { cut = 0.57; half = 0.04; second = 0.78; }
++                    case CURSED -> { cut = 0.38 + 0.38 * a; half = 0.06; second = 0.74 - 0.21 * b; }
++                    case WIND -> { cut = 0.48 + 0.04 * wave; half = 0.12; second = 0.74 + 0.04 * wave; }
++                    case WATER -> { cut = 0.6 + 0.14 * wave; half = 0.055 + 0.025 * a; }
++                    case LIFE -> { cut = 0.41 + 0.35 * b; half = 0.08 * a; second = 0.62; }
++                    case SHADOW -> { cut = 0.57 + 0.08 * wave; half = 0.17 * b; second = 0.82; }
++                    case TECH -> { cut = a > 0.5 ? 0.72 : 0.52; half = 0.075; second = b < 0.7 ? 0.84 : -1; }
++                    case FOX -> { cut = 0.58 + 0.19 * wave; half = 0.05; second = 0.68 - 0.15 * wave; }
++                    case JADE -> { cut = 0.63; half = 0.16 * a; }
++                    case PRISM -> { cut = 0.42 + 0.32 * a; half = 0.045; second = 0.78 - 0.32 * a; }
++                }
++            }
++            // 只让指定刀在内侧短暂分层。每段两端合拢，全程保留主刃和连续的底色。
++            double center = 0, radius = 0, depth = 0;
++            switch (id) {
++                case "slashblade:yamato", "last_smith:yamato_neo", "pseudoedge_break_dawn:dimension" -> {
++                    // 次元裂隙：中段一道细窄的直缝。
++                    double f = Math.max(0, 2 * tri(t) - 1);
++                    center = 0.62;
++                    radius = 0.055 * f;
++                    depth = 0.48 * f;
++                }
++                case "sjap_adder:black_soul", "slashblade:red_blade_black_soul" -> {
++                    // 魂灵影：偏向内缘的柔和残影。
++                    double f = Math.max(0, 1.8 * tri(t) - 0.8);
++                    center = 0.51 + 0.065 * wave;
++                    radius = 0.115 * f;
++                    depth = 0.35 * f;
++                }
++                case "sjap_adder:rainbow_slash", "slashblade_sendims:cf_phasesaber" -> {
++                    // 棱彩折射：两段短促、倾斜的切面。
++                    double f = Math.max(0, 2.5 * tri(2 * t) - 1.5);
++                    center = 0.56 + 0.09 * wave;
++                    radius = 0.07 * f;
++                    depth = 0.40 * f;
++                }
++            }
+             for (int y = 0; y < h; y++) {
+                 double v = (y + 0.5) / h;
+                 double k = switch (kind) {
+@@ -231,19 +287,40 @@ public final class BladeVfxTextures {
+                     case ELECTRIC -> electricDetail(u, v, seed, core);
+                     case MIST -> mistDetail(u, v, seed, core);
+                 };
++                // 横截面始终连续。亮芯朝外缘逐渐平滑，主体保留低对比度的材质细节。
+                 k = Mth.clamp(k, 0.0, 1.0);
++                if (core) {
++                    k = Mth.lerp(Mth.clamp((v - 0.55) * 2.0, 0, 0.8), k, 0.88);
++                } else {
++                    k = 0.5 + 0.5 * k;
++                }
++                if (patterned && accent > 0 && v < 0.82) {
++                    double distance = Math.min(Math.abs(v - cut) - half, Math.abs(v - second) - 0.035);
++                    double motif = Mth.clamp(0.5 - distance * 8, 0, 1);
++                    double inner = Math.min(1, (0.82 - v) * 6);
++                    k *= 1 - 0.12 * accent * motif * inner;
++                }
++                if (depth > 0) {
++                    double d = Math.abs(v - center);
++                    double dip = Mth.clamp((radius - d) / 0.04 + 0.5, 0, 1);
++                    k *= 1 - depth * dip;
++                }
+                 if (core) {
+                     int c = (int) Math.round(k * 255);
+                     image.setPixelRGBA(x, y, 0xFF000000 | c << 16 | c << 8 | c);
+                 } else {
+-                    int a = (int) Math.round(k * 255);
+-                    image.setPixelRGBA(x, y, a << 24 | 0xFFFFFF);
++                    int alpha = (int) Math.round(k * 255);
++                    image.setPixelRGBA(x, y, alpha << 24 | 0xFFFFFF);
+                 }
+             }
+         }
+         return image;
+     }
+ 
++    private static double tri(double t) {
++        return 1 - Math.abs(2 * (t - (int) t) - 1);
++    }
++
+     private static double smoothDetail(double u, double v, int seed, boolean core) {
+         double n = fbm(u * 6, v * 3, seed, 3);
+         return core ? 0.75 + 0.25 * n : 0.82 + 0.18 * n;
+diff --git a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/TrailMesh.java b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/TrailMesh.java
+index 65aea8e..ae914d9 100644
+--- a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/TrailMesh.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/TrailMesh.java
+@@ -9,14 +9,14 @@ import org.joml.Matrix4f;
+ 
+ 
+ /**
+- * 把轨迹采样连成丝带：相邻采样之间用 Catmull-Rom 插值补成平滑弧线，
++ * 把轨迹采样连成丝带：按刀的采样密度，在折线和 Catmull-Rom 曲线之间插值，
+  * 横截面从刀根到刀尖分几段，用顶点色做出「内侧暗、主体主色、刃口白芯、外缘细刃线」的层次。
+  * 主体用半透明材质，白芯用加色材质；两层分两遍画（每把刀的贴图各不相同，同一缓冲不能交错写）。
+  * 每把刀的 {@link BladeVfxVariation} 调整层的位置、透明度、留存时长、条纹采样和沿轨迹的起伏。
+  */
+ final class TrailMesh {
+-    private static final float[] BODY_A = {0.0F, 0.22F, 0.42F, 0.55F, 0.70F, 0.45F};
+-    private static final float[] DARK_A = {0.0F, 0.38F, 0.58F, 0.68F, 0.75F, 0.5F};
++    private static final float[] BODY_A = {0.0F, 0.32F, 0.52F, 0.62F, 0.70F, 0.45F};
++    private static final float[] DARK_A = {0.0F, 0.42F, 0.62F, 0.68F, 0.75F, 0.5F};
+ 
+     private TrailMesh() {
+     }
+@@ -51,17 +51,24 @@ final class TrailMesh {
+     static void draw(BladeTrailClient.Trail trail, double now, Matrix4f pose, Matrix3f normal,
+             double cx, double cy, double cz, MultiBufferSource buffers, int detail) {
+         BladeVfxStyle.Palette pal = trail.palette;
+-        int n = trail.samples.size();
++        int n = Math.min(ROW_BUDGET, trail.samples.size());
++        int skip = trail.samples.size() - n;
+         ensureSamples(n);
+         int i = 0;
+         for (BladeTrailClient.Sample s : trail.samples) {
++            if (skip-- > 0) continue;
+             sb[i * 3] = s.bx(); sb[i * 3 + 1] = s.by(); sb[i * 3 + 2] = s.bz();
+             st[i * 3] = s.tx(); st[i * 3 + 1] = s.ty(); st[i * 3 + 2] = s.tz();
+             stime[i] = s.time();
+             scut[i] = s.cut();
+             i++;
+         }
+-        // 断开处分段，每段补点后存进行缓冲
++        // 多段共享预算。先保留每个实采点，只按相连部分的长度分配剩余横截面。
++        double length = 0;
++        for (i = 1; i < n; i++) if (!scut[i]) length += dist(i - 1, i);
++        int extras = Math.max(0, (detail <= 4 ? 30 : ROW_BUDGET) - n);
++        double rate = length > 0 ? Math.min(detail <= 4 ? 3.0 : 7.0, extras / length) : 0;
++        ensureRows(ROW_BUDGET);
+         int strips = 0, rows = 0, start = 0;
+         for (i = 1; i <= n; i++) {
+             if (i == n || scut[i]) {
+@@ -71,7 +78,7 @@ final class TrailMesh {
+                         stripEnd = java.util.Arrays.copyOf(stripEnd, strips * 2);
+                     }
+                     stripStart[strips] = rows;
+-                    rows = subdivide(start, i, rows, detail);
++                    rows = subdivide(start, i, rows, detail, rate, trail.profile.curve);
+                     stripEnd[strips] = rows;
+                     strips++;
+                 }
+@@ -80,7 +87,7 @@ final class TrailMesh {
+         }
+         if (strips == 0) return;
+         Ctx ctx = new Ctx(pal, now, (trail.entityId & 15) / 16.0F, pose, normal, cx, cy, cz);
+-        ctx.prepare(rows);
++        ctx.prepare(rows, trail.profile);
+         VertexConsumer body = buffers.getBuffer(BladeVfxTextures.trailBody(pal));
+         for (int k = 0; k < strips; k++) ctx.body(stripStart[k], stripEnd[k], body);
+         VertexConsumer core = buffers.getBuffer(BladeVfxTextures.trailCore(pal));
+@@ -90,21 +97,20 @@ final class TrailMesh {
+     /** 一条轨迹最多多少个横截面（再长就把补点放稀）。 */
+     private static final int ROW_BUDGET = 56;
+ 
+-    /** Catmull-Rom 补点：刀尖每段大约 0.12 格一个横截面（整条超出预算时放稀）。返回写完后的行数。 */
+-    private static int subdivide(int from, int to, int rows, int detail) {
+-        int n = to - from;
+-        double total = 0;
+-        for (int i = from; i < to - 1; i++) total += dist(i, i + 1);
+-        double step = Math.max(0.12, total / ROW_BUDGET);
+-        ensureRows(rows + (n - 1) * detail + 1);
++    /** 重刀的补点只细化轮廓和渐隐，不把真实转折磨圆。 */
++    private static int subdivide(int from, int to, int rows, int detail, double rate, float curve) {
++        double carry = 0;
+         for (int i = from; i < to - 1; i++) {
+             int i0 = Math.max(from, i - 1), i1 = i, i2 = i + 1, i3 = Math.min(to - 1, i + 2);
+-            int k = Mth.clamp((int) Math.ceil(dist(i1, i2) / step), 1, detail);
++            carry += dist(i1, i2) * rate;
++            int extra = (int) carry;
++            carry -= extra;
++            int k = Math.min(detail, 1 + extra);
+             for (int j = 0; j < k; j++) {
+                 double t = j / (double) k;
+                 for (int c = 0; c < 3; c++) {
+-                    rb[rows * 3 + c] = cr(sb[i0 * 3 + c], sb[i1 * 3 + c], sb[i2 * 3 + c], sb[i3 * 3 + c], t);
+-                    rt[rows * 3 + c] = cr(st[i0 * 3 + c], st[i1 * 3 + c], st[i2 * 3 + c], st[i3 * 3 + c], t);
++                    rb[rows * 3 + c] = interpolate(sb[i0 * 3 + c], sb[i1 * 3 + c], sb[i2 * 3 + c], sb[i3 * 3 + c], t, curve);
++                    rt[rows * 3 + c] = interpolate(st[i0 * 3 + c], st[i1 * 3 + c], st[i2 * 3 + c], st[i3 * 3 + c], t, curve);
+                 }
+                 rtime[rows] = Mth.lerp(t, stime[i1], stime[i2]);
+                 rows++;
+@@ -124,9 +130,13 @@ final class TrailMesh {
+         return Math.sqrt(dx * dx + dy * dy + dz * dz);
+     }
+ 
+-    private static double cr(double p0, double p1, double p2, double p3, double t) {
++    private static double interpolate(double p0, double p1, double p2, double p3, double t, float curve) {
++        if (t == 0) return p1;
++        double chord = Mth.lerp(t, p1, p2);
++        if (curve == 0) return chord;
+         double t2 = t * t, t3 = t2 * t;
+-        return 0.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t2 + (-p0 + 3 * p1 - 3 * p2 + p3) * t3);
++        double smooth = 0.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t2 + (-p0 + 3 * p1 - 3 * p2 + p3) * t3);
++        return Mth.lerp(curve, chord, smooth);
+     }
+ 
+     /** 一条轨迹一帧的绘制参数。 */
+@@ -139,7 +149,7 @@ final class TrailMesh {
+         final Matrix4f pose;
+         final Matrix3f normal;
+         final double cx, cy, cz;
+-        final float[] bodyV, coreV;
++        final float[] bodyV;
+ 
+         Ctx(BladeVfxStyle.Palette pal, double now, float scroll, Matrix4f pose, Matrix3f normal,
+                 double cx, double cy, double cz) {
+@@ -158,7 +168,6 @@ final class TrailMesh {
+             this.cz = cz;
+             float e = var.edgeShift();
+             this.bodyV = new float[]{0.0F, 0.45F + e, 0.78F + e, 0.92F + e * 0.5F, 1.0F - var.rimWidth(), 1.0F};
+-            this.coreV = new float[]{0.55F + e, 0.80F + e, 0.93F + e * 0.5F, 0.985F, 1.0F};
+         }
+ 
+         // 每个横截面算一次的量（只在渲染线程用）
+@@ -167,7 +176,7 @@ final class TrailMesh {
+         /** 非棱彩风格时各层颜色固定，事先算好。 */
+         private final int[] bodyCols = new int[6], coreCols = new int[5];
+ 
+-        void prepare(int rows) {
++        void prepare(int rows, TrailProfile profile) {
+             if (rowFade.length < rows) {
+                 int cap = Math.max(rows, rowFade.length * 2);
+                 rowFade = new float[cap];
+@@ -180,7 +189,9 @@ final class TrailMesh {
+                 float age = (float) Mth.clamp((now - rtime[r]) / life, 0, 1);
+                 rowAge[r] = age;
+                 rowFade[r] = fade(age);
+-                rowWobble[r] = 1.0F + var.wobbleAmp() * Mth.sin(age * var.wobbleFreq() + var.wobblePhase());
++                float w = profile.width(age) * (1 + var.wobbleAmp() * Mth.sin(age * var.wobbleFreq() + var.wobblePhase()));
++                // 刀身处保留完整的 edge/trail 区间，往后再过渡到各自的轮廓。
++                rowWobble[r] = Mth.lerp(Math.min(1, age * 12), 1, Math.min(1, w));
+                 rowU[r] = age * 0.9F * var.uScale() + scroll;
+                 rowPrimary[r] = prism ? BladeVfxStyle.hue((float) (now * 0.02 + age * 0.9)) : pal.primary();
+             }
+@@ -229,8 +240,9 @@ final class TrailMesh {
+                 if (k0 + k1 < 0.004F) continue;
+                 float w0 = rowWobble[r0], w1 = rowWobble[r1];
+                 float u0 = rowU[r0], u1 = rowU[r1];
+-                for (int b = 0; b < coreV.length - 1; b++) {
+-                    float va = coreV[b], vb = coreV[b + 1];
++                // 白芯从主体的第二个顶点开始，共用其余网格，弯折时两层不会错位。
++                for (int b = 0; b < bodyV.length - 2; b++) {
++                    float va = bodyV[b + 1], vb = bodyV[b + 2];
+                     int ca0 = core(b, r0), cb0 = core(b + 1, r0);
+                     int ca1 = core(b, r1), cb1 = core(b + 1, r1);
+                     if ((ca0 | cb0 | ca1 | cb1) == 0) continue;
+@@ -271,8 +283,8 @@ final class TrailMesh {
+                 case 0 -> s;
+                 case 1 -> BladeVfxStyle.mix(s, primary, 0.6F);
+                 case 2 -> primary;
+-                case 3 -> BladeVfxStyle.mix(primary, 0xFFFFFF, 0.45F);
+-                default -> s;
++                case 3, 4 -> BladeVfxStyle.mix(primary, pal.core(), 0.35F);
++                default -> primary;
+             };
+         }
+ 
+diff --git a/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/TrailProfile.java b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/TrailProfile.java
+new file mode 100644
+index 0000000..452efb5
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/bladevfx/TrailProfile.java
+@@ -0,0 +1,125 @@
++package com.tonywww.slashblade_sendims.client.bladevfx;
++
++import com.google.gson.JsonParser;
++import com.tonywww.slashblade_sendims.SenDims;
++import com.tonywww.slashblade_sendims.bladevfx.BladeVfxTable;
++import net.minecraft.util.Mth;
++import net.minecraftforge.fml.loading.FMLPaths;
++
++import java.io.IOException;
++import java.nio.file.Files;
++import java.util.HashMap;
++import java.util.IdentityHashMap;
++import java.util.Map;
++
++/** Client-only. Both the moving ribbon and the slash crescent use the same blade profile. */
++final class TrailProfile {
++    // Counts are intervals per four ticks, independent of frame rate. The live tip is always drawn.
++    static final int MAX_SEGMENTS = 36;
++    private static final Map<String, Integer> OVERRIDES = loadOverrides();
++    private static final Map<BladeVfxTable.Entry, TrailProfile> CACHE = new IdentityHashMap<>();
++    final double gap;
++    final float curve;
++    final int segments;
++    private final BladeVfxStyle style;
++    private final float phase, rate;
++
++    static TrailProfile of(BladeVfxTable.Entry entry) {
++        return CACHE.computeIfAbsent(entry, TrailProfile::new);
++    }
++
++    private static Map<String, Integer> loadOverrides() {
++        var path = FMLPaths.CONFIGDIR.get().resolve("sdbf_blade_trails.json");
++        if (!Files.isRegularFile(path)) return Map.of();
++        Map<String, Integer> result = new HashMap<>();
++        try (var reader = Files.newBufferedReader(path)) {
++            for (var pair : JsonParser.parseReader(reader).getAsJsonObject().entrySet()) {
++                var value = pair.getValue();
++                if (value.isJsonPrimitive() && value.getAsJsonPrimitive().isNumber()) {
++                    double n = value.getAsDouble();
++                    if (n >= 6 && n <= 24 && n == (int) n) {
++                        result.put(pair.getKey(), (int) n);
++                        continue;
++                    }
++                }
++                SenDims.LOGGER.warn("Expected 6..24 samples for {}, using automatic density", pair.getKey());
++            }
++        } catch (IOException | RuntimeException e) {
++            SenDims.LOGGER.warn("Cannot read {}, using automatic trail density", path, e);
++            return Map.of();
++        }
++        return result;
++    }
++
++    private TrailProfile(BladeVfxTable.Entry entry) {
++        var palette = BladeVfxStyle.Palette.of(entry);
++        style = palette.style();
++        int seed = palette.var().seed();
++        int base = switch (style) {
++            case WIND, MOON, WATER, SAKURA, FOX -> 21;
++            case LIFE, HOLY, PRISM -> 18;
++            case BLOOD, VOID, JADE, SHADOW, STEEL -> 16;
++            case FLAME, CURSED, FROST -> 14;
++            case TECH, THUNDER -> 12;
++            case MADFLAME -> 9;
++        };
++        float width = Float.isFinite(entry.trail()) ? entry.trail() : 0.78F;
++        int density = Mth.clamp(base + Math.round((0.78F - width) * 40) + Math.floorMod(seed, 5) - 2, 6, 24);
++        int samples = OVERRIDES.getOrDefault(entry.bladeId(), density);
++        gap = 4.0 / samples;
++        // A straight chord stays straight even when subdivided for the material and fade.
++        float k = Mth.clamp((samples - 9) / 10F, 0F, 1F);
++        curve = k * k * (3 - 2 * k);
++        segments = Math.min(MAX_SEGMENTS, Math.round(9 + 1.5F * (samples - 6)));
++        phase = ((seed >>> 8) & 255) / 256F;
++        rate = 0.86F + 0.28F * ((seed >>> 16) & 255) / 255F;
++    }
++
++    private static float wave(float u) { return 0.5F + 0.5F * Mth.sin(u * 6.2831853F); }
++    private static float tri(float u) { return 1 - Math.abs(2 * (u - (int) u) - 1); }
++    private static float sq(float x) { return x * x; }
++
++    /** Inner silhouette. Keep the true outer cutting edge, taper towards the tail. */
++    float width(float t) {
++        float u = t * rate + phase;
++        float taper = 1 - t;
++        float value = switch (style) {
++            case STEEL -> 1 - 0.48F * t;
++            case MOON -> 0.24F + 0.76F * (1 - sq(2 * t - 1));
++            case FROST -> 0.46F + 0.54F * sq(tri(5 * u));
++            case FLAME -> 0.38F + 0.42F * sq(wave(4 * u)) + 0.2F * wave(9 * u);
++            case MADFLAME -> 0.42F + 0.58F * tri(3 * u + 0.24F * tri(7 * u));
++            case THUNDER -> 0.35F + 0.65F * tri(5 * u + 0.18F * tri(3 * u));
++            case SAKURA -> (0.48F + 0.5F * Mth.sqrt(wave(3 * u))) * (1 - 0.42F * t);
++            case BLOOD -> 0.42F + 0.58F * sq(sq(wave(3 * u)));
++            case VOID -> 1 - 0.64F * sq(wave(t * 1.25F + 0.82F));
++            case HOLY -> 0.72F + 0.28F * sq(tri(2 * u));
++            case CURSED -> 0.5F + 0.32F * tri(4 * u) + 0.18F * wave(7 * u);
++            case WIND -> 0.2F + 0.78F * sq(taper);
++            case WATER -> 0.72F + 0.19F * wave(2 * u) + 0.09F * wave(4 * u);
++            case LIFE -> 0.36F + 0.64F * wave(2 * u);
++            case SHADOW -> 0.42F + 0.52F * t + 0.06F * wave(3 * u);
++            case TECH -> 0.52F + 0.16F * (int) (tri(3 * u) * 3.99F);
++            case FOX -> 0.33F + 0.44F * wave(2 * u) + 0.23F * wave(5 * u);
++            case JADE -> 0.52F + 0.48F * Math.min(1, tri(3 * u) * 1.7F);
++            case PRISM -> 0.42F + 0.38F * tri(3 * u) + 0.2F * tri(6 * u);
++        };
++        return value * (1 - 0.75F * t * t * t);
++    }
++
++    /** Radial relief on free crescents only. The attached ribbon must follow the actual tip. */
++    float relief(float t) {
++        float u = t * rate + phase;
++        return switch (style) {
++            case FROST -> 8 * sq(tri(5 * u));
++            case FLAME, MADFLAME -> 6 * wave(4 * u) + 3 * wave(7 * u);
++            case THUNDER -> 10 * tri(5 * u) - 5;
++            case TECH -> 4 * (int) (tri(3 * u) * 2.99F) - 4;
++            case WATER, FOX, LIFE -> 4 * wave(2 * u) - 2;
++            case PRISM, JADE -> 6 * tri(3 * u) - 3;
++            case MOON -> 6 * (1 - sq(t * 2 - 1));
++            case VOID, SHADOW -> -7 * sq(wave(1.5F * t));
++            default -> 0;
++        };
++    }
++}

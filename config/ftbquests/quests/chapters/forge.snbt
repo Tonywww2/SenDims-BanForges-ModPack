@@ -40,6 +40,9 @@
 				"将一些&b可以改造的工具&r置入其中（镐、斧、护甲、符合要求的拔刀剑等），就可以一个个的改造这件工具的&b部件&r。"
 				""
 				"使用更高级的材料可以使你的工具获得更好的属性。"
+				""
+				"{\"text\":\"观看加工台搭建\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tetra:basic_workbench\"}}"
+				"{\"text\":\"开始拔刀剑改造练习\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
 			]
 			icon: {
 				Count: 1
@@ -159,6 +162,8 @@
 				"用四个线合成"
 				"可以当作背包"
 				"加工站可以使用存储在腰带里面的工具进行加工"
+				""
+				"{\"text\":\"实操 · 腰带与工具调用\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:toolbelt\"}}"
 			]
 			icon: {
 				Count: 1
@@ -199,6 +204,8 @@
 				"或许可以将技艺传授予他"
 				"&7具有一千杀敌数的妖刀可以解锁刀魂槽位"
 				"&7使用4个相同的SA宝珠可以合成刀魂"
+				""
+				"{\"text\":\"实操 · 解锁与装配刀魂\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_soul\"}}"
 			]
 			icon: "slashblade:proudsoul_trapezohedron"
 			id: "0624F14486476EA4"
@@ -221,6 +228,8 @@
 				""
 				"注意：前期那些&b过于基础的拔刀剑&r并不能进行改造，无铭「无名」是第一把可以被改造的拔刀剑。"
 				"&m或许还有其他的刀&r"
+				""
+				"{\"text\":\"开始拔刀剑改造练习\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
 			]
 			id: "51E136B4E1C27308"
 			quest_enhance_disable_scroll_paging: false
@@ -289,6 +298,8 @@
 				"将护甲放入&b加工台&r中，可以使用更好的材料&e改造&r护甲。"
 				""
 				"护甲对你的抗伤能力十分重要。如果你发现怪物的伤害过高，除了强化&b深境证章的生命值加成&r以外，还需要使用更好的材料&e改造&r护甲。"
+				""
+				"{\"text\":\"实操 · 改造模块化护甲\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tetra_armor\"}}"
 			]
 			icon: {
 				Count: 1
@@ -341,6 +352,8 @@
 				"也可以选择额外消耗杀敌数，&b萃魂&r一些拥有附魔的耀魂碎片。"
 				""
 				"你还可以额外使用破限材料，将全部的耀魂值&b萃魂&r为破碎的耀魂。"
+				""
+				"{\"text\":\"实操 · 选择萃魂方式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:soul_extraction\"}}"
 			]
 			icon: "slashblade:proudsoul_tiny"
 			id: "16251EC4303A2F66"
@@ -422,6 +435,8 @@
 				"对于拔刀剑同理。"
 				""
 				"&7除了基础属性以外，大多数的材料还拥有不同的材料特性。这些材料特性也会影响你的构筑风格。&r"
+				""
+				"{\"text\":\"实操 · 用全息球筛选材料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:holosphere\"}}"
 			]
 			id: "06BB0C2EB2A5B5A1"
 			quest_enhance_disable_scroll_paging: false

@@ -1,0 +1,69 @@
+{
+  "title": {
+    "zh_cn": "研究泰拉刃",
+    "en_us": "Researching the Terra Blade"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "stats",
+      "text": {
+        "zh_cn": "检查泰拉刃是否达到 2,000 杀敌、30,000 耀魂值、35 锻造。研究会保留刀本身。　按 → 继续",
+        "en_us": "Check the Terra Blade for 2,000 kills, 30,000 proud souls and 35 refinement. Research preserves the blade.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "station",
+      "text": {
+        "zh_cn": "带上具名卷轴和耀魂宝珠，打开研究台。",
+        "en_us": "Bring a named scroll and proudsoul sphere to the research table."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:research"
+      },
+      "anchor": "block:last_smith:research_table"
+    },
+    {
+      "id": "notes",
+      "text": {
+        "zh_cn": "放入泰拉刃、卷轴和宝珠，检查输出是否为「泰拉刃」研究笔记。",
+        "en_us": "Insert the blade, scroll and sphere. Check the output for Terra Blade research notes."
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:research"
+          },
+          {
+            "type": "slot_item",
+            "slot": 3,
+            "item": "kubejs:terra_blade_research"
+          }
+        ]
+      },
+      "anchor": "slot:3",
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:research"
+      }
+    },
+    {
+      "id": "result",
+      "text": {
+        "zh_cn": "取出前再检查耗材。研究笔记用于合成泰拉魔剑，记得取回原刀。　按 → 继续",
+        "en_us": "Check consumables before taking the notes. Use them for the magic sword and recover your original blade.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

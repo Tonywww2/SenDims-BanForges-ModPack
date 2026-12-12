@@ -428,6 +428,8 @@
 				"·由于深境一层是一个地底世界，长距离的远征并不容易。使用传送设备记录坐标点，然后分批次探索会是更好的选择。"
 				""
 				"·不同的生物群系拥有不同的矿物分布，例如彩陶洞穴内可以找到大量的黄金。"
+				""
+				"{\"text\":\"实操 · 深境一层的分层探索\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_survey\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "botania:cosmetic_questgiver_mark"
@@ -479,6 +481,8 @@
 			description: [
 				"结构羽毛笔是一种十分实用的道具，它可以帮助你快速定位到一些关键的建筑。"
 				""
+				""
+				"{\"text\":\"实操 · 使用结构羽毛笔\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:structure_quill\"}}"
 			]
 			icon: "slashblade_sendims:structure_quill"
 			id: "64D03E66319AF253"
@@ -602,6 +606,8 @@
 			description: [
 				"使用&6裂纹砖块&r建造3x3平台，在中心放置&6红砖块&r"
 				"使用&6深渊证章&r右键&6红砖块&r激活传送"
+				""
+				"{\"text\":\"演示 · 深境一层传送平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder biomemakeover:cracked_bricks\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "minecraft:deepslate"
@@ -706,6 +712,8 @@
 				"·第一次：夜里和门楼前的&b老人&r对话，选「诅咒」"
 				"·之后：&b服装商巫毒娃娃&r（地牢里的骷髅类敌怪掉落）"
 				"·召唤需要很大的空间"
+				""
+				"{\"text\":\"实操 · 骷髅王与地牢入口\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:skeletron\"}}"
 			]
 			icon: "confluence:clothier_voodoo_doll"
 			id: "5CCEAB83DF5ACE81"
@@ -967,7 +975,12 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
-			description: ["在加工台上粉碎铁锭和木炭，将其混合得到"]
+			description: [
+				"在加工台上粉碎铁锭和木炭，将其混合得到"
+				""
+				"{\"text\":\"演示 · 加工台制粉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:high_carbon_iron_dust\"}}"
+				"{\"text\":\"实操 · 加工台制粉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:powder_steel\"}}"
+			]
 			id: "6D59E62FF5432802"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1206,6 +1219,8 @@
 				"·&b恶魔祭坛&r、&b猩红祭坛&r：右键放入材料，合成召唤物（配方见 JEI）"
 				"·&c祭坛要用神锤才能拆&r，用别的工具拆会受重伤"
 				"·&b暗影珠&r、&b猩红之心&r：每打碎第 3 个召唤一次首领"
+				""
+				"{\"text\":\"演示 · 两种祭坛与邪恶之源\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
 			]
 			hide_dependency_lines: true
 			icon: "confluence:demon_altar"
@@ -1225,6 +1240,9 @@
 			description: [
 				"·召唤：&b可疑眼球&r（祭坛合成），夜里在深境一层或空岛使用"
 				"·空岛的夜里也可能自然出现"
+				""
+				"{\"text\":\"演示 · 两种祭坛与邪恶之源\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
+				"{\"text\":\"实操 · 克苏鲁之眼的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_eye\"}}"
 			]
 			icon: "confluence:suspicious_looking_eye"
 			id: "0007D3B0C6E51824"
@@ -1244,6 +1262,9 @@
 			description: [
 				"·召唤：&b蠕虫诱饵&r（祭坛合成），在腐化洞穴使用"
 				"·或打碎第 3 个暗影珠"
+				""
+				"{\"text\":\"演示 · 两种祭坛与邪恶之源\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
+				"{\"text\":\"实操 · 世界吞噬怪的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_worm\"}}"
 			]
 			icon: "confluence:worm_food"
 			id: "3F3EDA1660CCA1AB"
@@ -1263,6 +1284,9 @@
 			description: [
 				"·召唤：&b血腥脊椎&r（祭坛合成），在猩红洞穴使用"
 				"·或打碎第 3 个猩红之心"
+				""
+				"{\"text\":\"演示 · 两种祭坛与邪恶之源\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
+				"{\"text\":\"实操 · 克苏鲁之脑的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_brain\"}}"
 			]
 			icon: "confluence:bloody_spine"
 			id: "7A41294C03BB5885"
@@ -1282,6 +1306,8 @@
 			description: [
 				"·召唤：&b憎恶之蜂&r（重型工作台合成），在繁茂洞穴使用"
 				"·丛林蜂巢里也能遇到"
+				""
+				"{\"text\":\"实操 · 蜂王的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_queen_bee\"}}"
 			]
 			hide_dependency_lines: true
 			icon: "confluence:abeemination"
@@ -1303,6 +1329,8 @@
 				"·深境一层洞穴的地面上，比较少见"
 				"·使用后最大生命永久 +1，最多 15 个"
 				"·暮色森林的地下洞穴里也有"
+				""
+				"{\"text\":\"实操 · 在两处寻找生命水晶\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:life_crystal\"}}"
 			]
 			hide_dependency_lines: true
 			id: "4CE41491AFA922DC"
@@ -1346,6 +1374,8 @@
 				"·深境一层只有 3 座，离原点约 1000～2000 格"
 				"·门楼建在洞穴地面上，竖井通往大厅"
 				"·&c骷髅王被击败前&r，进入大厅会召唤地牢守卫"
+				""
+				"{\"text\":\"实操 · 从门楼到地牢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_dungeon\"}}"
 			]
 			id: "0FBB7596ACF679E6"
 			quest_enhance_disable_scroll_paging: false

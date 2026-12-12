@@ -1,0 +1,146 @@
+{
+  "title": {
+    "zh_cn": "找齐四色符文碎片",
+    "en_us": "Four castle rune shards"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "arrive",
+      "text": {
+        "zh_cn": "进入暮色森林。",
+        "en_us": "Enter Twilight Forest."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:twilight"
+      }
+    },
+    {
+      "id": "yellow",
+      "text": {
+        "zh_cn": "黄门在主厅一层东墙，通向迷宫塔。找守卫旁的钥匙箱。　已核对可按 →",
+        "en_us": "East wall, ground floor → yellow maze tower. Loot the chest by its guard.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "kubejs:castle_rune_shard_yellow"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "block:twilightforest:yellow_castle_door"
+    },
+    {
+      "id": "blue",
+      "text": {
+        "zh_cn": "蓝门在主厅二层西墙，通向迷宫塔。找守卫旁的钥匙箱。　已核对可按 →",
+        "en_us": "West wall, upper floor → blue maze tower. Loot the chest by its guard.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "kubejs:castle_rune_shard_blue"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "block:twilightforest:blue_castle_door"
+    },
+    {
+      "id": "pink",
+      "text": {
+        "zh_cn": "一层中央走品红门，经地牢去锻造间。找守卫旁的钥匙箱。　已核对可按 →",
+        "en_us": "Through the central pink door, take the dungeon to the forge. Loot the chest by its guard.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "kubejs:castle_rune_shard_pink"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "block:twilightforest:pink_castle_door"
+    },
+    {
+      "id": "violet",
+      "text": {
+        "zh_cn": "角楼顶部走紫门，前往主厅屋顶。找守卫旁的钥匙箱。　已核对可按 →",
+        "en_us": "Take the violet door atop the corner tower to the roof. Loot the chest by its guard.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "kubejs:castle_rune_shard_violet"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "block:twilightforest:violet_castle_door"
+    },
+    {
+      "id": "swap",
+      "text": {
+        "zh_cn": "怪物也掉残响和随机碎片。两枚任意碎片配目标色符文砖，可换该色碎片。　按 → 继续",
+        "en_us": "Mobs drop echoes and sometimes shards. Trade two shards with a rune brick of the desired color.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "core",
+      "text": {
+        "zh_cn": "四色各一枚配紫色城堡符文砖，制作终焉符文核心。　已核对可按 →",
+        "en_us": "Combine one of each shard with a violet rune brick for the core.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "kubejs:finale_rune_core"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "8 个城堡残响配耀魂做终焉符印。前往屋顶中央平台查看守卫仪式。",
+        "en_us": "Combine eight echoes and a Proud Soul for the sigil. Set up the ritual at roof center."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

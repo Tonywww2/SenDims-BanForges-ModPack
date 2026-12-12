@@ -1,0 +1,90 @@
+{
+  "title": {
+    "zh_cn": "在两处寻找生命水晶",
+    "en_us": "Finding Life Crystals"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "realm",
+      "text": {
+        "zh_cn": "前往深境一层或暮色森林，查看地下洞穴的地面。　已核对可按 →",
+        "en_us": "Check cave floors in Deep Realm I or Twilight Forest.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "custom",
+                "name": "sdbf:deep_one"
+              },
+              {
+                "type": "custom",
+                "name": "sdbf:twilight"
+              }
+            ]
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hold",
+      "text": {
+        "zh_cn": "在洞穴地面寻找稀有的生命水晶，采集后拿在手里。　已核对可按 →",
+        "en_us": "Find a rare Life Crystal on the cave floor. Collect and hold it.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "holding",
+            "item": "confluence:life_crystal"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "use",
+      "text": {
+        "zh_cn": "未满 15 颗时按 {bind:key.use} 使用，观察最大生命变化。　已核对可按 →",
+        "en_us": "Use one if below the 15-crystal limit. Check your maximum health.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:health_up"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "每颗永久增加 1 点最大生命。两地共用 15 颗上限。",
+        "en_us": "Each grants 1 permanent max health. Both sources share the limit of 15."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

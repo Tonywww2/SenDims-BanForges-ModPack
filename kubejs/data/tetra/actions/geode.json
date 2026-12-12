@@ -25,7 +25,7 @@
         },
         "requiredTools":
         {
-            "hammer_dig": "minecraft:gold"
+            "hammer_dig": 3
         },
         "lootTable": "tetra:actions/shatter_diamond"
     },
@@ -40,7 +40,7 @@
         },
         "requiredTools":
         {
-            "hammer_dig": "minecraft:gold"
+            "hammer_dig": 3
         },
         "lootTable": "tetra:actions/shatter_emerald"
     },

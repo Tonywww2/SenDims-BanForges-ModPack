@@ -1,0 +1,43 @@
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id003
+No strong path: net.minecraft.client.player.LocalPlayer@id017
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id023
+No strong path: net.minecraft.client.player.LocalPlayer@id028
+No strong path: net.minecraft.client.player.LocalPlayer@id031
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id034
+No strong path: net.minecraft.client.player.LocalPlayer@id036
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id039
+No strong path: net.minecraft.client.player.LocalPlayer@id040
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id043
+
+TARGET net.minecraft.client.player.LocalPlayer@id001 (1 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91075_ -> net.minecraft.client.player.LocalPlayer@id001
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id010 (1 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91073_ -> net.minecraft.client.multiplayer.ClientLevel@id010
+
+TARGET net.irisshaders.iris.pipeline.IrisRenderingPipeline@id011 (1 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class net.irisshaders.iris.compat.flywheel.IrisFlwPrograms@id012
+   .static owner -> net.irisshaders.iris.pipeline.IrisRenderingPipeline@id011
+
+TARGET net.minecraft.client.player.LocalPlayer@id013 (7 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class mezz.jei.library.plugins.vanilla.grindstone.GrindstoneHelper@id083
+   .static GRINDSTONE_MENU -> net.minecraft.world.inventory.GrindstoneMenu@id084
+   .f_38839_ -> net.minecraft.core.NonNullList@id085
+   .f_122773_ -> java.util.ArrayList@id086
+   .elementData -> [Ljava.lang.Object;@id087
+   [3] -> net.minecraft.world.inventory.Slot@id088
+   .f_40218_ -> net.minecraft.world.entity.player.Inventory@id089
+   .f_35978_ -> net.minecraft.client.player.LocalPlayer@id013
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id016 (8 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class mezz.jei.library.plugins.vanilla.grindstone.GrindstoneHelper@id083
+   .static GRINDSTONE_MENU -> net.minecraft.world.inventory.GrindstoneMenu@id084
+   .f_38839_ -> net.minecraft.core.NonNullList@id085
+   .f_122773_ -> java.util.ArrayList@id086
+   .elementData -> [Ljava.lang.Object;@id087
+   [3] -> net.minecraft.world.inventory.Slot@id088
+   .f_40218_ -> net.minecraft.world.entity.player.Inventory@id089
+   .f_35978_ -> net.minecraft.client.player.LocalPlayer@id013
+   .f_19853_ -> net.minecraft.client.multiplayer.ClientLevel@id016

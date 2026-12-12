@@ -1,0 +1,604 @@
+[
+  {
+    "run": "on",
+    "workers": [
+      "4"
+    ],
+    "dfc_compile_log_count": 6,
+    "heap_MiB": {
+      "Min": 12288,
+      "Initial": 12288,
+      "Max": 12288,
+      "Soft Max": 8192
+    },
+    "saved": true,
+    "errors": [],
+    "stages": {
+      "far": {
+        "pos_s": 17.569,
+        "core_s": 25.556,
+        "p95_s": 36.328,
+        "tp_s": 17.435,
+        "window_s": [
+          289.999,
+          326.808
+        ],
+        "elapsed_s": 36.809,
+        "cpu_equiv_cores": 13.53,
+        "cpu_host_pct": 86.17,
+        "min_free_MiB": 17.0,
+        "heap_peak_MiB": 12178.0,
+        "frames": 2022.0,
+        "frames_over_50ms": 29.0,
+        "max_frame_ms": 219.9,
+        "frames_over_50ms_per_min": 47.27,
+        "reported_fps_median": 58,
+        "Render thread": {
+          "count": 10,
+          "ms": 581.06,
+          "max_ms": 181.271
+        },
+        "Server thread": {
+          "count": 5,
+          "ms": 139.33,
+          "max_ms": 68.051
+        },
+        "allocation_MiB_s": 1371.05,
+        "allocation_MiB_overlapping": {
+          "total": 50466.9,
+          "c2me_workers": 20544.7,
+          "dfc_first": 11148.2,
+          "dfc_get_emit_strings_and_bytes": 7824.8,
+          "streams_sampler": 23256.2,
+          "streams_dfc_first": 10391.2
+        },
+        "other_cpu_cores_estimate": 7.15
+      },
+      "route": {
+        "pos_s": 44.894,
+        "core_s": 46.646,
+        "p95_s": 56.401,
+        "step_count": 32,
+        "movement_s": 44.671,
+        "catchup_s": 12.23,
+        "tp_ms_sum": 35999.0,
+        "tp_ms_max": 9183.0,
+        "window_s": [
+          342.42,
+          399.321
+        ],
+        "elapsed_s": 56.901,
+        "cpu_equiv_cores": 15.81,
+        "cpu_host_pct": 90.98,
+        "min_free_MiB": 530.0,
+        "heap_peak_MiB": 12288.0,
+        "frames": 3028.0,
+        "frames_over_50ms": 68.0,
+        "max_frame_ms": 325.73,
+        "frames_over_50ms_per_min": 71.7,
+        "reported_fps_median": 56,
+        "Render thread": {
+          "count": 58,
+          "ms": 2061.36,
+          "max_ms": 139.241
+        },
+        "Server thread": {
+          "count": 39,
+          "ms": 822.0,
+          "max_ms": 100.044
+        },
+        "allocation_MiB_s": 1152.12,
+        "allocation_MiB_overlapping": {
+          "total": 65556.7,
+          "streams_sampler": 29085.5,
+          "dfc_first": 12952.8,
+          "streams_dfc_first": 12125.8,
+          "dfc_get_emit_strings_and_bytes": 8779.7,
+          "c2me_workers": 21410.4
+        },
+        "other_cpu_cores_estimate": 6.03
+      },
+      "far2": {
+        "pos_s": 7.873,
+        "core_s": 12.862,
+        "p95_s": 37.166,
+        "tp_s": 7.697,
+        "window_s": [
+          412.949,
+          450.36
+        ],
+        "elapsed_s": 37.411,
+        "cpu_equiv_cores": 13.34,
+        "cpu_host_pct": 79.11,
+        "min_free_MiB": 2269.7,
+        "heap_peak_MiB": 12288.0,
+        "frames": 2075.0,
+        "frames_over_50ms": 20.0,
+        "max_frame_ms": 546.88,
+        "frames_over_50ms_per_min": 32.08,
+        "reported_fps_median": 59.0,
+        "Render thread": {
+          "count": 10,
+          "ms": 1094.39,
+          "max_ms": 533.149
+        },
+        "Server thread": {
+          "count": 11,
+          "ms": 1109.02,
+          "max_ms": 507.062
+        },
+        "allocation_MiB_s": 1354.35,
+        "allocation_MiB_overlapping": {
+          "total": 50667.7,
+          "c2me_workers": 10193.4,
+          "dfc_first": 7746.0,
+          "dfc_get_emit_strings_and_bytes": 5492.4,
+          "streams_sampler": 18077.2,
+          "streams_dfc_first": 7063.1
+        },
+        "other_cpu_cores_estimate": 5.65
+      },
+      "batch": {
+        "chunks": 1089,
+        "task_ms": 53993,
+        "chunks_s": 20.17,
+        "window_s": [
+          470.848,
+          524.849
+        ],
+        "elapsed_s": 54.001,
+        "cpu_equiv_cores": 11.44,
+        "cpu_host_pct": 67.64,
+        "min_free_MiB": 1436.9,
+        "heap_peak_MiB": 12288.0,
+        "frames": 2601.0,
+        "frames_over_50ms": 91.0,
+        "max_frame_ms": 402.95,
+        "frames_over_50ms_per_min": 101.11,
+        "reported_fps_median": 60,
+        "Render thread": {
+          "count": 101,
+          "ms": 7056.41,
+          "max_ms": 303.555
+        },
+        "Server thread": {
+          "count": 96,
+          "ms": 6607.52,
+          "max_ms": 295.244
+        },
+        "allocation_MiB_s": 1484.2,
+        "allocation_MiB_overlapping": {
+          "total": 80148.1,
+          "c2me_workers": 36808.2,
+          "dfc_first": 17230.2,
+          "dfc_get_emit_strings_and_bytes": 11705.9,
+          "streams_sampler": 33988.2,
+          "streams_dfc_first": 14836.7
+        },
+        "other_cpu_cores_estimate": 4.79
+      }
+    },
+    "jei_items": [
+      "28222"
+    ],
+    "feed_observations": [
+      "141/512",
+      "48/512",
+      "48/512",
+      "48/512",
+      "48/512"
+    ],
+    "other_errors": {
+      "OutOfMemoryError": 0,
+      "Watchdog detected": 0,
+      "LinkageError": 0,
+      "VerifyError": 0,
+      "Failed to complete lifecycle event": 0,
+      "Exception generating new chunk": 0,
+      "Exception ticking world": 0,
+      "Failed to save chunk": 0,
+      "Saving oversized chunk": 4,
+      "Detected setBlock in a far chunk": 0,
+      "Can't keep up!": 6
+    },
+    "densityCompiler": "default",
+    "sync_tickaccelerate_init": false
+  },
+  {
+    "run": "off",
+    "workers": [
+      "4"
+    ],
+    "dfc_compile_log_count": 0,
+    "heap_MiB": {
+      "Min": 12288,
+      "Initial": 12288,
+      "Max": 12288,
+      "Soft Max": 8192
+    },
+    "saved": true,
+    "errors": [],
+    "stages": {
+      "far": {
+        "pos_s": 15.116,
+        "core_s": 20.798,
+        "p95_s": 30.803,
+        "tp_s": 14.622,
+        "window_s": [
+          246.758,
+          278.813
+        ],
+        "elapsed_s": 32.055,
+        "cpu_equiv_cores": 14.55,
+        "cpu_host_pct": 81.22,
+        "min_free_MiB": 541.4,
+        "heap_peak_MiB": 11568.0,
+        "frames": 1789.0,
+        "frames_over_50ms": 15.0,
+        "max_frame_ms": 464.79,
+        "frames_over_50ms_per_min": 28.08,
+        "reported_fps_median": 59.0,
+        "Render thread": {
+          "count": 0,
+          "ms": 0,
+          "max_ms": 0
+        },
+        "Server thread": {
+          "count": 0,
+          "ms": 0,
+          "max_ms": 0
+        },
+        "allocation_MiB_s": 1186.74,
+        "allocation_MiB_overlapping": {
+          "total": 38041.1,
+          "c2me_workers": 20231.4,
+          "streams_sampler": 10872.2
+        },
+        "other_cpu_cores_estimate": 4.94
+      },
+      "route": {
+        "pos_s": 31.7,
+        "core_s": 32.95,
+        "p95_s": 38.956,
+        "step_count": 32,
+        "movement_s": 31.493,
+        "catchup_s": 7.71,
+        "tp_ms_sum": 21847.0,
+        "tp_ms_max": 7568.0,
+        "window_s": [
+          294.363,
+          333.566
+        ],
+        "elapsed_s": 39.203,
+        "cpu_equiv_cores": 15.23,
+        "cpu_host_pct": 81.47,
+        "min_free_MiB": 1522.2,
+        "heap_peak_MiB": 11148.0,
+        "frames": 2211.0,
+        "frames_over_50ms": 16.0,
+        "max_frame_ms": 218.33,
+        "frames_over_50ms_per_min": 24.49,
+        "reported_fps_median": 59,
+        "Render thread": {
+          "count": 0,
+          "ms": 0,
+          "max_ms": 0
+        },
+        "Server thread": {
+          "count": 0,
+          "ms": 0,
+          "max_ms": 0
+        },
+        "allocation_MiB_s": 1100.12,
+        "allocation_MiB_overlapping": {
+          "total": 43128.0,
+          "c2me_workers": 21788.7,
+          "streams_sampler": 9216.1
+        },
+        "other_cpu_cores_estimate": 4.32
+      },
+      "far2": {
+        "pos_s": 6.875,
+        "core_s": 10.043,
+        "p95_s": 29.558,
+        "tp_s": 6.586,
+        "window_s": [
+          347.009,
+          377.069
+        ],
+        "elapsed_s": 30.06,
+        "cpu_equiv_cores": 12.61,
+        "cpu_host_pct": 74.68,
+        "min_free_MiB": 1573.2,
+        "heap_peak_MiB": 12012.0,
+        "frames": 1778.0,
+        "frames_over_50ms": 3.0,
+        "max_frame_ms": 118.07,
+        "frames_over_50ms_per_min": 5.99,
+        "reported_fps_median": 60,
+        "Render thread": {
+          "count": 0,
+          "ms": 0,
+          "max_ms": 0
+        },
+        "Server thread": {
+          "count": 0,
+          "ms": 0,
+          "max_ms": 0
+        },
+        "allocation_MiB_s": 1229.36,
+        "allocation_MiB_overlapping": {
+          "total": 36954.5,
+          "c2me_workers": 9344.2,
+          "streams_sampler": 7604.7
+        },
+        "other_cpu_cores_estimate": 5.31
+      },
+      "batch": {
+        "chunks": 1089,
+        "task_ms": 41497,
+        "chunks_s": 26.24,
+        "window_s": [
+          397.511,
+          439.012
+        ],
+        "elapsed_s": 41.501,
+        "cpu_equiv_cores": 10.75,
+        "cpu_host_pct": 63.95,
+        "min_free_MiB": 3968.7,
+        "heap_peak_MiB": 11786.0,
+        "frames": 2475.0,
+        "frames_over_50ms": 2.0,
+        "max_frame_ms": 87.93,
+        "frames_over_50ms_per_min": 2.89,
+        "reported_fps_median": 60,
+        "Render thread": {
+          "count": 1,
+          "ms": 20.13,
+          "max_ms": 20.127
+        },
+        "Server thread": {
+          "count": 1,
+          "ms": 5.91,
+          "max_ms": 5.906
+        },
+        "allocation_MiB_s": 1403.47,
+        "allocation_MiB_overlapping": {
+          "total": 58245.3,
+          "c2me_workers": 35319.8,
+          "streams_sampler": 14357.5
+        },
+        "other_cpu_cores_estimate": 4.6
+      }
+    },
+    "jei_items": [
+      "28222"
+    ],
+    "feed_observations": [
+      "193/512",
+      "48/512",
+      "48/512",
+      "48/512"
+    ],
+    "other_errors": {
+      "OutOfMemoryError": 0,
+      "Watchdog detected": 0,
+      "LinkageError": 0,
+      "VerifyError": 0,
+      "Failed to complete lifecycle event": 0,
+      "Exception generating new chunk": 0,
+      "Exception ticking world": 0,
+      "Failed to save chunk": 0,
+      "Saving oversized chunk": 4,
+      "Detected setBlock in a far chunk": 0,
+      "Can't keep up!": 6
+    },
+    "densityCompiler": false,
+    "sync_tickaccelerate_init": true
+  },
+  {
+    "run": "on_repeat",
+    "workers": [
+      "4"
+    ],
+    "dfc_compile_log_count": 6,
+    "heap_MiB": {
+      "Min": 12288,
+      "Initial": 12288,
+      "Max": 12288,
+      "Soft Max": 8192
+    },
+    "saved": true,
+    "errors": [],
+    "stages": {
+      "far": {
+        "pos_s": 16.448,
+        "core_s": 25.27,
+        "p95_s": 35.52,
+        "tp_s": 16.301,
+        "window_s": [
+          237.552,
+          273.804
+        ],
+        "elapsed_s": 36.252,
+        "cpu_equiv_cores": 14.24,
+        "cpu_host_pct": 79.14,
+        "min_free_MiB": 699.0,
+        "heap_peak_MiB": 12288.0,
+        "frames": 823.0,
+        "frames_over_50ms": 53.0,
+        "max_frame_ms": 4978.78,
+        "frames_over_50ms_per_min": 87.72,
+        "reported_fps_median": 29.0,
+        "Render thread": {
+          "count": 34,
+          "ms": 2333.73,
+          "max_ms": 378.045
+        },
+        "Server thread": {
+          "count": 29,
+          "ms": 1219.9,
+          "max_ms": 143.256
+        },
+        "allocation_MiB_s": 1401.44,
+        "allocation_MiB_overlapping": {
+          "total": 50804.9,
+          "c2me_workers": 20622.0,
+          "dfc_first": 10162.4,
+          "dfc_get_emit_strings_and_bytes": 7103.4,
+          "streams_sampler": 23702.9,
+          "streams_dfc_first": 9544.3
+        },
+        "other_cpu_cores_estimate": 4.75
+      },
+      "route": {
+        "pos_s": 38.771,
+        "core_s": 39.738,
+        "p95_s": 48.521,
+        "step_count": 32,
+        "movement_s": 38.52,
+        "catchup_s": 10.723,
+        "tp_ms_sum": 29302.0,
+        "tp_ms_max": 8203.0,
+        "window_s": [
+          289.056,
+          338.299
+        ],
+        "elapsed_s": 49.243,
+        "cpu_equiv_cores": 16.8,
+        "cpu_host_pct": 84.34,
+        "min_free_MiB": 1082.0,
+        "heap_peak_MiB": 12288.0,
+        "frames": 1369.0,
+        "frames_over_50ms": 73.0,
+        "max_frame_ms": 166.69,
+        "frames_over_50ms_per_min": 88.95,
+        "reported_fps_median": 30.0,
+        "Render thread": {
+          "count": 47,
+          "ms": 2121.47,
+          "max_ms": 154.153
+        },
+        "Server thread": {
+          "count": 23,
+          "ms": 838.51,
+          "max_ms": 96.428
+        },
+        "allocation_MiB_s": 1311.63,
+        "allocation_MiB_overlapping": {
+          "total": 64588.4,
+          "streams_sampler": 28541.2,
+          "dfc_first": 13125.2,
+          "streams_dfc_first": 12532.2,
+          "dfc_get_emit_strings_and_bytes": 8600.7,
+          "c2me_workers": 21883.6
+        },
+        "other_cpu_cores_estimate": 3.44
+      },
+      "far2": {
+        "pos_s": 8.052,
+        "core_s": 12.314,
+        "p95_s": 37.314,
+        "tp_s": 7.896,
+        "window_s": [
+          351.753,
+          389.307
+        ],
+        "elapsed_s": 37.554,
+        "cpu_equiv_cores": 12.33,
+        "cpu_host_pct": 83.7,
+        "min_free_MiB": 847.3,
+        "heap_peak_MiB": 12188.0,
+        "frames": 1099.0,
+        "frames_over_50ms": 15.0,
+        "max_frame_ms": 193.5,
+        "frames_over_50ms_per_min": 23.97,
+        "reported_fps_median": 30.0,
+        "Render thread": {
+          "count": 10,
+          "ms": 832.36,
+          "max_ms": 180.372
+        },
+        "Server thread": {
+          "count": 9,
+          "ms": 408.8,
+          "max_ms": 85.443
+        },
+        "allocation_MiB_s": 1242.5,
+        "allocation_MiB_overlapping": {
+          "total": 46660.8,
+          "c2me_workers": 9901.1,
+          "dfc_first": 5880.2,
+          "dfc_get_emit_strings_and_bytes": 4181.1,
+          "streams_sampler": 15441.0,
+          "streams_dfc_first": 5488.0
+        },
+        "other_cpu_cores_estimate": 7.76
+      },
+      "batch": {
+        "chunks": 1089,
+        "task_ms": 55499,
+        "chunks_s": 19.62,
+        "window_s": [
+          409.861,
+          465.37
+        ],
+        "elapsed_s": 55.509,
+        "cpu_equiv_cores": 11.68,
+        "cpu_host_pct": 71.92,
+        "min_free_MiB": 1323.5,
+        "heap_peak_MiB": 12288.0,
+        "frames": 1418.0,
+        "frames_over_50ms": 84.0,
+        "max_frame_ms": 408.75,
+        "frames_over_50ms_per_min": 90.8,
+        "reported_fps_median": 30.0,
+        "Render thread": {
+          "count": 105,
+          "ms": 6622.8,
+          "max_ms": 172.322
+        },
+        "Server thread": {
+          "count": 117,
+          "ms": 7316.54,
+          "max_ms": 274.517
+        },
+        "allocation_MiB_s": 1489.93,
+        "allocation_MiB_overlapping": {
+          "total": 82704.8,
+          "c2me_workers": 36897.6,
+          "dfc_first": 17006.8,
+          "dfc_get_emit_strings_and_bytes": 11626.3,
+          "streams_sampler": 34781.8,
+          "streams_dfc_first": 15464.5
+        },
+        "other_cpu_cores_estimate": 5.58
+      }
+    },
+    "jei_items": [
+      "28222"
+    ],
+    "feed_observations": [
+      "182/512",
+      "48/512",
+      "48/512",
+      "48/512",
+      "48/512"
+    ],
+    "other_errors": {
+      "OutOfMemoryError": 0,
+      "Watchdog detected": 0,
+      "LinkageError": 0,
+      "VerifyError": 0,
+      "Failed to complete lifecycle event": 0,
+      "Exception generating new chunk": 0,
+      "Exception ticking world": 0,
+      "Failed to save chunk": 0,
+      "Saving oversized chunk": 4,
+      "Detected setBlock in a far chunk": 0,
+      "Can't keep up!": 6
+    },
+    "densityCompiler": "default",
+    "sync_tickaccelerate_init": true
+  }
+]

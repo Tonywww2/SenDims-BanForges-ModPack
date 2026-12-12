@@ -61,7 +61,11 @@
 		{
 			dependencies: ["0936AB2DCC0172A8"]
 			dependency_requirement: "one_completed"
-			description: ["需要使用&b基岩破坏者&r。"]
+			description: [
+				"需要使用&b基岩破坏者&r。"
+				""
+				"{\"text\":\"演示 · 基岩破坏者与下界\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:bedrock_breaker\"}}"
+			]
 			hide_dependent_lines: true
 			id: "5251AFEDB9C97974"
 			quest_enhance_disable_scroll_paging: false
@@ -435,6 +439,8 @@
 				"·长按使用娃娃，可以切换成&b血肉山&r"
 				"·击败任意一个，世界进入&c困难模式&r"
 				"·宝藏袋里必定有&b神锤&r"
+				""
+				"{\"text\":\"演示 · 切换形态与召唤\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_voodoo_doll\"}}"
 			]
 			icon: "confluence:wall_of_flesh_treasure_bag"
 			id: "1821196043044105"
@@ -528,7 +534,11 @@
 				"3AA758300110DA33"
 			]
 			dependency_requirement: "one_completed"
-			description: ["前往这个世界的基岩层......"]
+			description: [
+				"前往这个世界的基岩层......"
+				""
+				"{\"text\":\"演示 · 基岩破坏者与下界\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:bedrock_breaker\"}}"
+			]
 			id: "0936AB2DCC0172A8"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -558,6 +568,8 @@
 				"每装一个模块就多扫描一类目标，例如矿石、生物、流体、箱子；&b范围模块&r可以扩大扫描范围。"
 				""
 				"最简单的充电方法是使用 Ad Astra 的&b燃煤发电机&r：把扫描器放进发电机的充电槽，发电时就会给它充电。"
+				""
+				"{\"text\":\"实操 · 扫描器的充电与扫描\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:scanner\"}}"
 			]
 			id: "1AD9019A80B12C4E"
 			quest_enhance_disable_scroll_paging: false
@@ -807,6 +819,8 @@
 				"·下界塔里能找到"
 				"·粗狱石矿在这里熔成狱石矿锭"
 				"·困难模式的钴、钯金、秘银、山铜也在这里熔炼"
+				""
+				"{\"text\":\"演示 · 地狱熔炉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:hellforge\"}}"
 			]
 			id: "4A8DF460435F5176"
 			quest_enhance_disable_scroll_paging: false

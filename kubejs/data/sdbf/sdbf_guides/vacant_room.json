@@ -1,0 +1,44 @@
+{
+  "title": {
+    "zh_cn": "检查 NPC 住房",
+    "en_us": "Checking a vacant home"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "walls",
+      "text": {
+        "zh_cn": "站在房内检查地板、四壁、门和屋顶，至少留出 3×3 的室内空间。　按 → 继续",
+        "en_us": "Check the floor, walls, door and roof. Leave at least a 3 by 3 interior.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      },
+      "anchor": "block:minecraft:oak_door"
+    },
+    {
+      "id": "furniture",
+      "text": {
+        "zh_cn": "确认有椅子或床、桌子或工作台，并在室内补光。别把可站立的地面塞满。　按 → 继续",
+        "en_us": "Provide a chair or bed, a table or workbench and enough light. Keep some walkable floor.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      },
+      "anchor": "block:minecraft:crafting_table"
+    },
+    {
+      "id": "new",
+      "text": {
+        "zh_cn": "确认房屋空置，检查目标 NPC 的入住条件。给下一位 NPC 另留一间房。　按 → 继续",
+        "en_us": "Verify the room is vacant and the NPC qualifies. Reserve another room for the next resident.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

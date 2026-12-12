@@ -163,7 +163,7 @@ globalExecutorParallelism = "default"
 	# The terrain is the same either way; set to false to rule it out when looking for a worldgen problem.
 	# -Dc2me.dfc.enabled=false does the same.
 	# 
-	densityCompiler = "default"
+	densityCompiler = false
 	# (Default: true) Whether to skip or bulk-fill noise cells whose blocks are proven in advance (all sky, or all the default block).
 	# Switches itself off when another mod hooks what such a cell skips. -Dc2me.cellproof.enabled=false does the same.
 	# 

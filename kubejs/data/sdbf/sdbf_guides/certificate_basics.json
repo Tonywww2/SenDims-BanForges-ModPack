@@ -1,0 +1,51 @@
+{
+  "title": {
+    "zh_cn": "深境证章的两种用途",
+    "en_us": "Using your certificate"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "ticket",
+      "text": {
+        "zh_cn": "证章既能开启主世界的深境一层入口，也是可强化的饰品。先找到你的证章。　已核对可按 →",
+        "en_us": "Find your certificate. It opens the first Deep Realm gate and doubles as an upgradeable accessory.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "slashblade_sendims:deeprealm_certificate"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "equip",
+      "text": {
+        "zh_cn": "把它装进专用饰品栏并查看最大生命。生存吃力时优先填充生命，拔刀伤害不足时再补伤害。　按 → 继续",
+        "en_us": "Equip it in the dedicated slot and check maximum health. Improve health for survival or damage for blade attacks.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "route",
+      "text": {
+        "zh_cn": "强化时把证章取回背包，打开「战斗辅助 → 深境证章的信息」查看当阶材料和实操。　按 → 继续",
+        "en_us": "Return it to your inventory to upgrade. Open the certificate quest in Battle Support for materials and practice.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

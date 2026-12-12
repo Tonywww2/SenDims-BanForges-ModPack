@@ -8,6 +8,31 @@ let activeTetraMaterialStage = null;
 // 挖掘等级：阶段 3/4/5 的材料按阶段定档，写数字等级不生效（docs/development/挖掘等级重设计-2026-12-09.md）
 let tetraStageToolLevels = { 3: "sdbf:chlorophyte", 4: "sdbf:jungle", 5: "sdbf:luminite" };
 
+// 锤头与镐头共用 toolLevel。材料加工留出 2～3 档余量，另给特殊图纸的 +3 留出空间。
+let tetraHammerRequirements = {
+    4: 2,
+    5: 3,
+    6: 4,
+    7: 4,
+    8: 5,
+    9: 6,
+    10: 7,
+    "minecraft:iron": 2,
+    "minecraft:diamond": 3,
+    "minecraft:netherite": 4,
+    "tetra:maxed_forge_hammer": 4,
+    "sdbf:chlorophyte": 5,
+    "sdbf:jungle": 6,
+    "sdbf:luminite": 7
+};
+
+let applyTetraHammerRequirement = (tools, toolLevel) => {
+    if (!tools || tools.hammer_dig === undefined) return;
+    let minimum = tetraHammerRequirements[toolLevel] || 1;
+    let original = tools.hammer_dig;
+    if (typeof original === "number" && original < minimum) tools.hammer_dig = minimum;
+};
+
 let withTetraMaterialStage = (stage, buildMaterials) => {
     let previousStage = activeTetraMaterialStage;
     activeTetraMaterialStage = stage;
@@ -117,6 +142,8 @@ let tetraMaterialBuilder = (event, id, stage) => {
         setCountFactor(num) { countFactor = num; return builder; },
 
         build() {
+            // 加工要求独立于锤头可用类别。只提高已有的锤等级，不给裁切或无工具材料加条件。
+            applyTetraHammerRequirement(requiredTools, toolLevel);
 
             let json = {
                 key: key,

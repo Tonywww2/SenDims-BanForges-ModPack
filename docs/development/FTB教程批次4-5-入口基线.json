@@ -1,0 +1,1261 @@
+{
+  "release": "sdbf_tutorials-1.0.0",
+  "quests": [
+    {
+      "batch": 4,
+      "id": "693E2BF1910E72DF",
+      "chapter": "terra_guide",
+      "title": "提炼机",
+      "topic": "泰拉工作站、提炼与微光",
+      "before": [
+        "·只在主世界地下、深境一层的箱子里找到",
+        "·放入泥沙、雪泥、海洋沙砾、沙漠化石，提炼出矿石和各种材料"
+      ],
+      "quest_sha256": "114180a2395523f13727146117cdcdb39873f5877175e992aec6633ae0626e29",
+      "links": [
+        "/ponder confluence:extractinator"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "5F72300B55FEB8BF",
+      "chapter": "terra_guide",
+      "title": "微光",
+      "topic": "泰拉工作站、提炼与微光",
+      "before": [
+        "·主世界地下深处有微光湖",
+        "·物品扔进微光会嬗变，配方见 JEI",
+        "·部分嬗变要先进入困难模式",
+        "·活力水晶、神盾果、仙馔密酒、黏性蠕虫、星系珍珠靠嬗变获得"
+      ],
+      "quest_sha256": "5bac57ccd2664285cc3736de25cb9323ce6b87514ce621c389d1401aa6ccca76",
+      "links": [
+        "/ponder confluence:bottomless_shimmer_bucket"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "4754C9363F5D76FC",
+      "chapter": "terra_guide",
+      "title": "钓鱼",
+      "topic": "泰拉钓鱼与每日委托",
+      "before": [
+        "·泰拉的钓竿和鱼饵决定渔力，渔力越高越容易钓到稀有的鱼和宝匣",
+        "·宝匣右键打开"
+      ],
+      "quest_sha256": "fbe48cebc29fee84e3d44618ab6d2065ff9bc0f93333ba93fc3330cd74181bc6",
+      "links": [
+        "/sdbfguide open sdbf:terra_fishing"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "7917E3F0E7DF40BC",
+      "chapter": "terra_guide",
+      "title": "渔夫",
+      "topic": "泰拉钓鱼与每日委托",
+      "before": [
+        "·在海边睡着，对话叫醒后会入住",
+        "·每天给一个任务：钓到指定的鱼交给他，换取奖励"
+      ],
+      "quest_sha256": "15c5cb8c2ace538f0b9ca5b1f4e4319627379c7988964e1d224861b00930ff70",
+      "links": [
+        "/sdbfguide open sdbf:angler_daily"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "2EADF063117EE157",
+      "chapter": "deep_1",
+      "title": "深境一层的结构",
+      "topic": "深境一层探索与结构定位",
+      "before": [
+        "深境的第一层是一套复杂的洞穴系统：",
+        "·上层：高密度的岩石层，夹杂着一部分小型洞穴，安全又贫瘠。&m除了...&r；",
+        "·中层：更加多样化的岩石层，拥有着大量的大型洞穴，各种前文明的结构，以及一些在此定居的主世界土著，充满着冒险与机遇；",
+        "·下层：在最底层，洞穴......；",
+        "",
+        "·由于深境一层是一个地底世界，长距离的远征并不容易。使用传送设备记录坐标点，然后分批次探索会是更好的选择。",
+        "",
+        "·不同的生物群系拥有不同的矿物分布，例如彩陶洞穴内可以找到大量的黄金。"
+      ],
+      "quest_sha256": "953a9dbbbd48f33590ef695e072ee5ea7b896c5265e77cbe034a76141b5b5b3e",
+      "links": [
+        "/sdbfguide open sdbf:deep_survey"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "64D03E66319AF253",
+      "chapter": "deep_1",
+      "title": "结构羽毛笔",
+      "topic": "深境一层探索与结构定位",
+      "before": [
+        "结构羽毛笔是一种十分实用的道具，它可以帮助你快速定位到一些关键的建筑。",
+        ""
+      ],
+      "quest_sha256": "b3c9d2069a13f5ea38d623fbe8754843647b9796675b29553a57cc500aa160f9",
+      "links": [
+        "/sdbfguide open sdbf:structure_quill"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "5CCEAB83DF5ACE81",
+      "chapter": "deep_1",
+      "title": "骷髅王",
+      "topic": "邪恶群系与早期首领召唤",
+      "before": [
+        "·第一次：夜里和门楼前的&b老人&r对话，选「诅咒」",
+        "·之后：&b服装商巫毒娃娃&r（地牢里的骷髅类敌怪掉落）",
+        "·召唤需要很大的空间"
+      ],
+      "quest_sha256": "1af3ad10e7a5f44785bbd0f1443c639799a0e73493b9861cd5a8455929618b46",
+      "links": [
+        "/sdbfguide open sdbf:skeletron"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "6D59E62FF5432802",
+      "chapter": "deep_1",
+      "title": "钢的另一个来源",
+      "topic": "基础工业、能源与炼钢",
+      "before": [
+        "在加工台上粉碎铁锭和木炭，将其混合得到"
+      ],
+      "quest_sha256": "82e7bc1a2dd619bffcd6828896187d85d3d1613ea6ea33e84f8207583e0b078e",
+      "links": [
+        "/ponder kubejs:high_carbon_iron_dust",
+        "/sdbfguide open sdbf:powder_steel"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "52C6440CF8BCB90D",
+      "chapter": "deep_1",
+      "title": "腐化与猩红",
+      "topic": "邪恶群系与早期首领召唤",
+      "before": [
+        "深境一层的部分洞穴被&5腐化&r或&c猩红&r侵蚀：",
+        "·上层：腐化草、猩红草，乌木、暗影木",
+        "·下层：黑檀石、猩红石，魔矿、猩红矿",
+        "·&b恶魔祭坛&r、&b猩红祭坛&r：右键放入材料，合成召唤物（配方见 JEI）",
+        "·&c祭坛要用神锤才能拆&r，用别的工具拆会受重伤",
+        "·&b暗影珠&r、&b猩红之心&r：每打碎第 3 个召唤一次首领"
+      ],
+      "quest_sha256": "fc5a54f6d11739439b51b4f56f49a14ec3ce25d794f3d698c4c98ea30f3a2706",
+      "links": [
+        "/ponder confluence:demon_altar"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "0007D3B0C6E51824",
+      "chapter": "deep_1",
+      "title": "克苏鲁之眼",
+      "topic": "邪恶群系与早期首领召唤",
+      "before": [
+        "·召唤：&b可疑眼球&r（祭坛合成），夜里在深境一层或空岛使用",
+        "·空岛的夜里也可能自然出现"
+      ],
+      "quest_sha256": "2b013725d66bd13a6560417fb31d7fb84ff582cc7d632e7282bb311e4c420da4",
+      "links": [
+        "/ponder confluence:demon_altar",
+        "/sdbfguide open sdbf:summon_eye"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "3F3EDA1660CCA1AB",
+      "chapter": "deep_1",
+      "title": "世界吞噬怪",
+      "topic": "邪恶群系与早期首领召唤",
+      "before": [
+        "·召唤：&b蠕虫诱饵&r（祭坛合成），在腐化洞穴使用",
+        "·或打碎第 3 个暗影珠"
+      ],
+      "quest_sha256": "dbc83d66e58c3f1db94468200cd312aaf2814dbcb0d1abee093c36f5582144b0",
+      "links": [
+        "/ponder confluence:demon_altar",
+        "/sdbfguide open sdbf:summon_worm"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "7A41294C03BB5885",
+      "chapter": "deep_1",
+      "title": "克苏鲁之脑",
+      "topic": "邪恶群系与早期首领召唤",
+      "before": [
+        "·召唤：&b血腥脊椎&r（祭坛合成），在猩红洞穴使用",
+        "·或打碎第 3 个猩红之心"
+      ],
+      "quest_sha256": "32dfc1803b4da3948394ee03a292e91570aa092c94ccc27b4933d150bb5d28d5",
+      "links": [
+        "/ponder confluence:demon_altar",
+        "/sdbfguide open sdbf:summon_brain"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "4912D14D54DE5438",
+      "chapter": "deep_1",
+      "title": "蜂王",
+      "topic": "邪恶群系与早期首领召唤",
+      "before": [
+        "·召唤：&b憎恶之蜂&r（重型工作台合成），在繁茂洞穴使用",
+        "·丛林蜂巢里也能遇到"
+      ],
+      "quest_sha256": "de196353acf3b5367d9a54133791cd23ec4b700ca95c6a6527f0474543dc52ee",
+      "links": [
+        "/sdbfguide open sdbf:summon_queen_bee"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "4CE41491AFA922DC",
+      "chapter": "deep_1",
+      "title": "生命水晶",
+      "topic": "生命水晶与生命果",
+      "before": [
+        "·深境一层洞穴的地面上，比较少见",
+        "·使用后最大生命永久 +1，最多 15 个",
+        "·暮色森林的地下洞穴里也有"
+      ],
+      "quest_sha256": "4fbcc5c31bb0de0bc7b718110f0d3dc4321d32982ed969c1ed6c19a387c25b1d",
+      "links": [
+        "/sdbfguide open sdbf:life_crystal"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "0FBB7596ACF679E6",
+      "chapter": "deep_1",
+      "title": "地牢",
+      "topic": "深境一层探索与结构定位",
+      "before": [
+        "·深境一层只有 3 座，离原点约 1000～2000 格",
+        "·门楼建在洞穴地面上，竖井通往大厅",
+        "·&c骷髅王被击败前&r，进入大厅会召唤地牢守卫"
+      ],
+      "quest_sha256": "56f85f7b4b0d11e035b5734d16b7437782c0939c67a5cc6b1b35ade2c33230eb",
+      "links": [
+        "/sdbfguide open sdbf:deep_dungeon"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "3C1CB82ADF4FBBC1",
+      "chapter": "twilightforest",
+      "title": "暮色森林",
+      "topic": "暮色开门、城堡与离开路线",
+      "before": [
+        "建造一个&b2x2的正方形池塘&r，在边缘&b种满花朵&r（最常见的花朵是......），填充清水，最后&b投入钻石&r......",
+        "",
+        "穿过传送门后，你会出现在离你最近的&b终焉城堡&r里。城堡外围是荆棘，荆棘外是酸雨，拿到&6余烬之灯&r之前很难离开。",
+        "",
+        "相比于深境一层，暮色森林的矿山之中拥有更多的矿物与敌人。",
+        "",
+        "挑战Boss也可以让你变得更加强大。",
+        "",
+        "&c警告：暮色的难度相比同阶段的其他维度更高。&r",
+        "&c特别是巫妖之后的敌人。&r"
+      ],
+      "quest_sha256": "089f328158f1fe3470465fc6db5347296ed8ebd6465ca53f290bc8168316d89d",
+      "links": [
+        "/ponder minecraft:diamond"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "20FDE881446DF8AF",
+      "chapter": "twilightforest",
+      "title": "娜迦",
+      "topic": "暮色首领机制与解锁顺序",
+      "before": [
+        "娜迦在蓄力时可以被招架。如果你不知道招架是是什么，请仔细阅读拔刀剑章节！",
+        "",
+        "娜迦在蓄力后会释放两道幻影刃。",
+        "",
+        "娜迦的刷怪笼要在击败九头蛇之后才会生效。击败娜迦后，可以进入&b黑暗森林&r。"
+      ],
+      "quest_sha256": "042ea7b2c602415f01bafe70593caae4d5c6a7b8f0da67f2e47510898d9ddd5c",
+      "links": [
+        "/sdbfguide open sdbf:twilight_naga"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "3AA758300110DA33",
+      "chapter": "twilightforest",
+      "title": "巫妖",
+      "topic": "暮色首领机制与解锁顺序",
+      "before": [
+        "巫妖掌握了耀魂之力！现在它拥有更多的魔法护盾了！",
+        "",
+        "你可以使用任意的&b魔法伤害&r破除巫妖的护盾（反射宝珠、幻影剑、SA等），但是每次破除之后，都需要隔一段时间才能再次破除！",
+        "",
+        "在破除护盾后的等待时间内对巫妖造成魔法伤害，会不断的缩短这个时间。",
+        "",
+        "&c警告：在巫妖之后的敌人将会拥有更强大的数值。&r",
+        "",
+        "击败巫妖后，可以进入&b积雪森林&r。"
+      ],
+      "quest_sha256": "722010a7aff275611f14c86b3d0704db28e59d75a5af5fc742a26c56e66222ee",
+      "links": [
+        "/sdbfguide open sdbf:twilight_lich"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "6FC69F6C86DA91E0",
+      "chapter": "twilightforest",
+      "title": "幻影骑士",
+      "topic": "暮色首领机制与解锁顺序",
+      "before": [
+        "每一个幻影骑士都会被视作首领！但是他们的攻击力和生命值远不如普通的野生首领。",
+        "",
+        "黑暗森林的骑士要塞深处有一个&b奖杯基座&r，在上面放一个首领奖杯，就能打开要塞的主体。"
+      ],
+      "quest_sha256": "b9fb380d040f840b601813a34563a5b2efc4f2bf88899636bf2704361f282d43",
+      "links": [
+        "/sdbfguide open sdbf:twilight_knights"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "2EDA6C0823CAF5BE",
+      "chapter": "twilightforest",
+      "title": "米诺菇",
+      "topic": "暮色首领机制与解锁顺序",
+      "before": [
+        "米诺菇会被视作首领！",
+        "",
+        "沼泽地下的迷宫深处住着米诺菇。击败它，吃下&6牛头人沙拉酱肉&r，身体就能适应火焰沼泽的高温。"
+      ],
+      "quest_sha256": "9ed08b5f94c67874a221c4e2381628e406fe043eeb38d071ff1238998616291f",
+      "links": [
+        "/sdbfguide open sdbf:twilight_minoshroom"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "2B54682ADC820C2A",
+      "chapter": "twilightforest",
+      "title": "巨人矿工",
+      "topic": "暮色开门、城堡与离开路线",
+      "before": [
+        "在云上楼阁击败&b巨人矿工&r，拿到&6巨人镐&r。"
+      ],
+      "quest_sha256": "4d138b26b8c35b117c176ea0f3bb458e45d29aa9035e2eff394a89490edee613",
+      "links": [
+        "/sdbfguide open sdbf:cloud_miner"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "6442E0C760FAF02B",
+      "chapter": "twilightforest",
+      "title": "余烬之灯",
+      "topic": "暮色开门、城堡与离开路线",
+      "before": [
+        "在城堡顶端举行仪式，召唤并击败&b暮刃守卫&r，它会掉落&6余烬之灯&r。",
+        "",
+        "手持余烬之灯右键荆棘，可以烧掉一大片荆棘，打开离开城堡的路。",
+        "",
+        "拿到灯之后，荆棘高地的酸雨也不再伤害你。"
+      ],
+      "quest_sha256": "603853c574f690fb9cbadf8317dd13c83aa5b7e9db9372dd8a68078d8c69873c",
+      "links": [
+        "/ponder twilightforest:lamp_of_cinders"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "0744B470A3294C51",
+      "chapter": "twilightforest",
+      "title": "终焉城堡",
+      "topic": "暮色开门、城堡与离开路线",
+      "before": [
+        "终焉城堡分成四个颜色的区域。每个区域的尽头有一个&b钥匙箱&r，必出对应颜色的&6符文碎片&r，箱子旁有一名钥匙守卫：",
+        "·&e黄&r：主厅一层东墙的黄门 → 迷宫塔 ",
+        "·&9蓝&r：主厅二层西墙的蓝门 → 迷宫塔 ",
+        "·&d品红&r：主厅一层中央的品红色门 → 地牢 → 锻造间",
+        "·&5紫&r：角楼顶部的紫门 → 主厅屋顶",
+        "",
+        "城堡里的怪物会掉落&6城堡残响&r，也有小概率掉落随机颜色的碎片。",
+        "两块任意碎片加一块对应颜色的城堡符文砖，可以换成该颜色的碎片。",
+        "",
+        "四色碎片 + 紫色城堡符文砖 → &6终焉符文核心&r",
+        "8个城堡残响 + 耀魂 → &6终焉符印&r"
+      ],
+      "quest_sha256": "1e0d41cf281eb3a8a3133ac207cb74f632ff6967732000fcd19cf0da6b43e361",
+      "links": [
+        "/ponder kubejs:castle_rune_shard_violet",
+        "/sdbfguide open sdbf:castle_keys"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "34296A83D4A8142A",
+      "chapter": "twilightforest",
+      "title": "结构召唤仪式：暮刃守卫",
+      "topic": "指定结构的召唤仪式",
+      "before": [
+        "A：城堡砖",
+        "B：终焉符文核心",
+        "C：厚重城堡砖",
+        "{\"text\":\"激活物品 : \",\"extra\":[{\"type\":\"translatable\",\"translate\":\"item.kubejs.finale_sigil\",\"underlined\":true,\"hoverEvent\":{\"action\":\"show_item\",\"contents\":\"kubejs:finale_sigil\"}}]} ",
+        "",
+        "仪式只能在&b终焉城堡顶端的中央平台&r上举行；平台附近已经有暮刃守卫时，无法再次召唤。",
+        "",
+        "[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
+      ],
+      "quest_sha256": "cb1dc4db663935636d07863e1fc90f0a05cb1d2876321d043c095316fdfe128d",
+      "links": [
+        "/ponder kubejs:finale_sigil"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "130E888E57C723AC",
+      "chapter": "twilightforest",
+      "title": "魔豆",
+      "topic": "暮色开门、城堡与离开路线",
+      "before": [
+        "在荆棘高地找到&b巨魔洞穴&r，击败巨魔或搜刮洞穴里的箱子，拿到&6魔豆&r。",
+        "",
+        "在云层下方的&b肥沃泥土&r上使用魔豆，顺着长出的豆茎爬上云端。"
+      ],
+      "quest_sha256": "19a2fe81a01a530b08ef86b1adffc9e699192a9673eba8864b53fbc110bda7e1",
+      "links": [
+        "/ponder twilightforest:magic_beans"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "1AC43C7A226EA9E4",
+      "chapter": "twilightforest",
+      "title": "迷宫破坏者",
+      "topic": "暮色开门、城堡与离开路线",
+      "before": [
+        "用&6巨人镐&r、&6巨型黑曜石&r和&6巨魔岩石&r合成&b迷宫破坏者&r。",
+        "",
+        "合成后，暮色森林的普通群系和沼泽迷宫就解锁了。解锁之前，普通森林里会被黑暗笼罩，沼泽会让你迅速饥饿。"
+      ],
+      "quest_sha256": "0c352f3086861d5ffc0e4ed3e031f8421e54366154fb3469b3eb2de9fb8a986a",
+      "links": [
+        "/sdbfguide open sdbf:mazebreaker"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "426840C1DE6DCF94",
+      "chapter": "twilightforest",
+      "title": "生命水晶",
+      "topic": "生命水晶与生命果",
+      "before": [
+        "·地下洞穴的地面上，比较少见",
+        "·使用后最大生命永久 +1，最多 15 个",
+        "·深境一层的洞穴里也有"
+      ],
+      "quest_sha256": "fbd409186ee0699d8c2f07d3352a08b226496ea7b5697b9ea09dba22634cb641",
+      "links": [
+        "/sdbfguide open sdbf:life_crystal"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "73458A1E4638B8C5",
+      "chapter": "twilightforest",
+      "title": "鹿华",
+      "topic": "邪恶群系与早期首领召唤",
+      "before": [
+        "·积雪森林的树下会刷&b小雪怪&r，掉落小雪怪皮毛",
+        "·在深境一层的祭坛合成：小雪怪皮毛 + 蠕虫毒牙、椎骨等邪恶材料",
+        "·只能在暮色森林的积雪森林里使用"
+      ],
+      "quest_sha256": "c6eaed44b061a62eaaeb5d2cda6b9766860caab2a4a01da227d4cfad06cd25e3",
+      "links": [
+        "/sdbfguide open sdbf:summon_deer"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "0F8DC1AEBBC762C1",
+      "chapter": "aether",
+      "title": "天境",
+      "topic": "维度通行与平台变种",
+      "before": [
+        "使用萤石作为门框材料，并用水桶点亮......"
+      ],
+      "quest_sha256": "d83da91a0fcdf2d1b9d9dc2e84f5cd04818c0af8adcb82e73e578a1854c6a7f1",
+      "links": [
+        "/ponder aether:cold_aercloud"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "0D2277AA594698BF",
+      "chapter": "aether",
+      "title": "结构召唤仪式：白金地牢",
+      "topic": "指定结构的召唤仪式",
+      "before": [
+        "A：寒风境云",
+        "B：神能晶块",
+        "C：天灵石",
+        "{\"text\":\"激活物品 : \",\"extra\":[{\"type\":\"translatable\",\"translate\":\"item.aether_redux.golden_swet_ball\",\"underlined\":true,\"hoverEvent\":{\"action\":\"show_item\",\"contents\":\"aether_redux:golden_swet_ball\"}}]} ",
+        "",
+        "[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
+      ],
+      "quest_sha256": "00ea521dfc1e5e7a9560d46133474310aadbe564d0b3d2e33e344761522c12f3",
+      "links": [
+        "/ponder aether:ambrosium_block"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "1F8AEE05DB050C58",
+      "chapter": "moon",
+      "title": "陨铁锭",
+      "topic": "航天准备与行星环境",
+      "before": [
+        "·月球地表的陨石坑里有陨石矿，用熔炉烧成陨铁锭",
+        "·站在陨石矿上会着火"
+      ],
+      "quest_sha256": "c5a9e1d49141d7644b1ca1bace51761470392200bb5b0f781a48999b0d6cfc0d",
+      "links": [
+        "/ponder confluence:meteorite_ingot",
+        "/sdbfguide open sdbf:lunar_meteorite"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "5251AFEDB9C97974",
+      "chapter": "nether",
+      "title": "下界",
+      "topic": "维度通行与平台变种",
+      "before": [
+        "需要使用&b基岩破坏者&r。"
+      ],
+      "quest_sha256": "1cdbfac452195dd23501347f9029eb57c506e0b66d778fb416b419ea05abc209",
+      "links": [
+        "/ponder kubejs:bedrock_breaker"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "1821196043044105",
+      "chapter": "nether",
+      "title": "血肉墙",
+      "topic": "困难模式与机械首领",
+      "before": [
+        "·把&b向导巫毒娃娃&r扔进下界的岩浆召唤",
+        "·长按使用娃娃，可以切换成&b血肉山&r",
+        "·击败任意一个，世界进入&c困难模式&r",
+        "·宝藏袋里必定有&b神锤&r"
+      ],
+      "quest_sha256": "875977876cb72619a93a19ff25127eca595ac587530bfd981a51aaa033e66ae7",
+      "links": [
+        "/ponder confluence:guide_voodoo_doll"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "0936AB2DCC0172A8",
+      "chapter": "nether",
+      "title": "基岩破坏者",
+      "topic": "维度通行与平台变种",
+      "before": [
+        "前往这个世界的基岩层......"
+      ],
+      "quest_sha256": "3f5ac8efea90fef1f031cd3e1ed3291e5de3d0a7bbf5c58b49064998fdea2b8f",
+      "links": [
+        "/ponder kubejs:bedrock_breaker"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "1AD9019A80B12C4E",
+      "chapter": "nether",
+      "title": "扫描器",
+      "topic": "随身供电与扫描器",
+      "before": [
+        "&e潜行+右键&r打开扫描器，把&b扫描模块&r放进模块栏；然后&e按住右键&r，等进度走完，周围的目标就会透过方块短暂地显示出来。",
+        "每装一个模块就多扫描一类目标，例如矿石、生物、流体、箱子；&b范围模块&r可以扩大扫描范围。",
+        "",
+        "最简单的充电方法是使用 Ad Astra 的&b燃煤发电机&r：把扫描器放进发电机的充电槽，发电时就会给它充电。"
+      ],
+      "quest_sha256": "048aff4acf33a42e2cede6ae0f87852b85b2f63da9c224f467d5b70d9278fdd0",
+      "links": [
+        "/sdbfguide open sdbf:scanner"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "4A8DF460435F5176",
+      "chapter": "nether",
+      "title": "地狱熔炉",
+      "topic": "泰拉工作站、提炼与微光",
+      "before": [
+        "·下界塔里能找到",
+        "·粗狱石矿在这里熔成狱石矿锭",
+        "·困难模式的钴、钯金、秘银、山铜也在这里熔炼"
+      ],
+      "quest_sha256": "5ba3ae6541ef486373bdbbf5832d1a917ace1a38020072aca7c0b14d0245d6e8",
+      "links": [
+        "/ponder confluence:hellforge"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "3DA6E818573A9A69",
+      "chapter": "deep_2",
+      "title": "深境二层",
+      "topic": "维度通行与平台变种",
+      "before": [
+        "使用&6岗哨石&r建造3x3平台，在中心放置&6岗哨基石&r",
+        "使用&6变量卡&r右键&6岗哨基石&r激活传送"
+      ],
+      "quest_sha256": "2559180f3ffda1bcbfa32a13fced289f4d4fd7a142db628ac735d782e7d7ac56",
+      "links": [
+        "/ponder aether:sentry_stone"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "50617779BC2604F6",
+      "chapter": "deep_2",
+      "title": "困难模式",
+      "topic": "困难模式与机械首领",
+      "before": [
+        "·击败血肉墙或血肉山后，世界进入&c困难模式&r",
+        "·用&b神锤&r砸深境一层的祭坛，困难模式矿会逐步显形（全服共享）",
+        "·秘银或山铜可以做&b困难模式砧&r，召唤机械首领的装置在这里合成",
+        "·深境一层腐化、猩红洞穴的怪掉&b暗影之魂&r，神圣之地的怪掉&b光明之魂&r"
+      ],
+      "quest_sha256": "9683b3f6290bcb1b4ed675fe229659630a6f0d57c8fcc2dc961c0f211987617d",
+      "links": [
+        "/ponder confluence:pwnhammer"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "08DF13199BEF191B",
+      "chapter": "deep_2",
+      "title": "毁灭者",
+      "topic": "困难模式与机械首领",
+      "before": [
+        "·召唤：&b地震锤&r（困难模式砧合成），夜里在深境二层使用",
+        "·掉落神圣锭、&b力量之魂&r"
+      ],
+      "quest_sha256": "78c8c1908f99645c2ca769fe476204eb0b8ce91cf7cdeeb1a79b43cc93c7b0a9",
+      "links": [
+        "/ponder confluence:pwnhammer",
+        "/sdbfguide open sdbf:summon_destroyer"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "05E1F9DC2178D8C2",
+      "chapter": "deep_2",
+      "title": "双子魔眼",
+      "topic": "困难模式与机械首领",
+      "before": [
+        "·召唤：&b“灯塔”装置&r（困难模式砧合成），夜里在深境二层使用",
+        "·激光眼和魔焰眼都要击败",
+        "·掉落神圣锭、&b视域之魂&r"
+      ],
+      "quest_sha256": "71ab799091c923eafb9e77f43c2f8bd88f52f3898ed59388dca93722d5189151",
+      "links": [
+        "/ponder confluence:pwnhammer",
+        "/sdbfguide open sdbf:summon_twins"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "068361AAA1D9AB0E",
+      "chapter": "deep_2",
+      "title": "哥布林军队",
+      "topic": "困难模式与机械首领",
+      "before": [
+        "·打破过暗影珠或猩红之心后，深境二层有时会来哥布林军队",
+        "·也可以用&b哥布林战旗&r召唤：织布机合成，破布由深境一层的哥布林侦察兵掉落"
+      ],
+      "quest_sha256": "cde70f7f7c0f9830f72380b3bc6dfa160aa4594a6ceb1429f5e43085cc1a68e8",
+      "links": [
+        "/sdbfguide open sdbf:summon_goblin_army"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "2E482B871B147DC6",
+      "chapter": "deep_3",
+      "title": "深境三层",
+      "topic": "维度通行与平台变种",
+      "before": [
+        "需要使用激活的&b裂隙放置器&r（请查看合成配方）。"
+      ],
+      "quest_sha256": "044f9d079cc1caec3a7d2f291c6e91118148f6da6c74b5309448c75d4621431c",
+      "links": [
+        "/ponder midnight:rift_placer",
+        "/sdbfguide open sdbf:rift_placer"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "2A9D15C315A89924",
+      "chapter": "deep_3",
+      "title": "腐化晶莲",
+      "topic": "指定结构的召唤仪式",
+      "before": [
+        "使用腐化晶莲与圣树祈愿石交互。"
+      ],
+      "quest_sha256": "b634a58f8c0b5328caccc84db9164ec996c390df124e75cd3874db5fdbb98e0e",
+      "links": [
+        "/ponder kubejs:corrupted_crystalotus"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "35A8F36675442F8B",
+      "chapter": "undergarden",
+      "title": "深园",
+      "topic": "维度通行与平台变种",
+      "before": [
+        "使用石砖构建一个门槛，然后使用深园催化石开启&b深园传送门&r。"
+      ],
+      "quest_sha256": "b91416f4e38909ed274b93747fec553862505d3e340ff9e8991c59ddfacefdb2",
+      "links": [
+        "/ponder undergarden:catalyst"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "3CEF98F6DE8C6375",
+      "chapter": "undergarden",
+      "title": "结构召唤仪式：武士X",
+      "topic": "指定结构的召唤仪式",
+      "before": [
+        "A：灵魂土",
+        "B：御腐块",
+        "C：致毒混合物",
+        "{\"text\":\"激活物品 : \",\"extra\":[{\"type\":\"translatable\",\"translate\":\"item.undergarden.utherium_crystal\",\"underlined\":true,\"hoverEvent\":{\"action\":\"show_item\",\"contents\":\"undergarden:utherium_crystal\"}}]} ",
+        "",
+        "[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
+      ],
+      "quest_sha256": "63318cd28d6a80071037d10b23da83926875b95fe4cf1626aef6c2b22e2d3b4f",
+      "links": [
+        "/ponder undergarden:utherium_crystal"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "58160638E10AE220",
+      "chapter": "undergarden",
+      "title": "生命果",
+      "topic": "生命水晶与生命果",
+      "before": [
+        "·击败毁灭者或双子魔眼后，丛林草上开始长生命果",
+        "·只长在海洋层岸边的丛林草上",
+        "·使用后基础最大生命永久增加 0.5%，最多 20 个；要先用满 15 个生命水晶"
+      ],
+      "quest_sha256": "371fb5cec9176092a5247673ad3299cf1828d04da3631c708df1bdea5586676d",
+      "links": [
+        "/sdbfguide open sdbf:life_fruit"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "0A68F5EE8F25F036",
+      "chapter": "end_2",
+      "title": "末地",
+      "topic": "维度通行与平台变种",
+      "before": [
+        "在深境一层使用&b末影之眼&r寻找要塞。",
+        "需要佩戴一个&b特殊的饰品&r（请查看前置任务）。",
+        "",
+        "末地外岛似乎有些异样？"
+      ],
+      "quest_sha256": "bd18e5730969775c20853243dcc64dc3c886949fc3371eda85283afb365dcdbd",
+      "links": [
+        "/ponder slashblade_sendims:blessing_petals",
+        "/sdbfguide open sdbf:enter_end_realm"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "220AEBF0A8A46F7C",
+      "chapter": "the_bumblezone",
+      "title": "黄蜂领域",
+      "topic": "黄蜂领域与永恒圣所",
+      "before": [
+        "使用活塞/末影珍珠等方式，将自身卡入任意的蜂巢。",
+        "",
+        "&c警告：虽然黄蜂领域大多区域的战斗频率不如其他维度，但是依旧建议将自身的数值提升到一定水平后再前往。",
+        "",
+        "&c警告：黄蜂领域的永恒圣所的战斗强度较高。"
+      ],
+      "quest_sha256": "6775107aba873f73f4ede8b8dd151137e66db05bc59be12e380e7009ce7cc2b3",
+      "links": [
+        "/ponder slashblade_sendims:the_nectar_quest",
+        "/sdbfguide open sdbf:enter_bumble"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "05F34C96BF68DD64",
+      "chapter": "the_bumblezone",
+      "title": "蜜蜂精华",
+      "topic": "黄蜂领域与永恒圣所",
+      "before": [
+        "在使用&b蜜蜂精华&r后，你可以在&e黄蜂领域&r的&e蜂蜜茧&r内找到指向&b永恒圣所的指南针&r。",
+        "",
+        "在获得&b任意的圣所精华&r后，你可以用它合成&b任意圣所的结构羽毛笔&r，&b圣所精华&r不会消耗。"
+      ],
+      "quest_sha256": "9cfa51ebe38520cedd6b0aa603cb3cf6d170c5018fda832a371fa7d09cccd977",
+      "links": [
+        "/sdbfguide open sdbf:bee_sanctum"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "19B4A795254F023B",
+      "chapter": "the_bumblezone",
+      "title": "蜂蜜指南针",
+      "topic": "黄蜂领域与永恒圣所",
+      "before": [
+        "可以定位到巢室迷宫，在巢室迷宫中可以找到定位到王座尖柱的指南针。",
+        "",
+        "也可以直接制作定位王座尖塔的结构羽毛笔。"
+      ],
+      "quest_sha256": "9222408de2556a6fd1b928bb060a57f2601032b03a007ae329ec9c3969128fb5",
+      "links": [
+        "/sdbfguide open sdbf:bee_compass"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "4BABF9CAFF0F35FB",
+      "chapter": "overworld",
+      "title": "观察：银河星门",
+      "topic": "星门拨号与土卫六路线",
+      "before": [
+        "发现&b星门&r之后，你还需要留意&b星门附近的石碑&r，上面会记录着一个&e特殊的地址&r。",
+        "",
+        "然后，你可以把&b星门&r和&bDHD&r都带回基地，把他们放置在&e一片空闲的区域&r内。",
+        "",
+        "接着，确保DHD和星门都存在足够的能量（可以使用外部的发电机，也可以使用自带的），然后开始拨号：",
+        "",
+        "将&b星门附近的石碑&r上的&e特殊的地址&r输入，然后再输入\"0\"，最后点击中间的红色按钮。",
+        "",
+        "如果你因为一些原因失去了DHD，则需要手动拨号：",
+        "（TBD，简单来说满级信号是锁定键，14-多少级是顺时针旋转，多少级-1级是逆时针旋转，需要按照石碑上的符号选择，最后选择\"0\"的符号）"
+      ],
+      "quest_sha256": "a0038ba3b9acae860dfc14f56ee94d61c1d397f6a4c2b59f7b7f09c2a13505ce",
+      "links": [
+        "/ponder sgjourney:sandstone_cartouche",
+        "/sdbfguide open sdbf:abydos"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "6925E412FDC9E153",
+      "chapter": "overworld",
+      "title": "阿比多斯",
+      "topic": "星门拨号与土卫六路线",
+      "before": [
+        "前往&b阿比多斯&r需要知道它的星门地址。",
+        "",
+        "&b被掩埋的星门&r周围会有&b石碑&r（王名圈），上面刻着的就是&e阿比多斯的地址&r；地表上的星门周围没有这种石碑。",
+        "被掩埋的星门埋在地表下几格深的地方，主世界的大部分地形都可能出现。"
+      ],
+      "quest_sha256": "ad14ac0c2f89bfc54adc03d6ab900e6b5dc823e27c58c863b3319d38775c82a6",
+      "links": [
+        "/ponder sgjourney:sandstone_cartouche",
+        "/sdbfguide open sdbf:abydos"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "0465001EA9A838C3",
+      "chapter": "overworld",
+      "title": "星门：拨号",
+      "topic": "星门拨号与土卫六路线",
+      "before": [
+        "发现&b星门&r之后，你还需要留意&b星门附近的石碑&r，上面会记录着一个&e特殊的地址&r。",
+        "",
+        "然后，你可以把&b星门&r和&bDHD&r都带回基地，把他们放置在&e一片空闲的区域&r内。",
+        "",
+        "接着，确保DHD和星门都存在足够的能量（可以使用外部的发电机，也可以使用自带的），然后开始拨号：",
+        "",
+        "将&b星门附近的石碑&r上的&e特殊的地址&r输入，然后再输入\"0\"，最后点击中间的红色按钮。",
+        "",
+        "如果你因为一些原因失去了DHD，则需要手动拨号：",
+        "·你需要把石碑放置在世界中，观察上面的符号",
+        "·向星门传递不同等级的红石信号对应着不同类型的操作",
+        "·15级/满级信号是锁定键，用于在选取对应的数字符号后选择该地址",
+        "·14-8级信号是顺时针旋转，用于选择数字符号",
+        "·7-1信号是逆时针旋转，用于选择数字符号"
+      ],
+      "quest_sha256": "063203beb350e7a907201973ec05d3e09cd4d70b01941918323ea27edd957d0b",
+      "links": [
+        "/ponder sgjourney:sandstone_cartouche",
+        "/sdbfguide open sdbf:abydos"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "6E5EFB146C17C916",
+      "chapter": "saturn_ring",
+      "title": "压缩铁锭",
+      "topic": "气动加工与后期工业材料",
+      "before": [
+        "初期的压缩铁锭只能通过引爆土星环合金锭获得，之后可以通过压力室合成。",
+        "",
+        "&m或者？&r"
+      ],
+      "quest_sha256": "a1317cc575813bb4e0d10eea486c34194d68c7aa17c0601512404c4ac2ab14ce",
+      "links": [
+        "/ponder pneumaticcraft:ingot_iron_compressed",
+        "/sdbfguide open sdbf:pressure_steel"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "37CF7606A44B5357",
+      "chapter": "titan",
+      "title": "土卫六",
+      "topic": "星门拨号与土卫六路线",
+      "before": [
+        "前往&e土卫六&r有两条途径：",
+        "1. 在地球上考古，寻找&b被埋藏的星门&r，在&e星门&r之后的各个世界之中挑战他们对应的&b怪潮传送门&r，收集&b星图碎片&r，并最终抵达&e土卫六&r。&e土卫六&r的星图碎片可以通过其他星图碎片合成。",
+        "",
+        "2. 发展工业，制作&b六阶火箭&r，前往&e土卫六&r。",
+        "",
+        "出于某些原因，&e土卫六&r可以不使用呼吸设备。"
+      ],
+      "quest_sha256": "43a1d6f857f2ce17cfe0dff786819c56e0622d679f4cfa06daca6f04e482d987",
+      "links": [
+        "/sdbfguide open sdbf:titan_routes"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "0DCACD0AACE10A1E",
+      "chapter": "deep_4",
+      "title": "星界躯体",
+      "topic": "星界躯体的锻造",
+      "before": [
+        "与星空共振。",
+        "",
+        "使用&b宝石加工剂&r，让&b宝石&r显露出真实的样貌。",
+        "",
+        "使用&b纸&r，让&b真实的宝石&r成为你的助力。"
+      ],
+      "quest_sha256": "a3ade67ff3c4f5a49bf93fb60d3099039a22c2d33fd54890573cd6a665c2aaf9",
+      "links": [
+        "/ponder deeprealm_4th:base_container",
+        "/sdbfguide open sdbf:astral_body"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "07C0937F6FDE318B",
+      "chapter": "deep_4",
+      "title": "星界卢恩",
+      "topic": "星界躯体的锻造",
+      "before": [
+        "将&b星界躯体&r放上&b锻造皮革垫&r，与&b卢恩残片&r、&b神门残片&r等材料组合锻造。",
+        "",
+        "躯体中已有的填充物会一并迁入。6×6 的密集格盘，四邻完整的格子更多。"
+      ],
+      "quest_sha256": "69b9df85040082c26259c6c0a70cb25c12783f88d670cef63998216ebc596a40",
+      "links": [
+        "/ponder kubejs:astral_rune",
+        "/sdbfguide open sdbf:forge_astral_rune"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "5DAF8DD2570465F3",
+      "chapter": "deep_4",
+      "title": "星界框架",
+      "topic": "星界躯体的锻造",
+      "before": [
+        "将&b星界躯体&r放上&b锻造皮革垫&r，与&b投影框架&r、&b透星片&r、&b神门残片&r等材料组合锻造。",
+        "",
+        "躯体中已有的填充物会一并迁入。两条十格长轴加中央汇流区，适合直线与边界类填充物。"
+      ],
+      "quest_sha256": "0674e510c7678111276548cc3a33710d6d2d6a9d729c2f30ee01c2b14c798cb9",
+      "links": [
+        "/ponder kubejs:astral_frame",
+        "/sdbfguide open sdbf:forge_astral_frame"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "15D102DE2394A495",
+      "chapter": "tech_1",
+      "title": "电力高炉",
+      "topic": "基础工业、能源与炼钢",
+      "before": [
+        "简易的炼钢方式！",
+        "",
+        "只需要把铁锭与木炭/煤炭一同放入电力高炉的输入栏内，就可以加工得到钢锭了。",
+        "",
+        "别忘了给它供电，最简易的发电机是燃煤发电机。"
+      ],
+      "quest_sha256": "9eec699444182b76f79a8d310dc909837860d9e0e83dbcf97451d1cf9725d6dc",
+      "links": [
+        "/ponder ad_astra:coal_generator",
+        "/sdbfguide open sdbf:electric_steel"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "2F9AAEA563550E3F",
+      "chapter": "tech_1",
+      "title": "钢锭",
+      "topic": "基础工业、能源与炼钢",
+      "before": [
+        "&b钢锭&r是基础的工业材料，可以用于制作后续许多的工业品。",
+        "&b钢锭&r本身也&e很适合用于制作前期的盔甲和武器&r。",
+        "",
+        "除了使用&b电力高炉&r以外，你也可以在加工台上将&b铁锭&r和&b木炭/煤炭&r分别敲碎，然后合成为&b高碳铁粉&r，最后在&b高炉&r中烧制。",
+        "",
+        "建议多准备一些。"
+      ],
+      "quest_sha256": "5c1c07eccf94e0dfcef818f840753a7e554628fb21c5ad25d0eb24eb1149b6d1",
+      "links": [
+        "/ponder ad_astra:coal_generator",
+        "/ponder kubejs:high_carbon_iron_dust",
+        "/sdbfguide open sdbf:electric_steel",
+        "/sdbfguide open sdbf:powder_steel"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "606961105725FF7C",
+      "chapter": "tech_1",
+      "title": "燃油精炼机",
+      "topic": "航天准备与行星环境",
+      "before": [
+        "可以将石油加工成火箭燃料。",
+        "",
+        "不能被主动输入流体/物品，只能在机器中&b手动配置&r自动抽入。"
+      ],
+      "quest_sha256": "afc1b85e13489df2efcccf01a6b920e5855f45d43b549bb0231fb6584dc0fce0",
+      "links": [
+        "/ponder ad_astra:fuel_refinery",
+        "/sdbfguide open sdbf:rocket_fuel"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "293BC8386BEEE985",
+      "chapter": "tech_1",
+      "title": "附魔书（太空呼吸）",
+      "topic": "航天准备与行星环境",
+      "before": [
+        "穿戴拥有此附魔的头盔，可以使用氧气罐在太空呼吸。",
+        "",
+        "&b月石&r可以使用熔炉制作。"
+      ],
+      "quest_sha256": "e53dd3dd6f9b3913c43b3128ffdcd9c6f39c991ec67ca5ec75dba2beec66f160",
+      "links": [
+        "/ponder ad_astra:oxygen_loader",
+        "/sdbfguide open sdbf:space_breathing"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "4A6CCBA361F14167",
+      "chapter": "tech_1",
+      "title": "传送门稳定器",
+      "topic": "虫洞传送门",
+      "before": [
+        "&b传送门稳定器&r是&e传送门&r的核心。",
+        "",
+        "使用&b传送门稳定器&r、&b传送门框架&r、&b基础/高级目标单元&r在世界中制作一个门框（不需要角，大小任意），然后右击&b传送门稳定器&r激活，就可以建造一个&e传送门&r。",
+        "",
+        "使用&b目标选择器&r可以存储当前的坐标，然后再使用存储了坐标的目标选择器右击&b传送门稳定器&r，可以将存储的坐标记录在&e传送门&r之中。",
+        "",
+        "然后，使用任意方式为&e传送门&r供电，就可以开启传送门了。",
+        "",
+        "",
+        "{image:sdbf:textures/gui/portal.png width:199 height:238 align:center fit:true}"
+      ],
+      "quest_sha256": "55f4695388a050826050482791fec75d1c5a713a935fa47734a63c27a946f1b8",
+      "links": [
+        "/ponder wormhole:portal_stabilizer",
+        "/sdbfguide open sdbf:wormhole_coords"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "3BA3C4A36599BD29",
+      "chapter": "tech_1",
+      "title": "燃煤发电机",
+      "topic": "基础工业、能源与炼钢",
+      "before": [
+        "",
+        "{quest_enhance_gif:quest_enhance:textures/ftb/basic_tech.gif}"
+      ],
+      "quest_sha256": "4fec430900a32f7142a6e6528a8fffbf0a457d5ddd51ae82e240c88b3f6706f8",
+      "links": [
+        "/ponder ad_astra:coal_generator",
+        "/sdbfguide open sdbf:coal_power"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "7FDE4062BD2DC285",
+      "chapter": "tech_1",
+      "title": "氧气装载机",
+      "topic": "航天准备与行星环境",
+      "before": [
+        "将水转换成氧气，维持你在太空的呼吸。",
+        "",
+        "不能被主动输入流体/物品，只能在机器中&b手动配置&r自动抽入。"
+      ],
+      "quest_sha256": "e5ccff446ab0ce96c04ba29502fea082d632ee7ffd5abbd90868091a5f0fc8b7",
+      "links": [
+        "/ponder ad_astra:oxygen_loader",
+        "/sdbfguide open sdbf:oxygen_loader"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "04B58CD173EB1C47",
+      "chapter": "tech_1",
+      "title": "塑料片",
+      "topic": "气动加工与后期工业材料",
+      "before": [
+        "使用LPG制作你的第一块塑料。",
+        "",
+        "你也可以使用生物燃油来增加产量。"
+      ],
+      "quest_sha256": "0b0c0d6722afadb14ec094b9bac84f228572fba4d6b1c3f8f3044bf047cfa4a9",
+      "links": [
+        "/ponder pneumaticcraft:plastic",
+        "/sdbfguide open sdbf:lpg_plastic"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "79292C56C8BD4C69",
+      "chapter": "tech_1",
+      "title": "聚合方块",
+      "topic": "聚合方块与灰尘源",
+      "before": [
+        "&b聚合方块&r会把扔在它周围的材料一个个吸进格子里，材料和放入顺序都对上配方时就会合成，成品从上方弹出。",
+        "给它&e红石信号&r可以暂停吸取材料。",
+        "",
+        "部分配方需要更高的等级，用&b聚合框架&r在同一高度围着聚合方块逐级摆放：",
+        "&b聚合框架-1&r：东、南、西、北四面紧贴；",
+        "&b聚合框架-2&r：四个斜角；",
+        "&b聚合框架-3&r：东、南、西、北四个方向隔一格。",
+        "低一级没摆齐时，高一级不生效。",
+        "",
+        "在聚合方块&e正下方隔一格&r（往下第二格）放一个&b信标&r，每次合成都会&e额外产出一份&r。"
+      ],
+      "quest_sha256": "6efa431f2d9cc954f15de1b0c3b6b233d463e7fbb15b46b25812bf65b36a44fd",
+      "links": [
+        "/ponder dustandash:integrated_block"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "6F45CA42A93272AE",
+      "chapter": "tech_1",
+      "title": "灰尘源",
+      "topic": "聚合方块与灰尘源",
+      "before": [
+        "灰尘源会慢慢的在下方的粗糙方块（例如木板）上堆积灰尘。"
+      ],
+      "quest_sha256": "00c21c1f04ef5d3ff5373953240e69e78e829dcdc3e6504a7d9dd20c31f95372",
+      "links": [
+        "/ponder dustandash:dust_source"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "2C5FD8E929D9EFE2",
+      "chapter": "storage",
+      "title": "压印器",
+      "topic": "AE 压印加工",
+      "before": [
+        "消耗能量或者网络中的能量，通过压印的方式加工物品。"
+      ],
+      "quest_sha256": "291bd9777bf8f830bb9dffa64031dcb3bb0d375dd7d0bcd62a7f91f79d964f6e",
+      "links": [
+        "/sdbfguide open sdbf:inscriber"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "4DD041FA7A7FC14D",
+      "chapter": "storage",
+      "title": "能量电池",
+      "topic": "随身供电与扫描器",
+      "before": [
+        "能量单元除了可以放置在世界中存取能量以外，还可以将其放置于背包中充能护甲与手中的物品！",
+        "",
+        "手持能量单元对着空气潜行+右键就可以切换模式。"
+      ],
+      "quest_sha256": "9f1d785344dc06b631b0e1fdc53ae69c5308141ed7657c18c159543abb587d77",
+      "links": [
+        "/sdbfguide open sdbf:portable_power"
+      ]
+    },
+    {
+      "batch": 4,
+      "id": "30B600C449451F58",
+      "chapter": "bee",
+      "title": "观察：蜂巢",
+      "topic": "花旁催熟树苗生成蜂巢",
+      "before": [
+        "可以通过在鲜花旁边催熟特定种类的树苗（橡树、白桦、樱花）概率获得。",
+        "",
+        "&b注意：本章节为完全可选的支线章节，并且不建议在抵达黄蜂领域前优先推进。&r"
+      ],
+      "quest_sha256": "65b560bb1c55ac59453f648e0e014f6edbb90371a38845e242ec5ee57d4d10b5",
+      "links": [
+        "/ponder minecraft:bee_nest"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "7AA96C81895C53E0",
+      "chapter": "mahjong",
+      "title": "麻将祭坛",
+      "topic": "麻将祭坛与番数产出",
+      "before": [
+        "将白板放置在麻将祭坛上，然后在周围使用麻将桌/役种发电机胡牌，即可获得红中之魂或中。"
+      ],
+      "quest_sha256": "77af84150aec3427b818d1e6ae012c9816e464dd6ac2b9ef7b2d6731bc15022a",
+      "links": [
+        "/ponder riichi_mahjong_forge:mahjong_altar"
+      ]
+    },
+    {
+      "batch": 5,
+      "id": "032ECFB41D48A71C",
+      "chapter": "mahjong",
+      "title": "中",
+      "topic": "麻将祭坛与番数产出",
+      "before": [
+        "将白板放置在麻将祭坛上，然后在周围使用麻将桌/役种发电机胡牌，即可获得红中之魂或中。",
+        "",
+        "1级役种发电机+1组对子=1番=红中",
+        "2番或更高=红中之魂"
+      ],
+      "quest_sha256": "fbda44ed81c782c11991f24a93c5481475558351107603728e5d0503c63768b2",
+      "links": [
+        "/ponder riichi_mahjong_forge:mahjong_altar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": {
+    "zh_cn": "验证 ME 网络读写",
+    "en_us": "Checking ME access"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "sample",
+      "text": {
+        "zh_cn": "在空木桶里放一根木棍。把存储总线贴在木桶上，用玻璃线缆连接终端和发电机。　按 → 继续",
+        "en_us": "Leave one stick in an empty barrel. Link its storage bus, terminal and generator with glass cable.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      },
+      "anchor": "block:minecraft:barrel"
+    },
+    {
+      "id": "terminal",
+      "text": {
+        "zh_cn": "打开 ME 终端。若离线，检查供电和频道。水晶共振发电机每个网络只放一台。",
+        "en_us": "Open the ME terminal. Check power and channels if offline. Use only one resonance generator per network."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:ae"
+      },
+      "anchor": "block:ae2:cable_bus"
+    },
+    {
+      "id": "read",
+      "text": {
+        "zh_cn": "搜索木棍。搜不到时检查总线是否贴住木桶，石英纤维不能传数据。",
+        "en_us": "Search for the stick. If missing, check the bus faces the barrel. Quartz fiber carries no data."
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:ae"
+          },
+          {
+            "type": "custom",
+            "name": "sdbf:ae_sample"
+          }
+        ]
+      },
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:ae"
+      }
+    },
+    {
+      "id": "return",
+      "text": {
+        "zh_cn": "取出这根木棍再放回，打开原木桶核对。后续可用驱动器和存储元件扩容。　按 → 继续",
+        "en_us": "Withdraw and return the stick. Check the original barrel. Add a drive and cells later for more storage.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

@@ -531,6 +531,9 @@
 			description: [
 				"·月球地表的陨石坑里有陨石矿，用熔炉烧成陨铁锭"
 				"·站在陨石矿上会着火"
+				""
+				"{\"text\":\"演示 · 月面陨石坑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:meteorite_ingot\"}}"
+				"{\"text\":\"实操 · 月面陨铁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:lunar_meteorite\"}}"
 			]
 			hide_dependent_lines: true
 			id: "1F8AEE05DB050C58"

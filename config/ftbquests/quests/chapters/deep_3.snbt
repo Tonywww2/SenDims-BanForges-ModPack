@@ -54,7 +54,12 @@
 				"078E92000B6E3912"
 			]
 			dependency_requirement: "one_completed"
-			description: ["需要使用激活的&b裂隙放置器&r（请查看合成配方）。"]
+			description: [
+				"需要使用激活的&b裂隙放置器&r（请查看合成配方）。"
+				""
+				"{\"text\":\"演示 · 激活裂隙\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder midnight:rift_placer\"}}"
+				"{\"text\":\"实操 · 确认裂隙已激活\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:rift_placer\"}}"
+			]
 			hide_dependent_lines: true
 			icon: "midnight:shadowroot_leaves"
 			id: "2E482B871B147DC6"
@@ -501,7 +506,11 @@
 		}
 		{
 			dependencies: ["40570CBD9A0E5C38"]
-			description: ["使用腐化晶莲与圣树祈愿石交互。"]
+			description: [
+				"使用腐化晶莲与圣树祈愿石交互。"
+				""
+				"{\"text\":\"演示 · 圣树祈愿石\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:corrupted_crystalotus\"}}"
+			]
 			id: "2A9D15C315A89924"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "召唤道具"

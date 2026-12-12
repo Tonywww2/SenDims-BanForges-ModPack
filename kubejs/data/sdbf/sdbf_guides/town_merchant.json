@@ -1,0 +1,53 @@
+{
+  "title": {
+    "zh_cn": "迎接商人",
+    "en_us": "Attracting a merchant"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "wealth",
+      "text": {
+        "zh_cn": "把身上和存钱罐里的钱合计，至少准备 50 银币，等值于 5,000 铜币。　按 → 继续",
+        "en_us": "Count carried coins and savings in the piggy bank. Reach 50 silver, equal to 5,000 copper.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      },
+      "anchor": "block:confluence:piggy_bank"
+    },
+    {
+      "id": "house",
+      "text": {
+        "zh_cn": "确认城镇中有合格空房。满足资金条件后，等商人入住。　按 → 继续",
+        "en_us": "Keep a qualifying room free and wait for the merchant.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "talk",
+      "text": {
+        "zh_cn": "找到商人后右键交谈，查看杂货和价格，无需购买。　已核对可按 →",
+        "en_us": "Interact with the merchant and inspect stock and prices. No purchase is required.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:dialog"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    }
+  ]
+}

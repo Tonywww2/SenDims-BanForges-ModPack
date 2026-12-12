@@ -1,0 +1,101 @@
+{
+  "heap_MiB": {
+    "Min": 12288,
+    "Initial": 12288,
+    "Max": 12288,
+    "Soft Max": 8192
+  },
+  "loaded": [
+    "com/derenderpatcher/compat/ShaderCompat",
+    "com/derenderpatcher/mixins/MixinIrisRenderingPipeline",
+    "com/elfmcys/yesstevemodel/o0oO0ooOo0o0OOO0oo0Ooooo",
+    "first/ecopt/EcoptBlockCache",
+    "first/ecopt/EcoptBlockCache$Table",
+    "mezz/jei/library/plugins/vanilla/anvil/AnvilHelper",
+    "mezz/jei/library/plugins/vanilla/grindstone/GrindstoneHelper",
+    "mezz/jei/library/recipes/RecipeTransferManager",
+    "net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo",
+    "org/confluence/lib/api/animation/third_person/PlayerGeoAnimatable",
+    "org/confluence/mod/common/block/functional/SafeBlock$BEntity",
+    "org/confluence/mod/common/block/functional/crafting/AltarBlock$BEntity",
+    "org/mesdag/particlestorm/api/geckolib/GeckoLibHelper",
+    "org/mesdag/particlestorm/mixin/integration/geckolib/AnimatableInstanceCacheMixin",
+    "org/mesdag/particlestorm/mixin/integration/geckolib/AnimationControllerMixin",
+    "se/mickelus/tetra/items/modular/IModularItem",
+    "xaero/common/minimap/write/MinimapWriter"
+  ],
+  "unobserved": [
+    "com/tonywww/slashblade_sendims/startup/ObjMeshData$Tokens"
+  ],
+  "all_dimensions_saved": true,
+  "jei_ingredients": [
+    28222
+  ],
+  "obj_reloads": [
+    {
+      "models": 155,
+      "parsed": 0,
+      "disk_hits": 156,
+      "fallback_parses": 0
+    }
+  ],
+  "runtime_errors": [],
+  "shader_pipeline_destroy_calls": 0,
+  "dfc_root_logs": 6,
+  "snapshots": [
+    {
+      "stage": "base",
+      "world_suppliers": 7,
+      "worlds": 1,
+      "players": 1,
+      "client_caches": 1,
+      "pipelines": 1,
+      "chunks": 1471,
+      "chunk_holders": 3025,
+      "positions": 602482,
+      "template_blocks": 1271203,
+      "ecopt_entries": 341454,
+      "ecopt_tables": 1353,
+      "ysm_constants": 1160599,
+      "ysm_triples": 1902619,
+      "particle_players": 1,
+      "altar_entities": 34,
+      "safe_entities": 0,
+      "anvil_menus": 0,
+      "grindstone_menus": 0,
+      "inventory_menus": 2,
+      "objects_MiB": 6141.5,
+      "yes_steve_model_MiB": 231.54,
+      "ecopt_MiB": 24.06,
+      "oculus_MiB": 156.71,
+      "ultraterraforged_MiB": 213.41,
+      "heap_used_after_MiB": 6672,
+      "heap_committed_after_MiB": 12288,
+      "nmt_total_committed_MiB": 14729.87,
+      "nmt_outside_heap_committed_MiB": 2441.87,
+      "nmt_committed_MiB": {
+        "Java Heap": 12288.0,
+        "Class": 145.68,
+        "Thread": 40.08,
+        "Code": 276.55,
+        "GC": 827.23,
+        "Compiler": 4.77,
+        "Internal": 4.67,
+        "Other": 161.32,
+        "Symbol": 178.25,
+        "Native Memory Tracking": 55.44,
+        "Arena Chunk": 2.94,
+        "Tracing": 99.57,
+        "Module": 5.32,
+        "Safepoint": 0.01,
+        "Synchronization": 0.37,
+        "Serviceability": 0.02,
+        "Metaspace": 560.84,
+        "String Deduplication": 78.7,
+        "Object Monitors": 0.03,
+        "Unknown": 0.06
+      }
+    }
+  ],
+  "excluded_snapshot": "far was captured after Minecraft stopped the integrated server"
+}

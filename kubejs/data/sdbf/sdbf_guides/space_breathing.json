@@ -1,0 +1,71 @@
+{
+  "title": {
+    "zh_cn": "发射前的呼吸与耐火检查",
+    "en_us": "Preflight breathing and heat checks"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "helmet",
+      "text": {
+        "zh_cn": "用铁砧给头盔附上太空呼吸并戴好。使用其他供氧装备可跳过。　已核对可按 →",
+        "en_us": "Apply Space Breathing at an anvil and equip the helmet. Skip for alternate life support.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:space_helmet"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "can",
+      "text": {
+        "zh_cn": "用氧气装载机充满氧气罐，放进背包。　已核对可按 →",
+        "en_us": "Fill an oxygen can at the Oxygen Loader and carry it.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "ad_astra_giselle_addon:oxygen_can"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "oxygen",
+      "text": {
+        "zh_cn": "一阶火箭发射前检查罐内余量，并为返程备氧。空罐不能供氧。　按 → 继续",
+        "en_us": "Before a Tier 1 launch, check the actual fill level and reserve oxygen for the return.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "三阶火箭去金星时，还需太空耐火附魔或抗火效果。",
+        "en_us": "For Venus on a Tier 3 rocket, also bring Space Fire Protection or Fire Resistance."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

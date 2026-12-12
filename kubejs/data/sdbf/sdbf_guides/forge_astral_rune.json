@@ -1,0 +1,112 @@
+{
+  "title": {
+    "zh_cn": "锻造星界卢恩",
+    "en_us": "Forging the Astral Rune"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "layout",
+      "text": {
+        "zh_cn": "6×6 满格，适合需要四邻的填充物。升级会消耗原躯体并迁移填充物。　按 → 继续",
+        "en_us": "The full 6×6 board favors four-neighbor effects. Forging consumes the body and transfers fillers.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "body",
+      "text": {
+        "zh_cn": "备好星界躯体、2 神门残片、4 固相星浆和 1 耀魂结晶。　已核对可按 →",
+        "en_us": "Prepare a body, two Gate Fragments, four stabilized star slurry and one Proud Soul Crystal.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "deeprealm_4th:base_container"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pad",
+      "text": {
+        "zh_cn": "另备 1 卢恩残片、8 紫水晶块。打开锻造皮革垫。　已核对可按 →",
+        "en_us": "Also bring one Rune Fragment and eight amethyst blocks. Open the Forging Pad.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:forging"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "block:deeprealm_4th:forging_pad"
+    },
+    {
+      "id": "forge",
+      "text": {
+        "zh_cn": "按 JEI 放齐材料，准备 30 级经验，按界面提示完成 6 次锻造并取出成品。　已核对可按 →",
+        "en_us": "Match JEI, prepare 30 levels and complete six forging clicks. Collect the upgrade.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "kubejs:astral_rune"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "review",
+      "text": {
+        "zh_cn": "打开成品核对位置。原位置无效时会改放空位，溢出物会在腾出空间后自动取回。　已核对可按 →",
+        "en_us": "Open the result. Check remapped slots. Overflow returns when space opens.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:astral"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "按新盘面重新核对相邻效果与边界效果。",
+        "en_us": "Recheck neighboring and boundary effects on the new layout."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

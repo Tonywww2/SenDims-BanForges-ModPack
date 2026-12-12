@@ -27,6 +27,6 @@
         "items": [ "minecraft:end_rod" ]
     },
     "requiredTools": {
-        "hammer_dig": "minecraft:wood"
+        "hammer_dig": 5
     }
 }

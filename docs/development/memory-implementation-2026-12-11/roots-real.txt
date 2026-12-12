@@ -1,0 +1,141 @@
+TARGET net.minecraft.client.player.LocalPlayer@id001 (1 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91075_ -> net.minecraft.client.player.LocalPlayer@id001
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id003 (8 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91072_ -> net.minecraft.client.multiplayer.MultiPlayerGameMode@id044
+   .f_105190_ -> net.minecraft.client.multiplayer.ClientPacketListener@id045
+   .xaero_minimapSession -> xaero.minimap.XaeroMinimapStandaloneSession@id005
+   .lastModuleSessionPassed -> xaero.common.minimap.waypoints.WaypointsManager@id006
+   .processor -> xaero.common.minimap.MinimapProcessor@id007
+   .minimapWriter -> xaero.common.minimap.write.MinimapWriterForge@id008
+   .biomeBlendCalculator -> xaero.common.minimap.write.biome.BiomeBlendCalculator@id009
+   .original -> net.minecraft.client.multiplayer.ClientLevel@id003
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id010 (1 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91073_ -> net.minecraft.client.multiplayer.ClientLevel@id010
+
+TARGET net.irisshaders.iris.pipeline.IrisRenderingPipeline@id011 (4 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [58118] -> class net.irisshaders.iris.compat.flywheel.IrisFlwPrograms@id012
+   .static owner -> net.irisshaders.iris.pipeline.IrisRenderingPipeline@id011
+
+TARGET net.minecraft.client.player.LocalPlayer@id013 (5 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [60974] -> class mezz.jei.library.plugins.vanilla.anvil.AnvilHelper@id014
+   .static ANVIL_MENU -> net.minecraft.world.inventory.AnvilMenu@id015
+   .f_39771_ -> net.minecraft.client.player.LocalPlayer@id013
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id016 (6 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [60974] -> class mezz.jei.library.plugins.vanilla.anvil.AnvilHelper@id014
+   .static ANVIL_MENU -> net.minecraft.world.inventory.AnvilMenu@id015
+   .f_39771_ -> net.minecraft.client.player.LocalPlayer@id013
+   .f_19853_ -> net.minecraft.client.multiplayer.ClientLevel@id016
+
+TARGET net.minecraft.client.player.LocalPlayer@id017 (8 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [42370] -> class org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable@id018
+   .static reloadCallbacks -> java.util.ArrayList@id019
+   .elementData -> [Ljava.lang.Object;@id020
+   [2] -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$$Lambda@id021
+   .arg$1 -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id022
+   .player -> net.minecraft.client.player.LocalPlayer@id017
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id023 (7 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [12485] -> class software.bernie.geckolib.network.GeckoLibNetwork@id024
+   .static SYNCED_ANIMATABLES -> it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap@id025
+   .value -> [Ljava.lang.Object;@id026
+   [4] -> org.confluence.mod.common.block.functional.crafting.AltarBlock$BEntity@id027
+   .f_58857_ -> net.minecraft.client.multiplayer.ClientLevel@id023
+
+TARGET net.minecraft.client.player.LocalPlayer@id028 (8 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [42370] -> class org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable@id018
+   .static reloadCallbacks -> java.util.ArrayList@id019
+   .elementData -> [Ljava.lang.Object;@id020
+   [5] -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$$Lambda@id029
+   .arg$1 -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id030
+   .player -> net.minecraft.client.player.LocalPlayer@id028
+
+TARGET net.minecraft.client.player.LocalPlayer@id031 (8 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [42370] -> class org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable@id018
+   .static reloadCallbacks -> java.util.ArrayList@id019
+   .elementData -> [Ljava.lang.Object;@id020
+   [4] -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$$Lambda@id032
+   .arg$1 -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id033
+   .player -> net.minecraft.client.player.LocalPlayer@id031
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id034 (7 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [12485] -> class software.bernie.geckolib.network.GeckoLibNetwork@id024
+   .static SYNCED_ANIMATABLES -> it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap@id025
+   .value -> [Ljava.lang.Object;@id026
+   [52] -> org.confluence.mod.common.block.functional.crafting.AltarBlock$BEntity@id035
+   .f_58857_ -> net.minecraft.client.multiplayer.ClientLevel@id034
+
+TARGET net.minecraft.client.player.LocalPlayer@id036 (8 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [42370] -> class org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable@id018
+   .static reloadCallbacks -> java.util.ArrayList@id019
+   .elementData -> [Ljava.lang.Object;@id020
+   [3] -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$$Lambda@id037
+   .arg$1 -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id038
+   .player -> net.minecraft.client.player.LocalPlayer@id036
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id039 (9 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [34304] -> class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [975] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id052
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id053
+   .animatable -> com.benji.netherman.entity.GhastlyEntity@id054
+   .f_19853_ -> net.minecraft.client.multiplayer.ClientLevel@id039
+
+TARGET net.minecraft.client.player.LocalPlayer@id040 (8 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [42370] -> class org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable@id018
+   .static reloadCallbacks -> java.util.ArrayList@id019
+   .elementData -> [Ljava.lang.Object;@id020
+   [1] -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$$Lambda@id041
+   .arg$1 -> org.confluence.lib.api.animation.third_person.PlayerGeoAnimatable$WithParticle@id042
+   .player -> net.minecraft.client.player.LocalPlayer@id040
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id043 (9 edges)
+  ROOT JAVA_FRAME thread=1 frame=17 cpw.mods.modlauncher.TransformingClassLoader@id046
+   .classes -> java.util.ArrayList@id047
+   .elementData -> [Ljava.lang.Object;@id048
+   [34304] -> class org.mesdag.particlestorm.api.geckolib.GeckoLibHelper@id049
+   .static runners -> java.util.ArrayList@id050
+   .elementData -> [Ljava.lang.Object;@id051
+   [831] -> software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache$$Lambda@id055
+   .arg$1 -> software.bernie.geckolib.core.animatable.instance.InstancedAnimatableInstanceCache@id056
+   .animatable -> com.benji.netherman.entity.GhastlyEntity@id057
+   .f_19853_ -> net.minecraft.client.multiplayer.ClientLevel@id043

@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "ninja",
         "model": "sdbf:model/confluence_blades/cf_true_nights_edge.obj",
-        "texture": "confluence:textures/item/projectile/zenith/true_nights_edge.png",
+        "texture": "confluence:textures/item/sword/true_nights_edge.png",
         "summon_sword_color": 8191823
     }
 }

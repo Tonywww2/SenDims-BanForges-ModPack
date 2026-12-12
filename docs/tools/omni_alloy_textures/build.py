@@ -12,19 +12,13 @@ _HERE = str(Path(__file__).resolve().parent)
 if _HERE not in sys.path:
     sys.path.insert(0, _HERE)
 
-# 万象合金改版前已经存在并在 tech_1 任务中使用的 9 个物品，保留原贴图，不在这里重绘。
-PRESERVED = {
-    "kubejs:astral_biomembrane", "kubejs:celestial_lattice_lens", "kubejs:iridescent_resonance_chamber",
-    "kubejs:cryogenic_phase_housing", "kubejs:stargate_coupling_coil", "kubejs:hydrogen_logic_valve_bank",
-    "kubejs:neutron_confinement_ring", "kubejs:omni_calibration_grating", "kubejs:omni_alloy_ingot",
-}
 # 流体动画每帧停留的游戏刻数：静止流体 16 帧 × 3 刻，流动流体 16 帧 × 2 刻。
 FRAMETIME = {"fluid_still": 3, "fluid_flow": 2}
 
 
 def _registry():
     from common import REG
-    import i_bio, i_aether_mana, i_thermal_eng, i_pn_nu_pr, i_cards, blocks, fluids  # noqa: F401  注册全部绘制函数
+    import i_bio, i_aether_mana, i_thermal_eng, i_pn_nu_pr, i_cards, i_final, blocks, fluids  # noqa: F401  注册全部绘制函数
     return REG
 
 
@@ -48,11 +42,10 @@ def bucket_model(ident):
 
 
 def expected_textures(catalog):
-    """目录中需要本工具绘制的贴图路径（不含命名空间），保留物品除外。"""
+    """目录中需要本工具绘制的贴图路径（不含命名空间）。"""
     names = set()
     for ident, spec in catalog["items"].items():
-        if ident not in PRESERVED:
-            names.add(spec["texture"].split(":", 1)[1])
+        names.add(spec["texture"].split(":", 1)[1])
     for spec in catalog["blocks"].values():
         names.add(spec["texture"].split(":", 1)[1])
     for spec in catalog["fluids"].values():
@@ -87,7 +80,7 @@ def draw_textures(catalog, textures_root):
 
 
 def draw_catalog(catalog, assets_root):
-    """绘制并返回目录引用的全部贴图文件（含保留物品的原贴图与流体动画元数据）。"""
+    """绘制并返回目录引用的全部贴图文件（含流体动画元数据）。"""
     assets_root = Path(assets_root)
     assert {ident.split(":", 1)[0] for group in catalog.values() for ident in group} == {"kubejs"}
     draw_textures(catalog, assets_root / "kubejs" / "textures")
@@ -135,7 +128,7 @@ def preview(catalog, assets_root, output):
     rows = (len(entries) + cols - 1) // cols
     image = Image.new("RGB", (cols * cell_w, rows * cell_h + 40), "#1c222d")
     pen = ImageDraw.Draw(image)
-    pen.text((12, 9), "万象合金专用材料 · 原生像素贴图总览 / 16×16（★ 为保留的原贴图）", font=font, fill="#e1e8f1")
+    pen.text((12, 9), "万象合金专用材料 · 原生像素贴图总览 / 16×16", font=font, fill="#e1e8f1")
     for i, (ident, spec, texture) in enumerate(entries):
         x, y = (i % cols) * cell_w, (i // cols) * cell_h + 36
         ns, rel = texture.split(":", 1)
@@ -147,7 +140,7 @@ def preview(catalog, assets_root, output):
                 pen.rectangle((x + 24 + cx, y + cy, x + 29 + cx, y + cy + 5),
                               fill="#313b4b" if (cx + cy) % 12 else "#293241")
         image.paste(sprite, (x + 24, y), sprite)
-        name = ("★" if ident in PRESERVED else "") + spec["name"].replace("构件", "").replace("前驱块", "前驱")
+        name = spec["name"].replace("构件", "").replace("前驱块", "前驱")
         pen.text((x + 3, y + 52), name[:7], font=font, fill="#e1e8ed")
         if len(name) > 7:
             pen.text((x + 3, y + 67), name[7:14], font=font, fill="#e1e8ed")

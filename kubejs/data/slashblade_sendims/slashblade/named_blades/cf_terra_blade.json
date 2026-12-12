@@ -24,7 +24,7 @@
     "render": {
         "carry_type": "ninja",
         "model": "sdbf:model/confluence_blades/cf_terra_blade.obj",
-        "texture": "confluence:textures/item/projectile/zenith/true_terra_blade.png",
+        "texture": "confluence:textures/item/sword/terra_blade.png",
         "summon_sword_color": 3074155
     }
 }

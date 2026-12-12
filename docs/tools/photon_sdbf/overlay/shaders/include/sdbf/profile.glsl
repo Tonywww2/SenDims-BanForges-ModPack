@@ -28,9 +28,31 @@
 #define SDBF_END
 #endif
 
-// 所有 sdbf_* 文件夹（SDBF_STOCK：除下面的半透明实体修正外与原版相同，供下界、末地和未列出的维度使用）
+// 所有 sdbf_* 文件夹（SDBF_STOCK：保留原版环境参数，应用通用实体渲染修正，供下界、末地和未列出的维度使用）
 #if defined SDBF_OW || defined SDBF_END || defined SDBF_CAVE || defined SDBF_HIVE || defined SDBF_STOCK
 #define SDBF_FOLDER
+#define SDBF_PLAYER_ID 10104
+#define SDBF_PLAYER_CANDIDATE_MASK 105u
+#endif
+
+// 自动生成与资源包 NORMAL_MAPPING 独立。所有不透明程序须保持相同的法线缓冲布局。
+#ifdef GENERATED_NORMALS
+#ifdef SDBF_FOLDER
+#define SDBF_GENERATED_NORMALS
+#endif
+#endif
+
+#if defined SDBF_GENERATED_NORMALS && !defined COLORWHEEL
+#if defined PROGRAM_GBUFFERS_TERRAIN || defined PROGRAM_GBUFFERS_WATER \
+    || defined PROGRAM_GBUFFERS_BLOCK || defined PROGRAM_GBUFFERS_BLOCK_TRANSLUCENT
+#define SDBF_GENERATE_HERE
+#endif
+#ifdef GENERATED_NORMAL_ENTITIES
+#if defined PROGRAM_GBUFFERS_ENTITIES || defined PROGRAM_GBUFFERS_ENTITIES_TRANSLUCENT \
+    || defined PROGRAM_GBUFFERS_HAND || defined PROGRAM_GBUFFERS_HAND_WATER
+#define SDBF_GENERATE_HERE
+#endif
+#endif
 #endif
 
 // 半透明实体：Photon 在 MC 1.21.11 及以下按老版 Iris 处理，关掉 gbuffers_entities_translucent，

@@ -1,0 +1,38 @@
+[
+  {
+    "structure": "MarbleCaveStructure",
+    "pairs": 10,
+    "baseline_median_ms": 2168.272,
+    "patched_median_ms": 135.205,
+    "speedup": 16.04,
+    "baseline_median_MiB": 37.113,
+    "patched_median_MiB": 37.593
+  },
+  {
+    "structure": "GraniteCaveStructure",
+    "pairs": 10,
+    "baseline_median_ms": 746.083,
+    "patched_median_ms": 95.708,
+    "speedup": 7.8,
+    "baseline_median_MiB": 35.6935,
+    "patched_median_MiB": 36.3955
+  },
+  {
+    "structure": "ShimmerLakeStructure",
+    "pairs": 10,
+    "baseline_median_ms": 507.096,
+    "patched_median_ms": 28.532,
+    "speedup": 17.77,
+    "baseline_median_MiB": 17.163,
+    "patched_median_MiB": 17.413
+  },
+  {
+    "structure": "CrimsonCaveStructure",
+    "pairs": 10,
+    "baseline_median_ms": 129.547,
+    "patched_median_ms": 14.208,
+    "speedup": 9.12,
+    "baseline_median_MiB": 9.0355,
+    "patched_median_MiB": 9.2855
+  }
+]

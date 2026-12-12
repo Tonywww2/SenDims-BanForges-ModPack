@@ -24,7 +24,9 @@
 		"@Tonywww",
 		"@ALTNOIR",
 		"@Basic_Rooster",
-		"@HostA"
+		"@HostA",
+		"@CodexDlc3Check",
+		"@SDBFCheck"
 	],
 	"ignoreSystemChats": false,
 	"enableChatSoundCooldown": false,

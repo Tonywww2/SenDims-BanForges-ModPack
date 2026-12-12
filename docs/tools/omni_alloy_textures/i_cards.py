@@ -8,24 +8,25 @@ def card(icon, cmap, ox=3, oy=3, clip=True):
             if ch=='.': continue
             c.rgba(ox+x,oy+y,cmap[ch])
     if clip:
-        for (x,y,col) in [(6,1,'5d6168'),(7,1,'5d6168'),(8,1,'5d6168'),(9,1,'5d6168'),(6,2,'c4c8ce'),(7,2,'e6e8ec'),(8,2,'c4c8ce'),(9,2,'8e939a')]:
-            c.rgba(x,y,col)
+        # Keep the stamped mark clear of the folded lip.
+        S(c, [(6,0),(7,0),(8,0),(9,0)],'ironb',1)
+        S(c, [(6,1),(7,1),(8,1),(9,1)],'ironb',3)
+        c.set(7,1,'ironb',5)
     return fin(c)
 
-O='2a2a30'
 @reg('item/omni_aether_08','注入加工构件')
 def _():
     return card([
-"..ooo....",
-".oTTTo...",
-"oTtTTTo..",
-"oTTttTTo.",
-".oTTTTTo.",
-"..oTTToh.",
-"...ooohh.",
-".....hh..",
-"....hh...",
-"...hh...."],{'o':'1c4a40','T':'3fb59a','t':'9af0d8','h':'7a5a34'},ox=3,oy=2)
+".....ooo.",
+"....ottop",
+"...ottTpo",
+"..ottTph.",
+".ottTpho.",
+".oTTpho..",
+"..opho...",
+"..pho....",
+".pho.....",
+"po......."],{'o':'1c4a40','T':'3fb59a','t':'9af0d8','h':'a86331','p':'543625'},ox=3,oy=3)
 
 @reg('item/omni_mana_10','植物酿造构件')
 def _():
@@ -46,25 +47,25 @@ def _():
     return card([
 "..oooo...",
 ".oSSSSo..",
-"oSdSdSSo.",
-"oSSsSsSo.",
-"oSdSdSSo.",
-"oSSsSsSo.",
+"oSsSsSSo.",
+"oSddSdSo.",
+"oSddSdSo.",
+"oSSsssSo.",
 ".oSSSSo..",
 "..oooo..."],{'o':'153a3c','S':'4fd8d0','s':'b8fff6','d':'1f5a5e'},ox=3,oy=3)
 
-def pcb(trace, glow=None):
+def pcb(trace):
     rows=[
 "ooooooooo",
 "oGGGGGGGo",
-"oGtttGGGo",
-"oGGGtGGGo",
+"oGhttGtGo",
+"oGGGtGtGo",
 "oGtGtttGo",
 "oGtGGGtGo",
-"oGtttGtGo",
+"oGtthGhGo",
 "oGGGGGGGo",
 "ooooooooo"]
-    cm={'o':'1e3a24','G':'3a8a4a','t':trace}
+    cm={'o':'1e3a24','G':'3a8a4a','t':trace,'h':'fff0bf'}
     return rows,cm
 
 @reg('item/omni_pneumatic_16','PCB 紫外曝光构件')
@@ -131,23 +132,23 @@ def _():
 def photo(sky, land, frame='f4f2ea', sun='f0e070'):
     return [
 "ooooooooo",
-"offffffo.",
-"ofSSSsSfo",
-"ofSSSSSfo",
-"ofLLSSSfo",
-"ofLLLLSfo",
+"offfffffo",
+"ofSSSssfo",
+"ofSLSSSfo",
+"ofLLLSLfo",
 "ofLLLLLfo",
-"offffffo.",
-"ooooooooo"],{'o':'3a3a40','f':frame,'S':sky,'s':sun,'L':land}
+"ofLLLLLfo",
+"offfffffo",
+"ooooooooo"],{'o':'554e49','f':frame,'S':sky,'s':sun,'L':land}
 
 @reg('item/omni_precision_16','照片打印构件')
 def _():
-    rows,cm=photo('8ac8f0','5aa84a'); rows=[r.replace('.','f') if i in (1,7) else r for i,r in enumerate(rows)]
+    rows,cm=photo('8ac8f0','5aa84a')
     return card(rows,cm,ox=3,oy=3)
 
 @reg('item/omni_precision_10','照片老化构件')
 def _():
-    rows,cm=photo('d8b888','8a6a40',frame='e4d4b0',sun='f0d8a0'); rows=[r.replace('.','f') if i in (1,7) else r for i,r in enumerate(rows)]
+    rows,cm=photo('d8b888','8a6a40',frame='e4d4b0',sun='f0d8a0')
     return card(rows,cm,ox=3,oy=3)
 
 @reg('item/omni_precision_17','照片叠放构件')
@@ -163,7 +164,7 @@ def _():
 "ofLLSSfo.",
 "ofLLLLfo.",
 "offffffo.",
-"oooooooo."],{'o':'3a3a40','f':'f4f2ea','S':'8ac8f0','s':'f0e070','L':'5aa84a'},ox=3,oy=2,clip=False)
+"oooooooo."],{'o':'554e49','f':'f4f2ea','S':'8ac8f0','s':'f0e070','L':'5aa84a'},ox=3,oy=2,clip=False)
 
 @reg('item/omni_precision_12','原版酿造构件')
 def _():

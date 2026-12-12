@@ -52,6 +52,8 @@
 				"2. 发展工业，制作&b六阶火箭&r，前往&e土卫六&r。"
 				""
 				"出于某些原因，&e土卫六&r可以不使用呼吸设备。"
+				""
+				"{\"text\":\"实操 · 前往土卫六的两条路线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:titan_routes\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "titan_moon:hardened_tholin"

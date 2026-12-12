@@ -1,0 +1,87 @@
+{
+  "title": {
+    "zh_cn": "烧制烤豆腐块",
+    "en_us": "Grilling tofu"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "stock",
+      "text": {
+        "zh_cn": "每份用种子、苔藓块和苔藓复合圆石各一。传送底座共需 9 份。　已核对可按 →",
+        "en_us": "Craft each input from seeds, moss and moss-covered composite cobblestone. Make nine for the portal.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "kubejs:moss_stone_tofu"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "open",
+      "text": {
+        "zh_cn": "打开熔炉，准备燃料。",
+        "en_us": "Open a furnace with fuel ready."
+      },
+      "done": {
+        "type": "screen_open",
+        "screen": "minecraft:furnace"
+      },
+      "anchor": "block:minecraft:furnace"
+    },
+    {
+      "id": "cook",
+      "text": {
+        "zh_cn": "上格放苔藓毛豆石豆腐块，下格放燃料，等右侧出现烤豆腐块。",
+        "en_us": "Put the tofu in the upper slot and fuel below. Wait for grilled tofu on the right."
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "screen_open",
+            "screen": "minecraft:furnace"
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "slot_item",
+                "slot": 2,
+                "item": "tofucraft:blocktofugrilled"
+              },
+              {
+                "type": "has_item",
+                "item": "tofucraft:blocktofugrilled"
+              }
+            ]
+          }
+        ]
+      },
+      "anchor": "slot:0",
+      "requires": {
+        "type": "screen_open",
+        "screen": "minecraft:furnace"
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "取出产物。铺满 3×3 后，在中央上方放苔藓块。",
+        "en_us": "Collect the output. Put moss on top of a solid 3 by 3 base."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

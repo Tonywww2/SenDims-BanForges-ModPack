@@ -142,10 +142,17 @@ uniform float time_midnight;
 uniform float world_age;
 uniform float eye_skylight;
 
+// SDBF: keep the base history for TAA. Only reflections use its mip chain.
+#if !defined SDBF_FOLDER || defined ENVIRONMENT_REFLECTIONS
 /*
 const bool colortex5MipmapEnabled = true;
+*/
+#endif
+#if !defined SDBF_FOLDER || defined WORLD_OVERWORLD
+/*
 const bool colortex11MipmapEnabled = true;
 */
+#endif
 
 // ------------
 //   Includes
@@ -170,6 +177,9 @@ const bool colortex11MipmapEnabled = true;
 #include "/include/sky/sky.glsl"
 #include "/include/surface/edge_highlight.glsl"
 #include "/include/surface/material.glsl"
+#ifdef SDBF_FOLDER
+#include "/include/sdbf/player_lighting.glsl"
+#endif
 #include "/include/surface/rain_puddles.glsl"
 #include "/include/utility/bicubic.glsl"
 #include "/include/utility/color.glsl"
@@ -201,7 +211,7 @@ void main() {
     // deferred 之前画的半透明实体后面没有不透明表面：按天空（见 include/sdbf/opaque_depth.glsl）
     if (sdbf_no_opaque(gbuffer_data_0)) depth = 1.0;
 #endif
-#if defined NORMAL_MAPPING || defined SPECULAR_MAPPING
+#if defined NORMAL_MAPPING || defined SPECULAR_MAPPING || defined SDBF_GENERATED_NORMALS
     vec4 gbuffer_data_1 = texelFetch(colortex2, texel, 0);
 #endif
     vec4 overlays = texelFetch(colortex3, texel, 0);
@@ -352,6 +362,24 @@ void main() {
             ? 2.0 * albedo * overlays.rgb
             : albedo; // damage overlay
 
+#ifdef SDBF_FOLDER
+        bool sdbf_player = material_mask == sdbf_player_mask && !is_hand;
+#if defined WORLD_OVERWORLD && defined IS_IRIS
+        if (material_mask == SDBF_PLAYER_CANDIDATE_MASK) {
+            material_mask = 0u;
+            vec3 offset = position_scene + relativeEyePosition;
+            offset.y -= clamp(offset.y, -1.65, 0.15);
+            sdbf_player = !firstPersonCamera && !is_hand && dot(offset, offset) < 0.81;
+        }
+#endif
+        if (sdbf_player) {
+            material_mask = 0u;
+#if defined WORLD_OVERWORLD && defined IS_IRIS
+            light_levels.y = sdbf_player_skylight(light_levels.y, position_scene);
+#endif
+        }
+#endif
+
         // Get material and normal
 
         Material material = material_from(
@@ -369,7 +397,7 @@ void main() {
         if (!is_lod) {
 #endif
 
-#ifdef NORMAL_MAPPING
+#if defined NORMAL_MAPPING || defined SDBF_GENERATED_NORMALS
             normal = decode_unit_vector(gbuffer_data_1.xy);
 #endif
 
@@ -455,6 +483,14 @@ void main() {
         if (dot(bent_normal, normal) < eps) {
             bent_normal = normal;
         }
+
+#ifdef SDBF_FOLDER
+        // 头发、衣领等细部在屏幕空间容易互相遮挡，保留接触阴影并减小视角影响。
+        if (sdbf_player) {
+            ao = mix(1.0, clamp01(ao), 0.50);
+            bent_normal = normalize(mix(normal, bent_normal, 0.25));
+        }
+#endif
 
         // No AO/bent normal on hand
         if (is_hand) {
@@ -584,6 +620,14 @@ void main() {
             NoH,
             LoV
         );
+
+#if defined SDBF_FOLDER && defined WORLD_OVERWORLD && defined SHADOW
+        if (sdbf_player) {
+            fragment_color += sdbf_player_bounce(
+                material, light_levels.y, NoL, shadows, cloud_shadows, ao
+            );
+        }
+#endif
 
         // Specular highlight
 

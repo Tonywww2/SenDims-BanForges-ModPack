@@ -1,0 +1,63 @@
+{
+  "title": {
+    "zh_cn": "行动力与恢复",
+    "en_us": "Action points"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "uma",
+      "text": {
+        "zh_cn": "在「行动力」任务领取基础马娘之魂，装进对应栏位。已有马娘之魂可直接佩戴。　已核对可按 →",
+        "en_us": "Equip the starter soul from this quest or one you already own.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:soul"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blade",
+      "text": {
+        "zh_cn": "主手拿起拔刀剑，找一块空地练习。",
+        "en_us": "Hold a SlashBlade in your main hand and find room to practice."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:blade"
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "spend",
+      "text": {
+        "zh_cn": "先看行动力条。上斩、迅冲斩和 SA 会消耗行动力，特殊行动还有冷却。　按 → 继续",
+        "en_us": "Check your action points. Upper Slash, Rapid Slash and arts cost points. Special moves also have cooldowns.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "recover",
+      "text": {
+        "zh_cn": "观察对首领的斩击命中和成功闪避后的行动力变化。成功招架还能回血并让首领失衡。　按 → 继续",
+        "en_us": "Watch points after hitting a leader or dodging successfully. A successful parry also heals you and staggers the leader.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

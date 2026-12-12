@@ -1,0 +1,24 @@
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id003
+No strong path: net.minecraft.client.player.LocalPlayer@id013
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id016
+No strong path: net.minecraft.client.player.LocalPlayer@id017
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id023
+No strong path: net.minecraft.client.player.LocalPlayer@id028
+No strong path: net.minecraft.client.player.LocalPlayer@id031
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id034
+No strong path: net.minecraft.client.player.LocalPlayer@id036
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id039
+No strong path: net.minecraft.client.player.LocalPlayer@id040
+No strong path: net.minecraft.client.multiplayer.ClientLevel@id043
+
+TARGET net.minecraft.client.player.LocalPlayer@id001 (1 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91075_ -> net.minecraft.client.player.LocalPlayer@id001
+
+TARGET net.minecraft.client.multiplayer.ClientLevel@id010 (1 edges)
+  ROOT JAVA_FRAME thread=42 frame=39 net.minecraft.client.Minecraft@id002
+   .f_91073_ -> net.minecraft.client.multiplayer.ClientLevel@id010
+
+TARGET net.irisshaders.iris.pipeline.IrisRenderingPipeline@id011 (1 edges)
+  ROOT STATIC_FIELD_BASE (loaded class, synthetic root) class net.irisshaders.iris.compat.flywheel.IrisFlwPrograms@id012
+   .static owner -> net.irisshaders.iris.pipeline.IrisRenderingPipeline@id011

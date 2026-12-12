@@ -70,6 +70,9 @@
 				"需要佩戴一个&b特殊的饰品&r（请查看前置任务）。"
 				""
 				"末地外岛似乎有些异样？"
+				""
+				"{\"text\":\"演示 · 深境要塞与末地门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade_sendims:blessing_petals\"}}"
+				"{\"text\":\"实操 · 进入末地\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:enter_end_realm\"}}"
 			]
 			hide_dependent_lines: true
 			id: "0A68F5EE8F25F036"

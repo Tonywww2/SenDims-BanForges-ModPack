@@ -1,0 +1,51 @@
+{
+  "title": {
+    "zh_cn": "装备泰拉饰品",
+    "en_us": "Equipping accessories"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "source",
+      "text": {
+        "zh_cn": "在 JEI 查看工匠作坊的饰品配方，或从怪物、宝箱、宝藏袋中找到一件饰品。　按 → 继续",
+        "en_us": "Look up a workshop recipe in JEI or obtain an accessory from mobs, chests or treasure bags.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "open",
+      "text": {
+        "zh_cn": "打开背包里的饰品栏，找与物品提示相符的槽位。　已核对可按 →",
+        "en_us": "Open accessory slots from your inventory and match the slot to the tooltip.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:curios"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wear",
+      "text": {
+        "zh_cn": "将饰品放进匹配栏位，核对属性或效果。只在普通背包里携带不会生效。　按 → 继续",
+        "en_us": "Equip the item in its matching slot and inspect the effect. Carrying it in your inventory is insufficient.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+screen.generated_normals = 自動法線設定
+option.GENERATED_NORMALS = 自動產生法線
+option.GENERATED_NORMALS.comment = 根據原貼圖明暗產生凹凸細節，不需要 PBR 資源包。同時開啟「法線貼圖」時，優先使用資源包提供的法線。
+option.GENERATED_NORMAL_MULT = 自動法線強度
+option.GENERATED_NORMAL_MULT.comment = 控制表面的凹凸感。數值越大，紋理邊緣越明顯。預設 100。
+option.GENERATED_NORMAL_RES = 自動法線解析度
+option.GENERATED_NORMAL_RES.comment = 數值越高，凹凸邊緣越細。原版 16× 紋理建議使用 128。
+option.GENERATED_NORMAL_ENTITIES = 實體與手持物品
+option.GENERATED_NORMAL_ENTITIES.comment = 為一般實體和第一人稱手持物品產生法線。玩家模型（包括 YSM）一律略過。

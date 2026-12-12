@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_excalibur.obj",
-        "texture": "confluence:textures/item/projectile/zenith/excalibur.png",
+        "texture": "confluence:textures/item/sword/excalibur.png",
         "summon_sword_color": 16769126
     }
 }

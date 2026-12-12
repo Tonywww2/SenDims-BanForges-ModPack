@@ -1,0 +1,50 @@
+{
+  "ecopt_cache": {
+    "hotai/first/ecopt/EcoptBlockCache$Table.badiff": "d26df85ff739a05891420f0d6ac77fd980aa4f0685a20cd3789501399e915b5c",
+    "hotai/first/ecopt/EcoptBlockCache.badiff": "a3e23e64be8aaf9be1c098e21f50fcb2dd0a329bf42b1e6e2bc9b36bcd32388f"
+  },
+  "obj_decimal": {
+    "hotai/com/tonywww/slashblade_sendims/startup/ObjMeshData$Tokens.badiff": "2aa7d60001ad18fa6a1647aab2a9c2613f17226310f4db4d69bae4a339951ffd"
+  },
+  "pipeline_release": {
+    "hotai/net/irisshaders/iris/pathways/colorspace/ColorSpaceFragmentConverter.badiff": "48ec7957d7d449d877112dcae9c9a863e3cb642d3ec5cf8507144163cc63f91d",
+    "hotai/net/irisshaders/iris/pipeline/IrisRenderingPipeline.badiff": "77451e90d2f81ac4cfd5b9637b424f718afedd41cb5da25679f2dc92f7c14bbe",
+    "hotai/com/derenderpatcher/compat/ShaderCompat.badiff": "2ff8e4565074c859613458bbde414fb40aa889345776e4fb85251ce0892233c5",
+    "hotai/com/derenderpatcher/mixins/MixinIrisRenderingPipeline.badiff": "0e7a24a92b9aa8b86115110088741cf2de5b5507c39ccaf3cc7ae9e4500bab4b"
+  },
+  "tetra_data_key": {
+    "hotai/se/mickelus/tetra/items/modular/IModularItem.badiff": "83ad08947ea3aadb106c48b0cb83b84220e42d2080249fadb21b80cebacbfe21"
+  },
+  "structure_position": {
+    "hotai/net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.badiff": "ed97273ff856f79132fda1bbe62f127fc4ec90d14d44ee1bb454c656951ecef8"
+  },
+  "ysm_constants": {
+    "hotai/com/elfmcys/yesstevemodel/o0oO0ooOo0o0OOO0oo0Ooooo.badiff": "292b231d292395beb1e19b37b0257aadfdff1447d6f33c46449773e0f455eab9"
+  },
+  "altar_release": {
+    "hotai/org/confluence/mod/common/block/functional/crafting/AltarBlock$BEntity.badiff": "5f8d88a1f6f9839427337fa8089938d815fb09429d1d28e44cf70dfd8cfa7cd9",
+    "hotai/org/confluence/mod/common/block/functional/SafeBlock$BEntity.badiff": "f6eb7488600b8a477b27785e942d1a28b130e6085d914f9141f64fbe16b99bd9"
+  },
+  "player_callbacks": {
+    "hotai/org/confluence/lib/api/animation/third_person/PlayerGeoAnimatable.badiff": "35c88c54d3d28f5576586d90d4ec6c35536790e999a417f1310ebecb96af30b9"
+  },
+  "anvil_release": {
+    "hotai/mezz/jei/library/plugins/vanilla/anvil/AnvilHelper.badiff": "799e0399475b680855ef86b715d88598cf46d7ce9bf268a5251bf6270a258f04",
+    "hotai/mezz/jei/library/plugins/vanilla/grindstone/GrindstoneHelper.badiff": "94a6538b59b15d034e5cafa3fe6072dd05cbf49fd8827895dc8554f39b6cbaa9"
+  },
+  "xaero_release": {
+    "hotai/xaero/common/minimap/write/MinimapWriter.badiff": "129635797242d855b2b64f9ea1816d1dde7bb777543a52771be15e17e20b98ad"
+  },
+  "jei_transfer": {
+    "hotai/mezz/jei/library/recipes/RecipeTransferManager.badiff": "218b53ee64446e0d6808652067a97fcf61817abaf54889ba14f5fed43be131e3"
+  },
+  "confluence_caves": {
+    "hotai/org/confluence/mod/common/worldgen/structure/MarbleCaveStructure.badiff": "6abbf3494c07db55e8518d31f28f0ddd64800ed93525760d4c153af84a24a321",
+    "hotai/org/confluence/mod/common/worldgen/structure/GraniteCaveStructure.badiff": "071486af924ca30e4fd5f380e3af1ece175bb5c75896302865d10a8893e6526d",
+    "hotai/org/confluence/mod/common/worldgen/structure/ShimmerLakeStructure.badiff": "f05f801f9f7bbdd5f7549e364f5b961d2a5f106aeea643b3f6a12bdf85a9f430",
+    "hotai/org/confluence/mod/common/worldgen/structure/CrimsonCaveStructure.badiff": "d6592bc14a238f71c0daffdfc1b3dadab9a7b4da569aaed4c56c1aaa6a6e4762"
+  },
+  "confluence_models": {
+    "hotai/org/confluence/mod/client/event/ModClientSetups.badiff": "5c89f230973a4a5b7bc06528259da5c9935f8f04a226cfabcb9400bcf71e3e48"
+  }
+}

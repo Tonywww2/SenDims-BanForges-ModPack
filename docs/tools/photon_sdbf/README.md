@@ -2,7 +2,7 @@
 
 原版 Photon v1.4 只为主世界、下界、末地写了光影。它没有 `dimension.properties`，Iris 会把其余所有维度都按主世界（地球大气）渲染：太空里出现蓝天白云，没有天光的维度被当成洞穴压黑，模组画的天体全部丢失。
 
-本目录在原版包上加了一层修改，按每个维度的设定分到 21 个档位，生成 `photon_v1.4_sdbf.zip`。Photon 的核心渲染（材质光照、阴影、环境光遮蔽、屏幕反射、水面、彩色光源、抗锯齿与超分、泛光、色调映射）完全不动，只替换天空、光照、雾这些环境参数。
+本目录在原版包上加了一层修改，按每个维度的设定分到 21 个档位，生成 `photon_v1.4_sdbf.zip`。包内还提供自动生成法线的功能，并修正了半透明实体、发光层的混合和玩家模型的光照。
 
 ## 文件
 
@@ -10,7 +10,7 @@
 | --- | --- |
 | `photon_v1.4_sdbf.zip` | 构建好的光影包，同一份也放在实例的 `shaderpacks/` 里 |
 | `build_photon_sdbf.py` | 构建脚本，档位与维度的对应表也在这里 |
-| `overlay/` | 覆盖到原版包上的文件（新增的 `include/sdbf/` 和改动过的原版文件） |
+| `overlay/` | 语言词条追加到原版文件，其他文件按路径新增或覆盖（新增的 `include/sdbf/` 和改动过的原版文件） |
 | `LICENSE-Photon.txt` | Photon 的许可协议原文 |
 
 ## 重新构建
@@ -21,12 +21,43 @@ python build_photon_sdbf.py <原版 photon_v1.4.zip> <输出 photon_v1.4_sdbf.zi
 
 只用 Python 标准库。原版包的 sha256 为 `da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd`。
 
+## 性能与材质预设
+
+实例启用[性能预设](presets/performance.txt)。云时域放大倍率 3，保留动态模糊、泛光、自动法线和人物光照修正。使用含专用法线、高光或高度贴图的资源包时，可在光影设置的「材质」页打开法线贴图、高光贴图和视差映射，或使用[完整材质预设](presets/full-materials.txt)。[改动前的配置](presets/previous.txt) 同时保留原先的云倍率 2。退出游戏后，可将选定的预设复制到 `shaderpacks/photon_v1.4_sdbf.zip.txt`。重新构建 ZIP 不会覆盖该文件。
+
+- `build_photon_sdbf.py` 只在没有 Distant Horizons 和 Voxy 时关掉下界、末地基底的 deferred1 和 deferred2。主世界基底的浓霾、极光等档位保留历史数据。远景模组需要 deferred2 合并深度。
+- `program/d4_deferred_shading.fsh` 在无环境反射时省去 5 号历史纹理的 mipmap，仍保留 TAA 所需的基础层。非主世界省去 11 号云历史的 mipmap。
+- `program/c1_blend_layers.fsh` 对不参与透明或发光层合成的像素跳过第二次云采样。闪电采样使用显式层级。动态模糊在采样线段覆盖同一颜色及深度像素时提前返回。
+- `program/final.fsh` 在材质不需要额外通道时使用 RG16。高光贴图、视差阴影、TAAU 或远景模组等需要完整缓冲时保留 RGBA16。可以独立开关自动法线。
+- [Emberlens 补丁](../pipeline_release/README.md) 负责色彩转换资源回收，独立于光影 ZIP。修改后需重启客户端。测试记录见[实施与验收](../../development/Photon-SDBF-implementation-2026-12-11.md)。
+
+面向密集工厂的[工厂预设](presets/factory.txt)在性能预设上只关闭「照明 → 阴影 → 实体阴影」。生物等普通实体不再投射光影阴影，玩家独立投影设置保持开启。使用当前性能预设时可直接切换这一个选项，避免覆盖个人设置。切回常规效果时重新勾选即可。详见[实测和限制](../../development/Photon-SDBF-factory-2026-12-11.md)。
+
+## 自动生成法线
+
+在「光影设置 → 材质」中切换「自动生成法线」。它参考 [Complementary Reimagined](https://www.complementary.dev/shaders/) r5.9.3 的 Generated Normals 效果，使用 Photon 的材质和光照流程实时计算，无需额外资源包。可在「自动法线设置」调节以下选项。
+
+| 选项 | 默认 | 效果 |
+| --- | --- | --- |
+| `GENERATED_NORMAL_MULT` | 100 | 调节凹凸强度，范围 25–400 |
+| `GENERATED_NORMAL_RES` | 128 | 调节采样间距，范围 16–512。值越大，边缘越细 |
+| `GENERATED_NORMAL_ENTITIES` | 开 | 控制普通实体和第一人称手持物品。玩家模型跳过 |
+
+石砖在相同时间与机位下的游戏截图可对照[关闭自动法线](examples/generated-normals-off.png)与[开启自动法线](examples/generated-normals-on.png)。观察斜照下的砖缝和砖面边缘。
+
+自动生成在所有 `sdbf_*` 档位中默认开启，覆盖地形、方块实体和半透明方块。水面继续使用 Photon 的波浪法线，岩浆、传送门和独立发光层不参与。它仅影响表面光照，不生成 POM 高度图，也不在磁盘写入纹理。
+
+- `NORMAL_MAPPING` 控制是否读取资源包法线。与自动生成同时开启时，优先使用资源包。关闭资源包法线后，自动生成仍然可用。
+- `include/sdbf/generated_normals.glsl` 从未乘染色、环境光遮蔽和附魔光效的底色提取高度。四个相邻采样限制在当前模型面的 UV 范围内，远景按像素覆盖范围衰减。地形开启 POM 时使用同一套视差坐标和纹理梯度。
+- Emberlens 1.8.13 在缺少 `_n` 时以 RGBA8 `(127, 127, 255, 255)` 填充。开启资源包法线时逐采样点识别这个值，保留其余法线、遮蔽和高度数据。资源包里刻意写成相同值的平坦像素也会触发生成。
+- 不透明与半透明通道分别由 `gbuffers_all_solid` 和 `gbuffers_all_translucent` 处理。前者通过 `colortex2.xy` 将结果传给 `d4_deferred_shading`，`gbuffers_basic` 同步写入平面法线。构建器向原版的简体中文、繁体中文和英文语言文件追加菜单词条。
+
 ## 档位
 
 | 档位文件夹 | 基底 | 维度 | 雾气 | 要点 |
 | --- | --- | --- | --- | --- |
 | `world0` / `world-1` / `world1`（原样） | — | 不再分配维度 | — | 与原版 Photon 逐字相同，留作对照 |
-| `sdbf_stock_overworld` | world0 | 未列出的维度 | 原样 | 与原版相同，只加半透明实体的修正 |
+| `sdbf_stock_overworld` | world0 | 未列出的维度 | 原样 | 保留原版环境参数，应用实体渲染和玩家光照修正 |
 | `sdbf_stock_nether` | world-1 | 下界 | 原样 | 同上 |
 | `sdbf_stock_end` | world1 | 末地、末地之内 | 原样 | 同上 |
 | `sdbf_overworld` | world0 | 主世界、`minecraft:the_overworld`、豆腐世界、核废土 | 低 | Photon 原样，只把空气雾调到 0.3 倍 |
@@ -67,6 +98,13 @@ python build_photon_sdbf.py <原版 photon_v1.4.zip> <输出 photon_v1.4_sdbf.zi
 
 各档位的具体数值在 `overlay/shaders/include/sdbf/profile.glsl`。
 
+## 第三人称人物光照
+
+- `entity.properties` 将 `minecraft:player` 标成 10104。Photon 在材质缓冲区里存 104，`d4_deferred_shading.fsh` 和 `gbuffers_all_translucent.fsh` 识别后仍用普通实体材质。第一人称手部不参与，阴影贴图的生成和地面上的投影保持原样。
+- 不透明玩家保留一半的屏幕空间环境光遮蔽，弯曲法线的权重降至 25%，减轻转动视角时头发、脸和衣领之间的大块暗斑。
+- `include/sdbf/player_lighting.glsl` 在主世界基底档位下校正第三人称人物附近的天光。模型天光比眼部采样低 0.15 以上时逐步校正，差值达到 0.45 时在身体中心附近完全采用眼部值，距身体轴线 1 格外不校正。即时和缓动的眼部天光取较小值，进入暗处时不会拖着上一帧的亮度。
+- 主世界基底启用阴影时，按天光、云影、太阳高度和材质给玩家背光面补少量漫反射。此项跟随 `BOUNCED_LIGHT_I`，夜间关闭。
+
 ## 实现
 
 - `shaders/dimension.properties`（脚本生成）：按维度 ID 分文件夹；未列出的维度（`*`）、下界、末地也分到 `sdbf_stock_*`，原版三个文件夹不再使用。
@@ -83,8 +121,9 @@ python build_photon_sdbf.py <原版 photon_v1.4.zip> <输出 photon_v1.4_sdbf.zi
 ## 验证
 
 - 离线：按 Iris 的方式展开 include、注入环境宏后，用 Mesa（llvmpipe，OpenGL 4.5 兼容模式）编译全部维度文件夹的着色器，并链接全部顶点/片元着色器对。除了原版本来就编译不过的 14 个程序（Distant Horizons、Colorwheel、Voxy 和需要关掉的程序），全部通过。
-- 原版三个文件夹 411 个程序经 C 预处理器展开后，与原版 Photon 逐字相同。
-- 实机：见当次更新说明。
+- 构建后逐文件对照原版的 world0、world-1、world1 三个入口目录。共享着色器中的 SDBF 自动法线仅对 sdbf_* 档位启用。
+- 自动法线在 RTX 5080 上测试了 21 个档位、6 组设置和每组 16 对着色器，共 2,016 项编译和链接。主世界通过 Emberlens 实测开关切换、强度与分辨率调节、关闭资源包法线和视差时单独启用自动法线。
+- 人物光照回归测试使用 Emberlens 和 YSM。在日间雪地固定时间，切换第三人称前后视角并转向，观察头发和衣领，再对照屋檐下与午夜的亮度。另在测试副本中将不透明玩家的天光置零，确认异常读数下仍能恢复可见细节。此模拟只验证校正逻辑，无法确定原场景的天光是否丢失。
 
 ## 许可
 

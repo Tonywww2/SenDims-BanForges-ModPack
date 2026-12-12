@@ -1,0 +1,6 @@
+phase,workers,structures,helpers,ball8,target_ball8,other_ball8,unattributed_ball8,CrimsonCaveStructure,GraniteCaveStructure,MarbleCaveStructure,ShimmerLakeStructure
+far,1244,17,9,7,0,7,0,1,0,0,16
+route,2324,60,35,14,7,7,0,8,43,0,9
+far2,1153,61,43,9,7,2,0,1,0,48,12
+batch,3292,149,61,58,46,12,0,64,0,77,8
+all,8013,287,148,88,60,28,0,74,43,125,45

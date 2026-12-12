@@ -445,12 +445,22 @@ void main() {
 #endif
 #endif
 
-    // Blend clouds in front of translucents
+#if defined SDBF_FOLDER && !defined LOD_MOD_ACTIVE
+    vec4 sdbf_glow = texelFetch(colortex15, texel, 0);
+    bool sdbf_has_glow = !back_is_hand && sdbf_glow.rgb != vec3(0.0);
+#endif
 
+    // Blend clouds in front of translucents
 #if defined WORLD_OVERWORLD
-    float clouds_apparent_distance;
-    vec4 clouds_and_aurora
-        = read_clouds_and_aurora(refracted_uv, clouds_apparent_distance);
+    float clouds_apparent_distance = 1e6;
+    vec4 clouds_and_aurora = vec4(0.0, 0.0, 0.0, 1.0);
+#if defined SDBF_FOLDER && !defined LOD_MOD_ACTIVE
+    // Opaque surfaces have already received their clouds in deferred4.
+    if (is_translucent || is_translucent_lod || sdbf_has_glow)
+#endif
+    {
+        clouds_and_aurora = read_clouds_and_aurora(refracted_uv, clouds_apparent_distance);
+    }
 
     if (is_translucent || is_translucent_lod) {
         if (clouds_apparent_distance < view_distance) {
@@ -464,8 +474,7 @@ void main() {
     // SDBF：发光层（生物眼睛、拔刀剑刀光等，见 gbuffers_all_translucent.fsh）。
     // 它们不写深度，又在水面、玻璃之前画；留在半透明层里会被后画的水面整片盖住。
     // 这里在半透明层混合之后再加上去，按记录的距离决定前面的东西要不要挡它
-    vec4 sdbf_glow = texelFetch(colortex15, texel, 0);
-    if (!back_is_hand && sdbf_glow.rgb != vec3(0.0)) {
+    if (sdbf_has_glow) {
         float glow_weight = sdbf_glow.r + sdbf_glow.g + sdbf_glow.b;
         float glow_distance
             = abs(glow_weight) > 1e-4 ? 64.0 * sdbf_glow.a / glow_weight : 0.0;

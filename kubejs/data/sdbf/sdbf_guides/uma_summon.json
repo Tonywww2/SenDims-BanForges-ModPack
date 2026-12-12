@@ -1,0 +1,62 @@
+{
+  "title": {
+    "zh_cn": "使用银色召唤基座",
+    "en_us": "Silver pedestal draws"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "fee",
+      "text": {
+        "zh_cn": "准备萝卜宝石或银色基座可用的抽取券。确认当前是马娘基座，使用书会转为支援相册基座。　已核对可按 →",
+        "en_us": "Prepare jewels or valid tickets. Check the pedestal type first. Using a book converts it to a support album.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "#umapyoi:uma_ticket"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "block:umapyoi:silver_uma_pedestal"
+    },
+    {
+      "id": "take",
+      "text": {
+        "zh_cn": "给基座投料并等待抽取，收取普通或金色的褪色马娘之魂。　已核对可按 →",
+        "en_us": "Supply the pedestal, wait for the draw and collect a common or gold faded soul.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "umapyoi:blank_uma_soul"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "block:umapyoi:silver_uma_pedestal"
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "接下来到三女神像选择继承因子并激活。",
+        "en_us": "Next, choose legacies and activate at the statue."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

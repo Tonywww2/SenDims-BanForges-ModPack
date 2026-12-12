@@ -155,6 +155,9 @@
 				"只需要把铁锭与木炭/煤炭一同放入电力高炉的输入栏内，就可以加工得到钢锭了。"
 				""
 				"别忘了给它供电，最简易的发电机是燃煤发电机。"
+				""
+				"{\"text\":\"演示 · 发电与电炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
+				"{\"text\":\"实操 · 电力高炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:electric_steel\"}}"
 			]
 			id: "15D102DE2394A495"
 			quest_enhance_disable_scroll_paging: false
@@ -181,6 +184,11 @@
 				"除了使用&b电力高炉&r以外，你也可以在加工台上将&b铁锭&r和&b木炭/煤炭&r分别敲碎，然后合成为&b高碳铁粉&r，最后在&b高炉&r中烧制。"
 				""
 				"建议多准备一些。"
+				""
+				"{\"text\":\"演示 · 发电与电炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
+				"{\"text\":\"演示 · 加工台制粉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:high_carbon_iron_dust\"}}"
+				"{\"text\":\"实操 · 电力高炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:electric_steel\"}}"
+				"{\"text\":\"实操 · 加工台制粉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:powder_steel\"}}"
 			]
 			icon: "thermal:steel_ingot"
 			id: "2F9AAEA563550E3F"
@@ -229,6 +237,9 @@
 				"可以将石油加工成火箭燃料。"
 				""
 				"不能被主动输入流体/物品，只能在机器中&b手动配置&r自动抽入。"
+				""
+				"{\"text\":\"演示 · 石油与火箭燃料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:fuel_refinery\"}}"
+				"{\"text\":\"实操 · 精炼一次发射的燃料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:rocket_fuel\"}}"
 			]
 			id: "606961105725FF7C"
 			quest_enhance_disable_scroll_paging: false
@@ -246,6 +257,9 @@
 				"穿戴拥有此附魔的头盔，可以使用氧气罐在太空呼吸。"
 				""
 				"&b月石&r可以使用熔炉制作。"
+				""
+				"{\"text\":\"演示 · 水、氧气与氧气罐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:oxygen_loader\"}}"
+				"{\"text\":\"实操 · 发射前的呼吸与耐火检查\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:space_breathing\"}}"
 			]
 			id: "293BC8386BEEE985"
 			quest_enhance_disable_scroll_paging: false
@@ -697,6 +711,9 @@
 				""
 				""
 				"{image:sdbf:textures/gui/portal.png width:199 height:238 align:center fit:true}"
+				""
+				"{\"text\":\"演示 · 虫洞门框与目标\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder wormhole:portal_stabilizer\"}}"
+				"{\"text\":\"实操 · 记录并写入传送坐标\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:wormhole_coords\"}}"
 			]
 			id: "4A6CCBA361F14167"
 			quest_enhance_disable_scroll_paging: false
@@ -775,6 +792,9 @@
 			description: [
 				""
 				"{quest_enhance_gif:quest_enhance:textures/ftb/basic_tech.gif}"
+				""
+				"{\"text\":\"演示 · 发电与电炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
+				"{\"text\":\"实操 · 发电与充电槽\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:coal_power\"}}"
 			]
 			id: "3BA3C4A36599BD29"
 			quest_enhance_disable_scroll_paging: false
@@ -859,6 +879,9 @@
 				"将水转换成氧气，维持你在太空的呼吸。"
 				""
 				"不能被主动输入流体/物品，只能在机器中&b手动配置&r自动抽入。"
+				""
+				"{\"text\":\"演示 · 水、氧气与氧气罐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:oxygen_loader\"}}"
+				"{\"text\":\"实操 · 给氧气罐充氧\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:oxygen_loader\"}}"
 			]
 			id: "7FDE4062BD2DC285"
 			quest_enhance_disable_scroll_paging: false
@@ -1972,6 +1995,9 @@
 				"使用LPG制作你的第一块塑料。"
 				""
 				"你也可以使用生物燃油来增加产量。"
+				""
+				"{\"text\":\"演示 · 两条塑料路线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder pneumaticcraft:plastic\"}}"
+				"{\"text\":\"实操 · 从 LPG 到塑料片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:lpg_plastic\"}}"
 			]
 			id: "04B58CD173EB1C47"
 			quest_enhance_disable_scroll_paging: false
@@ -2106,7 +2132,11 @@
 		}
 		{
 			dependencies: ["6CB912280FDB3137"]
-			description: ["气动套装可以作为Tetra护甲的改造材料，可以让Tetra护甲像气动套装一样被改造。"]
+			description: [
+				"气动套装可以作为Tetra护甲的改造材料，可以让Tetra护甲像气动套装一样被改造。"
+				""
+				"{\"text\":\"实操 · 气动套装改造\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:pneumatic_armor\"}}"
+			]
 			icon: {
 				Count: 1
 				id: "pneumaticcraft:pneumatic_chestplate"
@@ -2409,6 +2439,8 @@
 				"低一级没摆齐时，高一级不生效。"
 				""
 				"在聚合方块&e正下方隔一格&r（往下第二格）放一个&b信标&r，每次合成都会&e额外产出一份&r。"
+				""
+				"{\"text\":\"演示 · 聚合方块的三级框架\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder dustandash:integrated_block\"}}"
 			]
 			hide_dependency_lines: true
 			id: "79292C56C8BD4C69"
@@ -2726,7 +2758,11 @@
 		}
 		{
 			dependencies: ["0F1E4DE1479DA903"]
-			description: ["灰尘源会慢慢的在下方的粗糙方块（例如木板）上堆积灰尘。"]
+			description: [
+				"灰尘源会慢慢的在下方的粗糙方块（例如木板）上堆积灰尘。"
+				""
+				"{\"text\":\"演示 · 灰尘源下方的落点\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder dustandash:dust_source\"}}"
+			]
 			id: "6F45CA42A93272AE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

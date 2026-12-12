@@ -1,0 +1,100 @@
+{
+  "title": {
+    "zh_cn": "地面连击 B",
+    "en_us": "Ground combo B"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "blade",
+      "text": {
+        "zh_cn": "主手拿起拔刀剑，找一块空地练习。",
+        "en_us": "Hold a SlashBlade in your main hand and find room to practice."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:blade"
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "three",
+      "text": {
+        "zh_cn": "先在地面连续短按 {bind:key.use} 三次，认出第 3 次纵斩。　已核对可按 →",
+        "en_us": "Tap {bind:key.use} three times on the ground. Identify the vertical cuts on the third input.  → if checked"
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:blade"
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "custom",
+                "name": "sdbf:a3"
+              },
+              {
+                "type": "key",
+                "key": "key.keyboard.right"
+              }
+            ]
+          }
+        ]
+      },
+      "anchor": "hud:crosshair",
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:blade"
+      }
+    },
+    {
+      "id": "branch",
+      "text": {
+        "zh_cn": "重新连按三次，稍停再按。进入多段连斩后跟节奏继续按，可增加斩击次数。　已核对可按 →",
+        "en_us": "Repeat three taps, pause briefly, then tap again. Time additional taps with the flurry for more hits.  → if checked"
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:blade"
+          },
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "custom",
+                "name": "sdbf:b"
+              },
+              {
+                "type": "key",
+                "key": "key.keyboard.right"
+              }
+            ]
+          }
+        ]
+      },
+      "anchor": "hud:crosshair",
+      "requires": {
+        "type": "custom",
+        "name": "sdbf:blade"
+      }
+    },
+    {
+      "id": "end",
+      "text": {
+        "zh_cn": "观察收尾的两下斩击。若仍是 A，放慢第 4 次输入。若重新起手，就缩短停顿。　按 → 继续",
+        "en_us": "Look for two finishing cuts. Delay tap four if still in A. Shorten the pause if the sequence resets.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

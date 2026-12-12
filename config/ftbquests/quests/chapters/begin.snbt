@@ -372,6 +372,8 @@
 				"这看岛起来有点小，不过还是有少量资源的"
 				""
 				"竹子可以分解成竹材，但不要一次性用完哦，记得补种！"
+				""
+				"{\"text\":\"实操 · 开局采集与补种\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:island_harvest\"}}"
 			]
 			icon: {
 				Count: 1
@@ -652,6 +654,9 @@
 				"·进入主世界时出现在附近"
 				"·右键对话"
 				"·住所的要求见「泰拉指南」"
+				""
+				"{\"text\":\"演示 · 为 NPC 搭建住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"实操 · 找到向导\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_guide\"}}"
 			]
 			icon: "confluence:guide_spawn_egg"
 			id: "10556FC86F67F1AD"
@@ -673,6 +678,8 @@
 			description: [
 				"往盆栽盆中放入&b斧头&r后，可以全自动砍伐（直到斧头损坏）。"
 				"放入&b漏斗&r后，可以将产物自动输出到下方的容器之中（箱子）。"
+				""
+				"{\"text\":\"演示 · 盆栽自动伐木\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder bonsaitrees3:bonsaipot\"}}"
 			]
 			id: "5142DCD34AFA1CC0"
 			quest_enhance_disable_scroll_paging: false
@@ -747,6 +754,9 @@
 				"潜行时空手或手持激活物右键\"B\"可以预览整座结构；摆错时会在原位标出缺少的方块。"
 				""
 				"{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"
+				""
+				"{\"text\":\"观看通用结构召唤仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether_redux:golden_swet_ball\"}}"
+				"{\"text\":\"观看传送门搭建\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "ae2:fluix_pearl"
@@ -777,6 +787,8 @@
 				"它是由&6黑曜石&r建造的3x3平台，中心为&6哭泣的黑曜石&r"
 				""
 				"使用&6木棍&r右键&6哭泣的黑曜石&r激活传送"
+				""
+				"{\"text\":\"观看返回仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:crying_obsidian\"}}"
 			]
 			icon: "minecraft:grass_block"
 			id: "0191BEFB99BFD5D5"
@@ -805,6 +817,9 @@
 				"这是前期获得&a绿宝石&r与&d附魔书&r的最好方法"
 				""
 				"&b绿宝石象征幸运，以其为材料的工具自带时运效果！"
+				""
+				"{\"text\":\"演示 · 收纳村民与选择职业\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:villager\"}}"
+				"{\"text\":\"实操 · 收纳村民\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:villager_pickup\"}}"
 			]
 			icon: {
 				Count: 1
@@ -865,6 +880,9 @@
 				"C键刷新交易"
 				"制箭师可以木棍换绿宝石"
 				"图书管理员交换附魔书"
+				""
+				"{\"text\":\"演示 · 配置村民交易所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:trader\"}}"
+				"{\"text\":\"实操 · 刷新村民交易\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:trade_cycle\"}}"
 			]
 			icon: "easy_villagers:trader"
 			id: "03324A922C738F3E"
@@ -900,6 +918,9 @@
 				"放入食物后就会开始繁衍村民"
 				""
 				"&m感觉不如直接去拐卖"
+				""
+				"{\"text\":\"演示 · 繁殖所投食与产出\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:breeder\"}}"
+				"{\"text\":\"实操 · 使用繁殖所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:breeder\"}}"
 			]
 			id: "6A7DADE65BB55882"
 			quest_enhance_disable_scroll_paging: false
@@ -990,6 +1011,8 @@
 				"使用一个任意的种子、一个苔藓块、一个苔藓复合圆石，可以制作一块苔藓毛豆石豆腐块。"
 				""
 				"可以在熔炉内将苔藓毛豆石豆腐块烧制成烤豆腐块。"
+				""
+				"{\"text\":\"实操 · 烧制烤豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:grilled_tofu\"}}"
 			]
 			id: "1CABE32AC23C7BDE"
 			quest_enhance_disable_scroll_paging: false
@@ -1018,6 +1041,8 @@
 				"通过持续的使用材料强化它，可以为你提供&a巨额的基础生命值&r与大量的拔刀剑增伤。"
 				""
 				"如果你发现怪物的伤害过高了，&a请优先强化深境证章&r。"
+				""
+				"{\"text\":\"实操 · 深境证章的两种用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_basics\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "3CE4450A5B3933BB"
@@ -1076,6 +1101,8 @@
 				"对一个物品按&bU键&r，可以查看它作为合成原料的成品/用途。"
 				""
 				"大多数物品通常有&b多种来源/用途&r，可以在&b顶部的标签页&r切换配方类型显示。"
+				""
+				"{\"text\":\"开始 JEI 配方与用途练习\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "0A8EC9EE7934E1C0"
@@ -1096,6 +1123,8 @@
 				"可以在熔炉内将苔藓毛豆石豆腐块烧制成烤豆腐块。"
 				""
 				"&b提示：对着苔藓块使用骨粉可以让苔藓块长草。&r"
+				""
+				"{\"text\":\"实操 · 制作苔藓毛豆石豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:moss_tofu\"}}"
 			]
 			id: "032BDE012A2E0222"
 			quest_enhance_disable_scroll_paging: false
@@ -1169,6 +1198,8 @@
 				"&c注意&r：平台会生成在工业方块同一平面上，被替换的方块&c将会被破坏&r！"
 				"棋盘格平台的厚度只有&b一层&r，而工业平台的厚度有&b六层&r，可以根据自己的喜好选择。"
 				"平台自带的光照&b可能不充足&r，请&c小心刷怪&r！"
+				""
+				"{\"text\":\"演示 · 预览并展开工业平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder industrial_platform:industrial_platform\"}}"
 			]
 			icon: "industrial_platform:industrial_platform"
 			id: "2BF3D5C780608F8D"
@@ -1196,6 +1227,8 @@
 				""
 				""
 				"{quest_enhance_gif:quest_enhance:textures/ftb/y_search.gif}"
+				""
+				"{\"text\":\"实操 · 搜索附近容器\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:find_items\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "5AE24126BBBEAC66"

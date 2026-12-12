@@ -1,0 +1,403 @@
+{
+  "far": {
+    "common_full": 289,
+    "biome_cells": 443904,
+    "biome_off_only": 34,
+    "block_cells": 28409856,
+    "block_off_only": 9284,
+    "structure_starts": {
+      "on": 3,
+      "off": 3,
+      "on_repeat": 3
+    },
+    "changes": {
+      "on_vs_off": {
+        "different_start_id_chunks": 0,
+        "block_cells": 38219,
+        "minecraft:stone": 569,
+        "block_chunks": 269,
+        "minecraft:deepslate": 70,
+        "biome_cells": 49,
+        "biome_chunks": 23,
+        "minecraft:lava": 0,
+        "minecraft:water": 0
+      },
+      "on_vs_on_repeat": {
+        "different_start_id_chunks": 0,
+        "block_cells": 39007,
+        "minecraft:stone": 480,
+        "block_chunks": 273,
+        "minecraft:deepslate": 69,
+        "minecraft:lava": 0,
+        "biome_cells": 35,
+        "biome_chunks": 15,
+        "minecraft:water": 0
+      },
+      "off_vs_on_repeat": {
+        "different_start_id_chunks": 0,
+        "block_cells": 36775,
+        "minecraft:stone": 439,
+        "block_chunks": 268,
+        "minecraft:deepslate": 91,
+        "minecraft:lava": 0,
+        "biome_cells": 54,
+        "biome_chunks": 22,
+        "minecraft:water": 0
+      }
+    }
+  },
+  "route": {
+    "common_full": 289,
+    "biome_cells": 443904,
+    "biome_off_only": 49,
+    "block_cells": 28409856,
+    "block_off_only": 145982,
+    "structure_starts": {
+      "on": 20,
+      "off": 20,
+      "on_repeat": 20
+    },
+    "changes": {
+      "on_vs_off": {
+        "different_start_id_chunks": 0,
+        "block_cells": 364282,
+        "minecraft:deepslate": 5350,
+        "minecraft:lava": 6,
+        "minecraft:stone": 5746,
+        "block_chunks": 289,
+        "minecraft:water": 825,
+        "biome_cells": 124,
+        "biome_chunks": 27
+      },
+      "on_vs_on_repeat": {
+        "different_start_id_chunks": 0,
+        "block_cells": 353280,
+        "minecraft:deepslate": 2810,
+        "minecraft:lava": 3,
+        "minecraft:stone": 4891,
+        "block_chunks": 289,
+        "minecraft:water": 450,
+        "biome_cells": 137,
+        "biome_chunks": 31
+      },
+      "off_vs_on_repeat": {
+        "different_start_id_chunks": 0,
+        "block_cells": 338993,
+        "minecraft:deepslate": 4594,
+        "minecraft:lava": 9,
+        "minecraft:stone": 5985,
+        "block_chunks": 288,
+        "minecraft:water": 807,
+        "biome_cells": 111,
+        "biome_chunks": 28
+      }
+    }
+  },
+  "far2": {
+    "common_full": 289,
+    "biome_cells": 443904,
+    "biome_off_only": 1,
+    "block_cells": 28409856,
+    "block_off_only": 32952,
+    "structure_starts": {
+      "on": 7,
+      "off": 7,
+      "on_repeat": 7
+    },
+    "changes": {
+      "on_vs_off": {
+        "different_start_id_chunks": 0,
+        "block_cells": 73546,
+        "minecraft:deepslate": 766,
+        "minecraft:water": 9425,
+        "block_chunks": 251,
+        "minecraft:stone": 587,
+        "minecraft:lava": 0,
+        "biome_cells": 1,
+        "biome_chunks": 1
+      },
+      "on_vs_on_repeat": {
+        "different_start_id_chunks": 0,
+        "block_cells": 67573,
+        "minecraft:deepslate": 472,
+        "minecraft:water": 9315,
+        "block_chunks": 237,
+        "minecraft:stone": 953,
+        "minecraft:lava": 0
+      },
+      "off_vs_on_repeat": {
+        "different_start_id_chunks": 0,
+        "block_cells": 64622,
+        "minecraft:deepslate": 628,
+        "minecraft:water": 7952,
+        "block_chunks": 248,
+        "minecraft:lava": 0,
+        "minecraft:stone": 820,
+        "biome_cells": 1,
+        "biome_chunks": 1
+      }
+    }
+  },
+  "batch": {
+    "common_full": 1089,
+    "biome_cells": 1672704,
+    "biome_off_only": 0,
+    "block_cells": 107053056,
+    "block_off_only": 101143,
+    "structure_starts": {
+      "on": 59,
+      "off": 59,
+      "on_repeat": 59
+    },
+    "changes": {
+      "on_vs_off": {
+        "different_start_id_chunks": 0,
+        "block_cells": 190149,
+        "minecraft:deepslate": 3362,
+        "block_chunks": 814,
+        "minecraft:stone": 36741,
+        "minecraft:water": 1575,
+        "biome_cells": 2,
+        "biome_chunks": 1,
+        "minecraft:lava": 0
+      },
+      "on_vs_on_repeat": {
+        "different_start_id_chunks": 0,
+        "block_cells": 193990,
+        "minecraft:deepslate": 4363,
+        "block_chunks": 785,
+        "minecraft:stone": 33998,
+        "minecraft:water": 1508,
+        "biome_cells": 6,
+        "biome_chunks": 2,
+        "minecraft:lava": 123
+      },
+      "off_vs_on_repeat": {
+        "different_start_id_chunks": 0,
+        "block_cells": 211416,
+        "block_chunks": 806,
+        "minecraft:water": 1571,
+        "minecraft:deepslate": 5009,
+        "minecraft:stone": 33395,
+        "minecraft:lava": 123,
+        "biome_cells": 4,
+        "biome_chunks": 1
+      }
+    }
+  },
+  "rivers": {
+    "on_vs_off": {
+      "matched_common_count": 30,
+      "changed": {
+        "-5,4": [
+          [
+            [
+              3574,
+              4,
+              "ca757769a1d627fe"
+            ]
+          ],
+          [
+            [
+              3581,
+              4,
+              "638019edcc90a3cb"
+            ]
+          ]
+        ],
+        "-5,6": [
+          [
+            [
+              3100,
+              3,
+              "d4589cd74fb70faa"
+            ]
+          ],
+          [
+            [
+              3130,
+              3,
+              "86a69ab3047a1bb5"
+            ]
+          ]
+        ],
+        "4,-1": [
+          [
+            [
+              6594,
+              4,
+              "470ce0d7264f6e7f"
+            ]
+          ],
+          [
+            [
+              6443,
+              4,
+              "c3ae2d99be6d9e4f"
+            ]
+          ]
+        ],
+        "7,1": [
+          [
+            [
+              3466,
+              6,
+              "f13de342b3937c4a"
+            ]
+          ],
+          [
+            [
+              3822,
+              6,
+              "48b362e70f891a8c"
+            ]
+          ]
+        ],
+        "7,2": [
+          [
+            [
+              1057,
+              7,
+              "3b7bedc65d0bc99b"
+            ]
+          ],
+          [
+            [
+              1066,
+              7,
+              "ea115497f782cb5f"
+            ]
+          ]
+        ]
+      },
+      "only_baseline": [],
+      "only_test": []
+    },
+    "on_vs_on_repeat": {
+      "matched_common_count": 34,
+      "changed": {
+        "4,0": [
+          [
+            [
+              5932,
+              7,
+              "e11e74656e9ada7f"
+            ]
+          ],
+          [
+            [
+              5969,
+              7,
+              "15b29e1ee6bd494d"
+            ]
+          ]
+        ]
+      },
+      "only_baseline": [],
+      "only_test": []
+    },
+    "off_vs_on_repeat": {
+      "matched_common_count": 29,
+      "changed": {
+        "-5,4": [
+          [
+            [
+              3581,
+              4,
+              "638019edcc90a3cb"
+            ]
+          ],
+          [
+            [
+              3574,
+              4,
+              "ca757769a1d627fe"
+            ]
+          ]
+        ],
+        "-5,6": [
+          [
+            [
+              3130,
+              3,
+              "86a69ab3047a1bb5"
+            ]
+          ],
+          [
+            [
+              3100,
+              3,
+              "d4589cd74fb70faa"
+            ]
+          ]
+        ],
+        "4,-1": [
+          [
+            [
+              6443,
+              4,
+              "c3ae2d99be6d9e4f"
+            ]
+          ],
+          [
+            [
+              6594,
+              4,
+              "470ce0d7264f6e7f"
+            ]
+          ]
+        ],
+        "4,0": [
+          [
+            [
+              5932,
+              7,
+              "e11e74656e9ada7f"
+            ]
+          ],
+          [
+            [
+              5969,
+              7,
+              "15b29e1ee6bd494d"
+            ]
+          ]
+        ],
+        "7,1": [
+          [
+            [
+              3822,
+              6,
+              "48b362e70f891a8c"
+            ]
+          ],
+          [
+            [
+              3466,
+              6,
+              "f13de342b3937c4a"
+            ]
+          ]
+        ],
+        "7,2": [
+          [
+            [
+              1066,
+              7,
+              "ea115497f782cb5f"
+            ]
+          ],
+          [
+            [
+              1057,
+              7,
+              "3b7bedc65d0bc99b"
+            ]
+          ]
+        ]
+      },
+      "only_baseline": [],
+      "only_test": []
+    }
+  }
+}

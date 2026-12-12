@@ -1,0 +1,52 @@
+{
+  "title": {
+    "zh_cn": "找到哥布林工匠",
+    "en_us": "Finding the tinkerer"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "arrival",
+      "text": {
+        "zh_cn": "击败哥布林军队后，在主世界准备城镇空房。已经入住时可直接去找工匠。　按 → 继续",
+        "en_us": "After defeating the Goblin Army, prepare a vacant Overworld home. Visit the tinkerer if already present.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "speak",
+      "text": {
+        "zh_cn": "携带钱币和准备重铸的拔刀剑或饰品，右键与哥布林工匠交谈。　已核对可按 →",
+        "en_us": "Bring coins and a blade or accessory. Talk to the Goblin Tinkerer.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "custom",
+            "name": "sdbf:goblin"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "look",
+      "text": {
+        "zh_cn": "选择重铸服务。先看报价和现有词缀，在「重铸」任务中继续实操。　按 → 继续",
+        "en_us": "Select the reforge service. Check the cost and current prefix. Continue in the reforging quest.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}

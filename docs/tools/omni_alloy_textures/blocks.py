@@ -1,343 +1,375 @@
 """Seamless 16x16 block textures; pnoise is shared with fluids.py."""
-import math, random
-from items_common import *
+import random
+from common import reg
+from core import hx
+from palette import PALETTES
 from PIL import Image
 
-def pnoise(seed, cell=4, octaves=2, size=16):
-    """periodic value noise in [0,1], tiling over size"""
-    rnd=random.Random(seed)
-    out=[[0.0]*size for _ in range(size)]
-    amp=1.0; tot=0
-    c=cell
-    for o in range(octaves):
-        n=size//c
-        lat=[[rnd.random() for _ in range(n)] for _ in range(n)]
+def pnoise(seed, cell=4, octaves=2, size=16, cell_y=None):
+    """Periodic noise. Unequal horizontal and vertical spans are used for flowing strips."""
+    rng = random.Random(seed)
+    out = [[0.0]*size for _ in range(size)]
+    sy = cell_y or cell
+    sx = cell
+    total = 0
+    for octave in range(octaves):
+        amplitude = .5**octave
+        nx, ny = size//sx, size//sy
+        lattice = [[rng.random() for _ in range(nx)] for _ in range(ny)]
         for y in range(size):
+            y0, dy = divmod(y,sy)
+            y1 = (y0+1)%ny
+            v = dy/sy
+            v = v*v*(3-2*v)
             for x in range(size):
-                fx=x/c; fy=y/c; x0=int(fx)%n; y0=int(fy)%n; x1=(x0+1)%n; y1=(y0+1)%n
-                tx=fx-int(fx); ty=fy-int(fy); tx=tx*tx*(3-2*tx); ty=ty*ty*(3-2*ty)
-                a=lat[y0][x0]*(1-tx)+lat[y0][x1]*tx; b=lat[y1][x0]*(1-tx)+lat[y1][x1]*tx
-                out[y][x]+=amp*(a*(1-ty)+b*ty)
-        tot+=amp; amp*=0.5; c=max(1,c//2)
-    return [[v/tot for v in row] for row in out]
+                x0, dx = divmod(x,sx)
+                x1 = (x0+1)%nx
+                u = dx/sx
+                u = u*u*(3-2*u)
+                a = lattice[y0][x0]*(1-u)+lattice[y0][x1]*u
+                b = lattice[y1][x0]*(1-u)+lattice[y1][x1]*u
+                out[y][x] += amplitude*(a*(1-v)+b*v)
+        total += amplitude
+        sx,sy = max(1,sx//2),max(1,sy//2)
+    return [[value/total for value in row] for row in out]
 
-def ramp_at(ramp, p):
-    """取色阶上的连续位置：整数位取原色，半格位取相邻两色的中间色（过渡色）。"""
-    p=max(0.0,min(5.0,p)); i=int(p); f=p-i
-    if i>=5 or f<1e-6: return ramp[min(5,i)]
-    return mix(ramp[i],ramp[i+1],f)
-
-def _step(v, th, w):
-    t=(v-th)/w+0.5
-    if t<=0: return 0.0
-    if t>=1: return 1.0
-    return t*t*(3-2*t)
-
-def _shade(c, k):
-    """k>0 提亮、k<0 压暗，用于杂色。"""
-    return mix(c,(255,255,255,255),k) if k>0 else mix(c,(0,0,0,255),-k)
 
 class Tex:
-    """方块面。base() 画底层石质；之后用 set() 画的都算“装饰”，
-    出图时装饰周围补一圈过渡色，再整体加一层杂色。"""
-    def __init__(s,w=16,h=16,seed=0):
-        s.w=w; s.h=h; s.px=[[None]*w for _ in range(h)]; s.lv=[[3.0]*w for _ in range(h)]
-        s.feat=[[False]*w for _ in range(h)]; s.layered=False; s.seed=seed
-        s.soft=0.38      # 装饰外沿过渡色的混合比例
-        s.grain=(0.10,0.08,0.07)  # 杂色：压暗概率、提亮概率、幅度
-    def put(s,x,y,col):
-        s.px[y%s.h][x%s.w]=col if isinstance(col,tuple) else hx(col)
-    def set(s,x,y,col):
-        s.put(x,y,col)
-        if s.layered: s.feat[y%s.h][x%s.w]=True
-    def layer_done(s): s.layered=True
-    def finish(s):
-        w,h=s.w,s.h; src=[r[:] for r in s.px]
-        if s.layered and s.soft>0:
-            for y in range(h):
-                for x in range(w):
-                    if s.feat[y][x]: continue
-                    best=None; bd=0
-                    for dx,dy in ((1,0),(-1,0),(0,1),(0,-1)):
-                        nx,ny=(x+dx)%w,(y+dy)%h
-                        if s.feat[ny][nx]:
-                            c=src[ny][nx]; d=sum(abs(c[i]-src[y][x][i]) for i in range(3))
-                            if d>bd: bd=d; best=c
-                    if best is not None: s.px[y][x]=mix(src[y][x],best,s.soft)
-        pd,pl,amt=s.grain; rnd=random.Random(s.seed*7+13)
-        for y in range(h):
-            for x in range(w):
-                r=rnd.random()
-                if s.feat[y][x]: continue
-                if r<pd: s.px[y][x]=_shade(s.px[y][x],-amt)
-                elif r>1-pl: s.px[y][x]=_shade(s.px[y][x],amt)
-    def img(s):
-        s.finish()
-        im=Image.new('RGBA',(s.w,s.h))
-        for y in range(s.h):
-            for x in range(s.w): im.putpixel((x,y),s.px[y][x] or (255,0,255,255))
+    """A single toroidally wrapped face, without antialiasing or per-pixel grain."""
+    def __init__(self):
+        self.px = [[None] * 16 for _ in range(16)]
+
+    def put(self, x, y, colour):
+        self.px[y % 16][x % 16] = hx(colour) if isinstance(colour, str) else colour
+
+    set = put
+
+    def img(self):
+        im = Image.new('RGBA', (16, 16))
+        im.putdata([c for row in self.px for c in row])
         return im
 
-def base(ramp, seed, cell=4, octaves=2, levels=(0.35,0.5,0.65,0.8), lo=1, soft=0.075, fine=0.10, mottle=0.14):
-    """底层石质：大块噪声决定明暗，色阶交界处用半格过渡色；再叠细噪声与低频斑驳。"""
-    t=Tex(seed=seed); n=pnoise(seed,cell,octaves); f=pnoise(seed+7919,2,1); m=pnoise(seed+4243,8,1)
-    rnd=random.Random(seed*31+5)
-    for y in range(16):
-        for x in range(16):
-            v=n[y][x]+(f[y][x]-0.5)*fine+(rnd.random()-0.5)*0.05
-            p=float(lo)
-            for th in levels: p+=_step(v,th,soft)   # 逐项累加：Python 3.12 起内置 sum() 对浮点改用补偿求和
-            p=min(5.0,p)
-            q=round(p*2)/2; t.lv[y][x]=q; c=ramp_at(ramp,q)
-            if m[y][x]>0.64: c=mix(c,ramp[1],mottle)
-            elif m[y][x]<0.30: c=mix(c,ramp[5],mottle*0.8)
-            t.put(x,y,c)
-    t.layer_done()
+
+# Sparse clusters, not single-pixel noise. Surfaces stay lighter than their inlays.
+ROCK = {
+    'dfe6c4': '76865c 99a378 b5be94 ced1ab e3e3be f6f0d7',
+    'ebe3c4': '845637 b78a57 d3ab72 e8cc95 f5e2b9 fff3d9',
+    'cfd2d6': '565368 74768a 9295a7 b3b6c2 cccecf e9e8de',
+    '7ab8e8': '274579 3864ac 538ccf 73b3e3 99d4f2 d9f5ff',
+    'a8dcf0': '345177 487bab 609dc7 88bfdf b3e3ef e8fffe',
+    '7ec0e8': '254c88 366aab 508ccc 71b3df 92d1ea d5f3ff',
+    'bfe8f6': '4e6b9f 6d90be 87b6da a4d5e9 ccebf3 f7fff9',
+    'b8c4cc': '374354 5b6d85 8294a5 9eafba bdcacc e1eaec',
+    '3a3448': '161527 211e34 302942 403656 594774 715793',
+    'ece8dc': '82737c a89a94 c4b7a8 d9cebc e9decc fcf0d9',
+    '6a3a3a': '28131e 421e27 642d34 823c3e a75147 be6451',
+    '8ab8e0': '2d4b87 4568a7 5e8ac8 83b2e0 a8d9ed e3f9ff',
+    'e8783a': '76212c a13625 c85527 e77732 fda955 ffd989',
+    'e8d8e8': '865583 a16ea8 c083ac d991b0 eab0bd f7d6d1',
+    'd8e8e0': '4b7471 6c9380 7eb8a1 9bceb0 c3e1bc dbecce',
+    'e8e0c8': 'a0694b c08760 dca771 e8c282 f3da9a fdeec4',
+    'd0d8f0': '595482 7776ad 8c96cc adb8df c3d1ea e5effd',
+    '5ab8a0': '123741 255856 338271 51af8e 7ad2b1 c8f5cc',
+    '8a6ab0': '352442 463455 634674 8261a2 b481c6 edbcff',
+}
+TINTS = {
+    '8fbf5e':'leaf', '9cc47a':'leaf', 'e9bd4e':'wax', 'a66ee0':'amethyst',
+    'b07ad0':'amethyst', 'e8b83a':'gold', '5ec8d8':'mint', 'f08a3a':'redh',
+    'd9884c':'copper', 'b06a3a':'copper', 'ece6e0':'tofu',
+}
+
+
+def RP(h):
+    if h in TINTS:
+        return PALETTES[TINTS[h]]
+    return tuple(hx(colour) for colour in ROCK[h].split())
+
+
+def base(ramp, seed, cell=4, lo=1):
+    """The low-contrast ground stays visible between ore deposits."""
+    t = Tex()
+    masses = pnoise(seed, cell, 2)
+    for y, row in enumerate(masses):
+        for x, height in enumerate(row):
+            step = round(3 + (height - .5) * 3)
+            t.put(x, y, ramp[max(lo, min(4, step))])
+    # Small shelves interrupt the soft masses in the stone. Each lip has a shadow.
+    if cell == 4:
+        for dx, dy, lines in [
+            (1, 1, ('.2222', '3444.')), (10, 3, ('22.', '.44')),
+            (4, 8, ('..22', '2244', '44..')), (11, 12, ('222.', '.444')),
+            (0, 13, ('32', '44')), (7, 15, ('22', '.4'))
+        ]:
+            mineral(t, dx+seed, dy+seed//4, ramp, *lines)
     return t
 
-def speck(t, ramp_or_col, pts):
-    for (x,y,*l) in pts:
-        col=ramp_or_col[l[0]] if l and isinstance(ramp_or_col,list) else ramp_or_col
-        t.set(x,y,col)
-def rpts(seed, n, minsep=2):
-    r=random.Random(seed); pts=[]
-    while len(pts)<n:
-        p=(r.randrange(16),r.randrange(16))
-        if all(min(abs(p[0]-q[0]),16-abs(p[0]-q[0]))+min(abs(p[1]-q[1]),16-abs(p[1]-q[1]))>=minsep for q in pts): pts.append(p)
-    return pts
-def walk(seed, start, steps, dirs=((1,0),(0,1),(1,1),(1,-1))):
-    r=random.Random(seed); x,y=start; pts=[(x,y)]
-    for _ in range(steps):
-        dx,dy=r.choice(dirs); x=(x+dx)%16; y=(y+dy)%16; pts.append((x,y))
-    return pts
-RP=lambda h,**kw: make_ramp(h,**kw)
 
-# ---------------- BLOCKS ----------------
+def mineral(t, x, y, ramp, *rows):
+    for dy, row in enumerate(rows):
+        for dx, level in enumerate(row):
+            if level != '.':
+                t.put(x + dx, y + dy, ramp[int(level)])
+
+
 @reg('block/omni_bio_01_block','盐卤凝固构件','block')
 def _():
-    r=RP('dfe6c4'); g_=RP('9cc47a'); t=base(r,11,cell=4,levels=(0.30,0.45,0.62,0.80),lo=2)
-    for (x,y) in rpts(12,9,4): t.set(x,y,g_[3]); t.set(x+1,y,g_[2])
-    for (x,y) in rpts(13,5,5): t.set(x,y,'f4fff0')
+    curd, leaf = RP('dfe6c4'), RP('9cc47a')
+    t = base(curd, 11)
+    for x,y in [(3,2), (11,5), (7,12), (15,10)]:
+        mineral(t, x,y, leaf, '.44', '32.')
+        mineral(t, x-1,y+1, curd, '5..5', '.54.')
+    mineral(t, 4,6,curd, '255.', '.45.', '...2')
     return t
+
 
 @reg('block/omni_bio_13_precursor','蜜蜂方块转化前驱块','block')
 def _():
-    r=RP('ebe3c4'); w=RP('e9bd4e'); t=base(r,21,cell=8,levels=(0.3,0.45,0.6,0.85),lo=2)
-    for (cx,cy) in [(3,3),(11,9),(6,12)]:
-        for dx in range(-1,3):
-            for dy in range(-1,2):
-                t.set(cx+dx,cy+dy,w[3 if (dx+dy)%2 else 4])
-        t.set(cx,cy,w[1]); t.set(cx+1,cy,w[2])
+    r, honey = RP('ebe3c4'), RP('e9bd4e')
+    t = base(r, 21, cell=8)
+    mineral(t, 1,2, honey, '.222.', '23443', '24453', '.433.')
+    mineral(t, 10,9, honey, '.323', '2344', '.435')
+    mineral(t, 6,12, honey, '32', '44')
+    mineral(t, 13,1, r, '222', '.34')
+    mineral(t, 15,9, r, '.22.', '4554')
+    mineral(t, 8,4, r, '..2', '.24', '44.')
     return t
 
-def hexcells(t, wall, cell):
-    # 错位蜂巢格（周期 16）：格壁上沿高光，格内左上亮、右下暗
-    n=pnoise(t.seed+1,4,1)
-    for y in range(16):
-        for x in range(16):
-            row=(y//4)%4; ox=2 if row%2 else 0
-            lx=(x+ox)%4; ly=y%4
-            if lx==0 and ly==0: t.put(x,y,wall[2])
-            elif ly==0: t.put(x,y,ramp_at(wall,4.5 if (x+y)%3==0 else 4))
-            elif lx==0: t.put(x,y,ramp_at(wall,3 if n[y][x]<0.6 else 2.5))
-            else: t.put(x,y,ramp_at(cell,3.5-0.5*(lx+ly-2)+(0.5 if n[y][x]>0.7 else 0)))
-    t.layer_done()
 
 @reg('block/omni_bio_13_block','蜜蜂方块转化构件','block')
 def _():
-    t=Tex(seed=13); hexcells(t,RP('e9bd4e'),RP('8fbf5e'))
-    for (x,y) in [(2,2),(10,6),(6,10),(14,14)]: t.set(x,y,'d8f8b0')
+    wax, leaf = RP('e9bd4e'), RP('8fbf5e')
+    t = Tex()
+    cell = ('44333344','43211123','32lllll2','3lllllll',
+            '3lllllll','42lllll2','45233325','34555554')
+    for y in range(16):
+        for x in range(16):
+            k = cell[y%8][(x + 4*(y//8))%8]
+            t.put(x,y, leaf[3] if k=='l' else wax[int(k)])
+    for x,y in ((1,2),(9,2),(5,10),(13,10)):
+        mineral(t,x,y,leaf,'.2222.','244332','343333','.3444.')
+    mineral(t, 2,3,leaf,'54','4.')
+    mineral(t, 6,11,wax,'44.','245','333')
+    mineral(t, 14,12,leaf,'.54','44.')
     return t
 
-def holystone(seed):
-    r=RP('cfd2d6'); return base(r,seed,cell=4,levels=(0.32,0.46,0.6,0.78),lo=2), r
 
-def inclusions(t, ramp, seed, n=4):
-    for (x,y) in rpts(seed,n,5):
-        t.set(x,y,ramp[4]); t.set(x+1,y,ramp[3]); t.set(x,y+1,ramp[2]); t.set(x+1,y+1,ramp[1])
+def holystone(seed):
+    return base(RP('cfd2d6'), seed)
+
 
 @reg('block/omni_aether_03_precursor','圣石碎片转化前驱块','block')
 def _():
-    t,r=holystone(31); inclusions(t,RP('a66ee0'),32); 
-    for (x,y) in rpts(33,3,6): t.set(x,y,'f0d070')
+    t, p = holystone(31), RP('a66ee0')
+    mineral(t, 1,3,p, '..12','1452','342.')
+    mineral(t, 9,9,p, '.1..','1452','24.3')
+    mineral(t, 6,12,p,'34','2.')
+    mineral(t, 12,1,RP('e8b83a'),'13','34')
     return t
+
 
 @reg('block/omni_aether_09_precursor','枯萎孢子转化前驱块','block')
 def _():
-    t,r=holystone(41); inclusions(t,RP('8a6ab0'),42)
-    for (x,y) in rpts(43,3,6): t.set(x,y,'8a8a90')
+    t, p = holystone(41), RP('8a6ab0')
+    mineral(t, 2,2,p, '.111.', '15332','13122','.222.')
+    mineral(t, 11,6,p, '..12', '.143','122.')
+    mineral(t, 6,11,p, '.12','142','22.')
+    mineral(t, 1,10,p, '23','3.')
+    mineral(t, 9,1,p,'12')
     return t
+
 
 @reg('block/omni_aether_12_precursor','金色史维特球转化前驱块','block')
 def _():
-    t,r=holystone(51); inclusions(t,RP('b07ad0'),52)
-    for (x,y) in rpts(53,3,6): t.set(x,y,'e8a83a')
+    t, gold, p = holystone(51), RP('e8b83a'), RP('b07ad0')
+    mineral(t,1,4, gold,'.122.', '15442','14332','.321.')
+    mineral(t,10,9,gold,'.12','154','23.')
+    mineral(t,6,11,p,'1..','341','23.')
+    mineral(t,10,2,p,'.12','242')
     return t
+
 
 @reg('block/omni_aether_03_block','圣石碎片转化构件','block')
 def _():
-    t,r=holystone(61); a=RP('e8b83a')
-    for s in (62,63,64):
-        for (x,y) in walk(s,(s*5%16,s*3%16),9): t.set(x,y,a[3])
-    for (x,y) in rpts(65,4,5): t.set(x,y,a[5]); t.set(x+1,y,a[4])
+    t, a = holystone(61), RP('e8b83a')
+    mineral(t,1,2,a,'.111.', '25442', '.4331', '...25')
+    mineral(t,12,2,a,'.22','34.')
+    mineral(t,6,9,a,'....1', '..134', '.253.', '34...')
+    mineral(t,1,11,a,'12', '43')
+    mineral(t,12,13,a,'24')
     return t
+
 
 @reg('block/omni_aether_04_block','史维特球转化构件','block')
 def _():
-    j=RP('7ab8e8'); t=base(j,71,cell=8,levels=(0.3,0.42,0.58,0.75),lo=2)
-    for (x,y) in rpts(72,5,5): t.set(x,y,j[5]); t.set(x+1,y+1,j[1])
-    for (x,y) in rpts(73,6,4): t.set(x,y,'d8f0ff')
+    j = RP('7ab8e8')
+    t = base(j,71,cell=8)
+    mineral(t,1,2,j, '.4454.', '453332', '433332', '.3322.', '..22..')
+    mineral(t,9,8,j, '.544.', '44332', '43332', '.222.')
+    mineral(t,12,1,j,'44','32')
+    mineral(t,3,12,j,'.44', '432', '.2.')
     return t
+
 
 @reg('block/omni_aether_05_block','冰石冻结构件','block')
 def _():
-    i=RP('a8dcf0'); t=base(i,81,cell=4,levels=(0.3,0.45,0.6,0.8),lo=2)
-    for s in (82,83):
-        for (x,y) in walk(s,(s%16,0),14,dirs=((1,1),(0,1),(-1,1))): t.set(x,y,'f0faff')
-    for (x,y) in rpts(84,3,6): t.set(x,y,'a66ee0')
+    i = RP('a8dcf0')
+    t = base(i,81,cell=8)
+    for x,y,n in [(1,9,7),(3,10,4),(9,15,5),(13,4,6),(11,6,2)]:
+        for d in range(n):
+            t.set(x+d,y-d,i[5 if 1 <= d < n-2 else 4])
+            t.set(x+d,y-d+1,i[4 if d < n//2 else 3])
+    mineral(t,8,6,RP('a66ee0'),'43','.2')
+    mineral(t,4,13,RP('a66ee0'),'43.')
     return t
+
 
 @reg('block/omni_aether_06_block','冰饰品冻结构件','block')
 def _():
-    i=RP('7ec0e8'); t=base(i,91,cell=8,levels=(0.3,0.45,0.6,0.8),lo=2)
-    for (cx,cy) in [(4,4),(12,11)]:
-        for d in range(-2,3): t.set(cx+d,cy,'eaf8ff'); t.set(cx,cy+d,'eaf8ff')
-        for d in (-1,1): t.set(cx+d,cy+d,'cfeefc'); t.set(cx+d,cy-d,'cfeefc')
+    i = RP('7ec0e8')
+    t = base(i,91,cell=8)
+    mineral(t,3,2,i,'..4..','.454.','45554','.454.','..4..')
+    mineral(t,11,10,i,'.5.','454','.4.')
+    mineral(t,1,11,i,'..44','.43.','43..')
+    mineral(t,10,4,i,'..44','.54.','44..')
     return t
+
 
 @reg('block/omni_aether_07_block','群系放置转化构件','block')
 def _():
-    i=RP('bfe8f6'); t=Tex(seed=7)
+    # A single 16px rhombus is shared by the four corners.
+    i = RP('bfe8f6')
+    t = Tex()
     for y in range(16):
         for x in range(16):
-            # 菱形晶面：棱线最亮，棱线内侧一格偏亮，晶面另一端压暗
-            u=(x+y)%8; v=(x-y)%8
-            k=4 if u<4 and v<4 else 3 if u<4 else 2 if v<4 else 3
-            if u==1 or v==1: k+=0.5
-            if u==7 or v==7 or u==4 or v==4: k-=0.5
-            if u==0 or v==0: k=5
-            t.put(x,y,ramp_at(i,k))
-    t.layer_done()
-    for (x,y) in [(4,4),(12,12),(4,12),(12,4)]: t.set(x,y,'ffffff')
+            u,v = (x+y)%16, (x-y)%16
+            k = 3 if u>v else 2
+            if min(u,v) < 2:
+                k = 4 if v>1 else 5
+            elif (u<8 and v<8) or (u>10 and v>10):
+                k = 3
+            t.put(x,y,i[k])
     return t
 
-@reg('block/omni_aether_12_block','金色史维特球转化构件','block')
-def _():
-    j=RP('e8b040'); t=base(j,111,cell=8,levels=(0.3,0.42,0.58,0.75),lo=2)
-    for (x,y) in rpts(112,5,5): t.set(x,y,j[5]); t.set(x+1,y+1,j[1])
-    for (x,y) in rpts(113,6,4): t.set(x,y,'fff0b0')
-    return t
 
 @reg('block/omni_aether_14_block','瓦解号角构件','block')
 def _():
-    s=RP('b8c4cc'); t=base(s,131,cell=4,levels=(0.3,0.45,0.6,0.8),lo=2); t.soft=0.2
-    cracks=walk(132,(0,5),16,dirs=((1,0),(1,1),(1,-1)))+walk(133,(7,0),16,dirs=((0,1),(1,1),(-1,1)))
-    for (x,y) in cracks: t.set(x,y,s[0])
-    for (x,y) in cracks: t.set(x+1,y+1,s[5]) if t.px[(y+1)%16][(x+1)%16]!=s[0] else None
+    stone = RP('b8c4cc')
+    t = base(stone,131)
+    mineral(t,0,3,stone,'...........11...', '.........11.4111', '11.....11.44...4',
+            '4411121.4.......', '...4414.........', '....14..........', '...14...........')
+    mineral(t,3,9,stone,'14.....', '.144...', '..114..', '...41..','.....1.')
+    mineral(t,9,2,stone,'14..','.14.','..1.')
     return t
+
 
 @reg('block/omni_mana_feed','虹移腔室基座','block')
 def _():
-    d=RP('3a3448'); t=base(d,141,cell=4,levels=(0.35,0.5,0.65,0.85),lo=1)
-    rb=['e86a6a','e8c06a','8ae06a','6ac8e8','8a6ae8','d86ad8']
-    for i in range(2):
-        for x in range(16):
-            y=4+i*8+round(1.6*math.sin(2*math.pi*(x+i*5)/16)); t.set(x,y,rb[(x//3+i*2)%6])
-    for (x,y) in rpts(144,3,6): t.set(x,y,'cfeaff'); t.set(x+1,y,'8ab8e8')
+    t = base(RP('3a3448'),141)
+    seam = [hx(c) for c in ('765087','a25f96','d58c95','dfba76','80ba95','66aab3','8774bf')]
+    # Short branching iridescent inclusions sit in the dark strata.
+    mineral(t,1,2,seam,'..22......','.12334....','11....4455','........56')
+    mineral(t,6,9,seam,'......11..','..66543211','65....3...','......2...')
+    mineral(t,1,12,seam,'45','6.')
     return t
 
-def lrock(seed):
-    r=RP('ece8dc'); return base(r,seed,cell=8,levels=(0.3,0.45,0.62,0.85),lo=2), r
 
 @reg('block/omni_mana_01_block','白雏菊转化构件','block')
 def _():
-    t,r=lrock(151)
-    rb=['f0a0b8','f0e0a0','b0f0b8','a0d8f0']
-    for x in range(16): t.set(x,8+round(1.4*math.sin(2*math.pi*(x+3)/16)),rb[(x//4)%4])
+    r = RP('ece8dc')
+    t = base(r,151)
+    for x,y in ((2,2),(10,9)):
+        mineral(t, x,y,r,'..5..','.454.','55.55','.454.','..5..')
+        t.put(x+2,y+2,'e7af50')
+        mineral(t, x-1,y+4,RP('9cc47a'),'43','34')
+    mineral(t,9,3,r, '..22','244.')
     return t
 
-def ore(t, ramp, seed, n=4):
-    for (x,y) in rpts(seed,n,5):
-        for (dx,dy,k) in [(0,0,4),(1,0,3),(0,1,3),(1,1,2),(-1,0,2)]: t.set(x+dx,y+dy,ramp[k])
-        t.set(x,y-1,ramp[5])
+
+def ore(t, ramp, sx, sy):
+    for x,y,shape in [
+        (1,2,('.11.', '1542', '.432','..2.')),
+        (10,1,('12.', '452','23.')),
+        (7,7,('..21', '.351', '33..')),
+        (2,11,('123', '.54', '.3.')),
+        (12,12,('13', '42')),
+    ]:
+        mineral(t,x+sx,y+sy,ramp,*shape)
+    return t
+
 
 @reg('block/omni_mana_02_block','凝矿兰构件','block')
 def _():
-    t,r=lrock(161); ore(t,RP('5ec8d8'),162); return t
+    return ore(base(RP('ece8dc'),161),RP('5ec8d8'),0,0)
+
 
 @reg('block/omni_mana_03_block','狱火凝矿兰构件','block')
 def _():
-    d=RP('6a3a3a'); t=base(d,171,cell=4,levels=(0.3,0.45,0.6,0.8),lo=1); ore(t,RP('f08a3a'),172); return t
+    return ore(base(RP('6a3a3a'),171),RP('f08a3a'),1,-1)
+
 
 @reg('block/omni_mana_04_block','石莲转化构件','block')
 def _():
-    t=Tex(seed=181); bands=[RP('e8d8e8'),RP('d8e8e0'),RP('e8e0c8'),RP('d0d8f0')]
-    n=pnoise(181,4,2)
+    t = Tex()
+    bands = [RP(c) for c in ('e8d8e8','d8e8e0','e8e0c8','d0d8f0')]
+    shifts = (0,0,0,1,1,1,2,2,2,1,1,0,0,-1,-1,0)
     for y in range(16):
         for x in range(16):
-            bv=(y+n[y][x]*4)/4; b=int(bv)%4; fr=bv-int(bv)
-            k=round((2+n[(y+3)%16][(x+5)%16]*3)*2)/2
-            c=ramp_at(bands[b],k)
-            if fr<0.22: c=mix(c,ramp_at(bands[(b-1)%4],k),0.5)   # 两条色带交界处的过渡色
-            t.put(x,y,c)
-    t.layer_done()
+            b, line = divmod(y+shifts[x],4)
+            level = (2,3,3,4)[line]
+            if (x + b*5) % 11 < 3 and line == 2:
+                level = 4
+            t.put(x,y,bands[b%4][level])
     return t
 
-def frame_px(c, lx, ly, mid=None):
-    """8×8 面板的边框：上沿与左沿受光，下沿与右沿背光，转角取中间色。"""
-    hi=lx==0 or ly==0; lo_=lx==7 or ly==7
-    if hi and lo_: return ramp_at(c,3)
-    if hi: return ramp_at(c,4 if mid is None else mid+1)
-    return ramp_at(c,2 if mid is None else mid-0.5)
+
+def panel(charged):
+    t = Tex()
+    copper = RP('d9884c')
+    inset = RP('5ab8a0' if charged else 'ece6e0')
+    # The copper rails stay put while the electrode changes colour.
+    for x,y in [(0,0),(8,0),(0,8),(8,8)]:
+        mineral(t,x,y,copper,'54444443','43333332','43222222','43222222',
+                '43222222','43222222','43222222','32222221')
+        if charged:
+            mineral(t,x+1,y+1,inset, '111112','135433','154333','143332','133322','233222')
+        else:
+            mineral(t,x+1,y+1,inset, '222222','235443','254433','244333','243333','233333')
+    return t
+
 
 @reg('block/omni_engineering_08_precursor','万用电解前驱块','block')
 def _():
-    c=RP('d9884c'); q=RP('ece6e0'); t=Tex(seed=88); n=pnoise(89,4,1)
-    for y in range(16):
-        for x in range(16):
-            lx,ly=x%8,y%8
-            if lx in (0,7) or ly in (0,7): t.put(x,y,frame_px(c,lx,ly))
-            else:
-                k=4.5-0.5*((lx+ly-2)//3)-(0.5 if lx==1 or ly==1 else 0)+(0.5 if n[y][x]>0.72 else 0)
-                t.put(x,y,ramp_at(q,k))
-    t.layer_done()
-    for (x,y) in [(0,0),(8,8),(0,8),(8,0)]: t.set(x,y,c[5])
-    return t
+    return panel(False)
+
 
 @reg('block/omni_engineering_08_block','万用电解构件','block')
 def _():
-    c=RP('b06a3a'); v=RP('5ab8a0'); t=Tex(seed=190); n=pnoise(193,4,2)
-    for y in range(16):
-        for x in range(16):
-            lx,ly=x%8,y%8
-            if lx in (0,7) or ly in (0,7): t.put(x,y,frame_px(c,lx,ly,mid=3))
-            else:
-                k=round((2+(n[y][x]-0.5)*1.6)*2)/2-(0.5 if lx==1 or ly==1 else 0)
-                t.put(x,y,ramp_at(v,k))
-    t.layer_done(); t.soft=0.22
-    inner=lambda pts:[(x,y) for (x,y) in pts if x%8 not in (0,7) and y%8 not in (0,7)]
-    for (x,y) in inner(rpts(191,16,3)): t.set(x,y,v[4])
-    for (x,y) in inner(rpts(192,8,4)): t.set(x,y,'cfeaff')
-    for (x,y) in [(3,3),(11,11),(3,11),(11,3)]: t.set(x,y,'e8f8ff'); t.set(x+1,y,'8ad0e8')
-    return t
+    return panel(True)
+
 
 @reg('block/omni_pneumatic_15_precursor','AE 熵变前驱块','block')
 def _():
-    b=RP('8ab8e0'); t=base(b,201,cell=8,levels=(0.3,0.45,0.6,0.8),lo=2)
-    for (x,y) in rpts(202,4,5):
-        t.set(x,y,'e8f6ff'); t.set(x,y+1,'b8e0f8'); t.set(x+1,y+1,'90c8f0'); t.set(x-1,y+1,'d0eeff')
+    b = RP('8ab8e0')
+    t = base(b,201,cell=8)
+    for x,y in ((3,2),(10,9),(13,3),(2,12)):
+        mineral(t,x,y,b,'.44.', '4532', '.32.')
     return t
+
 
 @reg('block/omni_pneumatic_15_block','AE 熵变构件','block')
 def _():
-    b=RP('8ab8e0'); t=base(b,211,cell=8,levels=(0.3,0.45,0.6,0.8),lo=2)
-    h=RP('e8783a')
+    ice, heat = RP('8ab8e0'), RP('e8783a')
+    t = Tex()
+    # Jagged thermal front: narrow lit edges and larger quiet areas of ice and slag.
+    drift = (0,0,1,1,1,0,0,-1,-1,0,1,1,0,0,0,0)
     for y in range(16):
         for x in range(16):
-            d=(x+y)%16
-            if d>=8: t.put(x,y,ramp_at(h,t.lv[y][x]))
-            elif d==0: t.put(x,y,mix(ramp_at(h,t.lv[y][x]),t.px[y][x],0.5))   # 冷热交界的过渡色
-    for y in range(16):
-        for x in range(16):
-            if (x+y)%16==8: t.set(x,y,'fff0c0')
+            d = (x+y+drift[x])%16
+            if d<8:
+                t.put(x,y,ice[(2,2,3,3,3,3,4,5)[d]])
+            else:
+                t.put(x,y,heat[(5,4,3,3,3,2,2,2)[d-8]])
+    mineral(t,2,1,ice,'44','5.')
+    mineral(t,12,7,ice,'.44','44.')
+    mineral(t,4,7,heat,'34','23')
     return t

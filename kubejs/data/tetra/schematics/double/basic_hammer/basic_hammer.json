@@ -1,0 +1,44 @@
+{
+    "replace": true,
+    "slots": [ "double/head_left", "double/head_right" ],
+    "keySuffixes": [ "_left", "_right" ],
+    "materialSlotCount": 1,
+    "glyph": {
+        "textureX": 64
+    },
+    "displayType": "major",
+    "translation": {
+        "primaryAttributes": {
+            "generic.attack_damage": 2
+        },
+        "secondaryAttributes": {
+            "generic.attack_damage": 3,
+            "generic.attack_speed": -1
+        },
+        "tools": {
+            "hammer_dig": [ 3, 2 ]
+        },
+        "durability": 2,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:wood/", "tetra:stone/" ],
+            "moduleKey": "double/basic_hammer",
+            "moduleVariant": "basic_hammer/"
+        },
+        {
+            "materials": [ "tetra:gem/" ],
+            "countFactor": 2,
+            "moduleKey": "double/basic_hammer",
+            "moduleVariant": "basic_hammer/"
+        },
+        {
+            "materials": [ "tetra:metal/" ],
+            "countFactor": 3,
+            "moduleKey": "double/basic_hammer",
+            "moduleVariant": "basic_hammer/"
+        }
+    ]
+}

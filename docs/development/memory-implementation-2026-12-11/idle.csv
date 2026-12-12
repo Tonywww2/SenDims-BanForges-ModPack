@@ -1,0 +1,4 @@
+run,start_uptime_s,end_uptime_s,samples,all_MiB,all_MiB_s,tetra_key_samples,tetra_key_MiB,tetra_key_MiB_s
+d,694.458,739.458,13086,3580.27,79.56,1476,415.89,9.24
+run12,534.619,579.619,12735,3211.56,71.37,14,3.49,0.08
+final12,497.999,542.999,12533,3181.39,70.70,10,2.49,0.06

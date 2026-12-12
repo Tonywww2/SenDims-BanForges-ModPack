@@ -1,0 +1,69 @@
+{
+  "title": {
+    "zh_cn": "解除普通森林与沼泽限制",
+    "en_us": "Unlocking forests and swamps"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "pick",
+      "text": {
+        "zh_cn": "从云上楼阁的巨人矿工处拿到巨人镐。　已核对可按 →",
+        "en_us": "Get the Giant’s Pickaxe from a Giant Miner.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "has_item",
+            "item": "twilightforest:giant_pickaxe"
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "craft",
+      "text": {
+        "zh_cn": "配巨型黑曜石和巨魔岩石，按 JEI 制作迷宫破坏者。　已核对可按 →",
+        "en_us": "Use giant obsidian and trollsteinn with the pickaxe. Follow JEI for the Mazebreaker.  → if checked"
+      },
+      "done": {
+        "type": "any",
+        "of": [
+          {
+            "type": "any",
+            "of": [
+              {
+                "type": "has_item",
+                "item": "twilightforest:mazebreaker_pickaxe"
+              },
+              {
+                "type": "advancement",
+                "id": "twilightforest:mazebreaker"
+              }
+            ]
+          },
+          {
+            "type": "key",
+            "key": "key.keyboard.right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "普通森林的黑暗、沼泽的饥饿限制解除。去沼泽地下找迷宫。",
+        "en_us": "Darkness and swamp hunger lift. Look underground for the swamp labyrinth."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

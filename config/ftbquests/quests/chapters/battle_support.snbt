@@ -40,6 +40,8 @@
 				"使用回收台可以更高效的获取宝石粉"
 				""
 				"&7tip：宝石的获取请查阅拔刀剑篇章的首领部分"
+				""
+				"{\"text\":\"演示 · 砸碎宝石与回收\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder apotheosis:gem_dust\"}}"
 			]
 			icon: "apotheosis:gem_dust"
 			id: "77ABEFEE93012F0A"
@@ -288,6 +290,8 @@
 				"神化刷怪笼，用过了都说好"
 				""
 				"可以用&4捕捉附魔&r获取刷怪蛋"
+				""
+				"{\"text\":\"演示 · 改造刷怪笼\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:spawner\"}}"
 			]
 			hide_dependency_lines: true
 			id: "12CBC73AFDD99F2C"
@@ -519,6 +523,8 @@
 				""
 				""
 				"{quest_enhance_gif:quest_enhance:textures/ftb/stack.gif}"
+				""
+				"{\"text\":\"实操 · 填充与突破深境证章\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_upgrade\"}}"
 			]
 			icon: {
 				Count: 1
@@ -1132,6 +1138,8 @@
 				"高级的&b原素瓶&r拥有更高的基础治疗量，更高的已损失生命值百分比治疗量，更快的冷却时间。"
 				""
 				"可以通过合成升级&b原素瓶&r。"
+				""
+				"{\"text\":\"实操 · 使用与升级原素瓶\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:estus\"}}"
 			]
 			id: "4C56CFEEBC74DE9A"
 			quest_enhance_disable_scroll_paging: false
@@ -1440,6 +1448,8 @@
 				"·工匠作坊可以合成大部分泰拉饰品，配方见 JEI"
 				"·怪物、宝箱、宝藏袋也会掉落饰品"
 				"·饰品放进饰品栏才生效"
+				""
+				"{\"text\":\"实操 · 装备泰拉饰品\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_curios\"}}"
 			]
 			icon: "terra_curio:band_of_regeneration"
 			id: "65CE602AA2A11812"
@@ -1459,6 +1469,8 @@
 				"·拔刀剑和饰品会带随机词缀，显示在名字前面"
 				"·哥布林工匠可以花钱重铸，换一个随机词缀"
 				"·饰品的词缀加护甲、暴击、伤害、攻速或移速"
+				""
+				"{\"text\":\"实操 · 比较重铸词缀\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_reforge\"}}"
 			]
 			icon: "confluence:goblin_tinkerer_spawn_egg"
 			id: "22BCF53E9756BDA2"

@@ -90,6 +90,9 @@
 				"&c警告：虽然黄蜂领域大多区域的战斗频率不如其他维度，但是依旧建议将自身的数值提升到一定水平后再前往。"
 				""
 				"&c警告：黄蜂领域的永恒圣所的战斗强度较高。"
+				""
+				"{\"text\":\"演示 · 从蜂巢进入\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade_sendims:the_nectar_quest\"}}"
+				"{\"text\":\"实操 · 进入黄蜂领域\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:enter_bumble\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "the_bumblezone:beehive_beeswax"
@@ -166,6 +169,8 @@
 				"在使用&b蜜蜂精华&r后，你可以在&e黄蜂领域&r的&e蜂蜜茧&r内找到指向&b永恒圣所的指南针&r。"
 				""
 				"在获得&b任意的圣所精华&r后，你可以用它合成&b任意圣所的结构羽毛笔&r，&b圣所精华&r不会消耗。"
+				""
+				"{\"text\":\"实操 · 永恒圣所的指南针\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:bee_sanctum\"}}"
 			]
 			hide_dependent_lines: true
 			id: "05F34C96BF68DD64"
@@ -592,6 +597,8 @@
 				"可以定位到巢室迷宫，在巢室迷宫中可以找到定位到王座尖柱的指南针。"
 				""
 				"也可以直接制作定位王座尖塔的结构羽毛笔。"
+				""
+				"{\"text\":\"实操 · 从巢室迷宫到王座尖柱\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:bee_compass\"}}"
 			]
 			id: "19B4A795254F023B"
 			quest_enhance_disable_scroll_paging: false

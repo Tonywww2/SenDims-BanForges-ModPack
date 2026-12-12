@@ -1,0 +1,70 @@
+{
+  "far": {
+    "biome_cells": 443904,
+    "changed_cells": 49,
+    "structure_starts_on": 3,
+    "structure_starts_off": 3,
+    "chunks_with_different_start_ids": 0,
+    "material_footprint_differences": {
+      "minecraft:stone": 569,
+      "minecraft:deepslate": 70
+    },
+    "material_affected_chunks": {
+      "minecraft:stone": 35,
+      "minecraft:deepslate": 7
+    }
+  },
+  "route": {
+    "biome_cells": 443904,
+    "changed_cells": 124,
+    "structure_starts_on": 20,
+    "structure_starts_off": 20,
+    "chunks_with_different_start_ids": 0,
+    "material_footprint_differences": {
+      "minecraft:deepslate": 5350,
+      "minecraft:lava": 6,
+      "minecraft:stone": 5746,
+      "minecraft:water": 825
+    },
+    "material_affected_chunks": {
+      "minecraft:deepslate": 75,
+      "minecraft:lava": 2,
+      "minecraft:stone": 116,
+      "minecraft:water": 53
+    }
+  },
+  "far2": {
+    "biome_cells": 443904,
+    "changed_cells": 1,
+    "structure_starts_on": 7,
+    "structure_starts_off": 7,
+    "chunks_with_different_start_ids": 0,
+    "material_footprint_differences": {
+      "minecraft:water": 9425,
+      "minecraft:deepslate": 766,
+      "minecraft:stone": 587
+    },
+    "material_affected_chunks": {
+      "minecraft:water": 162,
+      "minecraft:deepslate": 70,
+      "minecraft:stone": 57
+    }
+  },
+  "batch": {
+    "biome_cells": 1672704,
+    "changed_cells": 2,
+    "structure_starts_on": 59,
+    "structure_starts_off": 59,
+    "chunks_with_different_start_ids": 0,
+    "material_footprint_differences": {
+      "minecraft:deepslate": 3362,
+      "minecraft:stone": 36741,
+      "minecraft:water": 1575
+    },
+    "material_affected_chunks": {
+      "minecraft:deepslate": 128,
+      "minecraft:water": 107,
+      "minecraft:stone": 413
+    }
+  }
+}

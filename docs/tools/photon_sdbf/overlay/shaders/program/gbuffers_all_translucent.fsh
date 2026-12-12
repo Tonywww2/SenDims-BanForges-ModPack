@@ -192,8 +192,14 @@ vec3 light_color, ambient_color;
 #include "/include/lighting/specular_lighting.glsl"
 #include "/include/misc/lod_mod_support.glsl"
 #include "/include/misc/material_masks.glsl"
+#ifdef SDBF_GENERATE_HERE
+#include "/include/sdbf/generated_normals.glsl"
+#endif
 #include "/include/misc/purkinje_shift.glsl"
 #include "/include/surface/material.glsl"
+#if defined SDBF_FOLDER && defined PROGRAM_GBUFFERS_ENTITIES_TRANSLUCENT
+#include "/include/sdbf/player_lighting.glsl"
+#endif
 #include "/include/surface/water_normal.glsl"
 #include "/include/utility/color.glsl"
 #include "/include/utility/encoding.glsl"
@@ -379,6 +385,9 @@ vec4 draw_nether_portal(vec3 direction_world, float layer_dist) {
 #endif
 
 void main() {
+#ifdef SDBF_GENERATE_HERE
+    mat2 sdbf_uv_gradient = mat2(dFdx(uv), dFdy(uv)) * taau_render_scale;
+#endif
 #if defined SDBF_DROP_SKY_DOMES && defined PROGRAM_GBUFFERS_TEXTURED
     // SDBF：土卫六、土星环的模组天空在 AFTER_SKY 事件里关掉深度测试画天穹、土星和雨幕
     // （离相机约 30～100 格）。光影下它们会走这个程序，变成盖住整个画面的半透明层，
@@ -536,11 +545,16 @@ void main() {
 
         adjusted_light_levels = light_levels;
 #else
+#ifdef SDBF_GENERATE_HERE
+        vec4 sdbf_albedo = texture(gtexture, uv, lod_bias);
+        fragment_color = sdbf_albedo * tint;
+#else
         fragment_color = texture(gtexture, uv, lod_bias) * tint;
+#endif
 #endif
 
 #ifdef NORMAL_MAPPING
-        vec3 normal_map = texture(normals, uv, lod_bias).xyz;
+        vec4 normal_map = texture(normals, uv, lod_bias);
 #endif
 #ifdef SPECULAR_MAPPING
         vec4 specular_map = texture(specular, uv, lod_bias);
@@ -579,7 +593,11 @@ void main() {
 
         material = material_from(
             fragment_color.rgb,
+#if defined SDBF_FOLDER && defined PROGRAM_GBUFFERS_ENTITIES_TRANSLUCENT
+            material_mask == sdbf_player_mask ? 0u : material_mask,
+#else
             material_mask,
+#endif
             world_pos,
             tbn[2],
             adjusted_light_levels
@@ -596,13 +614,22 @@ void main() {
 
         //--//
 
-#if defined NORMAL_MAPPING && !defined NO_NORMAL
+#if (defined NORMAL_MAPPING || defined SDBF_GENERATE_HERE) && !defined NO_NORMAL
+#ifdef NORMAL_MAPPING
         float material_ao;
-        decode_normal_map(normal_map, normal_tangent, material_ao);
-
-        normal = tbn * normal_tangent;
-
+        decode_normal_map(normal_map.xyz, normal_tangent, material_ao);
         adjusted_light_levels *= mix(0.7, 1.0, material_ao);
+#endif
+
+#ifdef SDBF_GENERATE_HERE
+#ifdef NORMAL_MAPPING
+        if (sdbf_missing_normal(normal_map))
+#endif
+        {
+            sdbf_generate_normal(normal_tangent, sdbf_albedo, uv, sdbf_uv_gradient);
+        }
+#endif
+        normal = tbn * normal_tangent;
 
 #ifdef DIRECTIONAL_LIGHTMAPS
         adjusted_light_levels
@@ -614,6 +641,12 @@ void main() {
         decode_specular_map(specular_map, material);
 #endif
     }
+
+#if defined SDBF_FOLDER && defined PROGRAM_GBUFFERS_ENTITIES_TRANSLUCENT && defined WORLD_OVERWORLD && defined IS_IRIS
+    if (material_mask == sdbf_player_mask) {
+        adjusted_light_levels.y = sdbf_player_skylight(adjusted_light_levels.y, position_scene);
+    }
+#endif
 
     // Shadows
 
@@ -676,6 +709,14 @@ void main() {
               LoV
           )
         * fragment_color.a;
+
+#if defined SDBF_FOLDER && defined PROGRAM_GBUFFERS_ENTITIES_TRANSLUCENT && defined WORLD_OVERWORLD && defined SHADOW
+    if (material_mask == sdbf_player_mask) {
+        fragment_color.rgb += fragment_color.a * sdbf_player_bounce(
+            material, adjusted_light_levels.y, NoL, shadows, cloud_shadows, 1.0
+        );
+    }
+#endif
 
     // Specular highlight
 

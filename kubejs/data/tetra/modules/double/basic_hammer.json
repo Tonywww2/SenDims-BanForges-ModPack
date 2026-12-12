@@ -32,7 +32,7 @@
                     "generic.attack_speed": 0.004
                 },
                 "tools": {
-                    "hammer_dig": [ 0, 0.8333 ]
+                    "hammer_dig": [ 1, 0.8333 ]
                 },
                 "durability": 0.55,
                 "integrity": -1,
@@ -46,10 +46,13 @@
                         "location": "tetra:item/module/double/head/basic_hammer/"
                     }
                 ]
+            },
+            "tools": {
+                "hammer_dig": -1
             }
         },
         {
-            "materials": [ "tetra:stone/stone" ],
+            "materials": [ "tetra:stone/" ],
             "key": "basic_hammer/",
             "attributes": {
                 "generic.attack_speed": -1.1
@@ -60,47 +63,7 @@
                 "blunt_weapon": 1
             },
             "tools": {
-                "hammer_dig": "minecraft:wood"
-            },
-            "models": [
-                {
-                    "location": "tetra:item/module/double/head/basic_hammer/stone",
-                    "tint": "aaaaaa"
-                }
-            ],
-            "extract": {
-                "primaryAttributes": {
-                    "generic.attack_damage": 0.5,
-                    "generic.attack_speed": 0.004
-                },
-                "secondaryAttributes": {
-                    "generic.attack_damage": 1,
-                    "generic.attack_speed": -0.003
-                },
-                "tools": {
-                    "hammer_dig": [ 0, 0.8333 ]
-                },
-                "durability": 0.55,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureX": 64
-                }
-            }
-        },
-        {
-            "materials": [ "tetra:stone/diorite", "tetra:stone/andesite", "tetra:stone/granite" ],
-            "key": "basic_hammer/",
-            "attributes": {
-                "generic.attack_speed": -1.1
-            },
-            "aspects": {
-                "block_breaker": 2,
-                "breakable": 2,
-                "blunt_weapon": 1
-            },
-            "tools": {
-                "hammer_dig": "minecraft:wood"
+                "hammer_dig": -1
             },
             "extract": {
                 "primaryAttributes": {
@@ -112,7 +75,7 @@
                     "generic.attack_speed": -0.003
                 },
                 "tools": {
-                    "hammer_dig": [ 0, 0.8333 ]
+                    "hammer_dig": [ 1, 0.8333 ]
                 },
                 "durability": 0.55,
                 "integrity": -1,
@@ -120,7 +83,7 @@
                 "glyph": {
                     "textureX": 64
                 },
-                "availableTextures": [ "stone" ],
+                "availableTextures": [ "stone", "obsidian" ],
                 "models": [
                     {
                         "location": "tetra:item/module/double/head/basic_hammer/"
@@ -129,7 +92,7 @@
             }
         },
         {
-            "materials": [ "tetra:metal/copper" ],
+            "materials": [ "tetra:metal/", "tetra:gem/" ],
             "key": "basic_hammer/",
             "attributes": {
                 "generic.attack_speed": -1.1
@@ -140,7 +103,7 @@
                 "blunt_weapon": 1
             },
             "tools": {
-                "hammer_dig": "minecraft:gold"
+                "hammer_dig": -1
             },
             "extract": {
                 "primaryAttributes": {
@@ -152,168 +115,7 @@
                     "generic.attack_speed": -0.003
                 },
                 "tools": {
-                    "hammer_dig": [ 0, 0.8333 ]
-                },
-                "durability": 0.55,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureX": 64
-                },
-                "availableTextures": [ "metal" ],
-                "models": [
-                    {
-                        "location": "tetra:item/module/double/head/basic_hammer/"
-                    }
-                ]
-            }
-        },
-        {
-            "materials": [ "tetra:metal/iron" ],
-            "key": "basic_hammer/",
-            "attributes": {
-                "generic.attack_speed": -1.1
-            },
-            "aspects": {
-                "block_breaker": 2,
-                "breakable": 2,
-                "blunt_weapon": 1
-            },
-            "tools": {
-                "hammer_dig": "minecraft:gold"
-            },
-            "extract": {
-                "primaryAttributes": {
-                    "generic.attack_damage": 0.5,
-                    "generic.attack_speed": 0.004
-                },
-                "secondaryAttributes": {
-                    "generic.attack_damage": 1,
-                    "generic.attack_speed": -0.003
-                },
-                "tools": {
-                    "hammer_dig": [ 0, 0.8333 ]
-                },
-                "durability": 0.55,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureX": 64
-                },
-                "availableTextures": [ "metal" ],
-                "models": [
-                    {
-                        "location": "tetra:item/module/double/head/basic_hammer/"
-                    }
-                ]
-            }
-        },
-        {
-            "materials": [ "tetra:stone/blackstone" ],
-            "key": "basic_hammer/",
-            "attributes": {
-                "generic.attack_speed": -1.1
-            },
-            "aspects": {
-                "block_breaker": 2,
-                "breakable": 2,
-                "blunt_weapon": 1
-            },
-            "tools": {
-                "hammer_dig": "minecraft:stone"
-            },
-            "integrity": -1,
-            "extract": {
-                "primaryAttributes": {
-                    "generic.attack_damage": 0.5,
-                    "generic.attack_speed": 0.004
-                },
-                "secondaryAttributes": {
-                    "generic.attack_damage": 1,
-                    "generic.attack_speed": -0.003
-                },
-                "tools": {
-                    "hammer_dig": [ 0, 0.8333 ]
-                },
-                "durability": 0.55,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureX": 64
-                },
-                "availableTextures": [ "stone" ],
-                "models": [
-                    {
-                        "location": "tetra:item/module/double/head/basic_hammer/"
-                    }
-                ]
-            }
-        },
-        {
-            "materials": [ "tetra:stone/obsidian" ],
-            "key": "basic_hammer/",
-            "attributes": {
-                "generic.attack_speed": -1.1
-            },
-            "aspects": {
-                "block_breaker": 2,
-                "breakable": 2,
-                "blunt_weapon": 1
-            },
-            "tools": {
-                "hammer_dig": "minecraft:iron"
-            },
-            "models": [
-                {
-                    "location": "tetra:item/module/double/head/basic_hammer/obsidian"
-                }
-            ],
-            "extract": {
-                "primaryAttributes": {
-                    "generic.attack_damage": 0.5,
-                    "generic.attack_speed": 0.004
-                },
-                "secondaryAttributes": {
-                    "generic.attack_damage": 1,
-                    "generic.attack_speed": -0.003
-                },
-                "tools": {
-                    "hammer_dig": [ 0, 0.8333 ]
-                },
-                "durability": 0.55,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureX": 64
-                }
-            }
-        },
-        {
-            "materials": [ "tetra:metal/netherite" ],
-            "key": "basic_hammer/",
-            "attributes": {
-                "generic.attack_speed": -1.1
-            },
-            "aspects": {
-                "block_breaker": 2,
-                "breakable": 2,
-                "blunt_weapon": 1
-            },
-            "tools": {
-                "hammer_dig": "minecraft:diamond"
-            },
-            "integrity": -1,
-            "extract": {
-                "primaryAttributes": {
-                    "generic.attack_damage": 0.5,
-                    "generic.attack_speed": 0.004
-                },
-                "secondaryAttributes": {
-                    "generic.attack_damage": 1,
-                    "generic.attack_speed": -0.003
-                },
-                "tools": {
-                    "hammer_dig": [ 0, 0.8333 ]
+                    "hammer_dig": [ 1, 0.8333 ]
                 },
                 "durability": 0.55,
                 "integrity": -1,

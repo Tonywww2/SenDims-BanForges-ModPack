@@ -6,31 +6,42 @@ mat('spark','fff0a0')
 
 @reg('item/omni_pneumatic_feed','氢压阀体毛坯')
 def _():
-    c=I('VALVE',['hyd','hyd'],extra={'x':('hyd',2)})
-    for (x,y) in [(6,8),(9,11),(4,10)]: c.set(x,y,'hyd',2)
+    c=I('VALVE',['hyd','hyd'])
+    for y in range(4):
+        for x in range(16):
+            c.clear(x,y)
+    g(c, ['111111','154431','144321','001100'],{k:('hyd',int(k)) for k in '012345'},5,1)
+    S(c, [(6,8),(7,8),(8,8),(9,8),(7,9),(8,9)],'hyd',2)
     return fin(c)
 
 @reg('item/omni_pneumatic_02','压力室构件')
 def _():
     return fin(I('VALVE',['ciron','ciron'],extra={'x':('ciron',2)}))
 
+def drill(c):
+    # 凹下的孔壁和下缘的反光在 16px 下仍然可辨。
+    g(c, ['.11.', '1oo1', '2oo2', '.54.'],
+      {ch: ('ciron', n) for n, ch in enumerate('o12345')}, ox=6, oy=8)
+
+
 @reg('item/omni_pneumatic_03','装配钻床构件')
 def _():
     c=I('VALVE',['ciron','ciron'],extra={'x':('ciron',0)})
-    for (x,y) in [(7,9),(8,9),(1,9),(14,9)]: c.set(x,y,'ciron',0)
+    drill(c)
+    S(c, [(1,9),(14,9)], 'ciron', 0)
     return fin(c)
 
 @reg('item/omni_pneumatic_04','装配激光构件')
 def _():
     c=I('VALVE',['ciron','ciron'],extra={'x':('ciron',0)})
-    for (x,y) in [(7,9),(8,9)]: c.set(x,y,'ciron',0)
+    drill(c)
     for (x,y) in [(5,8),(6,7),(9,7),(10,8),(4,10),(11,10),(6,12),(9,12)]: c.set(x,y,'laser',4)
     return fin(c)
 
 @reg('item/omni_pneumatic_assembly_1','钻刻耐压阀体')
 def _():
     c=I('VALVE',['ciron','brass'],extra={'x':('ciron',0)})
-    for (x,y) in [(7,9),(8,9)]: c.set(x,y,'ciron',0)
+    drill(c)
     for (x,y) in [(5,8),(10,8),(6,12),(9,12)]: c.set(x,y,'laser',3)
     for (x,y) in [(1,8),(1,11),(14,8),(14,11)]: c.set(x,y,'brass',4)
     return fin(c)
@@ -96,7 +107,7 @@ def _():
     c=I('RING',['ncry'])
     for (x,y) in region(c,'ncry'):
         l=c.get(x,y)[1]
-        if l>0 and y in (10,11): c.set(x,y,'helium',l+1)
+        if l>0 and y in (10,11): c.set(x,y,'helium',4 if l>3 else 2)
     return fin(c)
 
 @reg('item/omni_nuclear_01','核工制造构件')
@@ -134,8 +145,8 @@ def _():
 @reg('item/omni_nuclear_assembly_1','致密承束环')
 def _():
     c=I('RING',['dense'])
-    for (x,y) in [(4,6),(11,6),(5,8),(10,8)]: c.set(x,y,'track',5)
-    for (x,y) in [(5,5),(10,5),(4,8),(11,8)]: c.set(x,y,'track',3)
+    for (x,y) in [(4,6),(11,6),(4,8),(11,8)]: c.set(x,y,'track',5)
+    for (x,y) in [(4,5),(11,5),(4,7),(11,7)]: c.set(x,y,'track',3)
     return fin(c)
 
 @reg('item/omni_nuclear_09','同位素分离构件')
@@ -178,7 +189,7 @@ def filt(base):
     c=I('DISC',[base])
     for (x,y) in region(c,base):
         l=c.get(x,y)[1]
-        if l in (4,5) and (x%2==0 or y%2==0): c.set(x,y,base,2)
+        if 4 <= y <= 7 and 3 <= x <= 12 and x % 2 and l>1: c.set(x,y,base,1)
     return c
 
 @reg('item/omni_nuclear_assembly_2','同位素过滤层')
@@ -208,25 +219,24 @@ def _():
 @reg('item/omni_nuclear_assembly_4','燃料闭锁环')
 def _():
     c=I('RING',['nsteel'])
-    for (x,y) in [(3,4),(7,3),(11,4),(2,8),(13,8),(5,11),(10,11)]: c.set(x,y,'fuel',4); 
+    for x,y in [(3,4),(7,3),(11,4),(2,8),(13,8),(5,11),(10,11)]:
+        S(c, [(x,y),(x+1,y)], 'fuel', 4)
+        Sx(c, [(x,y+1),(x+1,y+1)], 'fuel', 1)
     for (x,y) in [(4,4),(8,3),(12,4)]: c.set(x,y,'rad',4)
     return fin(c)
 
 @reg('item/omni_nuclear_assembly_5','多级换热环套')
 def _():
     c=I('RING',['nsteel'])
-    for (x,y) in region(c,'nsteel'):
-        l=c.get(x,y)[1]
-        if l>0 and y>=9 and x%3==0: c.set(x,y,'copper',l)
-        if l>0 and y<9 and (x+y)%4==0: c.set(x,y,'copper',l)
+    for x,y in [(3,4),(10,4),(4,10),(9,10)]:
+        g(c, ['44','32','32','21'],{k:('copper',int(k)) for k in '1234'},x,y)
     return fin(c)
 
 @reg('item/omni_nuclear_30','球状闪电加工构件')
 def _():
     c=I('RING',['dense'])
-    g(c,["oooooo",
-         "o1v11o",
-         "oooooo"],{'o':('void',0),'1':('void',2),'v':('bolt',5)},ox=5,oy=6)
+    g(c, [".a..a.", "a1oo1a", "vo1ooo", "aooooa", ".voov."],
+      {'o': ('void',0), '1': ('void',2), 'a': ('bolt',3), 'v': ('bolt',5)}, ox=5, oy=5)
     H(c,[(1,2),(2,1),(14,2),(15,1),(0,13),(14,14)],'d8c8ff')
     return fin(c)
 
@@ -235,7 +245,8 @@ def _():
     c=I('RING',['dense'])
     for (x,y) in [(3,4),(12,4),(2,9),(13,10),(7,12)]: c.set(x,y,'dense',1)
     H(c,[(0,1),(1,2),(2,3)],'f0d050'); H(c,[(15,0),(14,1),(13,2)],'f0d050')
-    c.set(3,4,'tgt',5); c.set(12,4,'tgt',5)
+    S(c, [(3,4),(12,4),(7,10),(8,10)], 'tgt', 5)
+    S(c, [(4,5),(11,5),(7,11),(8,11)], 'tgt', 3)
     return fin(c)
 
 # ---------- PRECISION ----------
@@ -250,7 +261,8 @@ def _():
     for (x,y) in region(c,'slurry'):
         l=c.get(x,y)[1]
         if l==4 and x%2==0: c.set(x,y,'slurry',3)
-    for (x,y) in [(4,6),(11,6)]: c.set(x,y,'slurry',5)
+    for x in (4,6,8,10):
+        Sx(c, [(x,6),(x,7),(x,8)], 'slurry', 5)
     return fin(c)
 
 @reg('item/omni_precision_01','耀魂加工构件')
@@ -283,35 +295,11 @@ def _():
     c=I('RULER',['paper'],extra={'x':('ink',2)})
     for (x,y) in region(c,'paper'):
         l=c.get(x,y)[1]
-        if l in (2,3): c.set(x,y,'l2' if (x+y)%2 else 'l1',l+1)
+        if l in (2,3): c.set(x,y,'l2' if l==2 else 'l1',3)
     return fin(c)
 
 @reg('item/omni_process_liner','工艺衬片')
 def _():
     c=I('CARD',['paper'],extra={'k':('ironb',3)})
     for (x,y) in [(4,6),(5,6),(6,6),(7,6),(8,6),(9,6),(10,6),(4,9),(5,9),(6,9),(7,9),(8,9)]: c.set(x,y,'paper',3)
-    return fin(c)
-
-@reg('item/omni_seed','万象原核')
-def _():
-    mat('n1','7fb85e'); mat('n2','8fd8f0'); mat('n3','a66ee0'); mat('n4','e8783a'); mat('n5','4fd8d0'); mat('n6','e8c040'); mat('n7','7af04a'); mat('n8','f08ab8')
-    c=I('ORB',['core'],extra={'x':('core',0)})
-    # iridescent bands
-    for (x,y) in region(c,'core'):
-        l=c.get(x,y)[1]
-        if l>0 and (x+y)%5==0: c.set(x,y,'n3',min(5,l+1))
-        elif l>0 and (x+y)%5==2: c.set(x,y,'n2',l)
-    nodes=[(7,1),(8,1),(13,3),(15,7),(15,8),(13,12),(7,14),(8,14),(2,12),(0,7),(0,8),(2,3)]
-    pal=['n1','n1','n2','n3','n3','n4','n5','n5','n6','n7','n7','n8']
-    for (x,y),m in zip(nodes,pal): c.set(x,y,m,5)
-    return fin(c)
-
-@reg('item/omni_billet','万象锻坯')
-def _():
-    mat('hot','f0a050'); mat('iri','b88af0'); mat('n2','8fd8f0')
-    c=I('BILLET',['hot'])
-    for (x,y) in region(c,'hot'):
-        l=c.get(x,y)[1]
-        if l>0 and (x-y)%4==0: c.set(x,y,'iri',min(5,l+1))
-        elif l>0 and (x-y)%4==1: c.set(x,y,'n2',l)
     return fin(c)

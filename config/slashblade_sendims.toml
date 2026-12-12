@@ -38,7 +38,7 @@
 	[performance.neat]
 		#Additional Neat visibility filter. Existing Neat filters still apply.
 		#Allowed Values: ALL, DAMAGED_OR_TARGETED, TARGETED
-		healthBars = "ALL"
+		healthBars = "DAMAGED_OR_TARGETED"
 		#Hide duplicate maximum HP and percentage fields; keep current HP.
 		compactHealthText = false
 		#Show Neat mob-type icons. Armor remains controlled by Neat's showArmor.

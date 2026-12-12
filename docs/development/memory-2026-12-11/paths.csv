@@ -1,0 +1,14 @@
+window,stack_filter_overlapping,samples,weighted_MiB
+d/explore,  including NoiseChunk compiledMapAll,1571,11437.69
+d/explore,  including NoiseInterpolator handler,322,2232.61
+d/explore,SR sampler with DfcCompiler first,1796,13049.80
+d/home,  including ItemStack.isWithModularTags,884,280.20
+d/home,  including Yes Steve Model,636,201.63
+d/home,  including fallback lambda 8,970,305.89
+d/home,  including nbt.StringTag* first,942,297.91
+d/home,Tetra getDataCacheKey,977,308.88
+d/idle,  including ItemStack.isWithModularTags,2292,644.54
+d/idle,  including Yes Steve Model,1617,452.49
+d/idle,  including fallback lambda 8,2550,719.86
+d/idle,  including nbt.StringTag* first,2402,677.02
+d/idle,Tetra getDataCacheKey,2552,720.61

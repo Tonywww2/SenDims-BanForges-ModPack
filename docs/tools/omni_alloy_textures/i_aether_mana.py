@@ -4,9 +4,6 @@ mat('ice','bfe6f0'); mat('frost','eef8fb'); mat('cryo','8fb3cc'); mat('amb','e8b
 mat('amber','d99a2b'); mat('biocr','49c2b0'); mat('poison','8a4fb0'); mat('spore','5fe0c8'); mat('veri','3fb59a')
 mat('liner','ddd2b4'); mat('iron','a9adb2')
 
-def lensify(c, glass, bezel):
-    pass
-
 @reg('item/omni_aether_feed','冰晶光学毛坯')
 def _():
     c=I('CHUNK',['ice'])
@@ -35,10 +32,6 @@ def _():
         c.set(x,y0+l,'frost',0)
     return fin(c)
 
-def lens(glass, bezel, extra_pts=None):
-    c=I('LENS',[glass,'frost',bezel])
-    return c
-
 @reg('item/omni_aether_assembly_1','极寒折射镜坯')
 def _():
     c=I('LENS',['ice','ice','cryo'])
@@ -57,15 +50,14 @@ def _():
 def _():
     c=I('LENS',['poison','poison','amber'])
     Sx(c,[(5,4),(6,4),(4,5),(4,6)],'frost',5)
-    H(c,[(5,15),(10,15)],'6b3a8a')
+    H(c,[(5,15),(10,15),(5,14),(10,14),(4,13),(11,13)],'6b3a8a')
     return fin(c)
 
 @reg('item/omni_aether_assembly_2','孢光镀层镜片')
 def _():
     c=I('LENS',['poison','poison','amber'])
-    for (x,y) in [(4,7),(6,9),(8,5),(10,8),(11,11),(7,11),(9,12),(12,6),(5,10),(9,3)]:
-        c.set(x,y,'spore',5)
-    for (x,y) in [(5,7),(7,9),(9,5),(11,8),(12,11)]: c.set(x,y,'spore',3)
+    for x,y in [(3,6),(7,4),(8,10)]:
+        g(c, ['.ah','aa.','.d.'], {'a':('spore',3),'h':('spore',5),'d':('spore',1)},x,y)
     return fin(c)
 
 # ---------- MANA ----------
@@ -79,70 +71,76 @@ def wall(base):
 @reg('item/omni_mana_assembly_1','四相活石腔壁')
 def _():
     c=wall('lrock')
-    phases=[('lrock',None),('ore',None),('ignem',None),('rune',None)]
-    # color arch quadrants: left-bottom, left-top, right-top, right-bottom
-    for (x,y) in region(c,'lrock'):
-        l=c.get(x,y)[1]
-        if l==0: continue
-        if x<8 and y>=7: m='ore'
-        elif x<8: m='lrock'
-        elif y<7: m='ignem'
-        else: m='rune'
-        c.set(x,y,m,l)
+    for x, y in region(c, 'lrock'):
+        level=c.lv(x,y)
+        if level > 1:
+            m = ('lrock' if x < 8 else 'ignem') if y < 7 else ('ore' if x < 8 else 'rune')
+            c.set(x,y,m,4 if level >= 4 else 2)
+    S(c, [(6,1),(7,1),(8,1),(9,1),(7,2),(8,2)], 'lrock', 5)
     return fin(c)
 
 @reg('item/omni_mana_05','花瓣药剂台构件')
 def _():
     c=wall('lrock')
-    for i,(x,y) in enumerate([(2,6),(3,3),(6,2),(10,2),(13,4),(13,8),(2,10),(14,11)]):
-        c.set(x,y,['petal1','petal2','petal3'][i%3],4)
-    c.set(7,1,'diam',5); c.set(8,1,'diam',4)
+    for x, y in [(1,5),(11,3),(1,10),(12,9)]:
+        g(c, ['.p.', 'pyp', '.r.'], {'p':('petal1',3),'y':('petal2',4),'r':('petal1',2)}, x, y)
+    g(c, ['..g..', '.gDg.', 'ggdgg', '..g..'], {'g':('petal3',2),'D':('diam',4),'d':('diam',2)},5,0)
     return fin(c)
 
 @reg('item/omni_mana_06','魔力池注入构件')
 def _():
-    c=wall('lrock')
-    for (x,y) in region(c,'lrock'):
-        l=c.get(x,y)[1]
-        if l and (x+y)%3==0: c.set(x,y,'mana',min(5,l+1))
-    for (x,y) in [(2,8),(3,5),(5,3),(8,2),(11,3),(13,6),(13,10)]: c.set(x,y,'mana',5)
+    c=wall('mana')
+    for x,y in region(c,'mana'):
+        lv=c.lv(x,y)
+        if lv > 0 and (y >= 12 or y in (6,7)):
+            c.set(x,y,'lrock', 4 if lv>=3 else 2)
+    for x,y in [(3,3),(10,3),(7,0)]:
+        g(c, ['.h', 'hh', 'd.'], {'h':('mana',5),'d':('mana',2)},x,y)
+    for x in (2,13):
+        c.set(x,15,'mana',2)
+        c.set(x,14,'mana',4)
     return fin(c)
 
 @reg('item/omni_mana_07','符文祭坛构件')
 def _():
     c=wall('lrock')
-    for (x,y) in region(c,'lrock'):
-        l=c.get(x,y)[1]
-        if l: c.set(x,y,'lrock',max(2,l-1))
-    for (x,y) in [(2,9),(2,11),(3,5),(5,3),(7,2),(9,2),(11,3),(13,6),(13,9),(13,11)]: c.set(x,y,'rune',5)
+    sigils = {'a':('rune',1),'b':('rune',3),'c':('rune',5)}
+    g(c, ['.aa.', 'abca', 'acab', '.ab.', '.aa.'], sigils,6,0)
+    for x in (1,12):
+        g(c, ['.a.','aca','b.b','.b.','aba'],sigils,x,7)
     return fin(c)
 
 @reg('item/omni_mana_08','泰拉凝聚板构件')
 def _():
     c=wall('terra')
-    for (x,y) in [(3,4),(5,2),(10,2),(12,4)]: c.set(x,y,'terra',5)
+    for x,y in [(1,3),(11,3),(6,0)]:
+        g(c, ['..a.', '.aha', 'ahda', '.da.'], {'a':('terra',1),'h':('terra',5),'d':('terra',3)},x,y)
+    for x in (0,11):
+        g(c,['00000','14431','02220','00000'],{k:('lrock',int(k)) for k in '01234'},x,12)
     return fin(c)
 
 @reg('item/omni_mana_09','精灵门交易构件')
 def _():
     c=wall('elem')
-    for (x,y) in [(3,4),(5,2),(10,2),(12,4),(2,9)]: c.set(x,y,'elem',5)
+    gold = {'o':('gold',0),'g':('gold',3),'h':('gold',5)}
+    g(c, ['o.....o', 'og...go', '.gh.hg.', '..ogo..','...o...'],gold,5,0)
+    for x in (0,11):
+        g(c, ['ohhgo','.ogo.','..o..'],gold,x,7)
+        g(c, ['.hgg.', '.ooo.'],gold,x,13)
     return fin(c)
 
 @reg('item/omni_mana_assembly_2','符文谐振内衬')
 def _():
     c=I('LINER',['rune'])
-    for (x,y) in [(4,8),(5,7),(6,6),(7,5),(8,4),(9,3),(7,9),(8,8),(9,7),(10,6),(11,5),(12,4)]:
-        if c.get(x,y): c.set(x,y,'mana',5 if (x%2) else 4)
+    for x,y in [(4,9),(7,6),(10,3)]:
+        g(c, ['.aa', 'a.h', '.h.'], {'a':('mana',2),'h':('mana',5)}, x,y)
     return fin(c)
 
 @reg('item/omni_mana_14','武器融合构件')
 def _():
     c=I('LINER',['rune'])
-    for (x,y) in region(c,'rune'):
-        l=c.get(x,y)[1]
-        if l and (x+y) in (12,13,17,18): c.set(x,y,'terra',4 if (x+y) in (12,17) else 2)
-    for (x,y) in [(5,5),(10,4)]: c.set(x,y,'terra',5)
+    for x,y in [(3,8),(7,4)]:
+        g(c, ['h...', 'aha.', '.aha', '..da'], {'a':('terra',3),'h':('terra',5),'d':('terra',1)},x,y)
     return fin(c)
 
 @reg('item/omni_mana_15','紫晶祝福构件')
@@ -178,6 +176,6 @@ def _():
     c=I('SHARDS',['ameth'])
     for (x,y) in region(c,'ameth'):
         l=c.get(x,y)[1]
-        if y>=10 and x<6: c.set(x,y,'mana',l)
-        elif x>=11: c.set(x,y,'terra',l)
+        if l >= 2 and y>=10 and x<6: c.set(x,y,'mana',4 if l>=4 else 2)
+        elif l >= 2 and x>=11: c.set(x,y,'terra',4 if l>=4 else 2)
     return fin(c)

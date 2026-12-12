@@ -1,0 +1,81 @@
+{
+  "title": {
+    "zh_cn": "锻打钢豆腐",
+    "en_us": "Making metal tofu"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "tools",
+      "text": {
+        "zh_cn": "准备石豆腐块和 2 级或更高的锤子。",
+        "en_us": "Bring stone tofu and a level 2 or better hammer."
+      },
+      "done": {
+        "type": "has_item",
+        "item": "tofucraft:blocktofuishi"
+      }
+    },
+    {
+      "id": "open",
+      "text": {
+        "zh_cn": "右键打开 Tetra 加工台。",
+        "en_us": "Open a Tetra workbench."
+      },
+      "done": {
+        "type": "screen_open",
+        "screen": "tetra:workbench"
+      },
+      "anchor": "block:tetra:basic_workbench|tetra:forged_workbench"
+    },
+    {
+      "id": "input",
+      "text": {
+        "zh_cn": "将石豆腐块放入中央。",
+        "en_us": "Place stone tofu in the center."
+      },
+      "done": {
+        "type": "all",
+        "of": [
+          {
+            "type": "screen_open",
+            "screen": "tetra:workbench"
+          },
+          {
+            "type": "slot_item",
+            "slot": 0,
+            "item": "tofucraft:blocktofuishi"
+          }
+        ]
+      },
+      "anchor": "tetra:item",
+      "requires": {
+        "type": "screen_open",
+        "screen": "tetra:workbench"
+      }
+    },
+    {
+      "id": "hammer",
+      "text": {
+        "zh_cn": "选择锻打并取走 1～2 份钢豆腐。如果没有选项，检查锤等级。",
+        "en_us": "Hammer it and collect 1–2 metal tofu. Check hammer level if unavailable."
+      },
+      "done": {
+        "type": "has_item",
+        "item": "tofucraft:tofumetal"
+      },
+      "anchor": "tetra:item"
+    },
+    {
+      "id": "finish",
+      "text": {
+        "zh_cn": "钢豆腐可用于后续合成。",
+        "en_us": "Use metal tofu in later recipes."
+      },
+      "done": {
+        "type": "timer",
+        "seconds": 6
+      }
+    }
+  ]
+}

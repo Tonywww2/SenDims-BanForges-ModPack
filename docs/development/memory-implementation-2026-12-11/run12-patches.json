@@ -1,0 +1,22 @@
+{
+  "ecopt_cache": {
+    "hotai/first/ecopt/EcoptBlockCache$Table.badiff": "d26df85ff739a05891420f0d6ac77fd980aa4f0685a20cd3789501399e915b5c",
+    "hotai/first/ecopt/EcoptBlockCache.badiff": "a3e23e64be8aaf9be1c098e21f50fcb2dd0a329bf42b1e6e2bc9b36bcd32388f"
+  },
+  "obj_decimal": {
+    "hotai/com/tonywww/slashblade_sendims/startup/ObjMeshData$Tokens.badiff": "2aa7d60001ad18fa6a1647aab2a9c2613f17226310f4db4d69bae4a339951ffd"
+  },
+  "pipeline_release": {
+    "hotai/com/derenderpatcher/compat/ShaderCompat.badiff": "2ff8e4565074c859613458bbde414fb40aa889345776e4fb85251ce0892233c5",
+    "hotai/com/derenderpatcher/mixins/MixinIrisRenderingPipeline.badiff": "0e7a24a92b9aa8b86115110088741cf2de5b5507c39ccaf3cc7ae9e4500bab4b"
+  },
+  "tetra_data_key": {
+    "hotai/se/mickelus/tetra/items/modular/IModularItem.badiff": "83ad08947ea3aadb106c48b0cb83b84220e42d2080249fadb21b80cebacbfe21"
+  },
+  "structure_position": {
+    "hotai/net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.badiff": "ed97273ff856f79132fda1bbe62f127fc4ec90d14d44ee1bb454c656951ecef8"
+  },
+  "ysm_constants": {
+    "hotai/com/elfmcys/yesstevemodel/o0oO0ooOo0o0OOO0oo0Ooooo.badiff": "292b231d292395beb1e19b37b0257aadfdff1447d6f33c46449773e0f455eab9"
+  }
+}

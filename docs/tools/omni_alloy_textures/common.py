@@ -3,9 +3,12 @@ sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__
 from core import *
 from draw import *
 
+from palette import PALETTES
+
 MAT={}
 def mat(name, base, **kw):
-    MAT[name]=make_ramp(base, **kw); return name
+    MAT[name] = PALETTES.get(name) or make_ramp(base, **kw)
+    return name
 def ramp_of(name): return MAT[name]
 
 REG={}  # tex path -> (label, fn, kind)

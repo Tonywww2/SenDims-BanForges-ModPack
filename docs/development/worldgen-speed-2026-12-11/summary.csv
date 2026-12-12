@@ -1,0 +1,7 @@
+run,group,seconds,cpu_seconds,other_cores_est,min_free_MiB,heap_peak_MiB,render_stalls_ms,server_stalls_ms,slow_frames,frames,total_GiB,streams_sampler_GiB,c2me_workers_GiB,dfc_first_GiB,streams_dfc_first_GiB,dfc_get_emit_strings_and_bytes_GiB
+on,explore,131.121,1896.7,6.24,17.0,12288.0,3736.81,2070.35,117,7125,162.78,68.77,50.93,31.1,28.89,21.58
+on,batch,54.001,617.8,4.79,1436.9,12288.0,7056.41,6607.52,91,2601,78.27,33.19,35.95,16.83,14.49,11.43
+off,explore,101.318,1442.5,4.81,541.4,12012.0,0,0,34,5778,115.36,27.04,50.16,0.0,0.0,0.0
+off,batch,41.501,446.1,4.6,3968.7,11786.0,20.13,5.91,2,2475,56.88,14.02,34.49,0.0,0.0,0.0
+on_repeat,explore,123.049,1806.6,5.14,699.0,12288.0,5287.56,2467.21,141,3291,158.26,66.1,51.18,28.48,26.92,19.42
+on_repeat,batch,55.509,648.3,5.58,1323.5,12288.0,6622.8,7316.54,84,1418,80.77,33.97,36.03,16.61,15.1,11.35

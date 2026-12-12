@@ -1,4 +1,4 @@
-# Confluence-series blade: extruded from Confluence item sprite projectile/zenith/lights_bane.
+# Confluence-series blade: extruded from Confluence item sprite sword/lights_bane_standalone.
 # Texture is Confluence's own file (not copied). Grip pivot: 0 0 0. Tip: -X.
 # Empty sheath by design. All native render groups included.
 g blade

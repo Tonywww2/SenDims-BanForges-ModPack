@@ -1,0 +1,4 @@
+centers,xz_radius,raw_offsets,unique_offsets,old_writes,new_writes,map_size,old_ms,new_ms,old_MiB,new_MiB,pairs_verified
+180,12,4632,3695,833760,49359,49360,11.29,3.54,4.13,4.38,7
+180,40,4632,3695,833760,218631,218632,32.03,17.91,17.00,17.25,7
+180,80,4632,3695,833760,468821,413276,45.65,41.18,33.46,33.71,7

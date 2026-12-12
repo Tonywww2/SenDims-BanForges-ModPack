@@ -1,0 +1,76 @@
+{
+  "title": {
+    "zh_cn": "特殊行动与幻影剑",
+    "en_us": "Special moves and summoned swords"
+  },
+  "player_open": true,
+  "steps": [
+    {
+      "id": "blade",
+      "text": {
+        "zh_cn": "主手拿起拔刀剑，找一块空地练习。",
+        "en_us": "Hold a SlashBlade in your main hand and find room to practice."
+      },
+      "done": {
+        "type": "custom",
+        "name": "sdbf:blade"
+      },
+      "anchor": "hud:crosshair"
+    },
+    {
+      "id": "move",
+      "text": {
+        "zh_cn": "朝任一方向移动时按 {bind:key.slashblade.special_move} 闪避。无敌瞬间避开伤害可恢复行动力。　按 → 继续",
+        "en_us": "Move and press {bind:key.slashblade.special_move} to dodge. Avoiding a hit during invulnerability restores AP.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "blink",
+      "text": {
+        "zh_cn": "前进、潜行并按 {bind:key.slashblade.special_move}。锁定时移动到目标前上方，未锁定时跃起。　按 → 继续",
+        "en_us": "Move forward, sneak and press {bind:key.slashblade.special_move}. Warp above a locked target, or leap without one.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "sword",
+      "text": {
+        "zh_cn": "准备有力量附魔和耀魂值的刀。点按 {bind:key.slashblade.summon_blade} 发射单剑，长按召唤圆阵。　按 → 继续",
+        "en_us": "Use a blade with Power and proud souls. Tap {bind:key.slashblade.summon_blade} for a sword or hold for a ring.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "rush",
+      "text": {
+        "zh_cn": "潜行前进并长按幻影剑，松开射出急袭。潜行后退并长按，则在锁定目标周围形成剑环。　按 → 继续",
+        "en_us": "Sneak forward and hold the sword key. Release for a barrage. Sneak backward and hold for a ring around the target.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    },
+    {
+      "id": "rain",
+      "text": {
+        "zh_cn": "先潜行后退，再潜行前进并长按幻影剑。五月雨会落在锁定目标上方，未锁定时落在前方。　按 → 继续",
+        "en_us": "Sneak back, then sneak forward and hold the sword key. The rain falls over the target or ahead if unlocked.  → Next"
+      },
+      "done": {
+        "type": "key",
+        "key": "key.keyboard.right"
+      }
+    }
+  ]
+}
