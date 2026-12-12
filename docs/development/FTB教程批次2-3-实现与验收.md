@@ -11,8 +11,8 @@
 
 ### 使用与部署
 
-1. 客户端和服务端都放入 `mods/sdbf_tutorials-1.0.0.jar`，并保留已含批次 0、1 的 SenDims 主模组。两端都需要重启。扩展用独立的反馈通道转发招架和 SA 事件。
-2. 服务端或单人实例需要 `kubejs/data/sdbf/sdbf_guides/` 和相应的 12 份 FTB 章节。客户端还要同步 `kubejs/assets/sdbf_guide/` 的两个平台模板与翻译。完整目录见[任务 ID、旧正文和实际命令](./FTB教程批次2-3-入口基线.json)。
+1. 客户端和服务端都使用已合并教程的 SenDims 主模组，移除旧独立教程模组，完整重启两端。
+2. 保留对应的 12 份 FTB 章节。教程定义、平台模板和翻译均由 SenDims 提供。任务原文和入口记录见[批次基线](./FTB教程批次2-3-入口基线.json)。
 3. 从原节点末尾点击「演示」或「实操」。带「→」的步骤允许用右方向键确认。成功事件只在首次正常练习时由服务端反馈，回放时可自行核对。Delete 默认跳过整份引导。使用普通玩家 `/sdbfguide open` 重看，不要用管理命令重置进度。
 4. 两个跳过任务均未迁移。开局拿锤与水晶共振发电机的单网限制已并入其他步骤。原 FTB 正文、图片和动图在全量切换前原样保留。
 
@@ -25,14 +25,7 @@
 
 ### 技术交接
 
-扩展源文件在 [docs/tools/sdbf_tutorials](../tools/sdbf_tutorials/)。本次未修改外部 SenDims 源码或覆盖原 JAR。先用 JDK 17 和已完成构建的 SenDims 工作目录准备好依赖、Ponder API 和重映射配置。以下命令从整合包根目录运行。仅改教程 JSON 时无需构建 Java。
-
-```powershell
-python docs/tools/sdbf_tutorials/scenes.py
-python docs/tools/sdbf_tutorials/build.py $SenDimsSource --jdk $env:JAVA_HOME
-```
-
-`scenes.py` 需要 Python 的 nbtlib，生成分镜、双语翻译、结构及旧平台的资源覆盖。`build.py` 使用 SenDims 构建目录中的类、ForgeGradle 依赖清单和重映射文件，并读取实例的 FTB Library 与 AE2。构建完成后替换本扩展 JAR。数据定义直接维护在整合包中。
+使用 SenDims 内置引导网络传递招架和 SA 反馈。完整构建方式见[合并说明](./FTB教程自动触发入口设计.md)，实操与自动触发见[测试清单](./FTB教程全量测试清单.html)。
 
 ### 验收记录
 
