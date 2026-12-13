@@ -3,7 +3,7 @@ loaderVersion="[47,48)"
 license="All Rights Reserved"
 [[mods]]
 modId="sdbf_relics"
-version="1.0.0"
+version="1.1.0"
 displayName="SDBF | Relics"
 description="Terrain-aware placement for the abandoned settlements of SenDimsBanForges."
 [[dependencies.sdbf_relics]]

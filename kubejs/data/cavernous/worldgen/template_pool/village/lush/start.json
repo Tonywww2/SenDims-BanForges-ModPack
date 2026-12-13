@@ -5,7 +5,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "cavernous:village/lush/center_ruin",
+        "location": "sdbf:relics/ii/caves/village/lush/center_ruin",
         "projection": "rigid",
         "processors": "cavernous:lush_village"
       }
@@ -14,7 +14,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "cavernous:village/lush/center_well",
+        "location": "sdbf:relics/ii/caves/village/lush/center_well",
         "projection": "rigid",
         "processors": "cavernous:lush_village"
       }

@@ -2,12 +2,29 @@
   "type": "sdbf_relics:site",
   "site": "tree",
   "deck": [
-    22,
+    26,
     1,
-    16
+    25
   ],
   "templates": [
-    "sdbf:relics/data"
+    "sdbf:relics/ii/data"
+  ],
+  "ties": [
+    [
+      0,
+      11,
+      0
+    ]
+  ],
+  "buffers": [
+    {
+      "set": "sdbf:world_tree/water",
+      "radius": 3
+    },
+    {
+      "set": "sdbf:world_tree/land",
+      "radius": 2
+    }
   ],
   "step": "top_layer_modification",
   "biomes": "#sdbf:world_tree_sea",

@@ -4,10 +4,10 @@
   "deck": [
     12,
     0,
-    10
+    12
   ],
   "templates": [
-    "sdbf:deep_realm_1/knuckle_trap"
+    "sdbf:relics/ii/legacy/knuckle_trap"
   ],
   "biomes": [
     "sdbf:deep_realm_1/molten_caves",

@@ -6,7 +6,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "cavernous:dungeon/main_room_zombie",
+        "location": "sdbf:relics/ii/caves/dungeon/main_room_zombie",
         "projection": "rigid",
         "processors": "cavernous:dungeon"
       }
@@ -15,7 +15,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "cavernous:dungeon/main_room_skeleton",
+        "location": "sdbf:relics/ii/caves/dungeon/main_room_skeleton",
         "projection": "rigid",
         "processors": "cavernous:dungeon"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "cavernous:dungeon/main_room_spider",
+        "location": "sdbf:relics/ii/caves/dungeon/main_room_spider",
         "projection": "rigid",
         "processors": "cavernous:dungeon"
       }

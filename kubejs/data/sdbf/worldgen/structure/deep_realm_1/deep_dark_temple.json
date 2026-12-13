@@ -3,19 +3,50 @@
   "site": "deep_roof",
   "deck": [
     21,
-    0,
+    7,
     21
   ],
   "templates": [
-    "sdbf:deep_realm_1/deep_dark_temple"
+    "sdbf:relics/ii/legacy/deep_dark_temple"
   ],
   "biomes": [
     "sdbf:deep_realm_1/deep_dark",
     "sdbf:deep_realm_1/deeprock_caverns",
-    "sdbf:deep_realm_1/amethyst_caves",
-    "regions_unexplored:ancient_delta"
+    "sdbf:deep_realm_1/amethyst_caves"
   ],
   "step": "top_layer_modification",
   "spawn_overrides": {},
-  "terrain_adaptation": "none"
+  "terrain_adaptation": "none",
+  "ties": [
+    [
+      -13,
+      24,
+      -13
+    ],
+    [
+      -13,
+      24,
+      13
+    ],
+    [
+      0,
+      24,
+      0
+    ],
+    [
+      13,
+      24,
+      -13
+    ],
+    [
+      13,
+      24,
+      13
+    ],
+    [
+      0,
+      -7,
+      0
+    ]
+  ]
 }

@@ -3,16 +3,38 @@
   "site": "deep_cave",
   "deck": [
     10,
-    0,
-    10
+    1,
+    11
   ],
   "templates": [
-    "sdbf:deep_realm_1/amethyst_altar"
+    "sdbf:relics/ii/legacy/amethyst_altar"
   ],
   "biomes": [
     "sdbf:deep_realm_1/amethyst_caves"
   ],
   "step": "top_layer_modification",
   "spawn_overrides": {},
-  "terrain_adaptation": "none"
+  "terrain_adaptation": "none",
+  "ties": [
+    [
+      -8,
+      -1,
+      -9
+    ],
+    [
+      -8,
+      -1,
+      6
+    ],
+    [
+      7,
+      -1,
+      -9
+    ],
+    [
+      7,
+      -1,
+      6
+    ]
+  ]
 }

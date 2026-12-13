@@ -44,7 +44,7 @@ def housing(m,x,y,z,levels,trim,doors,kind):
     for i in range(levels):
         f=y+6*i
         B(x-14,f,z-11,x+14,f,z+11,FLOOR)
-        if not i:B(x-13,f+1,z-10,x+13,f+5,z+10,'air')
+        B(x-13,f+1,z-10,x+13,f+5,z+10,'air')
         for s in (-1,1):
             for k in range(-14,15):
                 u,v=x+k,z+s*11
@@ -96,6 +96,29 @@ def housing(m,x,y,z,levels,trim,doors,kind):
             B(x-3+j,f+1+j,z,x-3+j,f+1+j,z+1,'polished_andesite_stairs',facing='east')
             B(x-3+j,f+1+j,z-1,x-3+j,f+2+j,z-1,GLASS)
         for u in (-5,5):P(x+u,f+5,z,SEA)
+    # A separate escape shaft along the windows, clear of the central stair and all suites.
+    m.ladder(x+10,y+1,z-1,roof-6)
+    for i in range(levels):
+        f=y+6*i
+        P(x+10,f+(4 if i<levels-1 else 6),z,SEA)
+        P(x+9,f,z-1,STRIPE)
+        # Wayfinding survives on the emergency cabinets, even in the unlit wings.
+        for side in (-1,1):
+            B(x+side*4,f+1,z+3,x+side*4,f+4,z+3,trim)
+            for q in range(i+1):P(x+side*4,f+1+q,z+3,WHITE)
+            P(x+side*5,f+4,z+3,trim)
+    # Not every rooftop was stripped, and the remaining collector racks are different on each block.
+    if x<0 and z<0:
+        B(x-10,roof+2,z-7,x-5,roof+2,z-4,'air')
+        B(x-10,roof+1,z-7,x-5,roof+1,z-7,RUST)
+        B(x-9,roof+2,z-5,x-6,roof+2,z-5,STEEL)
+        P(x-6,roof+3,z-5,'red_stained_glass')
+    if x>0 and z>0:
+        B(x,roof+1,z-4,x,roof+7,z-4,PIPE)
+        B(x-2,roof+5,z-4,x+2,roof+5,z-4,STEEL)
+        P(x,roof+8,z-4,SEA)
+        B(x+6,roof+2,z+2,x+9,roof+2,z+3,'air')
+        B(x+6,roof+1,z+2,x+9,roof+1,z+3,RUST)
     m.loot(x-10,roof-5,z+5,kind)
 
 def dining(m,x,y,z):
@@ -140,12 +163,23 @@ def hall(m,x,z,trim,job,kind):
         for i in (-1,1):
             u=x+8*i
             if i<0:
-                B(u-5,1,z-10,u+5,4,z-10,DARK)
+                # An unmarked slate with a chalk ledge, flanked by two specimen cases.
+                B(u-3,1,z-10,u+3,1,z-10,'spruce_planks')
+                B(u-3,2,z-10,u+3,4,z-10,DARK)
+                B(u-3,5,z-10,u+3,5,z-10,'spruce_slab',type='bottom')
+                for side in (-1,1):
+                    B(u+5*side,1,z-10,u+5*side,4,z-10,'bookshelf')
+                    B(u+4*side,1,z-10,u+4*side,4,z-10,'stripped_spruce_log')
+                    B(u+4*side,5,z-10,u+5*side,5,z-10,'spruce_slab',type='bottom')
+                    P(u+5*side,1,z-9,STEEL)
+                    P(u+5*side,2,z-9,'ad_astra:moon_stone' if side<0 else 'calcite')
+                    P(u+5*side,3,z-9,GLASS)
+                B(u-1,1,z-9,u+1,1,z-9,'spruce_slab',type='top')
                 for k in range(-7,10,4):
                     for dx in (-3,0,3):
                         B(u+dx-1,1,z+k,u+dx,1,z+k,'spruce_slab',type='top')
                         P(u+dx,1,z+k+1,'spruce_stairs',facing='south')
-                P(u-2,1,z-9,'lectern')
+                P(u-2,1,z-9,'lectern',facing='south')
             else:
                 B(u-5,1,z-9,u-5,5,z+9,PANEL)
                 B(u-5,1,z-1,u-5,3,z+1,'air')
@@ -506,6 +540,30 @@ def extend_module(src,dest):
     if 'ruined' in src.stem:
         P(2,6,3,'cobweb')
         B(8,2,7,8,2,9,RUST)
+    # Ports and pressure walls stay fixed. The two aisles loop around separate sleeping and duty bays.
+    for x in (3,13):
+        B(x,2,7,x,2,11,trim)
+        P(x,2,9,LAMP)
+        B(x-1,7,9,x+1,7,9,STEEL)
+        P(x,7,9,SEA)
+        for z in (3,6):
+            side=1 if x==3 else 15
+            B(side,4,z,side,6,z,PANEL)
+    for z in (4,5):
+        B(8,7,z,8,7,z,trim)
+    for x in (6,10):
+        B(x,6,9,x,7,9,STEEL)
+        P(x,5,9,LAMP)
+    B(6,6,9,10,6,9,trim)
+    if src.stem.endswith('ruined0'):
+        B(6,3,7,7,3,7,RUST)
+        P(6,4,7,'cobweb')
+        P(3,7,9,RUST)
+    elif src.stem.endswith('ruined1'):
+        B(10,3,8,11,3,8,RUST)
+        B(11,4,8,11,5,8,'chain')
+        P(13,7,9,RUST)
+        P(14,5,8,'cobweb')
     # Reuse all original NBT, including the block entities, sensors, pipe modes and jigsaw names.
     for row in t['blocks']:row['pos'][2]=I(int(row['pos'][2])+10)
     t['size'][2]=I(29)
@@ -517,6 +575,7 @@ def extend_module(src,dest):
             pal[key]=I(len(t['palette']))
             t['palette'].append(state(*key))
         rows[pos]=C(pos=L[I](pos),state=pal[key])
+        if pos in m.nbt:rows[pos]['nbt']=m.nbt[pos]
     t['blocks']=L[C](list(rows.values()))
     save(dest,t)
 
@@ -531,7 +590,7 @@ def expand_belt():
                 if 'location' not in element:continue
                 name=element['location'].rsplit('/',1)[1]
                 key=f'asteroid_belt/{group}/{name}'
-                enlarged=f'asteroid_belt/{group}/expanded/{name}'
+                enlarged=f'asteroid_belt/{group}/ii/{name}'
                 if key not in cache:
                     extend_module(DATA/f'structures/{key}.nbt',DATA/f'structures/{enlarged}.nbt')
                     cache.add(key)
@@ -574,7 +633,7 @@ def neighbourhood(m,x,z,job):
                 B(x+i*4,1,z+j,x+i*7,2,z+j,'bookshelf')
                 B(x+i*4,3,z+j,x+i*7,3,z+j,'spruce_slab')
             m.bench(x+i*5,1,z-5)
-        P(x,1,z+5,'lectern')
+        P(x,1,z+5,'lectern',facing='north')
 
 def annexes(m,kind,a,b):
     B,P=m.box,m.put
@@ -608,4 +667,3 @@ def annexes(m,kind,a,b):
                 m.disk(u,11+h,v,5-h//2,'light_blue_stained_glass',max(0,4-h//2))
             m.disk(u,18,v,2,STEEL)
             P(u,19,v,SEA)
-

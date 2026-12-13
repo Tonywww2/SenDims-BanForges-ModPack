@@ -7,7 +7,40 @@
     11
   ],
   "templates": [
-    "sdbf:relics/winch"
+    "sdbf:relics/ii/winch"
+  ],
+  "ties": [
+    [
+      -5,
+      -4,
+      -4
+    ],
+    [
+      -5,
+      -4,
+      4
+    ],
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      5,
+      -4,
+      -4
+    ],
+    [
+      5,
+      -4,
+      4
+    ]
+  ],
+  "buffers": [
+    {
+      "set": "sdbf:asteroid_bases",
+      "radius": 4
+    }
   ],
   "step": "top_layer_modification",
   "biomes": "#sdbf:has_structure/asteroid_bases",

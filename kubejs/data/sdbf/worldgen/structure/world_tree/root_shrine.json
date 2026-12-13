@@ -2,9 +2,9 @@
   "type": "slashblade_sendims:world_tree_small",
   "kind": "shrine",
   "templates": [
-    "sdbf:world_tree/root_shrine/intact",
-    "sdbf:world_tree/root_shrine/ruined",
-    "sdbf:world_tree/root_shrine/overgrown"
+    "sdbf:world_tree/root_shrine/ii/intact",
+    "sdbf:world_tree/root_shrine/ii/ruined",
+    "sdbf:world_tree/root_shrine/ii/overgrown"
   ],
   "anchor": [
     8,

@@ -2,12 +2,34 @@
   "type": "sdbf_relics:site",
   "site": "surface",
   "deck": [
-    16,
+    27,
     1,
-    13
+    16
   ],
   "templates": [
-    "sdbf:relics/mill"
+    "sdbf:relics/ii/mill"
+  ],
+  "ties": [
+    [
+      -8,
+      8,
+      18
+    ],
+    [
+      -8,
+      8,
+      25
+    ],
+    [
+      8,
+      8,
+      18
+    ],
+    [
+      8,
+      8,
+      25
+    ]
   ],
   "step": "top_layer_modification",
   "biomes": [

@@ -177,7 +177,7 @@ def dockyard(plant):
 def courtyard():
     m=shrine('menril')
     B,P=m.box,m.put
-    # Three processional courts on piers, two side libraries, a bronze bell pavilion and a pagoda.
+    # Three processional courts on piers, two side libraries, a waterside pavilion and a pagoda.
     for sign in [-1,1]:
         for x,z in [(sign*50,0),(0,sign*52)]:
             m.platform(x,0,z,16,16,BLUE)
@@ -192,7 +192,8 @@ def courtyard():
                 for i in [-1,1]:
                     B(x+12*k,1,z+i*12,x+12*k,1,z+i*4,WOOD)
                     B(x+12*k,1,z+i*12,x+4*k,1,z+i*12,WOOD)
-            for level in range(4 if z<0 else 2 if x else 1):
+            levels=4 if z<0 else 2 if x else 1
+            for level in range(levels):
                 y=1+level*9
                 w=10-level
                 B(x-w,y-1,z-w,x+w,y-1,z+w,WOOD)
@@ -202,11 +203,15 @@ def courtyard():
                         P(x+u,y+4,z+v,LAMP)
                     if x:B(x+i*(w-1),y,z+j*4,x+i*(w-1),y+2,z+j*(w-1),'bookshelf')
                 m.edge(x-w,y+5,z-w,x+w,y+5,z+w,BLUE)
-                for inc in range(4):
+                # The next storey's floor lies at y + 8. A full roof cap above that
+                # would cover its climbing exit, inlaid lamps and the upper landing.
+                top=level+1==levels
+                for inc in range(4 if top else 3):
                     r=w+2-2*inc
                     B(x-r,y+6+inc,z-r,x+r,y+6+inc,z+r,'dark_prismarine')
                     m.edge(x-r,y+6+inc,z-r,x+r,y+6+inc,z+r,BLUE)
-                    for i,j in POINTS:P(x+r*i,y+7+inc,z+r*j,BLUE)
+                    if top or inc<2:
+                        for i,j in POINTS:P(x+r*i,y+7+inc,z+r*j,BLUE)
                 if level:m.ladder(x+2,y-9,z-2,y-1)
                 if not level and z<0:
                     m.loot(x-4,y,z-5,'menril')
@@ -256,5 +261,3 @@ def emit(m,name):
         wings.append(dict(id='sdbf:'+path,offset=[a-b for a,b in zip(origin,off)]))
     # Keep exact bounds even if the centre tile has no pier or footing.
     return origin,size,dict(bounds=[size[0],hi[1]+1+origin[1],size[2]],wings=wings)
-
-

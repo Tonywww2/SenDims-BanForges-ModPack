@@ -20,12 +20,13 @@ public final class Relics {
     static final RegistryObject<StructureType<Relic>> SITE = TYPES.register("site", () -> () -> Relic.CODEC);
     static final RegistryObject<StructurePieceType> PIECE = PIECES.register("ruin", () -> Ruin::new);
     private static final ResourceKey<NoiseGeneratorSettings> DEEP = ResourceKey.create(Registries.NOISE_SETTINGS,
-        new ResourceLocation("sdbf:deep_realm_level_1"));
+        ResourceLocation.fromNamespaceAndPath("sdbf","deep_realm_level_1"));
 
     public Relics() {
         var bus = FMLJavaModLoadingContext.get().getModEventBus();
         TYPES.register(bus);
         PIECES.register(bus);
+        net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(AisleClearance::onLoad);
     }
 
     public static boolean deepOne(Structure.GenerationContext c) {

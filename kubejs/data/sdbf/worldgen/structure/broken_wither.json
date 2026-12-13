@@ -2,12 +2,12 @@
   "type": "sdbf_relics:site",
   "site": "deep_cave",
   "deck": [
-    2,
-    0,
+    3,
+    1,
     5
   ],
   "templates": [
-    "sdbf:broken_wither"
+    "sdbf:relics/ii/legacy/broken_wither"
   ],
   "biomes": [
     "sdbf:deep_realm_1/amethyst_caves",
@@ -30,5 +30,17 @@
   ],
   "step": "top_layer_modification",
   "spawn_overrides": {},
-  "terrain_adaptation": "none"
+  "terrain_adaptation": "none",
+  "ties": [
+    [
+      -3,
+      -1,
+      -4
+    ],
+    [
+      3,
+      -1,
+      -4
+    ]
+  ]
 }

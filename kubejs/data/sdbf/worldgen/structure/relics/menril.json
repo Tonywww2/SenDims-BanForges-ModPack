@@ -7,16 +7,16 @@
     20
   ],
   "templates": [
-    "sdbf:relics/menril"
+    "sdbf:relics/ii/menril"
   ],
   "bounds": [
     133,
     46,
-    137
+    142
   ],
   "wings": [
     {
-      "id": "sdbf:relics/menril_parts/2_4",
+      "id": "sdbf:relics/ii/menril_parts/2_4",
       "offset": [
         -46,
         0,
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/3_3",
+      "id": "sdbf:relics/ii/menril_parts/3_3",
       "offset": [
         -34,
         0,
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/3_4",
+      "id": "sdbf:relics/ii/menril_parts/3_4",
       "offset": [
         -40,
         0,
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/3_5",
+      "id": "sdbf:relics/ii/menril_parts/3_5",
       "offset": [
         -34,
         0,
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/4_2",
+      "id": "sdbf:relics/ii/menril_parts/4_2",
       "offset": [
         4,
         0,
@@ -56,7 +56,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/4_3",
+      "id": "sdbf:relics/ii/menril_parts/4_3",
       "offset": [
         0,
         0,
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/4_5",
+      "id": "sdbf:relics/ii/menril_parts/4_5",
       "offset": [
         0,
         0,
@@ -72,15 +72,15 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/4_6",
+      "id": "sdbf:relics/ii/menril_parts/4_6",
       "offset": [
         4,
-        0,
+        -1,
         80
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/5_3",
+      "id": "sdbf:relics/ii/menril_parts/5_3",
       "offset": [
         40,
         0,
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/5_4",
+      "id": "sdbf:relics/ii/menril_parts/5_4",
       "offset": [
         40,
         0,
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/5_5",
+      "id": "sdbf:relics/ii/menril_parts/5_5",
       "offset": [
         40,
         0,
@@ -104,13 +104,40 @@
       ]
     },
     {
-      "id": "sdbf:relics/menril_parts/6_4",
+      "id": "sdbf:relics/ii/menril_parts/6_4",
       "offset": [
         80,
         0,
         4
       ]
     }
+  ],
+  "ties": [
+    [
+      0,
+      44,
+      -52
+    ],
+    [
+      -50,
+      19,
+      0
+    ],
+    [
+      50,
+      19,
+      0
+    ],
+    [
+      0,
+      18,
+      -12
+    ],
+    [
+      0,
+      11,
+      52
+    ]
   ],
   "step": "top_layer_modification",
   "biomes": "#sdbf:world_tree_sea",

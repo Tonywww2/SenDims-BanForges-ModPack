@@ -7,64 +7,64 @@
     20
   ],
   "templates": [
-    "sdbf:relics/moon_port"
+    "sdbf:relics/ii/moon_port"
   ],
   "bounds": [
-    233,
+    239,
     34,
-    185
+    201
   ],
   "wings": [
     {
-      "id": "sdbf:relics/moon_port_parts/1_2",
+      "id": "sdbf:relics/ii/moon_port_parts/1_2",
       "offset": [
-        -96,
+        -99,
         1,
-        -70
+        -73
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/1_3",
+      "id": "sdbf:relics/ii/moon_port_parts/1_3",
       "offset": [
-        -96,
-        1,
-        -40
-      ]
-    },
-    {
-      "id": "sdbf:relics/moon_port_parts/1_4",
-      "offset": [
-        -96,
-        1,
-        0
-      ]
-    },
-    {
-      "id": "sdbf:relics/moon_port_parts/1_5",
-      "offset": [
-        -96,
-        1,
-        40
-      ]
-    },
-    {
-      "id": "sdbf:relics/moon_port_parts/2_2",
-      "offset": [
-        -80,
-        1,
-        -70
-      ]
-    },
-    {
-      "id": "sdbf:relics/moon_port_parts/2_3",
-      "offset": [
-        -80,
+        -99,
         1,
         -40
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/2_4",
+      "id": "sdbf:relics/ii/moon_port_parts/1_4",
+      "offset": [
+        -99,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/moon_port_parts/1_5",
+      "offset": [
+        -99,
+        1,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/moon_port_parts/2_2",
+      "offset": [
+        -80,
+        1,
+        -73
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/moon_port_parts/2_3",
+      "offset": [
+        -80,
+        1,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/moon_port_parts/2_4",
       "offset": [
         -80,
         1,
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/2_5",
+      "id": "sdbf:relics/ii/moon_port_parts/2_5",
       "offset": [
         -80,
         1,
@@ -80,15 +80,15 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/3_2",
+      "id": "sdbf:relics/ii/moon_port_parts/3_2",
       "offset": [
         -40,
         1,
-        -70
+        -73
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/3_3",
+      "id": "sdbf:relics/ii/moon_port_parts/3_3",
       "offset": [
         -40,
         0,
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/3_4",
+      "id": "sdbf:relics/ii/moon_port_parts/3_4",
       "offset": [
         -40,
         0,
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/3_5",
+      "id": "sdbf:relics/ii/moon_port_parts/3_5",
       "offset": [
         -40,
         0,
@@ -112,23 +112,23 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/3_6",
+      "id": "sdbf:relics/ii/moon_port_parts/3_6",
       "offset": [
-        -36,
+        -39,
         1,
         80
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/4_2",
+      "id": "sdbf:relics/ii/moon_port_parts/4_2",
       "offset": [
         0,
         1,
-        -70
+        -73
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/4_3",
+      "id": "sdbf:relics/ii/moon_port_parts/4_3",
       "offset": [
         0,
         0,
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/4_5",
+      "id": "sdbf:relics/ii/moon_port_parts/4_5",
       "offset": [
         0,
         0,
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/4_6",
+      "id": "sdbf:relics/ii/moon_port_parts/4_6",
       "offset": [
         0,
         1,
@@ -152,15 +152,23 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/5_2",
+      "id": "sdbf:relics/ii/moon_port_parts/4_7",
       "offset": [
-        40,
-        1,
-        -70
+        17,
+        2,
+        120
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/5_3",
+      "id": "sdbf:relics/ii/moon_port_parts/5_2",
+      "offset": [
+        40,
+        1,
+        -73
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/moon_port_parts/5_3",
       "offset": [
         40,
         0,
@@ -168,7 +176,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/5_4",
+      "id": "sdbf:relics/ii/moon_port_parts/5_4",
       "offset": [
         40,
         0,
@@ -176,7 +184,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/5_5",
+      "id": "sdbf:relics/ii/moon_port_parts/5_5",
       "offset": [
         40,
         0,
@@ -184,7 +192,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/5_6",
+      "id": "sdbf:relics/ii/moon_port_parts/5_6",
       "offset": [
         40,
         1,
@@ -192,15 +200,15 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/6_2",
+      "id": "sdbf:relics/ii/moon_port_parts/6_2",
       "offset": [
         80,
         1,
-        -70
+        -73
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/6_3",
+      "id": "sdbf:relics/ii/moon_port_parts/6_3",
       "offset": [
         80,
         1,
@@ -208,7 +216,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/6_4",
+      "id": "sdbf:relics/ii/moon_port_parts/6_4",
       "offset": [
         80,
         1,
@@ -216,7 +224,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/6_5",
+      "id": "sdbf:relics/ii/moon_port_parts/6_5",
       "offset": [
         80,
         1,
@@ -224,15 +232,15 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/7_2",
+      "id": "sdbf:relics/ii/moon_port_parts/7_2",
       "offset": [
         120,
         1,
-        -70
+        -73
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/7_3",
+      "id": "sdbf:relics/ii/moon_port_parts/7_3",
       "offset": [
         120,
         1,
@@ -240,7 +248,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/7_4",
+      "id": "sdbf:relics/ii/moon_port_parts/7_4",
       "offset": [
         120,
         1,
@@ -248,12 +256,58 @@
       ]
     },
     {
-      "id": "sdbf:relics/moon_port_parts/7_5",
+      "id": "sdbf:relics/ii/moon_port_parts/7_5",
       "offset": [
         120,
         1,
         40
       ]
+    }
+  ],
+  "ties": [
+    [
+      0,
+      13,
+      95
+    ],
+    [
+      0,
+      13,
+      107
+    ],
+    [
+      -92,
+      10,
+      45
+    ],
+    [
+      -92,
+      10,
+      54
+    ],
+    [
+      92,
+      10,
+      45
+    ],
+    [
+      92,
+      10,
+      54
+    ]
+  ],
+  "buffers": [
+    {
+      "set": "ad_astra:lunar_tower",
+      "radius": 8
+    },
+    {
+      "set": "ad_astra:moon_dungeon",
+      "radius": 8
+    },
+    {
+      "set": "ad_astra:lunarian_village",
+      "radius": 8
     }
   ],
   "step": "top_layer_modification",

@@ -7,7 +7,7 @@
     20
   ],
   "templates": [
-    "sdbf:relics/reactor"
+    "sdbf:relics/ii/reactor"
   ],
   "bounds": [
     119,
@@ -16,7 +16,7 @@
   ],
   "wings": [
     {
-      "id": "sdbf:relics/reactor_parts/3_3",
+      "id": "sdbf:relics/ii/reactor_parts/3_3",
       "offset": [
         -6,
         68,
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/reactor_parts/3_4",
+      "id": "sdbf:relics/ii/reactor_parts/3_4",
       "offset": [
         -39,
         0,
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/reactor_parts/3_5",
+      "id": "sdbf:relics/ii/reactor_parts/3_5",
       "offset": [
         -6,
         68,
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/reactor_parts/4_3",
+      "id": "sdbf:relics/ii/reactor_parts/4_3",
       "offset": [
         0,
         37,
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/reactor_parts/4_5",
+      "id": "sdbf:relics/ii/reactor_parts/4_5",
       "offset": [
         0,
         37,
@@ -56,7 +56,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/reactor_parts/5_3",
+      "id": "sdbf:relics/ii/reactor_parts/5_3",
       "offset": [
         40,
         68,
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/reactor_parts/5_4",
+      "id": "sdbf:relics/ii/reactor_parts/5_4",
       "offset": [
         40,
         0,
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/reactor_parts/5_5",
+      "id": "sdbf:relics/ii/reactor_parts/5_5",
       "offset": [
         40,
         68,

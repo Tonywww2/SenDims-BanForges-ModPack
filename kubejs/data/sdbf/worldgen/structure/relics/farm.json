@@ -7,125 +7,161 @@
     20
   ],
   "templates": [
-    "sdbf:relics/colony/farm"
+    "sdbf:relics/ii/farm"
   ],
   "bounds": [
-    135,
+    141,
     21,
-    93
+    99
   ],
   "wings": [
     {
-      "id": "sdbf:relics/colony/farm_parts/2_3",
+      "id": "sdbf:relics/ii/farm_parts/2_3",
       "offset": [
-        -47,
+        -50,
         0,
-        -26
+        -29
       ]
     },
     {
-      "id": "sdbf:relics/colony/farm_parts/2_4",
+      "id": "sdbf:relics/ii/farm_parts/2_4",
       "offset": [
-        -47,
+        -50,
         0,
         0
       ]
     },
     {
-      "id": "sdbf:relics/colony/farm_parts/2_5",
+      "id": "sdbf:relics/ii/farm_parts/2_5",
       "offset": [
-        -47,
+        -50,
         0,
         40
       ]
     },
     {
-      "id": "sdbf:relics/colony/farm_parts/3_3",
+      "id": "sdbf:relics/ii/farm_parts/3_3",
       "offset": [
         -40,
         0,
-        -26
+        -29
       ]
     },
     {
-      "id": "sdbf:relics/colony/farm_parts/3_4",
-      "offset": [
-        -40,
-        -10,
-        0
-      ]
-    },
-    {
-      "id": "sdbf:relics/colony/farm_parts/3_5",
+      "id": "sdbf:relics/ii/farm_parts/3_4",
       "offset": [
         -40,
         0,
-        40
-      ]
-    },
-    {
-      "id": "sdbf:relics/colony/farm_parts/4_3",
-      "offset": [
-        0,
-        0,
-        -24
-      ]
-    },
-    {
-      "id": "sdbf:relics/colony/farm_parts/4_5",
-      "offset": [
-        0,
-        0,
-        40
-      ]
-    },
-    {
-      "id": "sdbf:relics/colony/farm_parts/5_3",
-      "offset": [
-        40,
-        0,
-        -26
-      ]
-    },
-    {
-      "id": "sdbf:relics/colony/farm_parts/5_4",
-      "offset": [
-        40,
-        -10,
         0
       ]
     },
     {
-      "id": "sdbf:relics/colony/farm_parts/5_5",
+      "id": "sdbf:relics/ii/farm_parts/3_5",
       "offset": [
-        40,
+        -40,
         0,
         40
       ]
     },
     {
-      "id": "sdbf:relics/colony/farm_parts/6_3",
+      "id": "sdbf:relics/ii/farm_parts/4_3",
       "offset": [
-        80,
         0,
-        -26
+        0,
+        -27
       ]
     },
     {
-      "id": "sdbf:relics/colony/farm_parts/6_4",
+      "id": "sdbf:relics/ii/farm_parts/4_5",
       "offset": [
-        80,
+        0,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/farm_parts/5_3",
+      "offset": [
+        40,
+        0,
+        -29
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/farm_parts/5_4",
+      "offset": [
+        40,
         0,
         0
       ]
     },
     {
-      "id": "sdbf:relics/colony/farm_parts/6_5",
+      "id": "sdbf:relics/ii/farm_parts/5_5",
+      "offset": [
+        40,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/farm_parts/6_3",
+      "offset": [
+        80,
+        0,
+        -29
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/farm_parts/6_4",
+      "offset": [
+        80,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/farm_parts/6_5",
       "offset": [
         80,
         0,
         40
       ]
+    }
+  ],
+  "ties": [
+    [
+      -54,
+      13,
+      4
+    ],
+    [
+      -54,
+      13,
+      16
+    ],
+    [
+      54,
+      13,
+      4
+    ],
+    [
+      54,
+      13,
+      16
+    ]
+  ],
+  "buffers": [
+    {
+      "set": "ad_astra:lunar_tower",
+      "radius": 5
+    },
+    {
+      "set": "ad_astra:moon_dungeon",
+      "radius": 6
+    },
+    {
+      "set": "ad_astra:lunarian_village",
+      "radius": 6
     }
   ],
   "step": "top_layer_modification",

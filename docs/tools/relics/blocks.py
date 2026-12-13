@@ -1,9 +1,10 @@
 """Sparse templates. Local X east, Z south. Y=0 is always the walking deck."""
 from pathlib import Path
-import json, gzip, io, itertools
+import json, gzip, io, itertools, os
 import nbtlib as n
 from nbtlib import Compound as C, String as S, Int as I, List as L
-ROOT=Path(__file__).resolve().parents[3]
+PROJECT=Path(__file__).resolve().parents[3]
+ROOT=Path(os.getenv('SDBF_RELICS_OUTPUT',str(PROJECT))).resolve()
 DATA=ROOT/'kubejs/data/sdbf'
 DOC=ROOT/'docs/relics'
 def ident(name):
@@ -15,6 +16,8 @@ def write(path,obj):
     path.write_text(json.dumps(obj,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
 def save(path,tag):
     path.parent.mkdir(exist_ok=True,parents=True)
+    if 'ii' in path.parts:
+        remove_signs(tag)
     buffer=io.BytesIO()
     tag.write(buffer)
     path.write_bytes(gzip.compress(buffer.getvalue(),compresslevel=6,mtime=0))
@@ -42,6 +45,23 @@ DARK='gray_concrete'
 HOUSING='light_gray_concrete'
 SEA='sea_lantern'
 POINTS=[(-1,-1),(-1,1),(1,-1),(1,1)]
+
+def remove_signs(tag):
+    """Only strip signs and boards from the generated copy. Preserve workshop and library data."""
+    removed=set()
+    for i,entry in enumerate(tag['palette']):
+        name=str(entry['Name']).partition(':')[2]
+        if not (name=='sign' or name.endswith('_sign') or
+                any(k in name.replace('_','') for k in ('signpost','blackboard','whiteboard','chalkboard','noticeboard'))):
+            continue
+        wet=entry.get('Properties',{}).get('waterlogged')=='true'
+        tag['palette'][i]=state('water' if wet else 'air',())
+        removed.add(i)
+    if not removed:return
+    for b in tag['blocks']:
+        if b['state'] in removed:
+            b.pop('nbt',None)
+
 class Model:
     def __init__(self):
         self.blocks={}
@@ -71,12 +91,24 @@ class Model:
         self.mark(x,y,z,'guard/'+ident(mob))
     def loot(self,x,y,z,name):
         self.put(x,y,z,'barrel',C(id=S('minecraft:barrel'),LootTable=S('sdbf:chests/relics/'+name)),facing='up')
+    def clear_lids(self):
+        # Missing cells keep the original terrain, even immediately above a cache.
+        for (x,y,z),tag in self.nbt.items():
+            if str(tag.get('LootTable','')).startswith('sdbf:chests/relics/') and (x,y+1,z) not in self.blocks:
+                self.put(x,y+1,z,'air')
     def bench(self,x,y,z,sign=1):
         self.box(x-1,y,z,x+1,y,z,STEEL)
-        self.put(x,y+1,z,'black_stained_glass')
-        self.put(x-sign,y+1,z,'daylight_detector')
+        self.put(x,y+1,z,'smooth_stone_slab',type='bottom')
+        self.put(x-sign,y+1,z,'light_gray_carpet')
         self.put(x+sign,y+1,z,'flower_pot')
         self.put(x,y,z+sign,'dark_oak_stairs',facing='south' if sign==1 else 'north')
+    def sampling_desk(self,x,y,z,face='south',drive=True):
+        """Put a blank workstation on a counter. CC assigns its own ID when used."""
+        computer='computercraft:computer_normal'
+        self.put(x,y,z,computer,C(id=S(computer),On=n.Byte(0)),facing=face,state='off')
+        if drive:
+            device='computercraft:disk_drive'
+            self.put(x+(-1 if face=='south' else 1),y,z,device,C(id=S(device)),facing=face,state='empty')
     def rails(self,x,y,z,X,Z):
         for i in span(x,X):
             for j in (z,Z):

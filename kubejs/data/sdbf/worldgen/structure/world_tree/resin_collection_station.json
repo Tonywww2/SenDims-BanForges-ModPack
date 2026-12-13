@@ -2,9 +2,9 @@
   "type": "slashblade_sendims:world_tree_small",
   "kind": "root",
   "templates": [
-    "sdbf:world_tree/resin_collection_station/intact",
-    "sdbf:world_tree/resin_collection_station/ruined",
-    "sdbf:world_tree/resin_collection_station/overgrown"
+    "sdbf:world_tree/resin_collection_station/ii/intact",
+    "sdbf:world_tree/resin_collection_station/ii/ruined",
+    "sdbf:world_tree/resin_collection_station/ii/overgrown"
   ],
   "anchor": [
     7,

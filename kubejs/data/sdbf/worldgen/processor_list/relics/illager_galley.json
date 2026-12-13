@@ -26,6 +26,19 @@
             "probability": 1.0
           },
           "output_state": {
+            "Name": "minecraft:yellow_wool"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:white_wool",
+            "probability": 0.91
+          },
+          "output_state": {
             "Name": "minecraft:green_wool"
           }
         }

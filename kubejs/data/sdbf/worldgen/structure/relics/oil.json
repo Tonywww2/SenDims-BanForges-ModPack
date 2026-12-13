@@ -2,12 +2,52 @@
   "type": "sdbf_relics:site",
   "site": "surface",
   "deck": [
-    19,
+    24,
     8,
-    14
+    28
   ],
   "templates": [
-    "sdbf:relics/oil"
+    "sdbf:relics/ii/oil"
+  ],
+  "ties": [
+    [
+      -8,
+      9,
+      -20
+    ],
+    [
+      -8,
+      9,
+      -28
+    ],
+    [
+      8,
+      9,
+      -20
+    ],
+    [
+      8,
+      9,
+      -28
+    ]
+  ],
+  "buffers": [
+    {
+      "set": "sdbf:relics/lunar_bases",
+      "radius": 6
+    },
+    {
+      "set": "ad_astra:lunar_tower",
+      "radius": 3
+    },
+    {
+      "set": "ad_astra:moon_dungeon",
+      "radius": 3
+    },
+    {
+      "set": "ad_astra:lunarian_village",
+      "radius": 4
+    }
   ],
   "step": "top_layer_modification",
   "biomes": [

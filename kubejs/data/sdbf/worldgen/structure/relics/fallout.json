@@ -3,28 +3,28 @@
   "site": "under",
   "deck": [
     20,
-    7,
+    8,
     20
   ],
   "templates": [
-    "sdbf:relics/colony/fallout"
+    "sdbf:relics/ii/fallout"
   ],
   "bounds": [
     95,
-    19,
+    20,
     55
   ],
   "wings": [
     {
-      "id": "sdbf:relics/colony/fallout_parts/3_3",
+      "id": "sdbf:relics/ii/fallout_parts/3_3",
       "offset": [
         -27,
-        2,
+        3,
         -7
       ]
     },
     {
-      "id": "sdbf:relics/colony/fallout_parts/3_4",
+      "id": "sdbf:relics/ii/fallout_parts/3_4",
       "offset": [
         -27,
         0,
@@ -32,39 +32,39 @@
       ]
     },
     {
-      "id": "sdbf:relics/colony/fallout_parts/3_5",
+      "id": "sdbf:relics/ii/fallout_parts/3_5",
       "offset": [
         -27,
-        1,
+        2,
         40
       ]
     },
     {
-      "id": "sdbf:relics/colony/fallout_parts/4_3",
+      "id": "sdbf:relics/ii/fallout_parts/4_3",
       "offset": [
         0,
-        7,
+        8,
         -7
       ]
     },
     {
-      "id": "sdbf:relics/colony/fallout_parts/4_5",
+      "id": "sdbf:relics/ii/fallout_parts/4_5",
       "offset": [
         0,
-        7,
+        8,
         40
       ]
     },
     {
-      "id": "sdbf:relics/colony/fallout_parts/5_3",
+      "id": "sdbf:relics/ii/fallout_parts/5_3",
       "offset": [
         40,
-        2,
+        3,
         -7
       ]
     },
     {
-      "id": "sdbf:relics/colony/fallout_parts/5_4",
+      "id": "sdbf:relics/ii/fallout_parts/5_4",
       "offset": [
         40,
         0,
@@ -72,13 +72,170 @@
       ]
     },
     {
-      "id": "sdbf:relics/colony/fallout_parts/5_5",
+      "id": "sdbf:relics/ii/fallout_parts/5_5",
       "offset": [
         40,
-        1,
+        2,
         40
       ]
     }
+  ],
+  "ties": [
+    [
+      -33,
+      11,
+      -12
+    ],
+    [
+      -33,
+      11,
+      12
+    ],
+    [
+      -20,
+      11,
+      -26
+    ],
+    [
+      -20,
+      11,
+      0
+    ],
+    [
+      -20,
+      11,
+      26
+    ],
+    [
+      0,
+      11,
+      0
+    ],
+    [
+      20,
+      11,
+      -26
+    ],
+    [
+      20,
+      11,
+      0
+    ],
+    [
+      20,
+      11,
+      26
+    ],
+    [
+      33,
+      11,
+      -12
+    ],
+    [
+      33,
+      11,
+      12
+    ],
+    [
+      -33,
+      -7,
+      -17
+    ],
+    [
+      -33,
+      -7,
+      -2
+    ],
+    [
+      -33,
+      -7,
+      0
+    ],
+    [
+      -33,
+      -7,
+      17
+    ],
+    [
+      -32,
+      -6,
+      -20
+    ],
+    [
+      -32,
+      -6,
+      16
+    ],
+    [
+      -30,
+      -8,
+      -2
+    ],
+    [
+      -30,
+      -8,
+      2
+    ],
+    [
+      -15,
+      -8,
+      -2
+    ],
+    [
+      -15,
+      -8,
+      2
+    ],
+    [
+      5,
+      -8,
+      -2
+    ],
+    [
+      5,
+      -8,
+      2
+    ],
+    [
+      20,
+      -8,
+      -2
+    ],
+    [
+      20,
+      -8,
+      2
+    ],
+    [
+      30,
+      -6,
+      -18
+    ],
+    [
+      30,
+      -6,
+      16
+    ],
+    [
+      32,
+      -7,
+      -2
+    ],
+    [
+      32,
+      -7,
+      0
+    ],
+    [
+      33,
+      -7,
+      -17
+    ],
+    [
+      33,
+      -7,
+      17
+    ]
   ],
   "step": "top_layer_modification",
   "biomes": [

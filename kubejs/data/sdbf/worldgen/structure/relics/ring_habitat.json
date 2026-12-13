@@ -7,7 +7,7 @@
     20
   ],
   "templates": [
-    "sdbf:relics/colony/ring_habitat"
+    "sdbf:relics/ii/ring_habitat"
   ],
   "bounds": [
     117,
@@ -16,36 +16,74 @@
   ],
   "wings": [
     {
-      "id": "sdbf:relics/colony/ring_habitat_parts/3_4",
+      "id": "sdbf:relics/ii/ring_habitat_parts/3_3",
       "offset": [
-        -38,
-        0,
-        5
+        -20,
+        36,
+        -9
       ]
     },
     {
-      "id": "sdbf:relics/colony/ring_habitat_parts/4_3",
+      "id": "sdbf:relics/ii/ring_habitat_parts/3_4",
       "offset": [
-        3,
+        -38,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/ring_habitat_parts/3_5",
+      "offset": [
+        -20,
+        36,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/ring_habitat_parts/4_3",
+      "offset": [
+        0,
         1,
         -33
       ]
     },
     {
-      "id": "sdbf:relics/colony/ring_habitat_parts/4_5",
+      "id": "sdbf:relics/ii/ring_habitat_parts/4_5",
       "offset": [
-        3,
+        0,
         0,
         40
       ]
     },
     {
-      "id": "sdbf:relics/colony/ring_habitat_parts/5_4",
+      "id": "sdbf:relics/ii/ring_habitat_parts/5_3",
+      "offset": [
+        40,
+        36,
+        -9
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/ring_habitat_parts/5_4",
       "offset": [
         40,
         0,
-        5
+        0
       ]
+    },
+    {
+      "id": "sdbf:relics/ii/ring_habitat_parts/5_5",
+      "offset": [
+        40,
+        36,
+        40
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "set": "sdbf:relics/reactor",
+      "radius": 8
     }
   ],
   "step": "top_layer_modification",

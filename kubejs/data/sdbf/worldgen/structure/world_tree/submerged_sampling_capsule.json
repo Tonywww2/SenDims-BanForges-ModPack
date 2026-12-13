@@ -2,9 +2,9 @@
   "type": "slashblade_sendims:world_tree_small",
   "kind": "depth",
   "templates": [
-    "sdbf:world_tree/submerged_sampling_capsule/intact",
-    "sdbf:world_tree/submerged_sampling_capsule/ruined",
-    "sdbf:world_tree/submerged_sampling_capsule/overgrown"
+    "sdbf:world_tree/submerged_sampling_capsule/ii/intact",
+    "sdbf:world_tree/submerged_sampling_capsule/ii/ruined",
+    "sdbf:world_tree/submerged_sampling_capsule/ii/overgrown"
   ],
   "anchor": [
     7,

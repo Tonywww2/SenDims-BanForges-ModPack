@@ -7,77 +7,161 @@
     20
   ],
   "templates": [
-    "sdbf:relics/colony/field_lab"
+    "sdbf:relics/ii/field_lab"
   ],
   "bounds": [
-    119,
+    125,
     33,
-    85
+    91
   ],
   "wings": [
     {
-      "id": "sdbf:relics/colony/field_lab_parts/3_3",
+      "id": "sdbf:relics/ii/field_lab_parts/2_3",
       "offset": [
-        -39,
-        0,
+        -42,
+        1,
         -22
       ]
     },
     {
-      "id": "sdbf:relics/colony/field_lab_parts/3_4",
+      "id": "sdbf:relics/ii/field_lab_parts/2_4",
       "offset": [
-        -39,
-        -10,
+        -42,
+        1,
         0
       ]
     },
     {
-      "id": "sdbf:relics/colony/field_lab_parts/3_5",
+      "id": "sdbf:relics/ii/field_lab_parts/2_5",
       "offset": [
-        -39,
-        0,
+        -42,
+        1,
         40
       ]
     },
     {
-      "id": "sdbf:relics/colony/field_lab_parts/4_3",
+      "id": "sdbf:relics/ii/field_lab_parts/3_3",
       "offset": [
+        -40,
         0,
-        0,
-        -22
+        -25
       ]
     },
     {
-      "id": "sdbf:relics/colony/field_lab_parts/4_5",
+      "id": "sdbf:relics/ii/field_lab_parts/3_4",
       "offset": [
+        -40,
         0,
-        0,
-        40
-      ]
-    },
-    {
-      "id": "sdbf:relics/colony/field_lab_parts/5_3",
-      "offset": [
-        40,
-        0,
-        -22
-      ]
-    },
-    {
-      "id": "sdbf:relics/colony/field_lab_parts/5_4",
-      "offset": [
-        40,
-        -10,
         0
       ]
     },
     {
-      "id": "sdbf:relics/colony/field_lab_parts/5_5",
+      "id": "sdbf:relics/ii/field_lab_parts/3_5",
+      "offset": [
+        -40,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/field_lab_parts/4_3",
+      "offset": [
+        0,
+        0,
+        -25
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/field_lab_parts/4_5",
+      "offset": [
+        0,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/field_lab_parts/5_3",
+      "offset": [
+        40,
+        0,
+        -25
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/field_lab_parts/5_4",
+      "offset": [
+        40,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/field_lab_parts/5_5",
       "offset": [
         40,
         0,
         40
       ]
+    },
+    {
+      "id": "sdbf:relics/ii/field_lab_parts/6_3",
+      "offset": [
+        80,
+        1,
+        -22
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/field_lab_parts/6_4",
+      "offset": [
+        80,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/ii/field_lab_parts/6_5",
+      "offset": [
+        80,
+        1,
+        40
+      ]
+    }
+  ],
+  "ties": [
+    [
+      -50,
+      13,
+      4
+    ],
+    [
+      -50,
+      13,
+      16
+    ],
+    [
+      50,
+      13,
+      4
+    ],
+    [
+      50,
+      13,
+      16
+    ]
+  ],
+  "buffers": [
+    {
+      "set": "ad_astra:lunar_tower",
+      "radius": 5
+    },
+    {
+      "set": "ad_astra:moon_dungeon",
+      "radius": 6
+    },
+    {
+      "set": "ad_astra:lunarian_village",
+      "radius": 6
     }
   ],
   "step": "top_layer_modification",

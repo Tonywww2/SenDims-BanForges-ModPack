@@ -7,7 +7,7 @@
     20
   ],
   "templates": [
-    "sdbf:relics/ring_port"
+    "sdbf:relics/ii/ring_port"
   ],
   "bounds": [
     121,
@@ -16,7 +16,7 @@
   ],
   "wings": [
     {
-      "id": "sdbf:relics/ring_port_parts/3_4",
+      "id": "sdbf:relics/ii/ring_port_parts/3_4",
       "offset": [
         -40,
         11,
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/ring_port_parts/4_3",
+      "id": "sdbf:relics/ii/ring_port_parts/4_3",
       "offset": [
         5,
         37,
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/ring_port_parts/4_5",
+      "id": "sdbf:relics/ii/ring_port_parts/4_5",
       "offset": [
         5,
         37,
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/ring_port_parts/5_4",
+      "id": "sdbf:relics/ii/ring_port_parts/5_4",
       "offset": [
         40,
         0,
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/ring_port_parts/6_4",
+      "id": "sdbf:relics/ii/ring_port_parts/6_4",
       "offset": [
         80,
         55,

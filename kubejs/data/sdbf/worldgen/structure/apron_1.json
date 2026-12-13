@@ -4,10 +4,10 @@
   "deck": [
     5,
     5,
-    5
+    7
   ],
   "templates": [
-    "sdbf:apron_1"
+    "sdbf:relics/ii/legacy/apron_1"
   ],
   "biomes": [
     "sdbf:deep_realm_1/amethyst_caves",
@@ -30,5 +30,11 @@
   ],
   "step": "top_layer_modification",
   "spawn_overrides": {},
-  "terrain_adaptation": "none"
+  "terrain_adaptation": "none",
+  "buffers": [
+    {
+      "set": "sdbf:deep_realm_1/sulfide_huts",
+      "radius": 3
+    }
+  ]
 }

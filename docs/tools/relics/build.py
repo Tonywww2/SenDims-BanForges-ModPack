@@ -8,7 +8,7 @@ JAVA = Path(os.getenv("SDBF_JAVA", "C:/Program Files/Java/jdk-17.0.5/bin"))
 LOG = (DEV/"log.txt").read_text(encoding="utf-8")
 LIBS = [Path(v) for v in re.findall(r"^lib: (.+)$", LOG, re.M) if Path(v).is_file()]
 RENAMER = Path(re.search(r"^ - (.+renamer-.+-all.jar)$", LOG, re.M)[1])
-OUTPUT = ROOT/'mods/sdbf_relics-1.0.0.jar'
+OUTPUT = Path(os.getenv('SDBF_RELICS_OUTPUT',str(ROOT))).resolve()/'mods/sdbf_relics-1.1.0.jar'
 def build(folder, dest, probe=False):
     with tempfile.TemporaryDirectory(dir=ROOT/'.codex-tmp') as tmp:
         t=Path(tmp)
@@ -35,5 +35,5 @@ def build(folder, dest, probe=False):
         print(dest, dest.stat().st_size)
 if __name__=='__main__':
     (ROOT/'.codex-tmp').mkdir(exist_ok=True)
+    OUTPUT.parent.mkdir(exist_ok=True,parents=True)
     build(HERE,OUTPUT)
-

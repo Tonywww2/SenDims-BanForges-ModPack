@@ -2,12 +2,48 @@
   "type": "sdbf_relics:site",
   "site": "surface",
   "deck": [
-    19,
+    25,
     8,
-    14
+    28
   ],
   "templates": [
-    "sdbf:relics/brine"
+    "sdbf:relics/ii/brine"
+  ],
+  "ties": [
+    [
+      -8,
+      9,
+      -20
+    ],
+    [
+      -8,
+      9,
+      -28
+    ],
+    [
+      8,
+      9,
+      -20
+    ],
+    [
+      8,
+      9,
+      -28
+    ]
+  ],
+  "buffers": [
+    {
+      "set": "sdbf:relics/polar",
+      "radius": 6
+    },
+    {
+      "set": "ad_astra:mars_temple",
+      "radius": 4
+    },
+    {
+      "set": "dungeons_arise:major_structures",
+      "radius": 4
+    }
   ],
   "step": "top_layer_modification",
   "biomes": [

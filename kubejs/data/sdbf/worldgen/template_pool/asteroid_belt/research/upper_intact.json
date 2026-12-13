@@ -6,7 +6,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/research/expanded/lab",
+        "location": "sdbf:asteroid_belt/research/ii/lab",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -15,7 +15,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/research/expanded/storage",
+        "location": "sdbf:asteroid_belt/research/ii/storage",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -24,7 +24,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/research/expanded/observatory",
+        "location": "sdbf:asteroid_belt/research/ii/observatory",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -33,7 +33,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/research/expanded/greenhouse",
+        "location": "sdbf:asteroid_belt/research/ii/greenhouse",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }

@@ -28,6 +28,32 @@
           "output_state": {
             "Name": "minecraft:light_blue_wool"
           }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:black_wool",
+            "probability": 0.14
+          },
+          "output_state": {
+            "Name": "minecraft:gray_wool"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:black_terracotta",
+            "probability": 0.42
+          },
+          "output_state": {
+            "Name": "minecraft:dark_prismarine"
+          }
         }
       ]
     }

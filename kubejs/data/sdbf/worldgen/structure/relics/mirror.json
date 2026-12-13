@@ -2,12 +2,24 @@
   "type": "sdbf_relics:site",
   "site": "surface",
   "deck": [
-    16,
+    19,
     1,
-    11
+    14
   ],
   "templates": [
-    "sdbf:relics/mirror"
+    "sdbf:relics/ii/mirror"
+  ],
+  "ties": [
+    [
+      -10,
+      7,
+      15
+    ],
+    [
+      -10,
+      7,
+      21
+    ]
   ],
   "step": "top_layer_modification",
   "biomes": [

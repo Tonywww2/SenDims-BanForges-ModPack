@@ -7,7 +7,17 @@
     14
   ],
   "templates": [
-    "sdbf:relics/acid"
+    "sdbf:relics/ii/acid"
+  ],
+  "buffers": [
+    {
+      "set": "sdbf:deep_realm_1/sulfide_huts",
+      "radius": 4
+    },
+    {
+      "set": "sdbf:apron_1",
+      "radius": 3
+    }
   ],
   "step": "top_layer_modification",
   "biomes": "#sdbf:in_deep_realm_1",

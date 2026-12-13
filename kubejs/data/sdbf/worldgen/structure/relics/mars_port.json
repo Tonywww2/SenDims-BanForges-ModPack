@@ -7,56 +7,56 @@
     20
   ],
   "templates": [
-    "sdbf:relics/mars_port"
+    "sdbf:relics/ii/mars_port"
   ],
   "bounds": [
-    189,
+    195,
     34,
-    140
+    156
   ],
   "wings": [
     {
-      "id": "sdbf:relics/mars_port_parts/2_2",
+      "id": "sdbf:relics/ii/mars_port_parts/2_2",
       "offset": [
-        -74,
+        -77,
         1,
-        -47
+        -50
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/2_3",
+      "id": "sdbf:relics/ii/mars_port_parts/2_3",
       "offset": [
-        -74,
+        -77,
         1,
         -40
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/2_4",
+      "id": "sdbf:relics/ii/mars_port_parts/2_4",
       "offset": [
-        -74,
+        -77,
         1,
         0
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/2_5",
+      "id": "sdbf:relics/ii/mars_port_parts/2_5",
       "offset": [
-        -74,
+        -77,
         1,
         40
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/3_2",
+      "id": "sdbf:relics/ii/mars_port_parts/3_2",
       "offset": [
         -40,
         1,
-        -47
+        -50
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/3_3",
+      "id": "sdbf:relics/ii/mars_port_parts/3_3",
       "offset": [
         -40,
         0,
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/3_4",
+      "id": "sdbf:relics/ii/mars_port_parts/3_4",
       "offset": [
         -40,
         0,
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/3_5",
+      "id": "sdbf:relics/ii/mars_port_parts/3_5",
       "offset": [
         -40,
         0,
@@ -80,23 +80,23 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/3_6",
+      "id": "sdbf:relics/ii/mars_port_parts/3_6",
       "offset": [
-        -20,
+        -23,
         1,
         80
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/4_2",
+      "id": "sdbf:relics/ii/mars_port_parts/4_2",
       "offset": [
         0,
         1,
-        -47
+        -50
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/4_3",
+      "id": "sdbf:relics/ii/mars_port_parts/4_3",
       "offset": [
         0,
         0,
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/4_5",
+      "id": "sdbf:relics/ii/mars_port_parts/4_5",
       "offset": [
         0,
         0,
@@ -112,7 +112,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/4_6",
+      "id": "sdbf:relics/ii/mars_port_parts/4_6",
       "offset": [
         0,
         1,
@@ -120,15 +120,15 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/5_2",
+      "id": "sdbf:relics/ii/mars_port_parts/5_2",
       "offset": [
         40,
         1,
-        -47
+        -50
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/5_3",
+      "id": "sdbf:relics/ii/mars_port_parts/5_3",
       "offset": [
         40,
         0,
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/5_4",
+      "id": "sdbf:relics/ii/mars_port_parts/5_4",
       "offset": [
         40,
         0,
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/5_5",
+      "id": "sdbf:relics/ii/mars_port_parts/5_5",
       "offset": [
         40,
         0,
@@ -152,7 +152,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/5_6",
+      "id": "sdbf:relics/ii/mars_port_parts/5_6",
       "offset": [
         40,
         1,
@@ -160,15 +160,15 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/6_2",
+      "id": "sdbf:relics/ii/mars_port_parts/6_2",
       "offset": [
         80,
         1,
-        -47
+        -50
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/6_3",
+      "id": "sdbf:relics/ii/mars_port_parts/6_3",
       "offset": [
         80,
         1,
@@ -176,7 +176,7 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/6_4",
+      "id": "sdbf:relics/ii/mars_port_parts/6_4",
       "offset": [
         80,
         1,
@@ -184,12 +184,54 @@
       ]
     },
     {
-      "id": "sdbf:relics/mars_port_parts/6_5",
+      "id": "sdbf:relics/ii/mars_port_parts/6_5",
       "offset": [
         80,
         1,
         40
       ]
+    }
+  ],
+  "ties": [
+    [
+      0,
+      13,
+      73
+    ],
+    [
+      0,
+      13,
+      85
+    ],
+    [
+      -70,
+      10,
+      45
+    ],
+    [
+      -70,
+      10,
+      54
+    ],
+    [
+      70,
+      10,
+      45
+    ],
+    [
+      70,
+      10,
+      54
+    ]
+  ],
+  "buffers": [
+    {
+      "set": "ad_astra:mars_temple",
+      "radius": 8
+    },
+    {
+      "set": "dungeons_arise:major_structures",
+      "radius": 8
     }
   ],
   "step": "top_layer_modification",

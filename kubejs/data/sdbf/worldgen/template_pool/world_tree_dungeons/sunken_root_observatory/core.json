@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:world_tree_dungeons/sunken_root_observatory/core_0",
+        "location": "sdbf:world_tree_dungeons/sunken_root_observatory/ii/core_0",
         "projection": "rigid",
         "processors": "minecraft:empty"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:world_tree_dungeons/sunken_root_observatory/core_1",
+        "location": "sdbf:world_tree_dungeons/sunken_root_observatory/ii/core_1",
         "projection": "rigid",
         "processors": "minecraft:empty"
       }

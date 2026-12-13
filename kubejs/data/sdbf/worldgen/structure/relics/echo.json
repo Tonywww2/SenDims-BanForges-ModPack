@@ -2,12 +2,24 @@
   "type": "sdbf_relics:site",
   "site": "end",
   "deck": [
-    10,
+    19,
     1,
-    16
+    23
   ],
   "templates": [
-    "sdbf:relics/echo"
+    "sdbf:relics/ii/echo"
+  ],
+  "ties": [
+    [
+      0,
+      8,
+      21
+    ],
+    [
+      0,
+      8,
+      28
+    ]
   ],
   "step": "top_layer_modification",
   "biomes": [

@@ -2,6 +2,22 @@
 from blocks import *
 from loot import rewards
 from zipfile import ZipFile
+
+def hull(pack,element,ship):
+    # A ship can start at either end. The second half follows the *embedded*
+    # jigsaw pool, so both hull templates must point back to our local pool.
+    name=element['location'].removeprefix('dungeons_arise:')
+    source=pack.read(f'data/dungeons_arise/structures/{name}.nbt')
+    tag=n.File.parse(io.BytesIO(gzip.decompress(source)))
+    joint=f'dungeons_arise:aquatic/{ship}/{ship}_main'
+    links=[b['nbt'] for b in tag['blocks'] if b.get('nbt',{}).get('pool')==joint]
+    if len(links)!=1:
+        raise ValueError(f'{name} has {len(links)} hull joints')
+    links[0]['pool']=S('sdbf:relics/'+ship)
+    target='relics/ii/hulls/'+name
+    save(DATA/f'structures/{target}.nbt',tag)
+    element['location']='sdbf:'+target
+
 def read(path):
     return json.loads(path.read_text(encoding='utf-8-sig'))
 def weather(rules):
@@ -22,17 +38,21 @@ def cache(path,tier,stock):
     write(path,t)
 def routes():
     # Only the SDBF aliases point at these hull pools. Original IDs and all spawner pools stay intact.
-    with ZipFile(next((ROOT/'mods').glob('DungeonsArise-*.jar'))) as pack:
+    with ZipFile(next((PROJECT/'mods').glob('DungeonsArise-*.jar'))) as pack:
         for index,(ship,spacing,changes,mobs) in enumerate([
-            ('illager_corsair',48,[('spruce_planks',WOOD,.36),('purple_wool','cyan_wool',1.)],[('pillager',5),('vindicator',1)]),
-            ('illager_galley',50,[('oak_planks',WOOD,.23),('purple_wool','green_wool',1.)],[('vindicator',4),('pillager',2)]),
-            ('undead_pirate_ship',64,[('spruce_planks',RUST,.09),('red_wool','light_blue_wool',.8)],[('drowned',6),('skeleton',2)])
+            ('illager_corsair',48,[('spruce_planks',WOOD,.36),('purple_wool','cyan_wool',1.),
+                ('purple_terracotta','cyan_terracotta',1.),('white_wool','light_blue_wool',.86)],[('pillager',5),('vindicator',1)]),
+            ('illager_galley',50,[('oak_planks',WOOD,.23),('purple_wool','yellow_wool',1.),
+                ('white_wool','green_wool',.91)],[('vindicator',4),('pillager',2)]),
+            ('undead_pirate_ship',64,[('spruce_planks',RUST,.09),('red_wool','light_blue_wool',.8),
+                ('black_wool','gray_wool',.14),('black_terracotta','dark_prismarine',.42)],[('drowned',6),('skeleton',2)])
         ]):
             base='sdbf:relics/'+ship
             t=json.loads(pack.read(f'data/dungeons_arise/worldgen/template_pool/aquatic/{ship}/{ship}_main.json'))
             t['name']=base
             for entry in t['elements']:
                 e=entry['element']
+                hull(pack,e,ship)
                 if e.get('processors')=='minecraft:empty':e['processors']=base
             write(DATA/f'worldgen/template_pool/relics/{ship}.json',t)
             write(DATA/f'worldgen/processor_list/relics/{ship}.json',dict(processors=[weather(changes)]))

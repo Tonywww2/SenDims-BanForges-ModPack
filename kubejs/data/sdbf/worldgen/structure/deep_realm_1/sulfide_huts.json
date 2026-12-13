@@ -4,10 +4,10 @@
   "deck": [
     24,
     1,
-    23
+    24
   ],
   "templates": [
-    "sdbf:deep_realm_1/sulfide_huts"
+    "sdbf:relics/ii/legacy/sulfide_huts"
   ],
   "biomes": [
     "sdbf:deep_realm_1/sulfide_caves",

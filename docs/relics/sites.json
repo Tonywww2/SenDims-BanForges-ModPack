@@ -8,21 +8,23 @@
     "spacing": 15,
     "size": [
       81,
-      7,
+      12,
       55
     ],
     "boxes": 2,
     "guards": [
       "minecraft:cave_spider",
       "minecraft:cave_spider",
-      "minecraft:zombie"
+      "minecraft:zombie",
+      "minecraft:skeleton"
     ],
     "templates": [
-      "sdbf:relics/gallery_0",
-      "sdbf:relics/gallery_1"
+      "sdbf:relics/ii/gallery_0",
+      "sdbf:relics/ii/gallery_1"
     ],
     "stock": "raw_iron raw_copper coal torch rail",
-    "tier": 1
+    "tier": 1,
+    "pieces": 1
   },
   {
     "key": "culture",
@@ -33,19 +35,21 @@
     "spacing": 32,
     "size": [
       33,
-      11,
+      17,
       41
     ],
     "boxes": 2,
     "guards": [
       "minecraft:zombie",
-      "minecraft:zombie"
+      "minecraft:zombie",
+      "minecraft:skeleton"
     ],
     "templates": [
-      "sdbf:relics/culture"
+      "sdbf:relics/ii/culture"
     ],
     "stock": "ae2:certus_quartz_crystal copper_ingot bone_meal glass",
-    "tier": 1
+    "tier": 1,
+    "pieces": 1
   },
   {
     "key": "deep",
@@ -55,21 +59,23 @@
     "site": "deep_roof",
     "spacing": 34,
     "size": [
-      39,
-      24,
-      41
+      67,
+      34,
+      58
     ],
     "boxes": 3,
     "guards": [
       "minecraft:skeleton",
       "minecraft:skeleton",
+      "minecraft:skeleton",
       "minecraft:skeleton"
     ],
     "templates": [
-      "sdbf:relics/deep"
+      "sdbf:relics/ii/deep"
     ],
     "stock": "amethyst_shard paper glow_ink_sac copper_ingot",
-    "tier": 1
+    "tier": 1,
+    "pieces": 1
   },
   {
     "key": "acid",
@@ -81,18 +87,20 @@
     "size": [
       39,
       33,
-      29
+      40
     ],
     "boxes": 1,
     "guards": [
       "minecraft:husk",
+      "minecraft:skeleton",
       "minecraft:skeleton"
     ],
     "templates": [
-      "sdbf:relics/acid"
+      "sdbf:relics/ii/acid"
     ],
     "stock": "coal glass_bottle bucket iron_ingot",
-    "tier": 1
+    "tier": 1,
+    "pieces": 1
   },
   {
     "key": "mill",
@@ -102,20 +110,22 @@
     "site": "surface",
     "spacing": 27,
     "size": [
-      33,
-      12,
-      27
+      54,
+      15,
+      42
     ],
     "boxes": 1,
     "guards": [
       "twilightforest:redcap",
-      "twilightforest:hedge_spider"
+      "twilightforest:hedge_spider",
+      "twilightforest:redcap"
     ],
     "templates": [
-      "sdbf:relics/mill"
+      "sdbf:relics/ii/mill"
     ],
     "stock": "twilightforest:canopy_log spruce_log string apple",
-    "tier": 1
+    "tier": 1,
+    "pieces": 1
   },
   {
     "key": "cloud",
@@ -125,21 +135,23 @@
     "site": "cloud",
     "spacing": 29,
     "size": [
-      39,
-      24,
-      41
+      71,
+      34,
+      58
     ],
     "boxes": 3,
     "guards": [
       "aether:cockatrice",
       "aether:cockatrice",
+      "aether:cockatrice",
       "aether:cockatrice"
     ],
     "templates": [
-      "sdbf:relics/cloud"
+      "sdbf:relics/ii/cloud"
     ],
     "stock": "aether:ambrosium_shard aether:skyroot_planks feather paper",
-    "tier": 1
+    "tier": 1,
+    "pieces": 1
   },
   {
     "key": "ecology",
@@ -150,7 +162,7 @@
     "spacing": 19,
     "size": [
       29,
-      14,
+      16,
       33
     ],
     "boxes": 2,
@@ -159,10 +171,11 @@
       "aether:cockatrice"
     ],
     "templates": [
-      "sdbf:relics/ecology"
+      "sdbf:relics/ii/ecology"
     ],
     "stock": "aether:blue_berry aether:skyroot_sapling apple bread feather",
-    "tier": 1
+    "tier": 1,
+    "pieces": 1
   },
   {
     "key": "assay",
@@ -173,8 +186,8 @@
     "spacing": 19,
     "size": [
       29,
-      17,
-      21
+      19,
+      23
     ],
     "boxes": 2,
     "guards": [
@@ -182,10 +195,11 @@
       "aether:cockatrice"
     ],
     "templates": [
-      "sdbf:relics/assay"
+      "sdbf:relics/ii/assay"
     ],
     "stock": "aether:ambrosium_shard aether:holystone aether:zanite_gemstone bread",
-    "tier": 1
+    "tier": 1,
+    "pieces": 1
   },
   {
     "key": "oil",
@@ -195,20 +209,22 @@
     "site": "surface",
     "spacing": 25,
     "size": [
-      39,
+      47,
       33,
-      29
+      54
     ],
     "boxes": 1,
     "guards": [
       "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/oil"
+      "sdbf:relics/ii/oil"
     ],
     "stock": "coal iron_ingot bucket ad_astra:moon_stone",
-    "tier": 2
+    "tier": 2,
+    "pieces": 1
   },
   {
     "key": "moon_port",
@@ -218,9 +234,9 @@
     "site": "surface",
     "spacing": 59,
     "size": [
-      233,
+      239,
       34,
-      185
+      201
     ],
     "boxes": 6,
     "guards": [
@@ -228,16 +244,17 @@
       "ad_astra:star_crawler",
       "ad_astra:corrupted_lunarian",
       "ad_astra:star_crawler",
-      "ad_astra:star_crawler",
-      "ad_astra:star_crawler",
       "ad_astra:corrupted_lunarian",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
       "ad_astra:corrupted_lunarian"
     ],
     "templates": [
-      "sdbf:relics/moon_port"
+      "sdbf:relics/ii/moon_port"
     ],
     "stock": "iron_ingot paper redstone ad_astra:steel_ingot dried_kelp",
-    "tier": 2
+    "tier": 2,
+    "pieces": 32
   },
   {
     "key": "habitat",
@@ -247,9 +264,9 @@
     "site": "surface",
     "spacing": 20,
     "size": [
-      137,
-      40,
-      97
+      143,
+      30,
+      103
     ],
     "boxes": 6,
     "guards": [
@@ -257,15 +274,16 @@
       "ad_astra:corrupted_lunarian",
       "ad_astra:star_crawler",
       "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/colony/habitat"
+      "sdbf:relics/ii/habitat"
     ],
     "stock": "bread baked_potato white_wool apple",
     "tier": 2,
-    "berths": 168,
-    "pieces": 15
+    "pieces": 15,
+    "berths": 168
   },
   {
     "key": "field_lab",
@@ -275,9 +293,9 @@
     "site": "surface",
     "spacing": 20,
     "size": [
-      119,
-      43,
-      85
+      125,
+      33,
+      91
     ],
     "boxes": 6,
     "guards": [
@@ -285,15 +303,16 @@
       "ad_astra:corrupted_lunarian",
       "ad_astra:star_crawler",
       "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/colony/field_lab"
+      "sdbf:relics/ii/field_lab"
     ],
     "stock": "glass redstone amethyst_shard ad_astra:moon_stone",
     "tier": 2,
-    "berths": 36,
-    "pieces": 9
+    "pieces": 15,
+    "berths": 36
   },
   {
     "key": "farm",
@@ -303,9 +322,9 @@
     "site": "surface",
     "spacing": 20,
     "size": [
-      135,
-      31,
-      93
+      141,
+      21,
+      99
     ],
     "boxes": 4,
     "guards": [
@@ -316,12 +335,12 @@
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/colony/farm"
+      "sdbf:relics/ii/farm"
     ],
     "stock": "potato pumpkin_seeds melon_seeds wheat bone_meal",
     "tier": 2,
-    "berths": 24,
-    "pieces": 15
+    "pieces": 15,
+    "berths": 24
   },
   {
     "key": "kiln",
@@ -331,21 +350,23 @@
     "site": "nether",
     "spacing": 27,
     "size": [
-      31,
+      41,
       15,
-      23
+      28
     ],
     "boxes": 1,
     "guards": [
       "minecraft:magma_cube",
       "minecraft:blaze",
-      "minecraft:magma_cube"
+      "minecraft:magma_cube",
+      "minecraft:blaze"
     ],
     "templates": [
-      "sdbf:relics/kiln"
+      "sdbf:relics/ii/kiln"
     ],
     "stock": "quartz gold_nugget magma_cream basalt charcoal",
-    "tier": 2
+    "tier": 2,
+    "pieces": 1
   },
   {
     "key": "brine",
@@ -355,20 +376,22 @@
     "site": "surface",
     "spacing": 25,
     "size": [
-      39,
+      48,
       33,
-      29
+      54
     ],
     "boxes": 1,
     "guards": [
       "ad_astra:martian_raptor",
+      "ad_astra:star_crawler",
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/brine"
+      "sdbf:relics/ii/brine"
     ],
     "stock": "ice bucket raw_iron ad_astra:mars_stone",
-    "tier": 2
+    "tier": 2,
+    "pieces": 1
   },
   {
     "key": "mars_port",
@@ -378,9 +401,9 @@
     "site": "surface",
     "spacing": 50,
     "size": [
-      189,
+      195,
       34,
-      140
+      156
     ],
     "boxes": 6,
     "guards": [
@@ -388,16 +411,17 @@
       "ad_astra:star_crawler",
       "ad_astra:martian_raptor",
       "ad_astra:star_crawler",
-      "ad_astra:star_crawler",
-      "ad_astra:star_crawler",
       "ad_astra:martian_raptor",
+      "ad_astra:martian_raptor",
+      "ad_astra:star_crawler",
       "ad_astra:martian_raptor"
     ],
     "templates": [
-      "sdbf:relics/mars_port"
+      "sdbf:relics/ii/mars_port"
     ],
     "stock": "ad_astra:steel_ingot redstone iron_ingot glass",
-    "tier": 2
+    "tier": 2,
+    "pieces": 23
   },
   {
     "key": "polar",
@@ -407,9 +431,9 @@
     "site": "surface",
     "spacing": 23,
     "size": [
-      115,
-      44,
-      87
+      121,
+      34,
+      93
     ],
     "boxes": 6,
     "guards": [
@@ -417,15 +441,16 @@
       "ad_astra:martian_raptor",
       "ad_astra:martian_raptor",
       "ad_astra:martian_raptor",
+      "ad_astra:martian_raptor",
       "ad_astra:martian_raptor"
     ],
     "templates": [
-      "sdbf:relics/colony/polar"
+      "sdbf:relics/ii/polar"
     ],
     "stock": "packed_ice ad_astra:mars_stone charcoal iron_ingot",
     "tier": 2,
-    "berths": 48,
-    "pieces": 9
+    "pieces": 12,
+    "berths": 48
   },
   {
     "key": "menril",
@@ -436,21 +461,24 @@
     "spacing": 22,
     "size": [
       133,
-      46,
-      137
+      47,
+      142
     ],
     "boxes": 4,
     "guards": [
       "minecraft:stray",
       "minecraft:stray",
       "minecraft:stray",
+      "minecraft:stray",
+      "minecraft:stray",
       "minecraft:stray"
     ],
     "templates": [
-      "sdbf:relics/menril"
+      "sdbf:relics/ii/menril"
     ],
     "stock": "integrateddynamics:menril_berries integrateddynamics:crystalized_menril_chunk paper lapis_lazuli",
-    "tier": 2
+    "tier": 2,
+    "pieces": 13
   },
   {
     "key": "data",
@@ -460,20 +488,23 @@
     "site": "tree",
     "spacing": 24,
     "size": [
-      45,
+      53,
       12,
-      33
+      42
     ],
     "boxes": 2,
     "guards": [
       "minecraft:stray",
-      "minecraft:stray"
+      "minecraft:stray",
+      "minecraft:drowned",
+      "minecraft:drowned"
     ],
     "templates": [
-      "sdbf:relics/data"
+      "sdbf:relics/ii/data"
     ],
     "stock": "redstone copper_ingot integrateddynamics:crystalized_menril_chunk paper",
-    "tier": 2
+    "tier": 2,
+    "pieces": 1
   },
   {
     "key": "mist",
@@ -483,9 +514,9 @@
     "site": "surface",
     "spacing": 24,
     "size": [
-      33,
-      16,
-      23
+      42,
+      19,
+      36
     ],
     "boxes": 1,
     "guards": [
@@ -493,10 +524,11 @@
       "minecraft:magma_cube"
     ],
     "templates": [
-      "sdbf:relics/mist"
+      "sdbf:relics/ii/mist"
     ],
     "stock": "glass_bottle ad_astra:venus_stone iron_ingot quartz",
-    "tier": 2
+    "tier": 2,
+    "pieces": 1
   },
   {
     "key": "mirror",
@@ -506,20 +538,22 @@
     "site": "surface",
     "spacing": 24,
     "size": [
-      34,
-      17,
-      23
+      39,
+      27,
+      36
     ],
     "boxes": 1,
     "guards": [
       "minecraft:blaze",
+      "minecraft:magma_cube",
       "minecraft:magma_cube"
     ],
     "templates": [
-      "sdbf:relics/mirror"
+      "sdbf:relics/ii/mirror"
     ],
     "stock": "glass quartz copper_ingot ad_astra:mercury_stone",
-    "tier": 2
+    "tier": 2,
+    "pieces": 1
   },
   {
     "key": "fallout",
@@ -530,7 +564,7 @@
     "spacing": 24,
     "size": [
       95,
-      19,
+      20,
       55
     ],
     "boxes": 4,
@@ -543,12 +577,12 @@
       "undergarden:rotling"
     ],
     "templates": [
-      "sdbf:relics/colony/fallout"
+      "sdbf:relics/ii/fallout"
     ],
     "stock": "undergarden:raw_cloggrum undergarden:gloomgourd_seeds glass_bottle charcoal",
     "tier": 3,
-    "berths": 12,
-    "pieces": 9
+    "pieces": 9,
+    "berths": 12
   },
   {
     "key": "echo",
@@ -558,20 +592,21 @@
     "site": "end",
     "spacing": 20,
     "size": [
-      21,
-      22,
-      33
+      39,
+      28,
+      52
     ],
-    "boxes": 1,
+    "boxes": 2,
     "guards": [
       "minecraft:endermite",
       "minecraft:endermite"
     ],
     "templates": [
-      "sdbf:relics/echo"
+      "sdbf:relics/ii/echo"
     ],
     "stock": "chorus_fruit end_stone popped_chorus_fruit obsidian",
-    "tier": 3
+    "tier": 3,
+    "pieces": 1
   },
   {
     "key": "winch",
@@ -581,20 +616,22 @@
     "site": "belt",
     "spacing": 13,
     "size": [
-      37,
-      20,
+      39,
+      23,
       23
     ],
     "boxes": 1,
     "guards": [
       "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/winch"
+      "sdbf:relics/ii/winch"
     ],
     "stock": "raw_iron raw_copper nuclearcraft:boron_ingot coal",
-    "tier": 3
+    "tier": 3,
+    "pieces": 1
   },
   {
     "key": "ring_port",
@@ -619,10 +656,11 @@
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/ring_port"
+      "sdbf:relics/ii/ring_port"
     ],
     "stock": "ad_astra:steel_ingot ad_astra:desh_ingot packed_ice iron_ingot",
-    "tier": 3
+    "tier": 3,
+    "pieces": 6
   },
   {
     "key": "reactor",
@@ -643,13 +681,16 @@
       "ad_astra:star_crawler",
       "ad_astra:star_crawler",
       "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/reactor"
+      "sdbf:relics/ii/reactor"
     ],
     "stock": "nuclearcraft:boron_ingot nuclearcraft:graphite_ingot nuclearcraft:lead_ingot packed_ice",
-    "tier": 3
+    "tier": 3,
+    "pieces": 9
   },
   {
     "key": "hive",
@@ -659,20 +700,23 @@
     "site": "hive",
     "spacing": 20,
     "size": [
-      26,
-      8,
-      29
+      37,
+      22,
+      33
     ],
     "boxes": 2,
     "guards": [
       "the_bumblezone:honey_slime",
+      "the_bumblezone:honey_slime",
+      "the_bumblezone:rootmin",
       "the_bumblezone:rootmin"
     ],
     "templates": [
-      "sdbf:relics/hive"
+      "sdbf:relics/ii/hive"
     ],
     "stock": "the_bumblezone:pollen_puff honey_bottle honeycomb the_bumblezone:honey_crystal_shards",
-    "tier": 4
+    "tier": 4,
+    "pieces": 1
   },
   {
     "key": "parallax",
@@ -682,21 +726,22 @@
     "site": "end",
     "spacing": 19,
     "size": [
-      21,
-      22,
-      33
+      39,
+      32,
+      52
     ],
-    "boxes": 1,
+    "boxes": 2,
     "guards": [
       "minecraft:endermite",
-      "minecraft:enderman",
-      "minecraft:endermite"
+      "minecraft:endermite",
+      "minecraft:enderman"
     ],
     "templates": [
-      "sdbf:relics/parallax"
+      "sdbf:relics/ii/parallax"
     ],
     "stock": "popped_chorus_fruit obsidian purple_stained_glass ender_pearl",
-    "tier": 4
+    "tier": 4,
+    "pieces": 1
   },
   {
     "key": "ring_habitat",
@@ -720,11 +765,11 @@
       "ad_astra:star_crawler"
     ],
     "templates": [
-      "sdbf:relics/colony/ring_habitat"
+      "sdbf:relics/ii/ring_habitat"
     ],
     "stock": "dried_kelp bread white_wool glass ad_astra:steel_ingot",
     "tier": 3,
-    "berths": 144,
-    "pieces": 5
+    "pieces": 9,
+    "berths": 144
   }
 ]

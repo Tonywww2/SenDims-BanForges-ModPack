@@ -6,6 +6,10 @@ from routes import routes
 from districts import districts
 from colonies import campus,suspended,ring_homes,expand_belt
 from monuments import airport,courtyard,dockyard,emit
+from revision import revise,anchors
+from heritage import conservation
+from treewalk import treewalk
+from quarries import quarries
 import sys
 
 def biomes(domain,ids):
@@ -17,10 +21,34 @@ CLOUD='#aether:is_aether'
 TREE='#sdbf:world_tree_sea'
 RING=biomes('slashblade_sendims','outer_sparse_ring transition_wall_ring base_ring high_density_ring inner_sparse_ring inner_fading_ring')
 WOODLAND=biomes('twilightforest','forest dense_forest enchanted_forest firefly_forest mushroom_forest dense_mushroom_forest snowy_forest oak_savannah spooky_forest')
-UNDER=sorted({b['biome'] for b in json.loads((DATA.parent/'undergarden/dimension/undergarden.json').read_text())['generator']['biome_source']['biomes']})
+UNDER=sorted({b['biome'] for b in json.loads((PROJECT/'kubejs/data/undergarden/dimension/undergarden.json').read_text())['generator']['biome_source']['biomes']})
 records=[]
 SETTLEMENTS={'habitat','field_lab','farm','polar','fallout','ring_habitat'}
 old_rows={}
+# Check nearby start cells without loading another chunk. Leave the original sets and their
+# salts intact. A site can decline its own placement, never modify a neighbour's template.
+def lunar_buffers(tower,dungeon,village):
+    return [('ad_astra:lunar_tower',tower),('ad_astra:moon_dungeon',dungeon),('ad_astra:lunarian_village',village)]
+
+def martian_buffers(radius):
+    return [('ad_astra:mars_temple',radius),('dungeons_arise:major_structures',radius)]
+
+BUFFERS={
+    'oil':[('relics/lunar_bases',6),*lunar_buffers(3,3,4)],
+    'moon_port':lunar_buffers(8,8,8),
+    **{key:lunar_buffers(5,6,6) for key in ('habitat','field_lab','farm')},
+    'brine':[('relics/polar',6),*martian_buffers(4)],
+    'polar':martian_buffers(6),'mars_port':martian_buffers(8),
+    'data':[('world_tree/water',3),('world_tree/land',2)],
+    'ring_habitat':[('relics/reactor',8)],
+    'gallery':[('ae_lab',4),('broken_wither',2),('deep_realm_1/dinosaur',4),('deep_realm_1/knuckle_trap',3),
+               ('deep_realm_1/amethyst_geode',3),('deep_realm_1/amethyst_altar',3)],
+    'culture':[('ae_lab',3),('broken_wither',1),('deep_realm_1/dinosaur',3),('deep_realm_1/knuckle_trap',2),
+               ('deep_realm_1/amethyst_geode',2),('deep_realm_1/amethyst_altar',2)],
+    'winch':[('asteroid_bases',4)],
+    'acid':[('deep_realm_1/sulfide_huts',4),('apron_1',3)],
+    'deep':[('deep_realm_1/deep_dark_temple',4)]
+}
 def register(key,title,site,scope,spacing,tier,stock,models,group=None):
     if old_rows and key not in SETTLEMENTS:
         records.append(old_rows[key])
@@ -29,8 +57,13 @@ def register(key,title,site,scope,spacing,tier,stock,models,group=None):
     ids=[]
     for v,m in enumerate(models):
         # Existing starts keep loading the original single-piece templates.
-        name=(f'relics/colony/{key}' if key in SETTLEMENTS else mid)+(f'_{v}' if len(models)>1 else '')
+        m=revise(key,m,v)
+        name=f'relics/ii/{key}'+(f'_{v}' if len(models)>1 else '')
         anchor,size,parts=emit(m,name)
+        ties=anchors(m,site)
+        if ties:parts['ties']=ties
+        if key in BUFFERS:
+            parts['buffers']=[dict(set=k if ':' in k else 'sdbf:'+k,radius=r) for k,r in BUFFERS[key]]
         if ids and anchor!=deck:raise ValueError('deck mismatch')
         deck=anchor
         ids.append('sdbf:'+name)
@@ -41,7 +74,8 @@ def register(key,title,site,scope,spacing,tier,stock,models,group=None):
     guards=[str(b['metadata'])[6:] for b in m.nbt.values() if str(b.get('metadata','')).startswith('guard/')]
     records.append(dict(key=key,title=title,id='sdbf:'+mid,group=group or key,site=site,spacing=spacing,
         size=size,boxes=len(boxes),guards=guards,templates=ids,stock=stock,tier=tier))
-    if hasattr(m,'berths'):records[-1].update(berths=m.berths,pieces=1+len(parts.get('wings',[])))
+    records[-1]['pieces']=1+len(parts.get('wings',[]))
+    if hasattr(m,'berths'):records[-1]['berths']=m.berths
     print(key,size,len(boxes),len(guards),flush=True)
 
 def generate(colonies_only=False):
@@ -99,10 +133,9 @@ def generate(colonies_only=False):
     if colonies_only:return
     refresh()
     refit()
+    conservation()
     districts()
+    treewalk()
+    quarries()
     routes()
 if __name__=='__main__':generate('--colonies' in sys.argv)
-
-
-
-
