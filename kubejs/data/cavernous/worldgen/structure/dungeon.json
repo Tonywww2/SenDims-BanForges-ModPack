@@ -1,21 +1,33 @@
 {
-	"type": "minecraft:jigsaw",
-	"biomes": "#cavernous:has_structure/dungeon",
-	"step": "underground_decoration",
-	"spawn_overrides": {},
-	"terrain_adaptation": "bury",
-	"start_pool": "cavernous:dungeon/start",
-	"size": 4,
-	"start_height": {
-		"type": "minecraft:uniform",
-		"min_inclusive": {
-			"absolute": 180
-		},
-		"max_inclusive": {
-			"absolute": 300
-		}
-	},
-	"start_jigsaw_name": "cavernous:dungeon_anchor",
-	"max_distance_from_center": 100,
-	"use_expansion_hack": false
+  "type": "minecraft:jigsaw",
+  "biomes": "#cavernous:has_structure/dungeon",
+  "step": "underground_decoration",
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "confluence:short_bones",
+          "weight": 5,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    }
+  },
+  "terrain_adaptation": "bury",
+  "start_pool": "cavernous:dungeon/start",
+  "size": 4,
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": 180
+    },
+    "max_inclusive": {
+      "absolute": 300
+    }
+  },
+  "start_jigsaw_name": "cavernous:dungeon_anchor",
+  "max_distance_from_center": 100,
+  "use_expansion_hack": false
 }

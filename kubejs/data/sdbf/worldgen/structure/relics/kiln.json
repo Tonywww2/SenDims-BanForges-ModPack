@@ -1,0 +1,16 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "nether",
+  "deck": [
+    15,
+    1,
+    11
+  ],
+  "templates": [
+    "sdbf:relics/kiln"
+  ],
+  "step": "top_layer_modification",
+  "biomes": "#minecraft:is_nether",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

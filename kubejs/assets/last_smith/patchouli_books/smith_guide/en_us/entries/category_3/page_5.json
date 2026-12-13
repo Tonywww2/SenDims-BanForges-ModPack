@@ -1,0 +1,17 @@
+{
+  "name": "宝刀「付丧」结月",
+  "icon": "slashblade:slashblade{bladeState:{AttackAmplifier:0.0f,ComboRoot:\"slashblade:standby\",Damage:0,ModelName:\"slashblade:model/named/agito.obj\",RepairCounter:0,SpecialAttackType:\"slashblade:judgement_cut\",StandbyRenderType:1b,SummonedSwordColor:-13421569,SummonedSwordColorInverse:0b,TargetEntity:0,TextureName:\"slashblade:model/named/a_tukumo.png\",_onClick:0b,adjustXYZ:[0.0d,0.0d,0.0d],baseAttackModifier:5.0f,currentCombo:\"slashblade:none\",fallDecreaseRate:0.0f,isBroken:0b,isDefaultBewitched:0b,isSealed:0b,killCount:0,lastActionTime:0L,maxDamage:45,proudSoul:0,translationKey:\"item.slashblade.yuzukitukumo\"}}",
+  "category": "last_smith:category_3",
+  "pages": [
+    {
+      "type": "text",
+      "text": "结月家的家传宝刀。在某个岛屿处被结月家家主发现。$(br2)据传被心存邪念之人持有就会邪化为神佛恶鬼一刀两断的妖刀；被心如止水之人持有就会化为退治邪灵的灵刀。$(br2)但以这刀的灵气来看，只不过是又一振稍有灵气的妖刀而已。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "那附着火焰的利刃，与火焰一同起舞……$(br2)Check the blade in JEI for its current forging requirements and prerequisite blades."
+    }
+  ],
+  "advancement": "last_smith:blade",
+  "sortnum": 4
+}

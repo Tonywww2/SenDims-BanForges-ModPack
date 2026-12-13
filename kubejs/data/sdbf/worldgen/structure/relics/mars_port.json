@@ -1,0 +1,203 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    20,
+    2,
+    20
+  ],
+  "templates": [
+    "sdbf:relics/mars_port"
+  ],
+  "bounds": [
+    189,
+    34,
+    140
+  ],
+  "wings": [
+    {
+      "id": "sdbf:relics/mars_port_parts/2_2",
+      "offset": [
+        -74,
+        1,
+        -47
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/2_3",
+      "offset": [
+        -74,
+        1,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/2_4",
+      "offset": [
+        -74,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/2_5",
+      "offset": [
+        -74,
+        1,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/3_2",
+      "offset": [
+        -40,
+        1,
+        -47
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/3_3",
+      "offset": [
+        -40,
+        0,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/3_4",
+      "offset": [
+        -40,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/3_5",
+      "offset": [
+        -40,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/3_6",
+      "offset": [
+        -20,
+        1,
+        80
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/4_2",
+      "offset": [
+        0,
+        1,
+        -47
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/4_3",
+      "offset": [
+        0,
+        0,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/4_5",
+      "offset": [
+        0,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/4_6",
+      "offset": [
+        0,
+        1,
+        80
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/5_2",
+      "offset": [
+        40,
+        1,
+        -47
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/5_3",
+      "offset": [
+        40,
+        0,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/5_4",
+      "offset": [
+        40,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/5_5",
+      "offset": [
+        40,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/5_6",
+      "offset": [
+        40,
+        1,
+        80
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/6_2",
+      "offset": [
+        80,
+        1,
+        -47
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/6_3",
+      "offset": [
+        80,
+        1,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/6_4",
+      "offset": [
+        80,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/mars_port_parts/6_5",
+      "offset": [
+        80,
+        1,
+        40
+      ]
+    }
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "ad_astra:martian_canyon_creek",
+    "ad_astra:martian_polar_caps",
+    "ad_astra:martian_wastelands"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

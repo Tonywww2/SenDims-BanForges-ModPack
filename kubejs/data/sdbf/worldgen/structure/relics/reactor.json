@@ -1,0 +1,94 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "ring",
+  "deck": [
+    20,
+    0,
+    20
+  ],
+  "templates": [
+    "sdbf:relics/reactor"
+  ],
+  "bounds": [
+    119,
+    76,
+    115
+  ],
+  "wings": [
+    {
+      "id": "sdbf:relics/reactor_parts/3_3",
+      "offset": [
+        -6,
+        68,
+        -36
+      ]
+    },
+    {
+      "id": "sdbf:relics/reactor_parts/3_4",
+      "offset": [
+        -39,
+        0,
+        7
+      ]
+    },
+    {
+      "id": "sdbf:relics/reactor_parts/3_5",
+      "offset": [
+        -6,
+        68,
+        44
+      ]
+    },
+    {
+      "id": "sdbf:relics/reactor_parts/4_3",
+      "offset": [
+        0,
+        37,
+        -37
+      ]
+    },
+    {
+      "id": "sdbf:relics/reactor_parts/4_5",
+      "offset": [
+        0,
+        37,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/reactor_parts/5_3",
+      "offset": [
+        40,
+        68,
+        -36
+      ]
+    },
+    {
+      "id": "sdbf:relics/reactor_parts/5_4",
+      "offset": [
+        40,
+        0,
+        7
+      ]
+    },
+    {
+      "id": "sdbf:relics/reactor_parts/5_5",
+      "offset": [
+        40,
+        68,
+        44
+      ]
+    }
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "slashblade_sendims:outer_sparse_ring",
+    "slashblade_sendims:transition_wall_ring",
+    "slashblade_sendims:base_ring",
+    "slashblade_sendims:high_density_ring",
+    "slashblade_sendims:inner_sparse_ring",
+    "slashblade_sendims:inner_fading_ring"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

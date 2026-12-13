@@ -1,20 +1,14 @@
 {
-  "type": "minecraft:jigsaw",
-  "start_pool": "sdbf:ae_lab",
-  "size": 1,
-  "max_distance_from_center": 16,
-  "spawn_overrides": {},
-  "step": "strongholds",
-  "terrain_adaptation": "beard_thin",
-  "start_height": {
-    "type": "minecraft:uniform",
-    "min_inclusive": {
-      "absolute": 200
-    },
-    "max_inclusive": {
-      "absolute": 300
-    }
-  },
+  "type": "sdbf_relics:site",
+  "site": "deep_cave",
+  "deck": [
+    11,
+    0,
+    21
+  ],
+  "templates": [
+    "sdbf:ae_lab"
+  ],
   "biomes": [
     "sdbf:deep_realm_1/amethyst_caves",
     "cavernous:crystal_caves",
@@ -34,5 +28,7 @@
     "sdbf:deep_realm_1/deeprock_caverns",
     "sdbf:deep_realm_1/deep_dark"
   ],
-  "use_expansion_hack": false
+  "step": "top_layer_modification",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
 }

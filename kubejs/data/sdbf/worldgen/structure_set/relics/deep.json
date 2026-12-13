@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:relics/deep",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 34,
+    "separation": 17,
+    "salt": 121226007
+  }
+}

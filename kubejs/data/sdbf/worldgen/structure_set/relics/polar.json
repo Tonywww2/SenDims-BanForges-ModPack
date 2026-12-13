@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:relics/polar",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 23,
+    "separation": 11,
+    "salt": 121226022,
+    "exclusion_zone": {
+      "other_set": "sdbf:relics/mars_port",
+      "chunk_count": 10
+    }
+  }
+}

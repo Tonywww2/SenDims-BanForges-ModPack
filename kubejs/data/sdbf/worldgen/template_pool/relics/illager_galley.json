@@ -1,0 +1,24 @@
+{
+  "name": "sdbf:relics/illager_galley",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "dungeons_arise:illager_galley/illager_galley_part_0",
+        "processors": "sdbf:relics/illager_galley",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "dungeons_arise:illager_galley/illager_galley_part_1",
+        "processors": "sdbf:relics/illager_galley",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    20,
+    2,
+    20
+  ],
+  "templates": [
+    "sdbf:relics/colony/farm"
+  ],
+  "bounds": [
+    135,
+    21,
+    93
+  ],
+  "wings": [
+    {
+      "id": "sdbf:relics/colony/farm_parts/2_3",
+      "offset": [
+        -47,
+        0,
+        -26
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/2_4",
+      "offset": [
+        -47,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/2_5",
+      "offset": [
+        -47,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/3_3",
+      "offset": [
+        -40,
+        0,
+        -26
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/3_4",
+      "offset": [
+        -40,
+        -10,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/3_5",
+      "offset": [
+        -40,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/4_3",
+      "offset": [
+        0,
+        0,
+        -24
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/4_5",
+      "offset": [
+        0,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/5_3",
+      "offset": [
+        40,
+        0,
+        -26
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/5_4",
+      "offset": [
+        40,
+        -10,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/5_5",
+      "offset": [
+        40,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/6_3",
+      "offset": [
+        80,
+        0,
+        -26
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/6_4",
+      "offset": [
+        80,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/farm_parts/6_5",
+      "offset": [
+        80,
+        0,
+        40
+      ]
+    }
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

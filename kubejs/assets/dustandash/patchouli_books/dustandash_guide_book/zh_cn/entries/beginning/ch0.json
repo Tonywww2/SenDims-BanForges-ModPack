@@ -1,0 +1,42 @@
+{
+  "name": "0. 近乎一无所有",
+  "icon": "minecraft:writable_book",
+  "category": "dustandash:beginning",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "当身边只剩石头与砂砾时，先从$(item)燧石$()开始。将它制成$(item)锋利的燧石片$()，再用这道薄刃取得染血的燧石。$(br2)接下来的配方会把最初的牺牲变成手柄与采掘工具。"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "sdbf:sharpen_flint_s1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dustandash:crafting/bloody_flint_stick",
+      "recipe2": "dustandash:crafting/flint_pickaxe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "下一步需要活物留下的材料。用$(item)骨粉$()扩散苔藓，再准备苔藓块与苔藓复合圆石。$(br2)这些材料会通向杜鹃树与木材。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dustandash:crafting/moss_block",
+      "recipe2": "dustandash:crafting/cobblestone_with_moss"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "杜鹃树提供制作早期装置所需的木材：$(item)手摇式吸尘器$()与$(l:dust/dust_source)灰尘源$(/l)。$(br2)前者分离沉降物，后者使尘产生。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dustandash:crafting/hand_vacuum",
+      "recipe2": "dustandash:crafting/dust_source"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "将$(l:dust/dust_source)灰尘源$(/l)悬在能够承接尘的地面上方。它向下检查的距离由配置决定。$(br)等待尘层沉降，再用$(item)手摇式吸尘器$()将其收集。$(br2)这件最初的工具能取得五种$(l:dust/basic_dust)基础尘$(/l)中的三种。"
+    }
+  ]
+}

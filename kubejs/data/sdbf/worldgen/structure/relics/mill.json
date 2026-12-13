@@ -1,0 +1,26 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    16,
+    1,
+    13
+  ],
+  "templates": [
+    "sdbf:relics/mill"
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "twilightforest:forest",
+    "twilightforest:dense_forest",
+    "twilightforest:enchanted_forest",
+    "twilightforest:firefly_forest",
+    "twilightforest:mushroom_forest",
+    "twilightforest:dense_mushroom_forest",
+    "twilightforest:snowy_forest",
+    "twilightforest:oak_savannah",
+    "twilightforest:spooky_forest"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

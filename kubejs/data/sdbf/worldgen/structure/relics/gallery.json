@@ -1,0 +1,17 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "deep_mine",
+  "deck": [
+    40,
+    1,
+    27
+  ],
+  "templates": [
+    "sdbf:relics/gallery_0",
+    "sdbf:relics/gallery_1"
+  ],
+  "step": "top_layer_modification",
+  "biomes": "#sdbf:in_deep_realm_1",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

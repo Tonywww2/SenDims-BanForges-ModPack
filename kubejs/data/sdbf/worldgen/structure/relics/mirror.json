@@ -1,0 +1,18 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    16,
+    1,
+    11
+  ],
+  "templates": [
+    "sdbf:relics/mirror"
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "ad_astra:mercury_deltas"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

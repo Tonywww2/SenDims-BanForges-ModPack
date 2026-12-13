@@ -1,16 +1,19 @@
-"""Render textured 3D previews of the five Nameless King OBJ models.
+"""Render textured 3D previews of the five Nameless greatsword OBJ models.
 
 Run from the Minecraft instance root with:
-    python docs/tools/render_nameless_previews.py
+    python docs/tools/render_nameless_previews.py [--compare DIR_WITH_PREVIOUS_MODELS]
 
-This CPU rasterizer draws the applied blade, scabbard and item OBJ groups.
+This CPU rasterizer draws the applied blade, back strap and item OBJ groups.
 """
 
 from pathlib import Path
+import argparse
 import math
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+from crownless_model import AX
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -19,7 +22,7 @@ OUTPUT = ROOT / "docs/model-previews/nameless.png"
 CROWNLESS_DETAIL = OUTPUT.with_name("crownless-detail.png")
 STAGES = ("faded", "lone", "thunder", "judgement", "king")
 TITLES = ("褪名", "孤高", "雷霆", "天罚", "无冠")
-ACCENTS = ("#B3B9C4", "#91AA94", "#8BCCF3", "#BC9AD8", "#E5BF78")
+ACCENTS = ('#bcb7b0', '#84bfad', '#89cdf7', '#cb9dcc', '#efc374')
 
 
 def load_obj(path):
@@ -135,7 +138,7 @@ def render_group(vertices, uvs, faces, texture, size, yaw, pitch,
                                      * brightness, 0, 255).astype(np.uint8)
         pixels[top:bottom + 1, left:right + 1][inside] = shaded[inside]
         current_z[inside] = depth[inside]
-    return Image.fromarray(pixels, "RGBA")
+    return Image.fromarray(pixels)
 
 
 def font(size):
@@ -144,112 +147,158 @@ def font(size):
     return ImageFont.truetype(str(path), size) if path.exists() else ImageFont.load_default()
 
 
+def paint_model(sheet, model, names, box, *, angles=(0,180), view=None, pad=5):
+    """Render the actual OBJ with backface culling and 2x edge supersampling."""
+    v, uv, groups, tex = model
+    faces = [face for name in names.split() for face in groups[name]]
+    x, y, w, h = box
+    pic = render_group(v,uv,faces,tex,(2*w,2*h),*angles,view=view,margin=pad*2)
+    sheet.alpha_composite(pic.resize((w,h),Image.Resampling.LANCZOS),(x,y))
+
+
+def asset(stage, folder=None):
+    stem = (folder or ASSETS) / ('nameless_' + stage)
+    with Image.open(stem.with_suffix('.png')) as img:
+        return (*load_obj(stem.with_suffix('.obj')), img.convert('RGBA'))
+
+
+BG='#0c101b'
+PANEL='#161e2d'
+GREY='#8d9db5'
+RULE='#2c384a'
+GOLD='#d7b476'
+WHITE='#f1e8d6'
+
+
+def obj(i,vertical=False):
+    v,uv,g,tex = asset(STAGES[i])
+    if vertical:
+        v=np.column_stack((v[:,1]-AX,-v[:,0],v[:,2]))
+    return v,uv,g,tex
+
+
+
+def board(w,h,sub,idx):
+    im=Image.new('RGBA',(w,h),BG)
+    d=ImageDraw.Draw(im)
+    d.text((44,24),'无名系列',font=font(41),fill=WHITE)
+    d.text((248,40),'大剑  /  '+sub,font=font(23),fill=GOLD)
+    d.text((w-44,51),'SDBF      /      '+idx,font=font(21),fill=GREY,anchor='rm')
+    d.line((42,102,w-42,102),fill=RULE,width=2)
+    return im,d
+
+
+def front():
+    im,d=board(1600,1364,'正面预览','01')
+    for i in range(5):
+        x=40+304*i
+        d.rectangle((x+3,118,x+300,1242),fill='#121a29' if i%2==0 else '#101724')
+        d.line((x+21,1219,x+284,1219),fill=RULE,width=2)
+        d.line((x+131,1219,x+173,1219),fill=ACCENTS[i],width=3)
+        d.text((x+152,1280),TITLES[i],font=font(34),fill=ACCENTS[i],anchor='mm')
+        paint_model(im,obj(i,True),'blade',(x+2,121,300,1085),angles=(0,0),view=(-46,46,-54,306),pad=2)
+    im.convert('RGB').save(OUTPUT.with_name('nameless-greatsword.png'))
+
+
+def kit():
+    im,d=board(1856,1232,'背带与物品栏','02')
+    for x,label in ((535,'手持'),(1285,'背负'),(1720,'物品栏')):
+        d.text((x,136),label,font=font(21),fill=GREY,anchor='mm')
+    for i in range(5):
+        y=169+208*i
+        d.rectangle((34,y,1821,y+198),fill=PANEL)
+        d.line((36,y+67,36,y+129),fill=ACCENTS[i],width=4)
+        d.text((64,y+99),TITLES[i],font=font(30),fill=ACCENTS[i],anchor='lm')
+        o=obj(i)
+        for x,part in [(158,'blade'),(896,'blade sheath')]:
+            paint_model(im,o,part,(x,y+4,727,190),view=(-307,54,-50,42),pad=3)
+        d.line((890,y+21,890,y+178),fill=RULE,width=2)
+        paint_model(im,o,'item_blade',(1632,y+17,171,171),angles=(0,0),view=(-62.5,62.5,-62.5,62.5),pad=3)
+    im.convert('RGB').save(OUTPUT.with_name('nameless-greatsword-kit.png'))
+
+def angles():
+    im,d=board(1712,1220,'侧视与断刃','03')
+    for x,label in ((490,'背负'),(1114,'断刃'),(1530,'破损物品栏')):
+        d.text((x,136),label,font=font(21),fill=GREY,anchor='mm')
+    for i,title in enumerate(TITLES):
+        y=164+i*208
+        d.rectangle((34,y,1678,y+197),fill=PANEL)
+        d.text((65,y+99),title,font=font(29),fill=ACCENTS[i],anchor='lm')
+        model=obj(i)
+        paint_model(im,model,'blade sheath',(160,y+3,696,191),angles=(-9,157),pad=5)
+        paint_model(im,model,'blade_damaged',(870,y+3,486,191),angles=(12,166),pad=5)
+        paint_model(im,model,'item_damaged',(1434,y+3,192,191),angles=(0,0),
+                    view=(-62.5,62.5,-62.5,62.5),pad=3)
+    im.convert('RGB').save(OUTPUT)
+
+
 def crownless_detail():
-    sheet = Image.new("RGBA", (1520, 1010), "#242830")
-    draw = ImageDraw.Draw(sheet)
-    draw.text((35, 20), "无名王者「无冠」", font=font(31), fill="#E5E6DF")
-    stem = ASSETS / "nameless_king"
-    vertices, uvs, groups = load_obj(stem.with_suffix(".obj"))
-    with Image.open(OUTPUT.with_name("crownless-reference.png")) as reference:
-        strip = reference.crop((0, 22, 1672, 264)).resize((1452,210), Image.Resampling.LANCZOS)
-        sheet.paste(strip,(34,64))
-        draw.text((48,74), "确认图", font=font(18), fill="#B5BCC7")
-    with Image.open(stem.with_suffix(".png")) as texture:
-        for label, group, box, angles, view in (
-            ("模型 · 同向侧视", "blade", (34,282,1452,211), (0,180), (-300,48,-31,19)),
-            ("刀鞘", "sheath", (34,503,1452,175), (0,180), (-305,-30,-33,18)),
-            ("护手与叠鳞 · 斜视", "blade", (34,690,1070,295), (14,151), (-126,44,-36,30)),
-            ("物品栏", "item_blade", (1186,690,289,295), (0,0), (-62.5,62.5,-62.5,62.5)),
-        ):
-            x,y,w,h = box
-            draw.rectangle((x,y,x+w,y+h), fill="#2C3039")
-            model = render_group(vertices, uvs, groups[group], texture,
-                                 (w,h), *angles, view=view, margin=6)
-            sheet.alpha_composite(model,(x,y))
-            draw.text((x+13,y+11), label, font=font(18), fill="#B5BCC7")
-    sheet.convert("RGB").save(CROWNLESS_DETAIL, optimize=True)
-    print(CROWNLESS_DETAIL.relative_to(ROOT))
+    model=asset('king')
+    im,d=board(1616,1160,'无冠','04')
+    d.rectangle((40,122,1576,538),fill=PANEL)
+    paint_model(im,model,'blade sheath',(45,126,1526,408),angles=(0,180),pad=15)
+    for x,width,label in ((40,704,'背带与扣具'),(764,470,'断刃'),(1254,322,'物品栏')):
+        d.text((x+width/2,592),label,font=font(24),fill=GOLD,anchor='mm')
+        d.rectangle((x,636,x+width,1115),fill=PANEL)
+    paint_model(im,model,'blade sheath',(40,636,704,479),angles=(0,180),
+                view=(-132,-3,-48,40),pad=0)
+    paint_model(im,model,'blade_damaged',(775,646,448,459),angles=(-14,154),pad=9)
+    paint_model(im,model,'item_blade',(1255,717,320,319),angles=(0,0),
+                view=(-62.5,62.5,-62.5,62.5),pad=10)
+    im.convert('RGB').save(CROWNLESS_DETAIL)
 
 
 def stage_comparison():
-    """Show matching broadside views and the actual crossed inventory group."""
-    rows = (
-        ((101,42,993,137), (1063,51,1734,137)),
-        ((76,174,992,311), (1064,212,1742,297)),
-        ((77,330,992,484), (1064,370,1743,464)),
-        ((70,486,994,667), (1060,535,1746,640)),
-    )
-    sheet = Image.new("RGBA",(1660,1044),"#242830")
-    draw = ImageDraw.Draw(sheet)
-    draw.text((25,16),"无名系列",font=font(32),fill="#E5E6DF")
-    for x,label in ((140,"原设定"),(806,"模型 · 同向侧视"),(1480,"物品栏")):
-        draw.text((x,60),label,font=font(20),fill="#BFc3CD")
-    with Image.open(OUTPUT.with_name("nameless-series-reference.png")) as reference:
-        for i,(blade_box,sheath_box) in enumerate(rows):
-            y = 96 + 235*i
-            draw.rectangle((18,y,1642,y+226),fill="#2C3039")
-            draw.text((35,y+92),TITLES[i],font=font(26),fill=ACCENTS[i])
-            stem = ASSETS / f"nameless_{STAGES[i]}"
-            vertices,uvs,groups = load_obj(stem.with_suffix(".obj"))
-            with Image.open(stem.with_suffix(".png")) as texture:
-                concept_scale = min(640/(blade_box[2]-blade_box[0]),128/(blade_box[3]-blade_box[1]))
-                projected = rotated(vertices,0,180)
-                limits = {}
-                for group in ("blade","sheath"):
-                    ids = np.fromiter((i for face in groups[group] for i,_ in face),dtype=np.int32)
-                    coords = projected[ids,:2]
-                    limits[group] = coords.min(axis=0),coords.max(axis=0)
-                span = limits["blade"][1]-limits["blade"][0]
-                mesh_scale = min(640/span[0],128/span[1])
-                for group,box,top,h in (("blade",blade_box,2,132),("sheath",sheath_box,135,90)):
-                    crop = reference.crop(box)
-                    if i == 3 and group == "blade":
-                        # The adjacent design's two wing tips enter the bottom corners.
-                        for left,right in ((0,707),(750,crop.width)):
-                            ImageDraw.Draw(crop).rectangle((left,169,right,crop.height),fill=crop.getpixel((0,167)))
-                    sprite = crop.resize((round(crop.width*concept_scale),round(crop.height*concept_scale)),
-                                         Image.Resampling.LANCZOS)
-                    sheet.paste(sprite,(137+(650-sprite.width)//2,y+top+(h-sprite.height)//2))
-                    cx,cy = (limits[group][0]+limits[group][1])/2
-                    view = (cx-325/mesh_scale,cx+325/mesh_scale,cy-h/(2*mesh_scale),cy+h/(2*mesh_scale))
-                    model = render_group(vertices,uvs,groups[group],texture,(650,h),0,180,view=view,margin=0)
-                    sheet.alpha_composite(model,(802,y+top))
-                icon = render_group(vertices,uvs,groups["item_blade"],texture,
-                                    (164,170),0,0,view=(-62.5,62.5,-62.5,62.5),margin=4)
-                sheet.alpha_composite(icon,(1468,y+29))
-    out = OUTPUT.with_name("nameless-four-comparison.png")
+    im,d=board(1632,1110,'前四阶段对照','05')
+    for i in range(4):
+        x,y=40+786*(i%2),125+488*(i//2)
+        d.rectangle((x,y,x+766,y+468),fill=PANEL)
+        d.text((x+35,y+33),TITLES[i],font=font(31),fill=ACCENTS[i])
+        model=obj(i)
+        for j,part in enumerate(('blade','blade sheath')):
+            paint_model(im,model,part,(x+5,y+78+j*192,756,187),angles=(0,180),
+                        view=(-307,54,-48,40),pad=4)
+    im.convert('RGB').save(OUTPUT.with_name('nameless-four-comparison.png'))
+
+
+def before_after(old):
+    """Compare two sets of meshes at identical scale, aligned on the hand origin."""
+    sheet = Image.new('RGBA',(1820,1970),BG)
+    d = ImageDraw.Draw(sheet)
+    d.text((38,26),'无名系列',font=font(38),fill=WHITE)
+    d.text((554,58),'上一版剑枪',font=font(25),fill=GREY,anchor='mm')
+    d.text((1380,58),'大剑与背带',font=font(25),fill=GOLD,anchor='mm')
+    for i,(stage,title,tint) in enumerate(zip(STAGES,TITLES,ACCENTS)):
+        y = 104+i*370
+        d.rectangle((30,y,1790,y+358),fill=PANEL)
+        d.rectangle((30,y+133,34,y+225),fill=tint)
+        d.line((965,y+21,965,y+337),fill=RULE,width=2)
+        d.text((62,y+60),'手持',font=font(18),fill=GREY)
+        d.text((60,y+158),title,font=font(32),fill=tint)
+        d.text((62,y+248),'佩挂',font=font(18),fill=GREY)
+        for x,folder in ((147,old),(971,ASSETS)):
+            obj=asset(stage,folder)
+            for part,top,height in [('blade',1,177),('blade sheath',179,177)]:
+                paint_model(sheet,obj,part,(x,y+top,812,height),
+                            view=(-316,124,-50,42),pad=3)
+    out = OUTPUT.with_name("nameless-before-after.png")
     sheet.convert("RGB").save(out,optimize=True)
     print(out.relative_to(ROOT))
 
 
 def main():
-    sheet = Image.new("RGBA", (1620, 930), "#242830")
-    draw = ImageDraw.Draw(sheet)
-    draw.text((32, 22), "无名系列", font=font(30), fill="#E5E6DF")
-    for x, label in ((415, "刀身"), (1040, "刀鞘"), (1378, "物品栏"), (1510, "断刀")):
-        draw.text((x, 46), label, font=font(19), fill="#ADB3BE")
-    for row, (stage, title, accent) in enumerate(zip(STAGES, TITLES, ACCENTS)):
-        y = 76 + row * 165
-        draw.rectangle((24, y, 1596, y + 154), fill="#2C3039")
-        draw.text((39, y + 59), title, font=font(25), fill=accent)
-        stem = ASSETS / f"nameless_{stage}"
-        vertices, uvs, groups = load_obj(stem.with_suffix(".obj"))
-        with Image.open(stem.with_suffix(".png")) as texture:
-            for group, x, width, view in (
-                ("blade", 133, 650, (-306, 46, -40, 39)),
-                ("sheath", 804, 520, (-314, -30, -41, 29)),
-                ("item_blade", 1350, 123, (-62.5, 62.5, -62.5, 62.5)),
-                ("item_damaged", 1480, 108, (-62.5, 62.5, -62.5, 62.5)),
-            ):
-                yaw, pitch = (0, 0) if group.startswith("item_") else (4, 176)
-                rendered = render_group(vertices, uvs, groups[group], texture,
-                                        (width, 149), yaw, pitch, view=view, margin=3)
-                sheet.alpha_composite(rendered, (x, y + 2))
-    sheet.convert("RGB").save(OUTPUT, optimize=True)
-    print(OUTPUT.relative_to(ROOT))
+    OUTPUT.parent.mkdir(parents=True,exist_ok=True)
+    front()
+    kit()
+    angles()
     crownless_detail()
     stage_comparison()
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compare',type=Path,help='Folder containing previous OBJ and PNG files')
+    args = parser.parse_args()
     main()
+    if args.compare:
+        before_after(args.compare)

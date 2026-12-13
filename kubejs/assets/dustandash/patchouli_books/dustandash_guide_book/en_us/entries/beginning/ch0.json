@@ -1,0 +1,42 @@
+{
+  "name": "0. From Almost Nothing",
+  "icon": "minecraft:writable_book",
+  "category": "dustandash:beginning",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When little remains beyond stone and gravel, begin with $(item)Flint$(). Shape it into $(item)Sharpen Flint$(), then use the edge to obtain Bloody Flint.$(br2)The following recipes turn that first sacrifice into a handle and a mining tool."
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "sdbf:sharpen_flint_s1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dustandash:crafting/bloody_flint_stick",
+      "recipe2": "dustandash:crafting/flint_pickaxe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The next step requires living matter. Use $(item)Bone Meal$() to spread $(item)Moss$(), then prepare Moss Blocks and Cobblestone with Moss.$(br2)These materials provide the path toward azaleas and wood."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dustandash:crafting/moss_block",
+      "recipe2": "dustandash:crafting/cobblestone_with_moss"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Azaleas provide the wood needed for two early devices: the $(item)Hand Vacuum$() and the $(l:dust/dust_source)Dust Source$(/l).$(br2)One produces Dust; the other separates what settles."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dustandash:crafting/hand_vacuum",
+      "recipe2": "dustandash:crafting/dust_source"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Suspend the $(l:dust/dust_source)Dust Source$() above a floor that can receive Dust. The configured height determines how far below it will search.$(br)Wait for Dust to settle, then use the $(item)Hand Vacuum$() to collect it.$(br2)This first tool can recover three of the five $(l:dust/basic_dust)Basic Dusts$(/l)."
+    }
+  ]
+}

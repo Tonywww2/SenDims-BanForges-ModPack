@@ -1,5 +1,14 @@
 # SDBF 服务端打包规范
 
+在整合包根目录运行 [Build-Server.cmd](../../Build-Server.cmd)。[打包指南](../tools/server_pack/README.md)列出了配置方法和启动验证步骤。
+
+## 模组和身份验证
+
+- 从当前 Prism 实例读取 Minecraft 和 Forge 版本，使用同版本的专用服务端运行库。以客户端已启用的 JAR 为输入，按 [mods.json](../tools/server_pack/mods.json) 的模组 ID、文件名规则及 JAR 的客户端声明筛选。额外模组只进入新包。
+- 新增模组若没有明确的客户端限定，先保留并做专用服务器启动验证。排除某一版才有的故障时，采用精确文件名，便于更新后复测。每份 ZIP 配套生成包含实际文件名及原因的排除清单。
+- 新包默认使用 OfflinePassForge 混合登录，开启正版验证和白名单，允许离线玩家发送未签名聊天。禁止打包账号缓存、强制离线用户名单、白名单成员、管理员和旧存档。
+- 自定义内容和过滤条件见 [files.json](../tools/server_pack/files.json)。更新服务端时先核对变更清单，避免旧模组或补丁残留。
+
 ## 配置目录中的 YSM 文件夹
 
 - 服务端打包时，不包含 `config/` 或 `configs/` 内属于 YSM（Yes Steve Model）的文件夹及其全部内容。

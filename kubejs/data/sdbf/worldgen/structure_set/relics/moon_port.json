@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:relics/moon_port",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 59,
+    "separation": 29,
+    "salt": 121226019
+  }
+}

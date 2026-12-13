@@ -1,0 +1,62 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "ring",
+  "deck": [
+    20,
+    0,
+    20
+  ],
+  "templates": [
+    "sdbf:relics/colony/ring_habitat"
+  ],
+  "bounds": [
+    117,
+    65,
+    107
+  ],
+  "wings": [
+    {
+      "id": "sdbf:relics/colony/ring_habitat_parts/3_4",
+      "offset": [
+        -38,
+        0,
+        5
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/ring_habitat_parts/4_3",
+      "offset": [
+        3,
+        1,
+        -33
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/ring_habitat_parts/4_5",
+      "offset": [
+        3,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/ring_habitat_parts/5_4",
+      "offset": [
+        40,
+        0,
+        5
+      ]
+    }
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "slashblade_sendims:outer_sparse_ring",
+    "slashblade_sendims:transition_wall_ring",
+    "slashblade_sendims:base_ring",
+    "slashblade_sendims:high_density_ring",
+    "slashblade_sendims:inner_sparse_ring",
+    "slashblade_sendims:inner_fading_ring"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

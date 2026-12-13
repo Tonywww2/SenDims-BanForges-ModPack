@@ -6,7 +6,7 @@
     },
     {
       "structure": "sdbf:asteroid_belt/mining_base",
-      "weight": 1
+      "weight": 3
     },
     {
       "structure": "sdbf:asteroid_belt/habitation_base",
@@ -15,7 +15,7 @@
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 28,
+    "spacing": 30,
     "separation": 12,
     "frequency": 0.75,
     "salt": 202610061

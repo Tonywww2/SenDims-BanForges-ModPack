@@ -1,10 +1,28 @@
 {
   "type": "minecraft:jigsaw",
-  "start_pool": "dungeons_arise:aquatic/undead_pirate_ship/undead_pirate_ship_main",
+  "start_pool": "sdbf:relics/undead_pirate_ship",
   "size": 7,
   "biomes": "#dungeons_arise:has_structure/undead_pirate_ship_biomes",
   "adapt_noise": false,
-  "spawn_overrides": {},
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "minecraft:drowned",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "type": "minecraft:skeleton",
+          "weight": 2,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ]
+    }
+  },
   "max_distance_from_center": 128,
   "step": "underground_structures",
   "start_height": {

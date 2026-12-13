@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"sdbf.relics.mixin","compatibilityLevel":"JAVA_17","mixins":["MineshaftMixin"],"injectors":{"defaultRequire":1}}

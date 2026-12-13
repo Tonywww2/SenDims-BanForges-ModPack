@@ -22,17 +22,6 @@
         "value": 1000
       }
     },
-    "confluence:crit_chance": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
     "minecraft:generic.follow_range": {
       "enabled": true,
       "min": {
@@ -86,17 +75,6 @@
       "max": {
         "default": 2048,
         "value": 2048
-      }
-    },
-    "terra_curio:crit_chance": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
       }
     },
     "attributeslib:armor_pierce": {
@@ -154,17 +132,6 @@
         "value": 1024
       }
     },
-    "confluence:mining_speed": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
     "forge:entity_reach": {
       "enabled": false,
       "min": {
@@ -209,28 +176,6 @@
         "value": 128
       }
     },
-    "terra_entity:player.whip_range": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 64,
-        "value": 64
-      }
-    },
-    "dungeons_content_two:attack": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 1,
-        "value": 1
-      }
-    },
     "slashblade_sendims:sprint_cd_return": {
       "enabled": false,
       "min": {
@@ -262,17 +207,6 @@
       "max": {
         "default": 32,
         "value": 32
-      }
-    },
-    "terra_entity:player.sentry_capacity": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 128,
-        "value": 128
       }
     },
     "slashblade_sendims:frenzy_damage": {
@@ -330,17 +264,6 @@
         "value": 1
       }
     },
-    "foodindustrial:metabolic_rate": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 100,
-        "value": 100
-      }
-    },
     "attributeslib:crit_chance": {
       "enabled": false,
       "min": {
@@ -385,17 +308,6 @@
         "value": 1024
       }
     },
-    "terra_entity:player.summon_damage": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 2048,
-        "value": 2048
-      }
-    },
     "forge:block_reach": {
       "enabled": false,
       "min": {
@@ -418,17 +330,6 @@
         "value": 10000
       }
     },
-    "terra_entity:player.minion_capacity": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 128,
-        "value": 128
-      }
-    },
     "minecraft:generic.attack_speed": {
       "enabled": true,
       "min": {
@@ -438,17 +339,6 @@
       "max": {
         "default": 1024,
         "value": 1024
-      }
-    },
-    "confluence:dodge_chance": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 1,
-        "value": 1
       }
     },
     "ftbultimine:cooldown_modifier": {
@@ -548,17 +438,6 @@
       "max": {
         "default": 16,
         "value": 16
-      }
-    },
-    "slashblade_sendims:ap_gain_amount": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 512,
-        "value": 512
       }
     },
     "attributeslib:mining_speed": {
@@ -671,17 +550,6 @@
         "value": 1024
       }
     },
-    "confluence:ranged_velocity": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
     "umapyoi:sprint_speed": {
       "enabled": false,
       "min": {
@@ -693,28 +561,6 @@
         "value": 1024
       }
     },
-    "terra_curio:aggro": {
-      "enabled": false,
-      "min": {
-        "default": -10000,
-        "value": -10000
-      },
-      "max": {
-        "default": 10000,
-        "value": 10000
-      }
-    },
-    "terra_curio:dodge_chance": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 1,
-        "value": 1
-      }
-    },
     "block_factorys_bosses:roll_count": {
       "enabled": false,
       "min": {
@@ -724,17 +570,6 @@
       "max": {
         "default": 9,
         "value": 9
-      }
-    },
-    "terra_curio:ranged_damage": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
       }
     },
     "attributeslib:overheal": {
@@ -913,17 +748,6 @@
         "value": 1024
       }
     },
-    "terra_curio:magic_damage": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
     "portlib:generic.water_movement_efficiency": {
       "enabled": false,
       "min": {
@@ -933,28 +757,6 @@
       "max": {
         "default": 1,
         "value": 1
-      }
-    },
-    "confluence:ranged_damage": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
-    "confluence:pickup_range": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 64,
-        "value": 64
       }
     },
     "portlib:generic.movement_efficiency": {
@@ -990,17 +792,6 @@
         "value": 2048
       }
     },
-    "terra_entity:player.mark_damage": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 1024,
-        "value": 1024
-      }
-    },
     "slashblade_sendims:knockback_dealt": {
       "enabled": false,
       "min": {
@@ -1032,28 +823,6 @@
       "max": {
         "default": 1024,
         "value": 1024
-      }
-    },
-    "confluence:aggro": {
-      "enabled": false,
-      "min": {
-        "default": -10000,
-        "value": -10000
-      },
-      "max": {
-        "default": 10000,
-        "value": 10000
-      }
-    },
-    "confluence:armor_pass": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10000,
-        "value": 10000
       }
     },
     "attributeslib:fire_damage": {
@@ -1144,17 +913,6 @@
         "value": 2048
       }
     },
-    "terra_curio:armor_pass": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10000,
-        "value": 10000
-      }
-    },
     "attributeslib:crit_damage": {
       "enabled": false,
       "min": {
@@ -1188,17 +946,6 @@
         "value": 64
       }
     },
-    "confluence:magic_damage": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
     "confluence_magic_lib:player.fishing_power": {
       "enabled": false,
       "min": {
@@ -1208,17 +955,6 @@
       "max": {
         "default": 10000,
         "value": 10000
-      }
-    },
-    "terra_curio:mining_speed": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
       }
     },
     "cataclysm:additional_critical_damage": {
@@ -1252,17 +988,6 @@
       "max": {
         "default": 1024,
         "value": 1024
-      }
-    },
-    "terra_curio:pickup_range": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 64,
-        "value": 64
       }
     },
     "minecraft:generic.attack_damage": {
@@ -1397,17 +1122,6 @@
         "value": 128
       }
     },
-    "terra_entity:player.summon_knockback": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 5,
-        "value": 5
-      }
-    },
     "minecraft:generic.movement_speed": {
       "enabled": true,
       "min": {
@@ -1464,17 +1178,6 @@
       }
     },
     "attributeslib:arrow_velocity": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 10,
-        "value": 10
-      }
-    },
-    "terra_curio:ranged_velocity": {
       "enabled": false,
       "min": {
         "default": 0,

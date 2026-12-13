@@ -9,7 +9,7 @@
   },
   "tintable_grass": true,
   "mob_sounds": {
-    "better_sentry_sounds": true,
+    "better_sentry_sounds": false,
     "better_cockatrice_sounds": false,
     "better_aerwhale_sounds": true,
     "better_mimic_awaken_sound": true,

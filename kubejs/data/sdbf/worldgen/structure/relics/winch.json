@@ -1,0 +1,16 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "belt",
+  "deck": [
+    16,
+    5,
+    11
+  ],
+  "templates": [
+    "sdbf:relics/winch"
+  ],
+  "step": "top_layer_modification",
+  "biomes": "#sdbf:has_structure/asteroid_bases",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

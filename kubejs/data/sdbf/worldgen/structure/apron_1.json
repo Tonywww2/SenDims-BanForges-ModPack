@@ -1,14 +1,14 @@
 {
-  "type": "minecraft:jigsaw",
-  "start_pool": "sdbf:apron_1",
-  "size": 1,
-  "max_distance_from_center": 64,
-  "spawn_overrides": {},
-  "step": "top_layer_modification",
-  "terrain_adaptation": "none",
-  "start_height": {
-    "absolute": 8
-  },
+  "type": "sdbf_relics:site",
+  "site": "deep_shore",
+  "deck": [
+    5,
+    5,
+    5
+  ],
+  "templates": [
+    "sdbf:apron_1"
+  ],
   "biomes": [
     "sdbf:deep_realm_1/amethyst_caves",
     "cavernous:crystal_caves",
@@ -28,5 +28,7 @@
     "sdbf:deep_realm_1/deeprock_caverns",
     "sdbf:deep_realm_1/deep_dark"
   ],
-  "use_expansion_hack": false
+  "step": "top_layer_modification",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
 }

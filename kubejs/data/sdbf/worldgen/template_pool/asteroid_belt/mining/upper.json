@@ -6,7 +6,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/mining/drill_ruined0",
+        "location": "sdbf:asteroid_belt/mining/expanded/drill_ruined0",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -15,7 +15,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/mining/drill_ruined1",
+        "location": "sdbf:asteroid_belt/mining/expanded/drill_ruined1",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -24,7 +24,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/mining/workshop_ruined0",
+        "location": "sdbf:asteroid_belt/mining/expanded/workshop_ruined0",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -33,7 +33,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/mining/workshop_ruined1",
+        "location": "sdbf:asteroid_belt/mining/expanded/workshop_ruined1",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -42,7 +42,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/mining/storage_ruined0",
+        "location": "sdbf:asteroid_belt/mining/expanded/storage_ruined0",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -51,7 +51,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/mining/storage_ruined1",
+        "location": "sdbf:asteroid_belt/mining/expanded/storage_ruined1",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -60,7 +60,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/mining/quarters_ruined0",
+        "location": "sdbf:asteroid_belt/mining/expanded/quarters_ruined0",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -69,7 +69,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/mining/quarters_ruined1",
+        "location": "sdbf:asteroid_belt/mining/expanded/quarters_ruined1",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }

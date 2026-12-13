@@ -14,6 +14,7 @@
 | [model-audit](model-audit/report.md) | 拔刀剑模型面数与贴图审计 |
 | [model-previews](model-previews/) | 模型预览素材 |
 | [asteroid_belt](asteroid_belt/index.md) | 小行星带设计与预览 |
+| [relics](relics/index.md) | 古文明遗址、巨构图录、生成规则和各阶段回收物 |
 | [world_tree_ecology](world_tree_ecology/index.md) | 世界树生态、珊瑚及性能记录 |
 | [world_tree_dungeons](world_tree_dungeons/index.md) | 世界树地牢、建筑细节与路线 |
 | [world_tree_small_structures](world_tree_small_structures/index.md) | 世界树小型结构 |

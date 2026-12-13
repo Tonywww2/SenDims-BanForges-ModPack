@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:relics/cloud",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 29,
+    "separation": 14,
+    "salt": 121226003
+  }
+}

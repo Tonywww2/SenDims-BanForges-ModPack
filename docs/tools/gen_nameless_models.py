@@ -1,8 +1,7 @@
-"""Build the approved Nameless series from original low-poly geometry.
+"""Build five original low-poly storm greatswords for the Nameless series.
 
-Run from the instance root with Python, Pillow, NumPy and SciPy. OBJ -X points
-toward the blade tip. The native guard at x=-36 and pommel near x=42
-anchor the approximately 255:78 tachi proportions and native hand pivot.
+Run from the instance root with Python, Pillow and NumPy. OBJ -X points
+toward the tip. The sheath slot carries only the short back sling.
 """
 
 import argparse
@@ -11,26 +10,23 @@ from pathlib import Path
 
 import numpy as np
 
-import crownless_model
-
-from nameless_stage_models import DESIGNS, StageModel
+from nameless_stage_models import STAGES, parts
+from gen_nameless_textures import texture
 from generate_damnation_models import Mesh
 
 
 ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "kubejs/assets/sdbf/model/nameless"
-STAGES = (*DESIGNS, "king")
 
 
-def inventory(blade, scabbard, broken):
+def inventory(blade, broken):
     # Keep the tip up-right and the grip down-left in item rendering.
     roll, turn = math.radians(12), math.radians(-135)
     cr, sr, ct, st = math.cos(roll), math.sin(roll), math.cos(turn), math.sin(turn)
     spin = np.array(((ct, -st*cr, st*sr), (st, ct*cr, -ct*sr), (0, sr, cr)))
     blade_points = np.asarray(blade.vertices) @ spin.T
-    sheath_points = (np.asarray(scabbard.vertices) + (11, -16, -14)) @ spin.T
-    projected = np.concatenate((blade_points, sheath_points))
-    lo, hi = projected.min(0), projected.max(0)
+    # The intact and damaged groups retain the intact sword's hand origin.
+    lo, hi = blade_points.min(0), blade_points.max(0)
     center = (hi + lo)/2
     scale = 112 / max((hi-lo)[:2])
 
@@ -39,40 +35,20 @@ def inventory(blade, scabbard, broken):
         result.add(mesh, lambda p: (spin @ p - center)*scale + (0, 2.5, 13))
         return result
 
-    return {"item_blade": crossed_icon(blade, scabbard, spin, blade_points),
-            "item_bladens": icon(blade),
-            "item_damaged": icon(broken)}
-
-
-def crossed_icon(blade, scabbard, spin, blade_points):
-    # Centre each silhouette on its own diagonal. Separate their depth ranges
-    # so the intact blade always sits in front where the diagonals cross.
-    sheath_spin = np.array(((0, -1, 0), (1, 0, 0), (0, 0, 1))) @ spin
-    sheath_points = np.asarray(scabbard.vertices) @ sheath_spin.T
-    blade_low, blade_high = blade_points.min(0), blade_points.max(0)
-    sheath_low, sheath_high = sheath_points.min(0), sheath_points.max(0)
-    blade_center = (blade_low + blade_high) / 2
-    sheath_center = (sheath_low + sheath_high) / 2
-    blade_center[2] = blade_low[2]
-    sheath_center[2] = sheath_high[2] + 3
-    span = np.maximum(blade_high - blade_low, sheath_high - sheath_low)
-    scale = min(112 / span[0], 102 / span[1])
-    offset = (0, 6, 13)
-    result = Mesh()
-    result.add(scabbard, lambda p: (sheath_spin @ p - sheath_center) * scale + offset)
-    result.add(blade, lambda p: (spin @ p - blade_center) * scale + offset)
-    return result
+    # SlashBlade still requests both group names, even for a single silhouette.
+    sword = icon(blade)
+    return {"item_blade": sword, "item_bladens": sword, "item_damaged": icon(broken)}
 
 
 def model(stage):
-    design = crownless_model if stage == "king" else StageModel(stage)
-    groups = design.parts()
-    groups.update(inventory(groups["blade"], groups["sheath"], groups["blade_damaged"]))
-    return groups, design.texture()
+    index = STAGES.index(stage)
+    groups = parts(index)
+    groups.update(inventory(groups["blade"], groups["blade_damaged"]))
+    return groups, texture(index)
 
 
 def write_obj(path, groups):
-    lines = ["# Nameless series: original geometry, native tachi grip and render groups."]
+    lines = ["# Nameless series: original geometry, greatsword, native hand pivot and render groups."]
     count = 0
     texcoords = {}
     faces = []
@@ -103,7 +79,7 @@ def main():
         groups, atlas = model(stage)
         write_obj(out / f"nameless_{stage}.obj", groups)
         atlas.save(out / f"nameless_{stage}.png", optimize=True)
-        print(stage, f"blade {len(groups['blade'].faces)} / sheath {len(groups['sheath'].faces)} / "
+        print(stage, f"blade {len(groups['blade'].faces)} / strap {len(groups['sheath'].faces)} / "
                      f"total {sum(len(mesh.faces) for mesh in groups.values())} triangles")
 
 

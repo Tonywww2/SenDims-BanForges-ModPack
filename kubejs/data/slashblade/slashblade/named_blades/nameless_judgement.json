@@ -34,7 +34,7 @@
     },
     "render":
     {
-        "carry_type": "katana",
+        "carry_type": "ninja",
         "model": "sdbf:model/nameless/nameless_judgement.obj",
         "summon_sword_color": 13215293,
         "texture": "sdbf:model/nameless/nameless_judgement.png"

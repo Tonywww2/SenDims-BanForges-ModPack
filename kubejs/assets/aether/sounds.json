@@ -1,0 +1,40 @@
+{
+  "entity.sentry.death": {
+    "replace": true,
+    "sounds": [
+      "aether_redux:entity/sentry/death"
+    ],
+    "subtitle": "subtitles.aether.entity.sentry.death"
+  },
+  "entity.sentry.hurt": {
+    "replace": true,
+    "sounds": [
+      "aether_redux:entity/sentry/hurt1",
+      "aether_redux:entity/sentry/hurt2"
+    ],
+    "subtitle": "subtitles.aether.entity.sentry.hurt"
+  },
+  "entity.sentry.jump": {
+    "replace": true,
+    "sounds": [
+      "aether_redux:entity/sentry/jump1",
+      "aether_redux:entity/sentry/jump2"
+    ],
+    "subtitle": "subtitles.aether_redux.entity.sentry_pounce"
+  },
+  "entity.sentry.squish": {
+    "replace": true,
+    "sounds": [
+      "aether_redux:entity/sentry/land1",
+      "aether_redux:entity/sentry/land2"
+    ],
+    "subtitle": "subtitles.aether_redux.entity.sentry_land"
+  },
+  "entity.sentry.ambient": {
+    "sounds": [
+      "aether_redux:entity/sentry/say1",
+      "aether_redux:entity/sentry/say2",
+      "aether_redux:entity/sentry/say3"
+    ]
+  }
+}

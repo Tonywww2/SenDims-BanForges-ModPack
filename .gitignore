@@ -101,6 +101,7 @@ config/zfastnoise.mixin.properties
 /.codex-tmp/
 /.sdbf-backups/
 /docs/releases/*.zip
+/docs/releases/server/
 __pycache__/
 /xaero
 config/brandon3055/contributors.json

@@ -1,0 +1,16 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "tree",
+  "deck": [
+    22,
+    1,
+    16
+  ],
+  "templates": [
+    "sdbf:relics/data"
+  ],
+  "step": "top_layer_modification",
+  "biomes": "#sdbf:world_tree_sea",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

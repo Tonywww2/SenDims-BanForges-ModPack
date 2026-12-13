@@ -1,0 +1,89 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    20,
+    2,
+    20
+  ],
+  "templates": [
+    "sdbf:relics/colony/field_lab"
+  ],
+  "bounds": [
+    119,
+    33,
+    85
+  ],
+  "wings": [
+    {
+      "id": "sdbf:relics/colony/field_lab_parts/3_3",
+      "offset": [
+        -39,
+        0,
+        -22
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/field_lab_parts/3_4",
+      "offset": [
+        -39,
+        -10,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/field_lab_parts/3_5",
+      "offset": [
+        -39,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/field_lab_parts/4_3",
+      "offset": [
+        0,
+        0,
+        -22
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/field_lab_parts/4_5",
+      "offset": [
+        0,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/field_lab_parts/5_3",
+      "offset": [
+        40,
+        0,
+        -22
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/field_lab_parts/5_4",
+      "offset": [
+        40,
+        -10,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/field_lab_parts/5_5",
+      "offset": [
+        40,
+        0,
+        40
+      ]
+    }
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

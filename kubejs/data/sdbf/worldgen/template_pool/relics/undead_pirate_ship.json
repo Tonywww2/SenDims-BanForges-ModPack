@@ -1,0 +1,24 @@
+{
+  "name": "sdbf:relics/undead_pirate_ship",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "dungeons_arise:undead_pirate_ship/undead_pirate_ship_part_0",
+        "processors": "sdbf:relics/undead_pirate_ship",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "dungeons_arise:undead_pirate_ship/undead_pirate_ship_part_1",
+        "processors": "sdbf:relics/undead_pirate_ship",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

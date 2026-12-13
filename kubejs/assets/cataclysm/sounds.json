@@ -1,0 +1,10 @@
+{
+  "ignisshieldbreak": {
+    "sounds": [
+      {
+        "name": "cataclysm:ignis_shield_break",
+        "type": "event"
+      }
+    ]
+  }
+}

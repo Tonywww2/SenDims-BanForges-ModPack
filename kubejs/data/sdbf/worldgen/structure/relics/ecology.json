@@ -1,0 +1,16 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "cloud",
+  "deck": [
+    14,
+    5,
+    16
+  ],
+  "templates": [
+    "sdbf:relics/ecology"
+  ],
+  "step": "top_layer_modification",
+  "biomes": "#aether:is_aether",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

@@ -12,7 +12,7 @@
     },
     "render":
     {
-        "carry_type": "default",
+        "carry_type": "ninja",
         "model": "sdbf:model/nameless/nameless_faded.obj",
         "summon_sword_color": 9080982,
         "texture": "sdbf:model/nameless/nameless_faded.png"

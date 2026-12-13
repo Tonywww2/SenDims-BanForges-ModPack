@@ -1,0 +1,730 @@
+[
+  {
+    "key": "gallery",
+    "title": "古文明矿道",
+    "id": "sdbf:relics/gallery",
+    "group": "gallery",
+    "site": "deep_mine",
+    "spacing": 15,
+    "size": [
+      81,
+      7,
+      55
+    ],
+    "boxes": 2,
+    "guards": [
+      "minecraft:cave_spider",
+      "minecraft:cave_spider",
+      "minecraft:zombie"
+    ],
+    "templates": [
+      "sdbf:relics/gallery_0",
+      "sdbf:relics/gallery_1"
+    ],
+    "stock": "raw_iron raw_copper coal torch rail",
+    "tier": 1
+  },
+  {
+    "key": "culture",
+    "title": "赛特斯石英培养所",
+    "id": "sdbf:relics/culture",
+    "group": "culture",
+    "site": "deep_cave",
+    "spacing": 32,
+    "size": [
+      33,
+      11,
+      41
+    ],
+    "boxes": 2,
+    "guards": [
+      "minecraft:zombie",
+      "minecraft:zombie"
+    ],
+    "templates": [
+      "sdbf:relics/culture"
+    ],
+    "stock": "ae2:certus_quartz_crystal copper_ingot bone_meal glass",
+    "tier": 1
+  },
+  {
+    "key": "deep",
+    "title": "悬溟观",
+    "id": "sdbf:relics/deep",
+    "group": "deep",
+    "site": "deep_roof",
+    "spacing": 34,
+    "size": [
+      39,
+      24,
+      41
+    ],
+    "boxes": 3,
+    "guards": [
+      "minecraft:skeleton",
+      "minecraft:skeleton",
+      "minecraft:skeleton"
+    ],
+    "templates": [
+      "sdbf:relics/deep"
+    ],
+    "stock": "amethyst_shard paper glow_ink_sac copper_ingot",
+    "tier": 1
+  },
+  {
+    "key": "acid",
+    "title": "硫酸收集站",
+    "id": "sdbf:relics/acid",
+    "group": "acid",
+    "site": "deep_acid",
+    "spacing": 27,
+    "size": [
+      39,
+      33,
+      29
+    ],
+    "boxes": 1,
+    "guards": [
+      "minecraft:husk",
+      "minecraft:skeleton"
+    ],
+    "templates": [
+      "sdbf:relics/acid"
+    ],
+    "stock": "coal glass_bottle bucket iron_ingot",
+    "tier": 1
+  },
+  {
+    "key": "mill",
+    "title": "古文明伐木场",
+    "id": "sdbf:relics/mill",
+    "group": "mill",
+    "site": "surface",
+    "spacing": 27,
+    "size": [
+      33,
+      12,
+      27
+    ],
+    "boxes": 1,
+    "guards": [
+      "twilightforest:redcap",
+      "twilightforest:hedge_spider"
+    ],
+    "templates": [
+      "sdbf:relics/mill"
+    ],
+    "stock": "twilightforest:canopy_log spruce_log string apple",
+    "tier": 1
+  },
+  {
+    "key": "cloud",
+    "title": "栖云观",
+    "id": "sdbf:relics/cloud",
+    "group": "cloud",
+    "site": "cloud",
+    "spacing": 29,
+    "size": [
+      39,
+      24,
+      41
+    ],
+    "boxes": 3,
+    "guards": [
+      "aether:cockatrice",
+      "aether:cockatrice",
+      "aether:cockatrice"
+    ],
+    "templates": [
+      "sdbf:relics/cloud"
+    ],
+    "stock": "aether:ambrosium_shard aether:skyroot_planks feather paper",
+    "tier": 1
+  },
+  {
+    "key": "ecology",
+    "title": "云下物候站",
+    "id": "sdbf:relics/ecology",
+    "group": "cloud_stations",
+    "site": "cloud",
+    "spacing": 19,
+    "size": [
+      29,
+      14,
+      33
+    ],
+    "boxes": 2,
+    "guards": [
+      "aether:cockatrice",
+      "aether:cockatrice"
+    ],
+    "templates": [
+      "sdbf:relics/ecology"
+    ],
+    "stock": "aether:blue_berry aether:skyroot_sapling apple bread feather",
+    "tier": 1
+  },
+  {
+    "key": "assay",
+    "title": "浮岛勘价站",
+    "id": "sdbf:relics/assay",
+    "group": "cloud_stations",
+    "site": "cloud",
+    "spacing": 19,
+    "size": [
+      29,
+      17,
+      21
+    ],
+    "boxes": 2,
+    "guards": [
+      "aether:cockatrice",
+      "aether:cockatrice"
+    ],
+    "templates": [
+      "sdbf:relics/assay"
+    ],
+    "stock": "aether:ambrosium_shard aether:holystone aether:zanite_gemstone bread",
+    "tier": 1
+  },
+  {
+    "key": "oil",
+    "title": "月面油井",
+    "id": "sdbf:relics/oil",
+    "group": "oil",
+    "site": "surface",
+    "spacing": 25,
+    "size": [
+      39,
+      33,
+      29
+    ],
+    "boxes": 1,
+    "guards": [
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/oil"
+    ],
+    "stock": "coal iron_ingot bucket ad_astra:moon_stone",
+    "tier": 2
+  },
+  {
+    "key": "moon_port",
+    "title": "月面大空港",
+    "id": "sdbf:relics/moon_port",
+    "group": "moon_port",
+    "site": "surface",
+    "spacing": 59,
+    "size": [
+      233,
+      34,
+      185
+    ],
+    "boxes": 6,
+    "guards": [
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:corrupted_lunarian"
+    ],
+    "templates": [
+      "sdbf:relics/moon_port"
+    ],
+    "stock": "iron_ingot paper redstone ad_astra:steel_ingot dried_kelp",
+    "tier": 2
+  },
+  {
+    "key": "habitat",
+    "title": "月面居住区",
+    "id": "sdbf:relics/habitat",
+    "group": "lunar_bases",
+    "site": "surface",
+    "spacing": 20,
+    "size": [
+      137,
+      40,
+      97
+    ],
+    "boxes": 6,
+    "guards": [
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/colony/habitat"
+    ],
+    "stock": "bread baked_potato white_wool apple",
+    "tier": 2,
+    "berths": 168,
+    "pieces": 15
+  },
+  {
+    "key": "field_lab",
+    "title": "月面科研基地",
+    "id": "sdbf:relics/field_lab",
+    "group": "lunar_bases",
+    "site": "surface",
+    "spacing": 20,
+    "size": [
+      119,
+      43,
+      85
+    ],
+    "boxes": 6,
+    "guards": [
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/colony/field_lab"
+    ],
+    "stock": "glass redstone amethyst_shard ad_astra:moon_stone",
+    "tier": 2,
+    "berths": 36,
+    "pieces": 9
+  },
+  {
+    "key": "farm",
+    "title": "月面种植基地",
+    "id": "sdbf:relics/farm",
+    "group": "lunar_bases",
+    "site": "surface",
+    "spacing": 20,
+    "size": [
+      135,
+      31,
+      93
+    ],
+    "boxes": 4,
+    "guards": [
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler",
+      "ad_astra:corrupted_lunarian",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/colony/farm"
+    ],
+    "stock": "potato pumpkin_seeds melon_seeds wheat bone_meal",
+    "tier": 2,
+    "berths": 24,
+    "pieces": 15
+  },
+  {
+    "key": "kiln",
+    "title": "玄武熔炼窑",
+    "id": "sdbf:relics/kiln",
+    "group": "kiln",
+    "site": "nether",
+    "spacing": 27,
+    "size": [
+      31,
+      15,
+      23
+    ],
+    "boxes": 1,
+    "guards": [
+      "minecraft:magma_cube",
+      "minecraft:blaze",
+      "minecraft:magma_cube"
+    ],
+    "templates": [
+      "sdbf:relics/kiln"
+    ],
+    "stock": "quartz gold_nugget magma_cream basalt charcoal",
+    "tier": 2
+  },
+  {
+    "key": "brine",
+    "title": "火星卤冰井",
+    "id": "sdbf:relics/brine",
+    "group": "brine",
+    "site": "surface",
+    "spacing": 25,
+    "size": [
+      39,
+      33,
+      29
+    ],
+    "boxes": 1,
+    "guards": [
+      "ad_astra:martian_raptor",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/brine"
+    ],
+    "stock": "ice bucket raw_iron ad_astra:mars_stone",
+    "tier": 2
+  },
+  {
+    "key": "mars_port",
+    "title": "赤沙货运港",
+    "id": "sdbf:relics/mars_port",
+    "group": "mars_port",
+    "site": "surface",
+    "spacing": 50,
+    "size": [
+      189,
+      34,
+      140
+    ],
+    "boxes": 6,
+    "guards": [
+      "ad_astra:martian_raptor",
+      "ad_astra:star_crawler",
+      "ad_astra:martian_raptor",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:martian_raptor",
+      "ad_astra:martian_raptor"
+    ],
+    "templates": [
+      "sdbf:relics/mars_port"
+    ],
+    "stock": "ad_astra:steel_ingot redstone iron_ingot glass",
+    "tier": 2
+  },
+  {
+    "key": "polar",
+    "title": "火星冻土站",
+    "id": "sdbf:relics/polar",
+    "group": "polar",
+    "site": "surface",
+    "spacing": 23,
+    "size": [
+      115,
+      44,
+      87
+    ],
+    "boxes": 6,
+    "guards": [
+      "ad_astra:martian_raptor",
+      "ad_astra:martian_raptor",
+      "ad_astra:martian_raptor",
+      "ad_astra:martian_raptor",
+      "ad_astra:martian_raptor"
+    ],
+    "templates": [
+      "sdbf:relics/colony/polar"
+    ],
+    "stock": "packed_ice ad_astra:mars_stone charcoal iron_ingot",
+    "tier": 2,
+    "berths": 48,
+    "pieces": 9
+  },
+  {
+    "key": "menril",
+    "title": "门瑞欧寺",
+    "id": "sdbf:relics/menril",
+    "group": "menril",
+    "site": "tree",
+    "spacing": 22,
+    "size": [
+      133,
+      46,
+      137
+    ],
+    "boxes": 4,
+    "guards": [
+      "minecraft:stray",
+      "minecraft:stray",
+      "minecraft:stray",
+      "minecraft:stray"
+    ],
+    "templates": [
+      "sdbf:relics/menril"
+    ],
+    "stock": "integrateddynamics:menril_berries integrateddynamics:crystalized_menril_chunk paper lapis_lazuli",
+    "tier": 2
+  },
+  {
+    "key": "data",
+    "title": "门瑞欧数据中心",
+    "id": "sdbf:relics/data",
+    "group": "data",
+    "site": "tree",
+    "spacing": 24,
+    "size": [
+      45,
+      12,
+      33
+    ],
+    "boxes": 2,
+    "guards": [
+      "minecraft:stray",
+      "minecraft:stray"
+    ],
+    "templates": [
+      "sdbf:relics/data"
+    ],
+    "stock": "redstone copper_ingot integrateddynamics:crystalized_menril_chunk paper",
+    "tier": 2
+  },
+  {
+    "key": "mist",
+    "title": "金星雾滴塔",
+    "id": "sdbf:relics/mist",
+    "group": "mist",
+    "site": "surface",
+    "spacing": 24,
+    "size": [
+      33,
+      16,
+      23
+    ],
+    "boxes": 1,
+    "guards": [
+      "minecraft:blaze",
+      "minecraft:magma_cube"
+    ],
+    "templates": [
+      "sdbf:relics/mist"
+    ],
+    "stock": "glass_bottle ad_astra:venus_stone iron_ingot quartz",
+    "tier": 2
+  },
+  {
+    "key": "mirror",
+    "title": "水星追光阵列",
+    "id": "sdbf:relics/mirror",
+    "group": "mirror",
+    "site": "surface",
+    "spacing": 24,
+    "size": [
+      34,
+      17,
+      23
+    ],
+    "boxes": 1,
+    "guards": [
+      "minecraft:blaze",
+      "minecraft:magma_cube"
+    ],
+    "templates": [
+      "sdbf:relics/mirror"
+    ],
+    "stock": "glass quartz copper_ingot ad_astra:mercury_stone",
+    "tier": 2
+  },
+  {
+    "key": "fallout",
+    "title": "深园穹下监测基地",
+    "id": "sdbf:relics/fallout",
+    "group": "fallout",
+    "site": "under",
+    "spacing": 24,
+    "size": [
+      95,
+      19,
+      55
+    ],
+    "boxes": 4,
+    "guards": [
+      "undergarden:rotwalker",
+      "undergarden:brute",
+      "undergarden:rotwalker",
+      "undergarden:brute",
+      "undergarden:rotling",
+      "undergarden:rotling"
+    ],
+    "templates": [
+      "sdbf:relics/colony/fallout"
+    ],
+    "stock": "undergarden:raw_cloggrum undergarden:gloomgourd_seeds glass_bottle charcoal",
+    "tier": 3,
+    "berths": 12,
+    "pieces": 9
+  },
+  {
+    "key": "echo",
+    "title": "外岛回声仪",
+    "id": "sdbf:relics/echo",
+    "group": "echo",
+    "site": "end",
+    "spacing": 20,
+    "size": [
+      21,
+      22,
+      33
+    ],
+    "boxes": 1,
+    "guards": [
+      "minecraft:endermite",
+      "minecraft:endermite"
+    ],
+    "templates": [
+      "sdbf:relics/echo"
+    ],
+    "stock": "chorus_fruit end_stone popped_chorus_fruit obsidian",
+    "tier": 3
+  },
+  {
+    "key": "winch",
+    "title": "采矿绞盘站",
+    "id": "sdbf:relics/winch",
+    "group": "winch",
+    "site": "belt",
+    "spacing": 13,
+    "size": [
+      37,
+      20,
+      23
+    ],
+    "boxes": 1,
+    "guards": [
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/winch"
+    ],
+    "stock": "raw_iron raw_copper nuclearcraft:boron_ingot coal",
+    "tier": 3
+  },
+  {
+    "key": "ring_port",
+    "title": "环带立体空港",
+    "id": "sdbf:relics/ring_port",
+    "group": "ring_port",
+    "site": "ring",
+    "spacing": 40,
+    "size": [
+      121,
+      76,
+      111
+    ],
+    "boxes": 5,
+    "guards": [
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/ring_port"
+    ],
+    "stock": "ad_astra:steel_ingot ad_astra:desh_ingot packed_ice iron_ingot",
+    "tier": 3
+  },
+  {
+    "key": "reactor",
+    "title": "环带核电站",
+    "id": "sdbf:relics/reactor",
+    "group": "reactor",
+    "site": "ring",
+    "spacing": 47,
+    "size": [
+      119,
+      76,
+      115
+    ],
+    "boxes": 4,
+    "guards": [
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/reactor"
+    ],
+    "stock": "nuclearcraft:boron_ingot nuclearcraft:graphite_ingot nuclearcraft:lead_ingot packed_ice",
+    "tier": 3
+  },
+  {
+    "key": "hive",
+    "title": "蜂粉转运栈",
+    "id": "sdbf:relics/hive",
+    "group": "hive",
+    "site": "hive",
+    "spacing": 20,
+    "size": [
+      26,
+      8,
+      29
+    ],
+    "boxes": 2,
+    "guards": [
+      "the_bumblezone:honey_slime",
+      "the_bumblezone:rootmin"
+    ],
+    "templates": [
+      "sdbf:relics/hive"
+    ],
+    "stock": "the_bumblezone:pollen_puff honey_bottle honeycomb the_bumblezone:honey_crystal_shards",
+    "tier": 4
+  },
+  {
+    "key": "parallax",
+    "title": "里末地视差仪",
+    "id": "sdbf:relics/parallax",
+    "group": "parallax",
+    "site": "end",
+    "spacing": 19,
+    "size": [
+      21,
+      22,
+      33
+    ],
+    "boxes": 1,
+    "guards": [
+      "minecraft:endermite",
+      "minecraft:enderman",
+      "minecraft:endermite"
+    ],
+    "templates": [
+      "sdbf:relics/parallax"
+    ],
+    "stock": "popped_chorus_fruit obsidian purple_stained_glass ender_pearl",
+    "tier": 4
+  },
+  {
+    "key": "ring_habitat",
+    "title": "环带立体居住站",
+    "id": "sdbf:relics/ring_habitat",
+    "group": "ring_habitat",
+    "site": "ring",
+    "spacing": 34,
+    "size": [
+      117,
+      65,
+      107
+    ],
+    "boxes": 5,
+    "guards": [
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler",
+      "ad_astra:star_crawler"
+    ],
+    "templates": [
+      "sdbf:relics/colony/ring_habitat"
+    ],
+    "stock": "dried_kelp bread white_wool glass ad_astra:steel_ingot",
+    "tier": 3,
+    "berths": 144,
+    "pieces": 5
+  }
+]

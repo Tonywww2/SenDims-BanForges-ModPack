@@ -1,0 +1,34 @@
+{
+  "name": "1. Recombining Matter",
+  "icon": "minecraft:writable_book",
+  "category": "dustandash:beginning",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Basic Dust can now be turned into the first useful materials, including iron.$(br2)The central device of this stage is the $(l:dust/integrated_block)Integrated Block$(/l), which recombines ingredients placed in fixed positions.$(br)For a route to lava, see $(l:dust/lava)Making Lava$(/l)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "dustandash:crafting/iron_nugget",
+      "recipe2": "dustandash:crafting/integrated_block"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Four $(item)Integrated Frame Tier 1$() blocks extend the Integrated Block.$(br2)An $(l:ash/ash_collector)Ash Collector$(/l) gathers Ash from a burning furnace. That Ash can enter Raw Ash Steel, which is then smelted into Ash Steel Ingots."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "sdbf:integrated_frame_1_s2",
+      "recipe2": "sdbf:ash_collector_s2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l:dust/milling_machine)Milling and Assembly Machine$(/l) performs grinding and assembly recipes.$(br)It also provides the materials needed for the next Integrated Frame and more complex combinations."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "sdbf:milling_machine_s2",
+      "recipe2": "dustandash:crafting/integrated_frame_2"
+    }
+  ]
+}

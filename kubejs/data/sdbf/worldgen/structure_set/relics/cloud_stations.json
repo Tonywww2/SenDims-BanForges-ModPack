@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:relics/ecology",
+      "weight": 1
+    },
+    {
+      "structure": "sdbf:relics/assay",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 19,
+    "separation": 9,
+    "salt": 121226004,
+    "exclusion_zone": {
+      "other_set": "sdbf:relics/cloud",
+      "chunk_count": 3
+    }
+  }
+}

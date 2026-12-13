@@ -1,0 +1,26 @@
+{
+  "block.rope.place": {
+    "sounds": [
+      "darkerdepths:block/rope/rope1final",
+      "darkerdepths:block/rope/rope2",
+      "darkerdepths:block/rope/rope3",
+      "darkerdepths:block/rope/rope4"
+    ]
+  },
+  "block.rope.break": {
+    "sounds": [
+      "darkerdepths:block/rope/rope1final",
+      "darkerdepths:block/rope/rope2",
+      "darkerdepths:block/rope/rope3",
+      "darkerdepths:block/rope/rope4"
+    ]
+  },
+  "block.rope.step": {
+    "sounds": [
+      "darkerdepths:block/rope/rope1final",
+      "darkerdepths:block/rope/rope2",
+      "darkerdepths:block/rope/rope3",
+      "darkerdepths:block/rope/rope4"
+    ]
+  }
+}

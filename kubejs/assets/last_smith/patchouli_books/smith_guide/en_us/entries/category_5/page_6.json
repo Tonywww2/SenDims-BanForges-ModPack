@@ -1,0 +1,35 @@
+{
+  "name": "「竹光之伟业」",
+  "icon": "slashblade:slashblade{bladeState:{AttackAmplifier:0.0f,ComboRoot:\"slashblade:standby\",Damage:0,ModelName:\"slashblade:model/named/yamato.obj\",RepairCounter:0,SpecialAttackType:\"slashblade:judgement_cut\",StandbyRenderType:1b,SummonedSwordColor:-13421569,SummonedSwordColorInverse:0b,TargetEntity:0,TextureName:\"last_smith:model/named/bamboolight/silverbamboo_top.png\",_onClick:0b,adjustXYZ:[0.0d,0.0d,0.0d],baseAttackModifier:5.0f,currentCombo:\"slashblade:none\",fallDecreaseRate:0.0f,isBroken:0b,isDefaultBewitched:0b,isSealed:0b,killCount:0,lastActionTime:0L,maxDamage:45,proudSoul:0,translationKey:\"item.last_smith.silverbamboo_top\"}}",
+  "category": "last_smith:category_5",
+  "pages": [
+    {
+      "type": "text",
+      "text": "苇名地区在那场百年之久的战乱之中也未能幸免，事实上，苇名地区反而是受灾最严重的地方之一。$(br2)就连那振供奉给神明的金刃也不知去向了，只剩下在战火当中被焚毁的庙宇。$(br2)虽然说遗失如此珍贵之物会激怒神明，但恐怕神明们见到此情此景也只会闭上双眼……"
+    },
+    {
+      "type": "text",
+      "text": "为了在如此乱世之中求生存，人们甚至不得不拿起竹刀进行反抗。$(br2)在我逃离苇名地区的那阵时间里，我甚至见到了猿猴手持着一振被血染红的竹刀，不知原本是何人所持。$(br)尽管当时我只剩下了一振竹刀，但是从猿猴手中夺刀并非难事。$(br2)那被鲜血染红的竹刀，正是于乱世之中斗争的印证。"
+    },
+    {
+      "type": "smithing",
+      "recipe": "last_smith:bamboo_top",
+      "recipe2": "last_smith:silverbamboo_top"
+    },
+    {
+      "type": "smithing",
+      "recipe": "last_smith:bamboo_hermit",
+      "text": "这振刀便是我在当时所持有的竹刀，而我在当时也隐姓埋名许久。$(br2)但由于战乱，多数时候我只能见到生灵涂炭的景象而已。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这振刀便是那供奉给神明的金刃。$(br2)将金箔完美贴合在竹刀之上，是苇名人为神明所能献上的最精致的贡品。$(br2)Check the blade in JEI for its current forging requirements and prerequisite blades."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这振刀便是那振血染的竹刀。$(br2)其妖气恐是因为长久的杀戮所致，但这正是其主在乱世之中斗争的象征。$(br2)Check the blade in JEI for its current forging requirements and prerequisite blades."
+    }
+  ],
+  "advancement": "last_smith:scroll_bamboo",
+  "sortnum": 6
+}

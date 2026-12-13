@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:relics/oil",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 25,
+    "separation": 12,
+    "salt": 121226020,
+    "exclusion_zone": {
+      "other_set": "sdbf:relics/moon_port",
+      "chunk_count": 10
+    }
+  }
+}

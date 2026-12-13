@@ -6,7 +6,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/habitation/quarters",
+        "location": "sdbf:asteroid_belt/habitation/expanded/quarters",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -15,7 +15,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/habitation/mess",
+        "location": "sdbf:asteroid_belt/habitation/expanded/mess",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -24,7 +24,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/habitation/greenhouse",
+        "location": "sdbf:asteroid_belt/habitation/expanded/greenhouse",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }
@@ -33,7 +33,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "sdbf:asteroid_belt/habitation/storage",
+        "location": "sdbf:asteroid_belt/habitation/expanded/storage",
         "processors": "minecraft:empty",
         "projection": "rigid"
       }

@@ -1,0 +1,16 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "hive",
+  "deck": [
+    10,
+    1,
+    14
+  ],
+  "templates": [
+    "sdbf:relics/hive"
+  ],
+  "step": "top_layer_modification",
+  "biomes": "#the_bumblezone:the_bumblezone",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

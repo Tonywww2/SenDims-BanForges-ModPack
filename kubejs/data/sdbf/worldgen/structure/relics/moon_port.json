@@ -1,0 +1,265 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    20,
+    2,
+    20
+  ],
+  "templates": [
+    "sdbf:relics/moon_port"
+  ],
+  "bounds": [
+    233,
+    34,
+    185
+  ],
+  "wings": [
+    {
+      "id": "sdbf:relics/moon_port_parts/1_2",
+      "offset": [
+        -96,
+        1,
+        -70
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/1_3",
+      "offset": [
+        -96,
+        1,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/1_4",
+      "offset": [
+        -96,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/1_5",
+      "offset": [
+        -96,
+        1,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/2_2",
+      "offset": [
+        -80,
+        1,
+        -70
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/2_3",
+      "offset": [
+        -80,
+        1,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/2_4",
+      "offset": [
+        -80,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/2_5",
+      "offset": [
+        -80,
+        1,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/3_2",
+      "offset": [
+        -40,
+        1,
+        -70
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/3_3",
+      "offset": [
+        -40,
+        0,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/3_4",
+      "offset": [
+        -40,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/3_5",
+      "offset": [
+        -40,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/3_6",
+      "offset": [
+        -36,
+        1,
+        80
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/4_2",
+      "offset": [
+        0,
+        1,
+        -70
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/4_3",
+      "offset": [
+        0,
+        0,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/4_5",
+      "offset": [
+        0,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/4_6",
+      "offset": [
+        0,
+        1,
+        80
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/5_2",
+      "offset": [
+        40,
+        1,
+        -70
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/5_3",
+      "offset": [
+        40,
+        0,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/5_4",
+      "offset": [
+        40,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/5_5",
+      "offset": [
+        40,
+        0,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/5_6",
+      "offset": [
+        40,
+        1,
+        80
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/6_2",
+      "offset": [
+        80,
+        1,
+        -70
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/6_3",
+      "offset": [
+        80,
+        1,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/6_4",
+      "offset": [
+        80,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/6_5",
+      "offset": [
+        80,
+        1,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/7_2",
+      "offset": [
+        120,
+        1,
+        -70
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/7_3",
+      "offset": [
+        120,
+        1,
+        -40
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/7_4",
+      "offset": [
+        120,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/moon_port_parts/7_5",
+      "offset": [
+        120,
+        1,
+        40
+      ]
+    }
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

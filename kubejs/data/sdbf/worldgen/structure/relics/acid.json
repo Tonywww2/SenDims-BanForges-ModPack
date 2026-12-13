@@ -1,0 +1,16 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "deep_acid",
+  "deck": [
+    19,
+    8,
+    14
+  ],
+  "templates": [
+    "sdbf:relics/acid"
+  ],
+  "step": "top_layer_modification",
+  "biomes": "#sdbf:in_deep_realm_1",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

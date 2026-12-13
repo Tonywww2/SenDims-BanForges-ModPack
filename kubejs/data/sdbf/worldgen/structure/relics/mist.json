@@ -1,0 +1,19 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    16,
+    1,
+    11
+  ],
+  "templates": [
+    "sdbf:relics/mist"
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "ad_astra:infernal_venus_barrens",
+    "ad_astra:venus_wastelands"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

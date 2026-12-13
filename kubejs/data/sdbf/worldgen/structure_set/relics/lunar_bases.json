@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:relics/habitat",
+      "weight": 1
+    },
+    {
+      "structure": "sdbf:relics/field_lab",
+      "weight": 1
+    },
+    {
+      "structure": "sdbf:relics/farm",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 20,
+    "separation": 10,
+    "salt": 121226013,
+    "exclusion_zone": {
+      "other_set": "sdbf:relics/moon_port",
+      "chunk_count": 12
+    }
+  }
+}

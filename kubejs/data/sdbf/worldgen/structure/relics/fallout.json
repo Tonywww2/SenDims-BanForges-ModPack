@@ -1,0 +1,107 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "under",
+  "deck": [
+    20,
+    7,
+    20
+  ],
+  "templates": [
+    "sdbf:relics/colony/fallout"
+  ],
+  "bounds": [
+    95,
+    19,
+    55
+  ],
+  "wings": [
+    {
+      "id": "sdbf:relics/colony/fallout_parts/3_3",
+      "offset": [
+        -27,
+        2,
+        -7
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/fallout_parts/3_4",
+      "offset": [
+        -27,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/fallout_parts/3_5",
+      "offset": [
+        -27,
+        1,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/fallout_parts/4_3",
+      "offset": [
+        0,
+        7,
+        -7
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/fallout_parts/4_5",
+      "offset": [
+        0,
+        7,
+        40
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/fallout_parts/5_3",
+      "offset": [
+        40,
+        2,
+        -7
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/fallout_parts/5_4",
+      "offset": [
+        40,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sdbf:relics/colony/fallout_parts/5_5",
+      "offset": [
+        40,
+        1,
+        40
+      ]
+    }
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "nuclearcraft:wasteland",
+    "sdbf:undergarden/jungle",
+    "sdbf:undergarden/jungle_lake",
+    "undergarden:ancient_sea",
+    "undergarden:barren_abyss",
+    "undergarden:blood_mushroom_bog",
+    "undergarden:dead_sea",
+    "undergarden:dense_forest",
+    "undergarden:forgotten_field",
+    "undergarden:frostfields",
+    "undergarden:frosty_smogstem_forest",
+    "undergarden:gronglegrowth",
+    "undergarden:icy_sea",
+    "undergarden:indigo_mushroom_bog",
+    "undergarden:ink_mushroom_bog",
+    "undergarden:smog_spires",
+    "undergarden:smogstem_forest",
+    "undergarden:veil_mushroom_bog",
+    "undergarden:wigglewood_forest"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

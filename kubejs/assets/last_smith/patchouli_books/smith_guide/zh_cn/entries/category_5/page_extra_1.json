@@ -1,0 +1,34 @@
+{
+  "name": "炼狱刀「死念」",
+  "icon": "slashblade:slashblade{bladeState:{AttackAmplifier:0.0f,ComboRoot:\"slashblade:standby\",Damage:0,ModelName:\"slashblade_addon:model/nihil/nihil.obj\",RepairCounter:0,SpecialAttackType:\"slashblade:judgement_cut\",StandbyRenderType:1b,SummonedSwordColor:-13421569,SummonedSwordColorInverse:0b,TargetEntity:0,TextureName:\"slashblade_addon:model/nihil/nihil_bx.png\",_onClick:0b,adjustXYZ:[0.0d,0.0d,0.0d],baseAttackModifier:5.0f,currentCombo:\"slashblade:none\",fallDecreaseRate:0.0f,isBroken:0b,isDefaultBewitched:0b,isSealed:0b,killCount:0,lastActionTime:0L,maxDamage:45,proudSoul:0,translationKey:\"item.slashblade_addon.nihil_bx\"}}",
+  "category": "last_smith:category_5",
+  "pages": [
+    {
+      "type": "text",
+      "text": "有一振妖刀是我从未真正见过的，那就是「似蛭」。$(br2)据说这是一振邪恶至极的妖刀，曾有一浪人手持似蛭犯下无数恶行。$(br2)此人手中还曾有一振名为「红樱」的利刃，但也下落不明。"
+    },
+    {
+      "type": "text",
+      "text": "但我曾经斩杀过一名手持腥红色妖刀的恶鬼，他二话不说便向我冲来。$(br2)虽然他的剑术水平不佳，但是他的那振妖刀似乎很像众人曾说的「似蛭」。或许我亲手斩杀了那名罪恶滔天的浪人也说不定，也正是因为他罪恶滔天才会化为恶鬼吧……"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "请在 JEI 中查看当前刀的锻造条件与前置刀剑。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "请在 JEI 中查看当前刀的锻造条件与前置刀剑。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "请在 JEI 中查看当前刀的锻造条件与前置刀剑。"
+    },
+    {
+      "type": "text",
+      "text": "那振刀有点像是从地狱当中诞生的妖刀。$(br2)我不知是它自炼狱之中诞生，还是它制造了炼狱。但无论如何，我将其命名为炼狱刀「死念」。"
+    }
+  ],
+  "advancement": "last_smith:scrolls_sakura_full",
+  "flag": "mod:slashblade_addon",
+  "sortnum": 4
+}

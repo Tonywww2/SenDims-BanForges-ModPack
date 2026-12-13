@@ -1,0 +1,9 @@
+{
+  "bell_beast2": {
+    "replace": true,
+    "sounds": [
+      "netherman:bell_beast1",
+      "netherman:bell_beast3"
+    ]
+  }
+}

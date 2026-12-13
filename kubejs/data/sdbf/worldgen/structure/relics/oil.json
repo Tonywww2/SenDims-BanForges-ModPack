@@ -1,0 +1,18 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    19,
+    8,
+    14
+  ],
+  "templates": [
+    "sdbf:relics/oil"
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

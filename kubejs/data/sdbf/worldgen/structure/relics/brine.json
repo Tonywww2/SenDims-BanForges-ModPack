@@ -1,0 +1,20 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "surface",
+  "deck": [
+    19,
+    8,
+    14
+  ],
+  "templates": [
+    "sdbf:relics/brine"
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "ad_astra:martian_canyon_creek",
+    "ad_astra:martian_polar_caps",
+    "ad_astra:martian_wastelands"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

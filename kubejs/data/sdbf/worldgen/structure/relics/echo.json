@@ -1,0 +1,20 @@
+{
+  "type": "sdbf_relics:site",
+  "site": "end",
+  "deck": [
+    10,
+    1,
+    16
+  ],
+  "templates": [
+    "sdbf:relics/echo"
+  ],
+  "step": "top_layer_modification",
+  "biomes": [
+    "minecraft:end_midlands",
+    "minecraft:end_highlands",
+    "minecraft:end_barrens"
+  ],
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}
