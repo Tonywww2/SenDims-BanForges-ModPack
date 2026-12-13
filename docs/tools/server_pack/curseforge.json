@@ -1,0 +1,25 @@
+{
+  "approved_jars": {
+    "cc-tweaked-1.20.1-forge-1.116.2.jar": "3eff8465261958c834b386152b6a76f4910be6bfa9e7dee9a7adc42120127a56",
+    "tfthreadsafetyaddon-0.1.3-1.20.1-all.jar": "883db62b6a1d33bf75357d7818e438d4dced94f528cab8033cc61e16935e98a8"
+  },
+  "pending_notes": {
+    "sdbf_relics": "等待主包一并移除模组及其世界生成依赖。",
+    "slashblade_sendims": "等待此版本在 CurseForge 发布后重新构建。"
+  },
+  "exclude_ids": {
+    "yes_steve_model": "CurseForge 发布版排除 YSM，同步移除配置和 HotAI 补丁。",
+    "sdbf_dlc3_tetra": "本次发布不启用 DLC3。"
+  },
+  "exclude_paths": [
+    "config/yes_steve_model*.toml",
+    "config/serverconfigs/yes_steve_model*.toml",
+    "defaultconfigs/yes_steve_model*.toml",
+    "hotai/com/elfmcys/yesstevemodel",
+    "SDBF_DLC/pack/SDBF-DLC3-Tetra*.zip",
+    "config/ftbquests/quests/chapters/sdbf_dlc3_tetra.snbt",
+    "kubejs/contentpacks/sdbf_dlc3_tetra",
+    "kubejs/server_scripts/tetra/dlc3_material_hammers.js",
+    "kubejs/config/probejs.json"
+  ]
+}

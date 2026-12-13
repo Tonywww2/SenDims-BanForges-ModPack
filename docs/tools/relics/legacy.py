@@ -102,12 +102,12 @@ def refit():
         old=json.loads(cfg.read_text(encoding='utf8'))
         if path.stem=='knuckle_trap' and 'cavernous:volcanic_caves' not in old['biomes']:
             old['biomes'].append('cavernous:volcanic_caves')
-            if old['type']=='sdbf_relics:site':write(cfg,old)
+            if old['type']=='slashblade_sendims:relic_site':write(cfg,old)
         if path.stem in ('deep_dark_temple','sulfide_huts'):
             # Both uppermost and lower cave biomes occur at the same acid-sea shoreline.
             old['biomes']=list(dict.fromkeys(old['biomes']+['sdbf:deep_realm_1/deeprock_caverns','sdbf:deep_realm_1/amethyst_caves','regions_unexplored:ancient_delta']))
-            if old['type']=='sdbf_relics:site':write(cfg,old)
-        if old['type']=='sdbf_relics:site':continue
+            if old['type']=='slashblade_sendims:relic_site':write(cfg,old)
+        if old['type']=='slashblade_sendims:relic_site':continue
         m,size=load(path)
         w,h,d=size
         m=outfit(path.stem,m,w,h,d)
@@ -116,7 +116,7 @@ def refit():
         offset[2]+=d//2
         if name=='apron_1':offset[1]+=4
         site={'apron_1':'deep_shore','sulfide_huts':'deep_shore','deep_dark_temple':'deep_roof'}.get(path.stem,'deep_cave')
-        write(cfg,dict(type='sdbf_relics:site',site=site,deck=offset,templates=['sdbf:'+name],
+        write(cfg,dict(type='slashblade_sendims:relic_site',site=site,deck=offset,templates=['sdbf:'+name],
             biomes=old['biomes'],step='top_layer_modification',spawn_overrides={},terrain_adaptation='none'))
 
 

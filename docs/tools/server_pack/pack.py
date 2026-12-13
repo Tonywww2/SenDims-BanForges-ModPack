@@ -231,21 +231,32 @@ def custom_files(settings):
             yield from visit(ROOT / name)
 
 
-def assemble(mc, forge, offline):
+def assemble(mc, forge, offline, public=False, refresh=False):
     rules = read_json(TOOL / "mods.json")
+    settings = read_json(TOOL / "files.json")
+    if public:
+        import curseforge
+        profile = read_json(TOOL / "curseforge.json")
+        rules["exclude_ids"].update(profile["exclude_ids"])
+        settings["exclude_paths"].extend(profile["exclude_paths"])
     mods, skipped = select_mods(rules, mc, offline)
     props = (TOOL / "server.properties").read_bytes()
     if any("offlinepass" in info["ids"] for _, info in mods):
         require(re.findall(rb"(?m)^online-mode=(\S+)", props) == [b"true"],
                 "安装 OfflinePassForge 时要求 online-mode=true")
     entries = [("server.properties", props)]
-    entries.extend(("mods/" + p.name, p) for p, _ in mods)
-    entries.extend(custom_files(read_json(TOOL / "files.json")))
-    entries.extend(forge_files(mc, forge, offline))
+    require(len({p.name.casefold() for p, _ in mods}) == len(mods), "发现重名模组文件")
+    entries.extend(custom_files(settings))
+    manifest = dict(minecraft=mc, forge=forge, included=[m for _, m in mods], excluded=skipped)
+    if public:
+        entries = curseforge.prepare(entries, manifest, LIBS, CACHE, TOOL, mods, profile, offline, refresh)
+    else:
+        entries.extend(("mods/" + p.name, p) for p, _ in mods)
+        entries.extend(forge_files(mc, forge, offline))
     require(len({name.casefold() for name, _ in entries}) == len(entries), "发现重名打包路径")
     print(f"Minecraft {mc} / Forge {forge}，共 {len(entries)} 个文件，"
           f"服务端 {len(mods)} 个 JAR，排除 {len(skipped)} 个", flush=True)
-    return entries, dict(minecraft=mc, forge=forge, included=[m for _, m in mods], excluded=skipped)
+    return entries, manifest, mods
 
 
 def write_zip(dest, entries):
@@ -255,7 +266,7 @@ def write_zip(dest, entries):
             data = src if isinstance(src, bytes) else src.read_bytes()
             hashes[name] = hashlib.sha256(data).hexdigest()
             info = zipfile.ZipInfo(name)
-            info.external_attr = (0o100755 if name == "run.sh" else 0o100644) << 16
+            info.external_attr = (0o100755 if name in ("run.sh", "start.sh") else 0o100644) << 16
             info.create_system = 3
             if not name.lower().endswith((".jar", ".zip", ".png", ".ogg", ".jpg", ".gif")):
                 info.compress_type = zipfile.ZIP_DEFLATED
@@ -276,6 +287,28 @@ def report(manifest):
              f"客户端保留 {len(manifest['included'])-len(extra)} 个 JAR，排除 {len(excluded)} 个，另加 {len(extra)} 个。", "",
              "## 服务端额外模组", ""]
     lines.extend("- " + m["file"] for m in extra)
+    if "curseforge" in manifest:
+        cf = manifest["curseforge"]
+        counts = cf["counts"]
+        lines += ["", "## CurseForge Server Pack", "",
+                  ("**预览包，仍有待处理项，请勿上传。**" if counts["pending"] else
+                   "仅将同名 ZIP 作为对应客户端版本的 Additional File 上传。请核对主包的 Forge、模组版本及第三方分发许可。"),
+                  "自动下载 {auto} 个，需手动获取 {manual} 个，已批准内附 {bundled} 个，待处理 {pending} 个。".format(**counts),
+                  "已移除 YSM、DLC3 和预安装的游戏运行库。使用 start.bat 或 sh start.sh 安装并启动。",
+                  "Forge 安装器 SHA-256 为 " + cf["installer_sha256"], ""]
+        for mode, title in (("pending", "未匹配，待处理"), ("manual", "CurseForge 限制自动下载"),
+                            ("bundled", "已批准内附"), ("auto", "按 CurseForge ID 自动下载")):
+            lines += ["## " + title, ""]
+            for item in manifest["included"]:
+                if item["mode"] != mode:
+                    continue
+                detail = item.get("note", item["sha256"])
+                if "projectID" in item:
+                    detail = f'{item["projectID"]} / {item["fileID"]}'
+                    if "url" in item:
+                        detail = f'[{detail}]({item["url"]})'
+                lines.append(f'- `{item["file"]}`  {detail}')
+            lines.append("")
     lines += ["", "## 未复制的客户端 JAR", "", "| 文件名 | 模组 ID | 排除依据 |", "|---|---|---|"]
     for m in excluded:
         lines.append("| " + " | ".join([m["file"], ", ".join(m["ids"]), m["reason"]]) + " |")
@@ -286,32 +319,50 @@ def report(manifest):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--curseforge", action="store_true", help="生成 CurseForge 服务端附件")
     parser.add_argument("--plan", action="store_true", help="只打印清单，不生成发行包")
     parser.add_argument("--offline", action="store_true", help="仅使用已安装的运行库和本地下载缓存")
+    parser.add_argument("--refresh", action="store_true", help="重新联网查询并验证所有 CurseForge ID")
     parser.add_argument("--test", metavar="EULA", type=Path, help="使用已接受的 eula.txt 在临时目录中做启动测试")
     opts = parser.parse_args()
+    if opts.refresh and (opts.offline or not opts.curseforge):
+        parser.error("--refresh 仅适用于联网构建 CurseForge 服务端")
     if opts.test and (opts.plan or not opts.test.is_file()):
         parser.error("--test 需要已有的 eula.txt，不能与 --plan 同用")
     mc, forge = versions()
-    entries, manifest = assemble(mc, forge, opts.offline)
+    entries, manifest, mods = assemble(mc, forge, opts.offline, opts.curseforge, opts.refresh)
     if opts.plan:
         print(report(manifest))
         return
-    OUTPUT.mkdir(parents=True, exist_ok=True)
-    name = f"SDBF_Server-{mc}-{forge}-" + datetime.now().strftime("%Y%m%d-%H%M%S")
-    with tempfile.TemporaryDirectory(dir=OUTPUT) as tmp:
+    output = OUTPUT / "curseforge" if opts.curseforge else OUTPUT
+    pending = opts.curseforge and manifest["curseforge"]["counts"]["pending"]
+    if pending:
+        output = output / "pending"
+    output.mkdir(parents=True, exist_ok=True)
+    prefix = "SDBF-ServerPack" if opts.curseforge else "SDBF_Server"
+    if pending:
+        prefix = "PREVIEW-" + prefix
+    name = f"{prefix}-{mc}-{forge}-" + datetime.now().strftime("%Y%m%d-%H%M%S")
+    with tempfile.TemporaryDirectory(dir=output) as tmp:
         archive = Path(tmp) / (name + ".zip")
         manifest["files"] = write_zip(archive, entries)
+        if opts.curseforge:
+            import curseforge
+            curseforge.verify(archive, manifest)
         manifest["sha256"] = digest(archive)
         if opts.test:
             from smoke import smoke
-            manifest["test"] = smoke(archive, CACHE, java(), opts.test, f"{mc}-{forge}")
+            manifest["test"] = smoke(archive, CACHE, java(), opts.test, f"{mc}-{forge}",
+                                     runtime=CACHE / f"{mc}-{forge}" if opts.curseforge else None,
+                                     mods=mods if opts.curseforge else None)
         archive.with_suffix(".json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
         archive.with_suffix(".md").write_text(report(manifest), encoding="utf-8")
         for f in sorted(Path(tmp).iterdir()):
-            require(not (OUTPUT / f.name).exists(), f"输出已存在 {f.name}")
-            f.rename(OUTPUT / f.name)
-    print(OUTPUT / archive.name)
+            require(not (output / f.name).exists(), f"输出已存在 {f.name}")
+            f.rename(output / f.name)
+    print(output / archive.name)
+    if pending:
+        sys.exit("存在未匹配文件，已生成预览和待处理清单，未生成正式附件。")
 
 
 if __name__ == "__main__":

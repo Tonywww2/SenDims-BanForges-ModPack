@@ -10,7 +10,7 @@ import time
 import zipfile
 
 
-def smoke(archive, cache, java, eula, version):
+def smoke(archive, cache, java, eula, version, runtime=None, mods=None):
     if not re.search(rb"(?mi)^\s*eula\s*=\s*true\s*$", eula.read_bytes()):
         raise ValueError(f"测试服需要已接受的 Minecraft EULA 文件 {eula}")
     logfile = cache / (archive.stem + "-test.log")
@@ -19,6 +19,20 @@ def smoke(archive, cache, java, eula, version):
         work = Path(tmp)
         with zipfile.ZipFile(archive) as z:
             z.extractall(work)
+        if runtime:
+            libraries = runtime / "libraries"
+            if not (libraries / "net/minecraftforge/forge" / version / f"forge-{version}-server.jar").is_file():
+                raise ValueError("请先构建一次本地完整版以准备同版本 Forge 测试运行库")
+            shutil.copytree(libraries, work / "libraries")
+            # Keep --offline hermetic for the build. Exercise the real launcher
+            # integrity checks against exact source files before Minecraft starts.
+            (work / "mods").mkdir(exist_ok=True)
+            for src, info in mods:
+                if info["mode"] != "bundled":
+                    shutil.copyfile(src, work / "mods" / src.name)
+            cmd = ["cmd.exe", "/d", "/c", "start.bat"] if os.name == "nt" else ["sh", "start.sh"]
+            if subprocess.run([*cmd, "--mods-only"], cwd=work, env={**os.environ, "SDBF_JAVA": str(java)}).returncode:
+                raise ValueError("服务端模组启动前校验失败")
         shutil.copyfile(eula, work / "eula.txt")
         with socket.socket() as sock:
             sock.bind(("127.0.0.1", 0))
@@ -46,7 +60,7 @@ def smoke(archive, cache, java, eula, version):
                         print("服务器已就绪，发送 list 和 stop", flush=True)
                         proc.stdin.write(b"list\nstop\n")
                         proc.stdin.flush()
-                        proc.wait(timeout=180)
+                        proc.wait(timeout=300)
                         break
                     time.sleep(1)
             finally:

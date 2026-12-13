@@ -1,3 +1,4 @@
+from blocks import PROJECT
 from sanctuaries import *
 from outposts import *
 from loot import supply,refresh
@@ -68,7 +69,7 @@ def register(key,title,site,scope,spacing,tier,stock,models,group=None):
         deck=anchor
         ids.append('sdbf:'+name)
     supply(key,tier,stock)
-    write(DATA/f'worldgen/structure/{mid}.json',dict(type='sdbf_relics:site',site=site,deck=deck,
+    write(DATA/f'worldgen/structure/{mid}.json',dict(type='slashblade_sendims:relic_site',site=site,deck=deck,
         templates=ids,**parts,step='top_layer_modification',biomes=scope,spawn_overrides={},terrain_adaptation='none'))
     boxes=[b['LootTable'] for b in m.nbt.values() if 'LootTable' in b]
     guards=[str(b['metadata'])[6:] for b in m.nbt.values() if str(b.get('metadata','')).startswith('guard/')]
@@ -126,8 +127,13 @@ def generate(colonies_only=False):
             placement['exclusion_zone']=dict(other_set='sdbf:relics/'+other,chunk_count=radius)
         write(DATA/f'worldgen/structure_set/relics/{group}.json',dict(structures=[
             dict(structure=r['id'],weight=1) for r in rows],placement=placement))
-    write(ROOT/'kubejs/assets/sdbf_relics/lang/zh_cn.json',
-          {'structure.'+r['id'].replace(':','.'):r['title'] for r in records})
+    lang=ROOT/'kubejs/assets/sdbf/lang/zh_cn.json'
+    # The pack also keeps unrelated translations in this namespace.
+    source=lang if lang.exists() else PROJECT/'kubejs/assets/sdbf/lang/zh_cn.json'
+    names=json.loads(source.read_text(encoding='utf8')) if source.exists() else {}
+    names.update({'structure.'+r['id'].replace(':','.'):r['title'] for r in records})
+    lang.parent.mkdir(parents=True,exist_ok=True)
+    lang.write_text(json.dumps(names,indent=4,ensure_ascii=False)+'\n',encoding='utf8')
     write(DOC/'sites.json',records)
     expand_belt()
     if colonies_only:return

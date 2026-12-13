@@ -101,16 +101,15 @@
 
 ## 安装与重建
 
-运行依赖 `mods/sdbf_relics-1.1.0.jar`、`kubejs/data/{sdbf,cavernous,dungeons_arise}` 和 `kubejs/assets/sdbf_relics`，联机时同步整合包两端。完整重启，探索新生成区块。已生成建筑不会自动重建，未开启的已有容器会读取更新后的同名战利品表。保留旧存档前先备份，已经生成新分片的存档不要直接移除对应结构类型。
+遗址的 Forge 代码统一在 `SlashBlade-SenDims` 工程中维护。结构类型为 `slashblade_sendims:relic_site`，分片为 `slashblade_sendims:relic_piece`，结构 ID 仍使用 `sdbf` 命名空间。运行时需要 Sendims、`kubejs/data/{sdbf,cavernous,dungeons_arise}` 和 `kubejs/assets/sdbf/lang`。两端同步后完整重启，在新生成的区块里查看。开发期独立构建的结构分片不作兼容处理。
 
-工具在 [docs/tools/relics](../tools/relics/)，新结构清单在 [sites.json](sites.json)。在整合包根目录运行。构建需要 JDK 17 和已有 ForgeGradle 1.20.1 开发缓存，`SDBF_SDK` 指向带有 `build/reobfJar` 的 SDK 目录，`SDBF_JAVA` 指向 JDK bin。生成器依赖 Python、nbtlib，图录另需 Pillow 和中文字体。旧建筑迁移按结构类型或 NBT 修订标记跳过已处理的资源，若要从头重做旧建筑应先取用此次修改前的原始 NBT 与结构定义。
+在 Sendims 工程根目录使用 JDK 17 和 `gradlew.bat build` 构建。生成器位于 [docs/tools/relics](../tools/relics/)，新结构清单见 [sites.json](sites.json)。生成器依赖 Python 和 nbtlib，图录另需 Pillow 和中文字体。在整合包根目录运行以下命令。
 
 ```powershell
-python docs/tools/relics/build.py
 python docs/tools/relics/generate.py
 python docs/tools/relics/atlas.py
 ```
 
-已有图录的工作区可用 `python docs/tools/relics/generate.py --colonies` 单独生成基地，再运行图录工具。设置环境变量 `SDBF_RELICS_OUTPUT` 可以把构建输出放到整合包副本。新模板放在 `relics/ii` 或各分支的 `ii` 子目录。保留旧模板和扩建版支舱，供旧存档中已经创建的结构起点继续引用。
+已有图录的工作区可用 `python docs/tools/relics/generate.py --colonies` 单独生成基地，再运行图录工具。设置环境变量 `SDBF_RELICS_OUTPUT` 可以把构建输出放到整合包副本。新模板放在 `relics/ii` 或各分支的 `ii` 子目录。部分模板以原建筑作为重做底稿。
 
 [1.1.0 实机抽查](expedition.md) · [1.0.0 初版与基地扩建记录](verification.md) · [人工验收清单](checklist.md)

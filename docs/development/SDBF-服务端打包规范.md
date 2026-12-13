@@ -2,6 +2,13 @@
 
 在整合包根目录运行 [Build-Server.cmd](../../Build-Server.cmd)。[打包指南](../tools/server_pack/README.md)列出了配置方法和启动验证步骤。
 
+## CurseForge 服务端附件
+
+- 使用 [Build-CurseForge-Server.cmd](../../Build-CurseForge-Server.cmd)，输出到 `docs/releases/server/curseforge/`。只提交与客户端主文件配套的 ZIP，按[官方教程](https://blog.curseforge.com/server-packs-tutorial/)作为 Additional File 上传。
+- 发布版在通用筛选规则上叠加 [curseforge.json](../tools/server_pack/curseforge.json)。排除 YSM 模组、专属配置、HotAI 补丁及 Jade 对应选项。排除 DLC3 Tetra 压缩包和专用脚本，从 `config/dlc_manager/order.dc` 移除对应记录。保留 DLC Manager 和其他整合包内容。客户端和本地完整版继续使用原设置。
+- 用 packwiz 在隔离副本查询文件指纹，复核摘要后锁定 CurseForge 项目 ID、文件 ID 和本地 SHA-256。发布附件默认不内附模组 JAR。只有 [curseforge.json](../tools/server_pack/curseforge.json) 中经确认的文件名与 SHA-256 均一致的例外可以内附。其他未匹配项必须列明，含待处理项的 ZIP 只能作为预览。
+- 对限制第三方下载的版本，提供对应文件页，支持从配套客户端核验复制。首次安装由 `start.bat` 或 `start.sh` 使用 JDK 21 运行 `InstallMods.java`，调用锁定版本的 packwiz-installer 安装自动项。任何必需文件缺失或摘要不符都停止启动。附件不携带游戏代码和运行库，Forge 安装器从官方 Maven 获取并校验。
+
 ## 模组和身份验证
 
 - 从当前 Prism 实例读取 Minecraft 和 Forge 版本，使用同版本的专用服务端运行库。以客户端已启用的 JAR 为输入，按 [mods.json](../tools/server_pack/mods.json) 的模组 ID、文件名规则及 JAR 的客户端声明筛选。额外模组只进入新包。
