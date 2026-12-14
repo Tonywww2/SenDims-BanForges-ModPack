@@ -57,12 +57,19 @@ def lab(m):
 
 def acid_platform(m):
     B,P=m.box,m.put
+    # The original platform is at local Y=5. Keep the sea in the spaces
+    # between the piles and the open corners when the deck meets the acid.
+    for p,(block,_) in list(m.blocks.items()):
+        if p[1]<=5 and block in ('air','minecraft:air','minecraft:cave_air'):
+            del m.blocks[p]
+    P(5,5,4,STRIPE)
     B(3,5,8,7,5,13,STEEL)
     B(3,6,8,7,9,13,'air')
+    P(5,6,8,'ad_astra:small_light_blue_industrial_lamp',face='floor',facing='south')
     for s in (-1,1):
         x=5+s*2
-        B(x,6,10,x,6,13,STRIPE)
-        P(x,7,13,LAMP)
+        B(x,6,10,x,6,12,STRIPE)
+        P(x,6,13,LAMP)
         m.foot(x,4,12,PIPE)
     B(4,5,11,6,5,11,STRIPE)
     B(10,5,2,10,10,2,PIPE)
@@ -115,15 +122,16 @@ def coast(m):
 
 def catacomb(m):
     B,P=m.box,m.put
-    # The original maze is the approach. Mark its mouth and silhouette it from across the sea.
+    # The old maze stands on the cave floor. Its roof has no hanging supports.
+    for p,t in list(m.nbt.items()):
+        if str(t.get('metadata','')).startswith('up/'):
+            del m.nbt[p],m.blocks[p]
     for r in (18,14,10,6):
         m.edge(21-r,0,21-r,21+r,0,21+r,INK if r%3 else TILE)
     for s in (-1,1):
         for j in (-1,1):
             x,z=21+17*s,21+17*j
             B(x-2,0,z-2,x+2,0,z+2,RIB)
-            B(x,-4,z,x,-1,z,'chain')
-            P(x,-5,z,SEA)
             B(x,2,z,x,20,z,TILE)
             for y in (3,11,19):
                 B(x-1,y,z,x+1,y,z,INK)
@@ -134,12 +142,14 @@ def catacomb(m):
     B(1,7,15,1,7,27,RIB)
     B(1,6,16,1,6,26,INK)
     B(0,1,21,10,1,21,'cracked_deepslate_tiles')
-    m.disk(21,-1,21,9,RIB)
-    m.disk(21,-2,21,6,INK)
-    m.disk(21,-2,21,5,'sculk',4)
-    m.disk(21,-3,21,3,TILE)
-    B(21,-6,21,21,-3,21,INK)
-    P(21,-7,21,SEA)
+    # Close the downhill edge with a retaining wall, with actual floor probes
+    # at its corners, at the entrance and across the inner foundation.
+    for i in range(43):
+        for x,z in ((i,0),(i,42),(0,i),(42,i)):
+            m.mark(x,-1,z,'fill/0/minecraft:deepslate_bricks')
+    for x in (1,11,21,31,41):
+        for z in (1,11,21,31,41):
+            m.foot(x,-1,z,'deepslate_tiles')
     B(1,2,18,2,4,24,'air')
     # Two sentries on the exterior circuit, leaving the inner landmark and barrel pairs intact.
     m.guard(34,2,20,'confluence:short_bones')
@@ -197,9 +207,10 @@ def relics(m,key):
         B(14,1,21,14,1,22,RUST)
         P(14,2,22,'cobweb')
 
-def conservation():
+def conservation(only=None):
     for key in ['ae_lab','apron_1','broken_wither','amethyst_altar','amethyst_geode',
                 'deep_dark_temple','dinosaur','knuckle_trap','sulfide_huts']:
+        if only is not None and key not in only:continue
         name=key if key in ('ae_lab','apron_1','broken_wither') else 'deep_realm_1/'+key
         cfg=DATA/f'worldgen/structure/{name}.json'
         doc=json.loads(cfg.read_text(encoding='utf8'))
@@ -219,12 +230,12 @@ def conservation():
         ref=[size[0]//2-offset[0],{'sulfide_huts':1,'apron_1':5}.get(key,0),size[2]//2-offset[2]]
         doc['deck']=[a+b for a,b in zip(ref,offset)]
         doc['templates']=['sdbf:'+v]
+        doc.pop('buffers',None)
+        doc.pop('ties',None)
+        if key=='apron_1':doc['site']='deep_apron'
+        if key=='deep_dark_temple':doc['site']='deep_temple'
         ties=anchors(m,doc['site'],ref)
         if ties:doc['ties']=ties
-        if key=='apron_1':doc['buffers']=[dict(set='sdbf:deep_realm_1/sulfide_huts',radius=3)]
-        if key=='dinosaur':
-            # The excavation cuts air through the lab wall when its dig reaches a workstation.
-            doc['buffers']=[dict(set='sdbf:ae_lab',radius=2)]
         if key=='deep_dark_temple':
             # Delta pools can replace the library floor after the temple has been placed.
             doc['biomes']=[b for b in doc['biomes'] if b!='regions_unexplored:ancient_delta']

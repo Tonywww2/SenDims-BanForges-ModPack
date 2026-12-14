@@ -1,0 +1,46 @@
+{
+  "name": "SDBF",
+  "author": "Tonywww",
+  "recommendedRam": 8192,
+  "required_ids": ["computercraft", "slashblade_sendims"],
+  "approved_jars": {
+    "lightspeed-1.20.1-2.0.16.jar": "f0b6e7867fa83f553f72d8a4ced6b162040f225c53fa4f90585fdee6fafa61b9"
+  },
+  "rejected_file_ids": [10157352],
+  "exclude_ids": {
+    "probejs": "开发环境工具。",
+    "simplelogin": "发布版不使用 SimpleLogin。",
+    "offlinepass": "仅服务端安装。"
+  },
+  "exclude_files": {
+    "SimpleLogin-*.jar": "发布版不使用 SimpleLogin。"
+  },
+  "required": ["options.txt"],
+  "optional": ["resourcepacks", "shaderpacks"],
+  "exclude_paths": [
+    "SDBF_DLC/pack", "SDBF_DLC/preset",
+    "config/jei/world", "config/ItemLocks", "config/jei_bookmark_group.json",
+    "config/brandon3055/servers", "config/brandon3055/contributors.json*",
+    "config/skyblockbuilder/data/*.txt", "config/resourceful-config-web.json",
+    "config/serverconfigs/simplelogin-server.toml",
+    "kubejs/jsconfig.json", "kubejs/docs", "kubejs/tools", "kubejs/python",
+    "shaderpacks/photon_v1.4.zip", "shaderpacks/photon_v1.4.zip.txt",
+    "shaderpacks/Tricked Shaders.zip", "shaderpacks/Tricked Shaders.zip.txt",
+    "shaderpacks/ComplementaryReimagined*.zip", "shaderpacks/ComplementaryReimagined*.zip.txt"
+  ],
+  "shader_refs": {
+    "ComplementaryUnbound_sc.zip": {
+      "name": "Complementary Shaders - Unbound r5.7.1",
+      "filename": "ComplementaryUnbound_r5.7.1.zip",
+      "projectID": 385587,
+      "fileID": 7574260,
+      "sha256": "5cbf4d99bc7ce4f0df5c15974d276e0949bf6974d48d88a77d5e307b0b9be8af"
+    }
+  },
+  "embedded_assets": ["shaderpacks/photon_v1.4_sdbf.zip", "resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.20.1.zip"],
+  "review": {
+    "lightspeed": "本版仅客户端内附。CurseForge 拒绝引用文件 10157352，内附方式仍需平台审核。",
+    "tfthreadsafetyaddon": "该移植版已按本地例外名单内附，发布前需确认 CurseForge 第三方模组收录情况。",
+    "computercraft": "请以内部版本为准，现有 CC 文件名可能与内部版本不同。"
+  }
+}

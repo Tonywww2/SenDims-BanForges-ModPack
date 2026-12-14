@@ -346,7 +346,7 @@
     "branchRivers": {
       "bankWidth": 20,
       "bedWidth": 5,
-      "fade": 0.975,
+      "fade": 0.5,
       "bedDepth": 4,
       "minBankHeight": 1,
       "maxBankHeight": 4

@@ -116,12 +116,6 @@
       -12
     ]
   ],
-  "buffers": [
-    {
-      "set": "sdbf:deep_realm_1/deep_dark_temple",
-      "radius": 4
-    }
-  ],
   "step": "top_layer_modification",
   "biomes": "#sdbf:in_deep_realm_1",
   "spawn_overrides": {},

@@ -1,4 +1,42 @@
-# SDBF 服务端打包
+# SDBF 双端打包
+
+双击整合包根目录的 [Build-Pack.cmd](../../../Build-Pack.cmd)，按回车选择默认的双端打包，再输入发布版本。需要 Python 3.11+，首次联网验证和服务端测试使用 JDK 21。构建不会覆盖客户端配置、桌面上的 ZIP 或上一次的成品。
+
+| 菜单 | 命令参数 | 结果 |
+| --- | --- | --- |
+| 1 | `both` | 同版本客户端和联网安装的服务端附件，逐项检查双方共有内容 |
+| 2 | `client` | 客户端 ZIP、引用与排除清单 |
+| 3 | `server` | 联网安装的服务端 ZIP 和清单 |
+| 4 | `local` | 含模组和运行库的本地完整服务端 |
+| 5 | `check` | 双端预检，不输出 ZIP |
+| 6 | `audit` | 核对已有客户端 ZIP。按提示输入 ZIP 路径与版本，原文件保持不变 |
+| 0 | | 退出 |
+
+### 版本号
+
+以 2026 年为例，输入 `pr_1212` 得到 `pr_261212`，输入 `1212` 得到正式版 `261212`。不填则采用运行当天的预发布版本。四位日期按本机当前年份补齐，跨年重打请写完整年份缩写。也可以输入 `pr_261212`、`261212`、`pr_1212a`、`1.2.0`。预发布标记用于版本号和文件名，平台的发布类型仍需上传时选择。
+
+新入口每次在 [docs/releases/packs/builds/](../../releases/packs/builds/) 新建独立目录。例子中的两个文件为 `SDBF_pr_261212.zip` 和 `SDBF_pr_261212-ServerPack.zip`，版本号也写入客户端 manifest 和服务端 pack.toml。Markdown 报告和 JSON 摘要只用于本地核对。出现未识别的模组时，两端只在 `packs/pending/` 生成以 `PREVIEW-` 开头的预览文件，退出码为 2。校验失败不会将半成品放入成品目录。
+
+```powershell
+.\Build-Pack.cmd both -v pr_1212
+.\Build-Pack.cmd client -v 1212 --offline
+.\Build-Pack.cmd server -v pr_261212
+.\Build-Pack.cmd check -v pr_1212 --refresh
+.\Build-Pack.cmd audit -v pr_1212 --audit "D:\Export\SDBF_pr_261212.zip"
+.\Build-Pack.cmd both -v pr_1212 --test "D:\Server\eula.txt"
+```
+
+### 客户端内容与提交
+
+- [client.json](client.json) 控制客户端排除项、必要模组、光影和资源包。[curseforge.json](curseforge.json) 的发布排除规则和精确内附白名单由双端共用。服务端额外项、服务端专用的筛选规则不用于客户端。构建只读取当前实例的启用文件，不依赖桌面导出包、Prism 的 `.packignore` 或可能过时的 `mods/.index`。
+- 以实际 JAR 摘要查找 CurseForge 项目与文件 ID。限制第三方下载但已有 ID 的模组仍写入客户端清单，交由启动器获取。指定内附版本必须与 SHA-256 一致。遇到不匹配的文件请先查看报告。只在确认分发条件后添加新的例外。
+- 仅客户端使用的内附例外写在 [client.json](client.json) 的 `approved_jars` 中，优先于 ID 缓存。LightSpeedRe 2.0.16 仅在客户端内附，服务端仍排除。已被平台拒绝的文件 ID 写入 `rejected_file_ids`，生成和检查客户端时都会拦截。下载成功无法证明文件仍可用于平台发布，内附也需单独核对审核要求。
+- 保留客户端按键、语言、资源包、专用补丁和配置，清空 `options.txt` 的 `lastServer`。排除 JEI 世界收藏和历史、Probe、备份、YSM、DLC3 及启用记录。Photon SDBF 和指定汉化资源包保留在 overrides，排除原版 Photon、Tricked 和 Complementary Reimagined。Complementary Unbound 使用官方引用，设置随官方文件名更名。添加或更换光影时请更新 `shader_refs` 的 ID、名称和 SHA-256，新增需内附的资源写入 `embedded_assets`。
+- 双端共用缓存，`--offline` 只用已核验的版本，`--refresh` 强制联网重新验证。双端模式检查游戏、Forge、发布版本、共有模组的 SHA-256 及项目和文件 ID，并比对服务端使用的配置、脚本和补丁。两端独有的文件分开处理。
+- 自动生成的客户端可用于导入测试。按 [CurseForge 审核规则](https://support.curseforge.com/support/solutions/articles/9000197279)，平台提交要求使用 CurseForge App 创建整合包，禁止手改其导出清单。可在 App 内导入测试、设置版本并重新导出，用菜单 6 比对引用和 overrides。该检查只读，不替代审核。不自动上传。请核对第三方文件的收录状态和分发许可，特别是 TFThreadSafetyAddon 移植版和 Photon SDBF。
+
+## 兼容原有服务端入口
 
 双击整合包根目录的 [Build-Server.cmd](../../../Build-Server.cmd)。生成物在 [docs/releases/server/](../../releases/server/) 中。每次构建单独命名，不修改客户端、旧服务器或存档。
 

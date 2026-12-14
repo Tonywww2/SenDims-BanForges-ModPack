@@ -16,6 +16,31 @@ import sys
 def biomes(domain,ids):
     return [domain+':'+s for s in ids.split()]
 DEEP='#sdbf:in_deep_realm_1'
+DEEP_GROUP='deep_realm_1/sites'
+DEEP_SPACING=17
+DEEP_NEW={'gallery','culture','deep','acid'}
+
+def deep_sites():
+    # One weighted draw with vanilla retries for unsuitable terrain. Keep each
+    # structure ID intact for quests, maps and /locate, including the old lab.
+    weights={
+        'sdbf:relics/gallery':18, 'sdbf:relics/culture':7,
+        'sdbf:relics/deep':6, 'sdbf:relics/acid':7,
+        'sdbf:ae_lab':6, 'sdbf:apron_1':14, 'sdbf:broken_wither':7,
+        'sdbf:deep_realm_1/amethyst_altar':12, 'sdbf:deep_realm_1/amethyst_geode':13,
+        'sdbf:deep_realm_1/deep_dark_temple':48, 'sdbf:deep_realm_1/dinosaur':10,
+        'sdbf:deep_realm_1/knuckle_trap':12, 'sdbf:deep_realm_1/sulfide_huts':9,
+        'cavernous:dungeon':10, 'cavernous:husk_spawner':10,
+        'cavernous:stone_village':9, 'cavernous:lush_village':9,
+        'cavernous:sandstone_temple':10, 'cavernous:thermal_plant':9,
+        'confluence:queen_bee_hive':12, 'cataclysm:ancient_factory':2,
+        'dungeons_arise:plague_asylum':3,
+    }
+    write(DATA/f'worldgen/structure_set/{DEEP_GROUP}.json',dict(
+        structures=[dict(structure=k,weight=v) for k,v in weights.items()],
+        placement=dict(type='minecraft:random_spread',spacing=DEEP_SPACING,
+                       separation=14,salt=121226010,
+                       exclusion_zone=dict(other_set='sdbf:deep_realm_1/dungeon',chunk_count=16))))
 MOON=['ad_astra:lunar_wastelands']
 MARS=biomes('ad_astra','martian_canyon_creek martian_polar_caps martian_wastelands')
 CLOUD='#aether:is_aether'
@@ -42,13 +67,7 @@ BUFFERS={
     'polar':martian_buffers(6),'mars_port':martian_buffers(8),
     'data':[('world_tree/water',3),('world_tree/land',2)],
     'ring_habitat':[('relics/reactor',8)],
-    'gallery':[('ae_lab',4),('broken_wither',2),('deep_realm_1/dinosaur',4),('deep_realm_1/knuckle_trap',3),
-               ('deep_realm_1/amethyst_geode',3),('deep_realm_1/amethyst_altar',3)],
-    'culture':[('ae_lab',3),('broken_wither',1),('deep_realm_1/dinosaur',3),('deep_realm_1/knuckle_trap',2),
-               ('deep_realm_1/amethyst_geode',2),('deep_realm_1/amethyst_altar',2)],
-    'winch':[('asteroid_bases',4)],
-    'acid':[('deep_realm_1/sulfide_huts',4),('apron_1',3)],
-    'deep':[('deep_realm_1/deep_dark_temple',4)]
+    'winch':[('asteroid_bases',4)]
 }
 def register(key,title,site,scope,spacing,tier,stock,models,group=None):
     if old_rows and key not in SETTLEMENTS:
@@ -84,10 +103,10 @@ def generate(colonies_only=False):
     old_rows.clear()
     if colonies_only:
         old_rows.update((r['key'],r) for r in json.loads((DOC/'sites.json').read_text(encoding='utf8')))
-    register('gallery','古文明矿道','deep_mine',DEEP,15,1,'raw_iron raw_copper coal torch rail',[gallery(),gallery(1)])
-    register('culture','赛特斯石英培养所','deep_cave',DEEP,32,1,'ae2:certus_quartz_crystal copper_ingot bone_meal glass',[culture()])
-    register('deep','悬溟观','deep_roof',DEEP,34,1,'amethyst_shard paper glow_ink_sac copper_ingot',[shrine('deep')])
-    register('acid','硫酸收集站','deep_acid',DEEP,27,1,'coal glass_bottle bucket iron_ingot',[rig('acid')])
+    register('gallery','古文明矿道','deep_mine',DEEP,DEEP_SPACING,1,'raw_iron raw_copper coal torch rail',[gallery(),gallery(1)],DEEP_GROUP)
+    register('culture','赛特斯石英培养所','deep_cave',DEEP,DEEP_SPACING,1,'ae2:certus_quartz_crystal copper_ingot bone_meal glass',[culture()],DEEP_GROUP)
+    register('deep','悬溟观','deep_roof',DEEP,DEEP_SPACING,1,'amethyst_shard paper glow_ink_sac copper_ingot',[shrine('deep')],DEEP_GROUP)
+    register('acid','硫酸收集站','deep_acid',DEEP,DEEP_SPACING,1,'coal glass_bottle bucket iron_ingot',[rig('acid')],DEEP_GROUP)
     register('mill','古文明伐木场','surface',WOODLAND,27,1,'twilightforest:canopy_log spruce_log string apple',[logging()])
     register('cloud','栖云观','cloud',CLOUD,29,1,'aether:ambrosium_shard aether:skyroot_planks feather paper',[shrine('cloud')])
     register('ecology','云下物候站','cloud',CLOUD,19,1,'aether:blue_berry aether:skyroot_sapling apple bread feather',[aerial('ecology')],'cloud_stations')
@@ -114,10 +133,11 @@ def generate(colonies_only=False):
     register('ring_habitat','环带立体居住站','ring',RING,34,3,'dried_kelp bread white_wool glass ad_astra:steel_ingot',[ring_homes()])
     exclusions={'ring_habitat':('ring_port',8),'lunar_bases':('moon_port',12),'oil':('moon_port',10),'polar':('mars_port',10),
                 'brine':('mars_port',9),'data':('menril',6),'reactor':('ring_port',8),
-                'cloud_stations':('cloud',3),'gallery':('culture',4)}
+                'cloud_stations':('cloud',3)}
     # Preserve the original 25 random-spread salts when adding new settlement sets.
-    groups=sorted({r['group'] for r in records}-{'ring_habitat'})+['ring_habitat']
+    groups=sorted(({r['group'] for r in records}-{'ring_habitat',DEEP_GROUP})|DEEP_NEW)+['ring_habitat']
     for index,group in enumerate(groups):
+        if group in DEEP_NEW:continue
         rows=[r for r in records if r['group']==group]
         if colonies_only and rows[0]['key'] not in SETTLEMENTS:continue
         spacing=rows[0]['spacing']
@@ -137,6 +157,7 @@ def generate(colonies_only=False):
     write(DOC/'sites.json',records)
     expand_belt()
     if colonies_only:return
+    deep_sites()
     refresh()
     refit()
     conservation()

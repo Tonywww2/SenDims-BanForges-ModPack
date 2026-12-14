@@ -65,9 +65,16 @@ def download(url, target, expected, offline):
         target.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=target.parent) as tmp:
             part = Path(tmp) / "download"
-            with urllib.request.urlopen(url, timeout=60) as response, part.open("wb") as out:
-                require(response.url.startswith("https://"), "重定向未使用 HTTPS")
-                shutil.copyfileobj(response, out)
+            # Windows curl uses the system CA store even with an MSYS Python installation.
+            if os.name == "nt" and (curl := shutil.which("curl.exe")):
+                result = subprocess.run([curl, "-fsSL", "--retry", "2", "--max-time", "120",
+                                         "--proto", "=https", "--proto-redir", "=https",
+                                         "--output", part, url])
+                require(not result.returncode, f"下载失败 {target.name}，请检查网络或下载地址")
+            else:
+                with urllib.request.urlopen(url, timeout=60) as response, part.open("wb") as out:
+                    require(response.url.startswith("https://"), "重定向未使用 HTTPS")
+                    shutil.copyfileobj(response, out)
             require(digest(part) == expected, f"下载校验失败 {target.name}")
             part.replace(target)
     require(digest(target) == expected, f"本地缓存校验失败 {target}")
@@ -132,7 +139,7 @@ def forge_files(mc, forge, offline):
         yield name, data.encode("utf-8")
 
 
-def metadata(path):
+def metadata(path, *, for_client=False):
     with zipfile.ZipFile(path) as z:
         if "META-INF/mods.toml" not in z.namelist():
             return [], False, set()
@@ -144,30 +151,32 @@ def metadata(path):
     deps = meta.get("dependencies", {})
     if isinstance(deps, dict):
         deps = [d for group in deps.values() for d in group]
-    needs = {d["modId"] for d in deps if d.get("mandatory") and d.get("side", "BOTH") != "CLIENT"}
+    ignored_side = "SERVER" if for_client else "CLIENT"
+    needs = {d["modId"] for d in deps if d.get("mandatory") and d.get("side", "BOTH") != ignored_side}
     return ids, meta.get("clientSideOnly") is True, needs
 
 
-def select_mods(rules, mc, offline):
+def select_mods(rules, mc, offline, *, for_client=False):
     selected, skipped, owners, dependencies = [], [], {}, {}
     pending = [(p, "client", None) for p in sorted((ROOT / "mods").glob("*.jar"))]
     require(pending, "mods 目录没有可用 JAR")
-    for extra in rules["extra_mods"]:
+    for extra in ([] if for_client else rules["extra_mods"]):
         name = extra["file"]
         require(Path(name).name == name and name.endswith(".jar"), f"非法文件名 {name}")
         require(extra["minecraft"] == mc, f"额外模组版本不匹配 {name}")
         file = download(extra["url"], CACHE / "downloads" / name, extra["sha256"], offline)
         pending.append((file, "download", extra["id"]))
-    pending.extend((p, "local", None) for p in sorted((TOOL / "extra-mods").glob("*.jar")))
+    if not for_client:
+        pending.extend((p, "local", None) for p in sorted((TOOL / "extra-mods").glob("*.jar")))
     for path, origin, expected in pending:
-        ids, client, needs = metadata(path)
+        ids, client, needs = metadata(path, for_client=for_client)
         require(not expected or expected in ids, f"{path.name} 缺少预期模组 ID {expected}")
         reason = next((rules["exclude_ids"][i] for i in ids if i in rules["exclude_ids"]), "")
         for pattern, why in rules["exclude_files"].items():
             if fnmatch.fnmatchcase(path.name.lower(), pattern.lower()):
                 reason = why
                 break
-        if client and not reason:
+        if client and not reason and not for_client:
             reason = "JAR 明确声明 clientSideOnly=true。"
         if reason:
             require(origin == "client", f"额外模组与排除规则或客户端声明冲突 {path.name}")
@@ -231,7 +240,7 @@ def custom_files(settings):
             yield from visit(ROOT / name)
 
 
-def assemble(mc, forge, offline, public=False, refresh=False):
+def assemble(mc, forge, offline, public=False, refresh=False, release=None, shared=None):
     rules = read_json(TOOL / "mods.json")
     settings = read_json(TOOL / "files.json")
     if public:
@@ -239,6 +248,7 @@ def assemble(mc, forge, offline, public=False, refresh=False):
         profile = read_json(TOOL / "curseforge.json")
         rules["exclude_ids"].update(profile["exclude_ids"])
         settings["exclude_paths"].extend(profile["exclude_paths"])
+        settings["exclude_paths"].extend(profile.get("server_exclude_paths", []))
     mods, skipped = select_mods(rules, mc, offline)
     props = (TOOL / "server.properties").read_bytes()
     if any("offlinepass" in info["ids"] for _, info in mods):
@@ -248,8 +258,10 @@ def assemble(mc, forge, offline, public=False, refresh=False):
     require(len({p.name.casefold() for p, _ in mods}) == len(mods), "发现重名模组文件")
     entries.extend(custom_files(settings))
     manifest = dict(minecraft=mc, forge=forge, included=[m for _, m in mods], excluded=skipped)
+    if release:
+        manifest["release"] = release
     if public:
-        entries = curseforge.prepare(entries, manifest, LIBS, CACHE, TOOL, mods, profile, offline, refresh)
+        entries = curseforge.prepare(entries, manifest, LIBS, CACHE, TOOL, mods, profile, offline, refresh, shared)
     else:
         entries.extend(("mods/" + p.name, p) for p, _ in mods)
         entries.extend(forge_files(mc, forge, offline))
@@ -260,6 +272,7 @@ def assemble(mc, forge, offline, public=False, refresh=False):
 
 
 def write_zip(dest, entries):
+    require(len({name.casefold() for name, _ in entries}) == len(entries), "发现重名打包路径")
     hashes = {}
     with zipfile.ZipFile(dest, "x", compresslevel=3) as archive:
         for name, src in sorted(entries):
@@ -287,6 +300,8 @@ def report(manifest):
              f"客户端保留 {len(manifest['included'])-len(extra)} 个 JAR，排除 {len(excluded)} 个，另加 {len(extra)} 个。", "",
              "## 服务端额外模组", ""]
     lines.extend("- " + m["file"] for m in extra)
+    if "release" in manifest:
+        lines.insert(2, "发布版本 " + manifest["release"])
     if "curseforge" in manifest:
         cf = manifest["curseforge"]
         counts = cf["counts"]
@@ -317,6 +332,24 @@ def report(manifest):
     return "\n".join(lines) + "\n"
 
 
+def write_server(archive, bundle, test=None):
+    entries, manifest, mods = bundle
+    public = "curseforge" in manifest
+    version = f"{manifest['minecraft']}-{manifest['forge']}"
+    manifest["files"] = write_zip(archive, entries)
+    if public:
+        import curseforge
+        curseforge.verify(archive, manifest)
+    manifest["sha256"] = digest(archive)
+    if test:
+        from smoke import smoke
+        manifest["test"] = smoke(archive, CACHE, java(), test, version,
+                                 runtime=CACHE / version if public else None,
+                                 mods=mods if public else None)
+    archive.with_suffix(".json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
+    archive.with_suffix(".md").write_text(report(manifest), encoding="utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--curseforge", action="store_true", help="生成 CurseForge 服务端附件")
@@ -345,18 +378,7 @@ def main():
     name = f"{prefix}-{mc}-{forge}-" + datetime.now().strftime("%Y%m%d-%H%M%S")
     with tempfile.TemporaryDirectory(dir=output) as tmp:
         archive = Path(tmp) / (name + ".zip")
-        manifest["files"] = write_zip(archive, entries)
-        if opts.curseforge:
-            import curseforge
-            curseforge.verify(archive, manifest)
-        manifest["sha256"] = digest(archive)
-        if opts.test:
-            from smoke import smoke
-            manifest["test"] = smoke(archive, CACHE, java(), opts.test, f"{mc}-{forge}",
-                                     runtime=CACHE / f"{mc}-{forge}" if opts.curseforge else None,
-                                     mods=mods if opts.curseforge else None)
-        archive.with_suffix(".json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
-        archive.with_suffix(".md").write_text(report(manifest), encoding="utf-8")
+        write_server(archive, (entries, manifest, mods), opts.test)
         for f in sorted(Path(tmp).iterdir()):
             require(not (output / f.name).exists(), f"输出已存在 {f.name}")
             f.rename(output / f.name)

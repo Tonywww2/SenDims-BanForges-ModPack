@@ -48,6 +48,7 @@
 			description: [
 				"正在读取个人成就…"
 				"以 N0 或更高的主轴难度击败拉塔恩。"
+				"创建世界时选择 otto 空岛，或曾加入使用 otto 空岛的队伍，均无法获得此成就。退队后限制仍然有效。"
 			]
 			icon: "slashblade_sendims:deeprealm_certificate"
 			id: "5DBFA001DCC49FC4"
@@ -67,6 +68,7 @@
 			description: [
 				"正在读取个人成就…"
 				"首次进入豆腐世界前，以 N+5 或更高难度锁定主轴，随后击败拉塔恩。"
+				"创建世界时选择 otto 空岛，或曾加入使用 otto 空岛的队伍，均无法获得此成就。退队后限制仍然有效。"
 			]
 			icon: "kubejs:difficulty_locker"
 			id: "5DBFA0013165B589"
@@ -86,6 +88,7 @@
 			description: [
 				"正在读取个人成就…"
 				"首次进入豆腐世界前，以 N+10 或更高难度锁定主轴，随后击败拉塔恩。"
+				"创建世界时选择 otto 空岛，或曾加入使用 otto 空岛的队伍，均无法获得此成就。退队后限制仍然有效。"
 			]
 			icon: "kubejs:difficulty_locker"
 			id: "5DBFA001189EF814"
@@ -105,6 +108,7 @@
 			description: [
 				"正在读取个人成就…"
 				"首次进入豆腐世界前，以 N+15 或更高难度锁定主轴，随后击败拉塔恩。"
+				"创建世界时选择 otto 空岛，或曾加入使用 otto 空岛的队伍，均无法获得此成就。退队后限制仍然有效。"
 			]
 			icon: "kubejs:difficulty_locker"
 			id: "5DBFA001E28C6FAE"
@@ -124,6 +128,7 @@
 			description: [
 				"正在读取个人成就…"
 				"首次进入豆腐世界前，以 N+18 或更高难度锁定主轴，随后击败拉塔恩。"
+				"创建世界时选择 otto 空岛，或曾加入使用 otto 空岛的队伍，均无法获得此成就。退队后限制仍然有效。"
 			]
 			icon: "kubejs:difficulty_locker"
 			id: "5DBFA0017B291E63"
@@ -143,6 +148,7 @@
 			description: [
 				"正在读取个人成就…"
 				"在首次击败拉塔恩之前，个人死亡次数为零。"
+				"创建世界时选择 otto 空岛，或曾加入使用 otto 空岛的队伍，均无法获得此成就。退队后限制仍然有效。"
 			]
 			icon: "minecraft:totem_of_undying"
 			id: "5DBFA00106EF030A"
@@ -162,6 +168,7 @@
 			description: [
 				"正在读取个人成就…"
 				"严格按照清单的顺序推进主线。同一步内的目标可以按任意顺序完成。"
+				"创建世界时选择 otto 空岛，或曾加入使用 otto 空岛的队伍，均无法获得此成就。退队后限制仍然有效。"
 				"{@pagebreak}"
 				"1. 在主世界获得深境证章"
 				"2. 进入豆腐世界"

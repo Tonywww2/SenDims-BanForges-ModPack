@@ -1,0 +1,141 @@
+"""Run with python -X utf8 -m unittest discover -s docs/tools/server_pack."""
+from datetime import date
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+import zipfile
+
+import cf_mods
+import client
+import pack
+import release
+
+
+class ReleaseTests(unittest.TestCase):
+    def test_client_shader_policy(self):
+        settings = pack.read_json(pack.TOOL / "client.json")
+        self.assertEqual(set(settings["shader_refs"]), {"ComplementaryUnbound_sc.zip"})
+        self.assertIn("shaderpacks/photon_v1.4_sdbf.zip", settings["embedded_assets"])
+        config = dict(exclude_dirs=[], exclude_names=[], exclude_paths=[s.casefold() for s in settings["exclude_paths"]])
+        for filename in ("Tricked Shaders.zip", "ComplementaryReimagined_r5.9.3.zip", "photon_v1.4.zip"):
+            for suffix in ("", ".txt"):
+                self.assertTrue(pack.filtered("shaderpacks/" + filename + suffix, config, False))
+        with tempfile.TemporaryDirectory() as temp:
+            shader = Path(temp) / "oculus.properties"
+            shader.write_bytes(b"enableShaders=false\r\nshaderPack=Tricked Shaders.zip\r\n")
+            with patch.object(client, "custom_files", return_value=[("config/oculus.properties", shader)]):
+                cfg = dict(settings, shader_refs={}, embedded_assets=[])
+                files = dict(client.client_files(cfg, dict(exclude_paths=[])))
+            self.assertEqual(files["overrides/config/oculus.properties"],
+                             b"enableShaders=false\r\nshaderPack=photon_v1.4_sdbf.zip\r\n")
+            self.assertIn(b"Tricked Shaders", shader.read_bytes())
+
+    def test_client_exception_beats_cached_reference(self):
+        settings = pack.read_json(pack.TOOL / "client.json")
+        filename = "lightspeed-1.20.1-2.0.16.jar"
+        checksum = settings["approved_jars"][filename]
+        profile = pack.read_json(pack.TOOL / "curseforge.json")
+        self.assertNotIn(filename, profile["approved_jars"])
+        item = dict(file=filename, ids=["lightspeed"], origin="client")
+        cached = dict(item, mode="auto", sha256=checksum, name="LightSpeedRe", projectID=1388941, fileID=10157352)
+        paths = [(Path(filename), item)]
+        with patch.object(client, "select_mods", return_value=(paths, [])), \
+                patch.object(client, "client_files", return_value=[]), \
+                patch.object(client, "read_json", side_effect=[dict(settings, required_ids=[]), profile]), \
+                patch.object(cf_mods, "digest", return_value=checksum):
+            entries, info, _ = client.assemble("1.20.1", "47.4.28", "pr_261212", True, False, {checksum: cached})
+        self.assertIn("overrides/mods/" + filename, dict(entries))
+        self.assertNotIn(b"10157352", dict(entries)["manifest.json"])
+        self.assertNotIn(b"1388941", dict(entries)["modlist.html"])
+        with self.assertRaisesRegex(ValueError, "10157352"):
+            client.descriptor(dict(info, included=[cached]))
+
+    def test_versions(self):
+        today = date(2026, 12, 13)
+        for raw, expected in [("pr_1212", "pr_261212"), ("1212", "261212"),
+                              ("pr_261212", "pr_261212"), ("pr_0101a", "pr_260101a"),
+                              ("251230", "251230"), ("1.3.4", "1.3.4"), ("pr_240229", "pr_240229")]:
+            self.assertEqual(release.version(raw, today), expected)
+        for bad in ("", "pr_", "pr_123", "pr_0231", "pr_1301", "12121", "../a", "a/b", "a:b", "a " + "b"):
+            with self.assertRaises(ValueError):
+                release.version(bad, today)
+
+    def test_side_selection(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(pack, "ROOT", Path(tmp)):
+            mods = Path(tmp) / "mods"
+            mods.mkdir()
+            for name in ("shared", "renderer", "probejs"):
+                with zipfile.ZipFile(mods / (name + ".jar"), "w") as z:
+                    z.writestr("META-INF/mods.toml", f'clientSideOnly = {str(name == "renderer").lower()}\n'
+                               f'[[mods]]\nmodId = "{name}"\n')
+            rules = dict(exclude_ids={"probejs": "development"}, exclude_files={}, extra_mods=[])
+            kept, excluded = pack.select_mods(rules, "1.20.1", True, for_client=True)
+            self.assertEqual({p.stem for p, _ in kept}, {"shared", "renderer"})
+            self.assertEqual([i["file"] for i in excluded], ["probejs.jar"])
+
+    def test_unresolved_shared_hash_only_queried_once(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(cf_mods, "CACHE", Path(tmp)), \
+                patch.object(cf_mods, "LOCK", Path(tmp) / "cache.json"), \
+                patch.object(cf_mods, "detect", return_value={}) as detect:
+            src = Path(tmp) / "unknown.jar"
+            src.write_bytes(b"unknown")
+            shared = {}
+            for for_client in (True, False):
+                item = dict(file=src.name, ids=[])
+                info = dict(minecraft="1.20.1", forge="47.4.28", included=[item], curseforge={})
+                cf_mods.resolve([(src, item)], info, dict(approved_jars={}, pending_notes={}),
+                                False, True, shared=shared, client=for_client)
+                self.assertEqual(item["mode"], "pending")
+            self.assertEqual(detect.call_count, 1)
+
+    def test_client_and_server_cache_survive_alternating_builds(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(cf_mods, "CACHE", Path(tmp)), \
+                patch.object(cf_mods, "LOCK", Path(tmp) / "cache.json"):
+            def lookup(files, *_):
+                return {h: dict(projectID=10, fileID=20, name="test") for h in files}
+
+            def approved(items, *_):
+                for item in items:
+                    item["mode"] = "auto"
+
+            with patch.object(cf_mods, "detect", side_effect=lookup), \
+                    patch.object(cf_mods, "validate_new", side_effect=approved):
+                for name in ("render.jar", "server.jar"):
+                    src = Path(tmp) / name
+                    src.write_bytes(name.encode())
+                    item = dict(file=name, ids=[])
+                    info = dict(minecraft="1.20.1", forge="47.4.28", included=[item], curseforge={})
+                    cf_mods.resolve([(src, item)], info, dict(approved_jars={}), False, True)
+            self.assertEqual(len(json.loads(cf_mods.LOCK.read_text())), 2)
+
+    def test_pair_rejects_id_or_config_drift(self):
+        mod = dict(file="x.jar", origin="client", sha256="a", projectID=1, fileID=2, mode="auto")
+        profile = dict(release="261212", minecraft="1.20.1", forge="47.4.28")
+        cli = dict(profile, included=[mod], files={"overrides/config/a": "0"})
+        srv = dict(profile, included=[mod.copy()], files={"config/a": "0"})
+        self.assertEqual(release.compare(cli, srv), (1, 1))
+        srv["included"][0]["fileID"] = 3
+        with self.assertRaises(ValueError):
+            release.compare(cli, srv)
+        srv["included"][0]["fileID"] = 2
+        srv["files"]["config/a"] = "1"
+        with self.assertRaises(ValueError):
+            release.compare(cli, srv)
+
+    def test_options_and_dlc_do_not_modify_sources(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            options = root / "options.txt"
+            order = root / "order.dc"
+            options.write_bytes(b"lang:zh_cn\nlastServer:private.example\n")
+            order.write_bytes(b"SDBF-DLC3-Tetra.zip#sdbf_dlc3_tetra@0.1.0\nother.zip\n")
+            sample = [("options.txt", options), ("config/dlc_manager/order.dc", order)]
+            settings = dict(required=[], optional=[], exclude_paths=[], shader_refs={}, embedded_assets=[])
+            with patch.object(client, "custom_files", return_value=sample):
+                result = dict(client.client_files(settings, dict(exclude_paths=[])))
+            self.assertEqual(result["overrides/options.txt"], b"lang:zh_cn\nlastServer:\n")
+            self.assertEqual(result["overrides/config/dlc_manager/order.dc"], b"other.zip\n")
+            self.assertIn(b"private.example", options.read_bytes())
+            self.assertIn(b"DLC3", order.read_bytes())

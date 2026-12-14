@@ -46,7 +46,7 @@ def anchors(m,site,origin=(0,0,0)):
             a,b=positions.get(k,(0,0))
             if x*x+z*z>a*a+b*b:positions[k]=(x,z)
         return [[x,0,z] for x,z in positions.values()]
-    if site in ('deep_cave','nether','hive'):
+    if site in ('deep_cave','deep_temple','nether','hive'):
         # A wall may overlap a shelf, but even the last corner of a lab needs ground below it.
         # The legacy templates are saved in positive coordinates, relative to their own origins.
         return sorted([a-b for a,b in zip(p,origin)] for p,t in m.nbt.items()

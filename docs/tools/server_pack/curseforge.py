@@ -7,7 +7,21 @@ import zipfile
 import cf_mods
 
 
-def prepare(entries, manifest, libs, cache, tool, mods, profile, offline, refresh):
+def clean_overrides(entries):
+    """Apply the same public exclusions to both exports, never to the live instance."""
+    for rel, src in entries:
+        if rel == "config/dlc_manager/order.dc":
+            lines = src.read_text(encoding="utf-8-sig").splitlines(keepends=True)
+            src = "".join(s for s in lines if not re.search(r"sdbf[-_]dlc3[-_]tetra", s, re.I)).encode()
+        elif rel in ("config/jade/plugins.json", "config/jade/sort-order.json"):
+            data = json.loads(src.read_text(encoding="utf-8-sig"))
+            clean = {k: v for k, v in data.items() if k.partition(":")[0] != "yes_steve_model"}
+            if len(clean) != len(data):
+                src = (json.dumps(clean, indent=2, ensure_ascii=False) + "\n").encode()
+        yield rel, src
+
+
+def prepare(entries, manifest, libs, cache, tool, mods, profile, offline, refresh, shared=None):
     mc, forge = manifest["minecraft"], manifest["forge"]
     version = f"{mc}-{forge}"
     name = f"forge-{version}-installer.jar"
@@ -21,21 +35,11 @@ def prepare(entries, manifest, libs, cache, tool, mods, profile, offline, refres
     sha = hashlib.sha256(installer.read_bytes()).hexdigest()
     url = f"https://maven.minecraftforge.net/net/minecraftforge/forge/{version}/{name}"
     manifest["curseforge"] = dict(installer_sha256=sha, installer_url=url)
-    cf_mods.resolve(mods, manifest, profile, offline, refresh)
+    cf_mods.resolve(mods, manifest, profile, offline, refresh, shared=shared)
     result = list(cf_mods.generated(manifest))
     lock_sha = cf_mods.sha(dict(result)["server-pack/mods.lock"])
     result.extend(("mods/" + p.name, p) for p, info in mods if info["mode"] == "bundled")
-    for rel, src in entries:
-        if rel == "config/dlc_manager/order.dc":
-            # Retain other DLC records, if any, without touching the live profile.
-            lines = src.read_text(encoding="utf-8-sig").splitlines(keepends=True)
-            src = "".join(s for s in lines if not re.search(r"sdbf[-_]dlc3[-_]tetra", s, re.I)).encode()
-        elif rel in ("config/jade/plugins.json", "config/jade/sort-order.json"):
-            data = json.loads(src.read_text(encoding="utf-8-sig"))
-            clean = {k: v for k, v in data.items() if k.partition(":")[0] != "yes_steve_model"}
-            if len(clean) != len(data):
-                src = (json.dumps(clean, indent=2, ensure_ascii=False) + "\n").encode()
-        result.append((rel, src))
+    result.extend(clean_overrides(entries))
     for filename in ("start.bat", "start.sh", "README-Server.txt", "user_jvm_args.txt", "InstallMods.java"):
         data = (tool / filename).read_text(encoding="utf-8")
         data = data.replace("@VERSION@", version).replace("@SHA256@", sha).replace("@URL@", url)
@@ -43,6 +47,8 @@ def prepare(entries, manifest, libs, cache, tool, mods, profile, offline, refres
         data = data.replace("@PW_MAIN@", cf_mods.INSTALL_MAIN)
         data = data.replace("@LOCK_SHA@", lock_sha)
         data = data.replace("@STATUS@", "PREVIEW / 待处理，勿发布" if manifest["curseforge"]["counts"]["pending"] else "Server Pack")
+        if filename == "README-Server.txt" and manifest.get("release"):
+            data = "SDBF " + manifest["release"] + "\n" + data
         if filename == "start.bat":
             data = data.replace("\n", "\r\n")
         result.append((filename, data.encode("utf-8")))

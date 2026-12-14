@@ -11,6 +11,7 @@
     "yes_steve_model": "CurseForge 发布版排除 YSM，同步移除配置和 HotAI 补丁。",
     "sdbf_dlc3_tetra": "本次发布不启用 DLC3。"
   },
+  "server_exclude_paths": ["config/embeddium-shaders.properties"],
   "exclude_paths": [
     "config/yes_steve_model*.toml",
     "config/serverconfigs/yes_steve_model*.toml",

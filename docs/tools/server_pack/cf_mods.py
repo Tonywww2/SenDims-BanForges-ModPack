@@ -44,7 +44,7 @@ def detector():
     return exe
 
 
-def metadata(mods, mc, forge):
+def metadata(mods, mc, forge, release=None):
     """Paths are relative to pack.toml. Only install the automatic subset via packwiz."""
     index = 'hash-format = "sha256"\n'
     for m in sorted(mods, key=lambda x: x["fileID"]):
@@ -57,7 +57,8 @@ def metadata(mods, mc, forge):
         index += f'\n[[files]]\nfile = "{name}"\nhash = "{sha(data)}"\nmetafile = true\n'
         yield name, data
     yield "index.toml", index.encode()
-    yield "pack.toml", (f'name = "SDBF Server"\nversion = "{mc}-{forge}"\npack-format = "packwiz:1.1.0"\n'
+    version = release or f"{mc}-{forge}"
+    yield "pack.toml", (f'name = "SDBF Server"\nversion = {json.dumps(version)}\npack-format = "packwiz:1.1.0"\n'
                         f'\n[index]\nfile = "index.toml"\nhash-format = "sha256"\nhash = "{sha(index.encode())}"\n'
                         f'\n[versions]\nforge = "{forge}"\nminecraft = "{mc}"\n').encode()
 
@@ -141,10 +142,13 @@ def validate_new(items, mc, forge):
                 print("需从 CurseForge 手动获取", url, flush=True)
 
 
-def resolve(mods, manifest, profile, offline, refresh):
+def resolve(mods, manifest, profile, offline, refresh, *, shared=None, client=False):
     mc, forge = manifest["minecraft"], manifest["forge"]
     CACHE.mkdir(parents=True, exist_ok=True)
-    old = read_json(LOCK) if LOCK.exists() and not refresh else {}
+    cache = read_json(LOCK) if LOCK.exists() else {}
+    old = {} if refresh else cache.copy()
+    if shared is not None:
+        old.update(shared)
     approvals = profile["approved_jars"]
     query, seen = {}, set()
     for path, m in mods:
@@ -157,12 +161,15 @@ def resolve(mods, manifest, profile, offline, refresh):
             require(approvals[name] == key, f"内附文件校验失败，请重新审核 {name}")
             m["mode"] = "bundled"
         elif key in old and old[key]["mode"] in ("auto", "manual"):
+            require(old[key]["sha256"] == key, f"缓存摘要不一致 {name}")
             for prop in ("mode", "name", "projectID", "fileID", "url"):
                 if prop in old[key]:
                     m[prop] = old[key][prop]
         else:
             query[key] = path
     fresh = {}
+    if shared is not None:
+        query = {key: src for key, src in query.items() if key not in shared}
     if query and not offline:
         print(f"按内容查询 {len(query)} 个模组的 CurseForge ID", flush=True)
         fresh = detect(query, mc, forge)
@@ -172,7 +179,7 @@ def resolve(mods, manifest, profile, offline, refresh):
         if key in fresh:
             m.update(fresh[key])
             new.append(m)
-        elif key in query:
+        elif "mode" not in m:
             m["mode"] = "pending"
             m["note"] = next((profile["pending_notes"][mid] for mid in m["ids"]
                               if mid in profile["pending_notes"]), "无已验证的 ID，需确认。")
@@ -188,19 +195,31 @@ def resolve(mods, manifest, profile, offline, refresh):
             require(re.fullmatch(re.escape(MOD_URL) + r"[\w-]+/files/" + str(m["fileID"]), m["url"]),
                     "手动下载链接错误")
     require(len({m["fileID"] for m in matched}) == len(matched), "重复的 CurseForge 文件 ID")
-    if not offline:
+    # A client-only run must not evict server extras and vice versa.
+    records = {m["sha256"]: m for m in matched}
+    if shared is not None:
+        shared.update(records)
+        shared.update({m["sha256"]: m for m in items if m["mode"] == "pending"})
+    if not offline and query:
+        for key in query:
+            cache.pop(key, None)
+        cache.update(records)
         with tempfile.TemporaryDirectory(dir=CACHE) as tmp:
             lock = Path(tmp) / "lock.json"
-            lock.write_text(json.dumps({m["sha256"]: m for m in matched}, ensure_ascii=False, indent=2), encoding="utf-8")
+            lock.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
             lock.replace(LOCK)
     counts = {k: sum(m["mode"] == k for m in items) for k in ("auto", "manual", "bundled", "pending")}
-    manifest["curseforge"].update(counts=counts, packwiz_url=INSTALL_URL, packwiz_sha256=INSTALL_SHA)
-    print("自动下载 {auto}，官方页面手动获取 {manual}，内附 {bundled}，待处理 {pending}".format(**counts))
+    manifest["curseforge"].update(counts=counts)
+    if client:
+        print(f"客户端引用 {len(matched)} 个模组，内附 {counts['bundled']} 个，待处理 {counts['pending']} 个")
+    else:
+        manifest["curseforge"].update(packwiz_url=INSTALL_URL, packwiz_sha256=INSTALL_SHA)
+        print("自动下载 {auto}，官方页面手动获取 {manual}，内附 {bundled}，待处理 {pending}".format(**counts))
 
 
 def generated(manifest):
     mods = manifest["included"]
-    for name, data in metadata((m for m in mods if m["mode"] == "auto"), manifest["minecraft"], manifest["forge"]):
+    for name, data in metadata((m for m in mods if m["mode"] == "auto"), manifest["minecraft"], manifest["forge"], manifest.get("release")):
         yield META + "/" + name, data
     rows = ["|".join(str(m.get(k, "")) for k in ("sha256", "mode", "file", "projectID", "fileID", "url"))
             for m in mods]

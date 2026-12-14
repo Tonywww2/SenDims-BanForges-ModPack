@@ -202,32 +202,6 @@
       2
     ]
   ],
-  "buffers": [
-    {
-      "set": "sdbf:ae_lab",
-      "radius": 4
-    },
-    {
-      "set": "sdbf:broken_wither",
-      "radius": 2
-    },
-    {
-      "set": "sdbf:deep_realm_1/dinosaur",
-      "radius": 4
-    },
-    {
-      "set": "sdbf:deep_realm_1/knuckle_trap",
-      "radius": 3
-    },
-    {
-      "set": "sdbf:deep_realm_1/amethyst_geode",
-      "radius": 3
-    },
-    {
-      "set": "sdbf:deep_realm_1/amethyst_altar",
-      "radius": 3
-    }
-  ],
   "step": "top_layer_modification",
   "biomes": "#sdbf:in_deep_realm_1",
   "spawn_overrides": {},

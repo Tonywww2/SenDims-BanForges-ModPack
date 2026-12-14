@@ -147,16 +147,18 @@
 
 ### 深一 · `sdbf:deep_realm_level_1`
 
+- [ ] 在新生成区域检查起点。共用选址的结构至少相隔 15 个区块，汇流进度地牢周围 16 个区块留空。核对丛林不出现丛林神殿，主世界的神殿和蜂巢仍可单独定位。
+
 - [ ] **F01 古文明矿道（2 桶，4 个守卫点）**　`/locate structure sdbf:relics/gallery`　循岔轨进调车场。贴矿壁进支巷，或上检修层，越过轨道取高台的补给。两种轨道布局都能绕回整备间。主层 Y≥151，并在主世界对照原版矿道。
 - [ ] **F02 悬溟观（3 桶，4 个守卫点）**　`/locate structure sdbf:relics/deep`　在硫酸海上找倒置飞檐与灯列。过朱柱山门，下探阴阳纹下的檐廊，再从另一侧返回正殿。
 - [ ] **F03 赛特斯石英培养所（2 桶，3 个守卫点）**　`/locate structure sdbf:relics/culture`　在培养床间找 60 个不同阶段的芽与簇、6 块退化母岩、6 块石英块和 4 段逻辑线缆。沿侧梯上天窗下的采样廊。用结构羽毛笔单独定位旧 AE 实验室，核对任务判定。
 - [ ] **F04 硫酸收集站（1 桶，3 个守卫点）**　`/locate structure sdbf:relics/acid`　从酸面上方的泊位登上 Y=16 甲板。经过双罐和停机泵房，爬上吊钩旁的检修桥找交班物资。
 - [ ] **F05 旧 AE 实验室**　`/locate structure sdbf:ae_lab`　用任务和结构羽毛笔定位，确认与石英培养所分开。从隔离区外绕到实验台，核对 7 台电脑、6 个驱动器、三处守卫点和三份研究物资。
-- [ ] **F06 停机坪**　`/locate structure sdbf:apron_1`　检查检修点在酸面之上，能从平台触及补给。
+- [ ] **F06 停机坪**　`/locate structure sdbf:apron_1`　确认甲板与最上层硫酸同在 Y=11，两只木桶和五盏灯均在 Y=12。检查桩间保留硫酸。
 - [ ] **F07 残破凋灵**　`/locate structure sdbf:broken_wither`　检查原核心及外侧补给台，确认没有被装饰覆盖。
 - [ ] **F08 紫晶祭坛**　`/locate structure sdbf:deep_realm_1/amethyst_altar`　检查祭坛核心和测绘补给，确认没有堵住入口。
 - [ ] **F09 紫晶晶洞**　`/locate structure sdbf:deep_realm_1/amethyst_geode`　检查洞壁与周围洞穴的衔接，采集面和补给可达。
-- [ ] **F10 深暗神殿**　`/locate structure sdbf:deep_realm_1/deep_dark_temple`　从相邻洞窟进入，复核敌人与深暗主题箱表。
+- [ ] **F10 深暗神殿**　`/locate structure sdbf:deep_realm_1/deep_dark_temple`　从洞穴地面进入，确认挡土墙和内柱接地，屋顶没有吊索。复核敌人与深暗主题箱表。
 - [ ] **F11 化石**　`/locate structure sdbf:deep_realm_1/dinosaur`　沿侧面登上脚手架。检查骨架、测绘点和清理通道是否相互遮挡。
 - [ ] **F12 指节陷阱**　`/locate structure sdbf:deep_realm_1/knuckle_trap`　检查火山洞穴样本。用副本触发一次，确认机关与战利品可正常使用。
 - [ ] **F13 硫化小屋**　`/locate structure sdbf:deep_realm_1/sulfide_huts`　核对埠头、入口和室内补给，记录酸液倒灌或地形封门。

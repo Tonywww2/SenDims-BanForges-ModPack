@@ -1,6 +1,6 @@
 # SDBF 服务端打包规范
 
-在整合包根目录运行 [Build-Server.cmd](../../Build-Server.cmd)。[打包指南](../tools/server_pack/README.md)列出了配置方法和启动验证步骤。
+在整合包根目录运行 [Build-Pack.cmd](../../Build-Pack.cmd)。选 1 打包同版本双端，选 3 单独生成服务端附件，选 4 生成本地完整服务端。原有服务端入口仍可用。[双端打包指南](../tools/server_pack/README.md)列出了版本规则、配置方法和启动验证步骤。
 
 ## CurseForge 服务端附件
 

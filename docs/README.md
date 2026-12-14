@@ -26,7 +26,7 @@
 - [Tetra 挖掘等级、锤子等级与加工要求](development/挖掘等级重设计-2026-12-09.md)
 
 - [UTF 与 C2MEF 实施报告及 11/08 补丁合并](development/SDBF-UTF与C2MEF实施阶段报告-2026-11-09.md)
-- [SDBF 服务端打包规范](development/SDBF-服务端打包规范.md)
+- [双端打包指南](tools/server_pack/README.md) · [服务端打包规范](development/SDBF-服务端打包规范.md)
 - [服务端物品丢失与麻将崩溃修复（2026-10-24）](development/SDBF-服务端严重问题修复-2026-10-24.md)
 - [麻将整场结束后卡住修复（v2）](development/SDBF-麻将整场结束卡住修复-2026-10-24.md)
 - [麻将扳手与模型点击设置入口修复（v3）](development/SDBF-麻将设置入口修复-2026-10-24.md)

@@ -1,0 +1,102 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:relics/gallery",
+      "weight": 18
+    },
+    {
+      "structure": "sdbf:relics/culture",
+      "weight": 7
+    },
+    {
+      "structure": "sdbf:relics/deep",
+      "weight": 6
+    },
+    {
+      "structure": "sdbf:relics/acid",
+      "weight": 7
+    },
+    {
+      "structure": "sdbf:ae_lab",
+      "weight": 6
+    },
+    {
+      "structure": "sdbf:apron_1",
+      "weight": 14
+    },
+    {
+      "structure": "sdbf:broken_wither",
+      "weight": 7
+    },
+    {
+      "structure": "sdbf:deep_realm_1/amethyst_altar",
+      "weight": 12
+    },
+    {
+      "structure": "sdbf:deep_realm_1/amethyst_geode",
+      "weight": 13
+    },
+    {
+      "structure": "sdbf:deep_realm_1/deep_dark_temple",
+      "weight": 48
+    },
+    {
+      "structure": "sdbf:deep_realm_1/dinosaur",
+      "weight": 10
+    },
+    {
+      "structure": "sdbf:deep_realm_1/knuckle_trap",
+      "weight": 12
+    },
+    {
+      "structure": "sdbf:deep_realm_1/sulfide_huts",
+      "weight": 9
+    },
+    {
+      "structure": "cavernous:dungeon",
+      "weight": 10
+    },
+    {
+      "structure": "cavernous:husk_spawner",
+      "weight": 10
+    },
+    {
+      "structure": "cavernous:stone_village",
+      "weight": 9
+    },
+    {
+      "structure": "cavernous:lush_village",
+      "weight": 9
+    },
+    {
+      "structure": "cavernous:sandstone_temple",
+      "weight": 10
+    },
+    {
+      "structure": "cavernous:thermal_plant",
+      "weight": 9
+    },
+    {
+      "structure": "confluence:queen_bee_hive",
+      "weight": 12
+    },
+    {
+      "structure": "cataclysm:ancient_factory",
+      "weight": 2
+    },
+    {
+      "structure": "dungeons_arise:plague_asylum",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 17,
+    "separation": 14,
+    "salt": 121226010,
+    "exclusion_zone": {
+      "other_set": "sdbf:deep_realm_1/dungeon",
+      "chunk_count": 16
+    }
+  }
+}

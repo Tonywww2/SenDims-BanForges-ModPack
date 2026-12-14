@@ -1,6 +1,6 @@
 {
   "type": "slashblade_sendims:relic_site",
-  "site": "deep_shore",
+  "site": "deep_apron",
   "deck": [
     5,
     5,
@@ -30,11 +30,5 @@
   ],
   "step": "top_layer_modification",
   "spawn_overrides": {},
-  "terrain_adaptation": "none",
-  "buffers": [
-    {
-      "set": "sdbf:deep_realm_1/sulfide_huts",
-      "radius": 3
-    }
-  ]
+  "terrain_adaptation": "none"
 }

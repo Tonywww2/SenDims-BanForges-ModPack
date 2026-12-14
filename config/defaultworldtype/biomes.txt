@@ -383,7 +383,6 @@
 - "minecraft:stony_peaks"
 - "minecraft:stony_shore"
 - "terralith:stony_spires"
-- "streamsreflowing:stream"
 - "twilightforest:stream"
 - "the_bumblezone:sugar_water_floor"
 - "ancient_aether:sun_forest"

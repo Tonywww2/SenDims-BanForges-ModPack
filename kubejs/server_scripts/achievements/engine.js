@@ -2,6 +2,7 @@
 
 let $AchievementTag = Java.loadClass('net.minecraft.nbt.CompoundTag');
 let $AchievementStats = Java.loadClass('net.minecraft.stats.Stats');
+let $AchievementTemplateData = Java.loadClass('de.melanx.skyblockbuilder.data.TemplateData');
 let achievementBook = sdbfAchievementDefinitions;
 let achievementProgressKey = 'sdbf_achievements';
 let achievementRouteGoals = Object.create(null);
@@ -44,9 +45,23 @@ let achievementCompound = (tag, key) => {
 let achievementPlayerState = (server, uuid) => achievementCompound(
     achievementCompound(server.persistentData, achievementProgressKey), String(uuid)
 );
+let achievementIslands = server => achievementCompound(server.persistentData, 'sdbf_achievement_islands');
+// 管理员可以更改后续建岛模板，世界开局只取第一次加载的选择。
+let achievementInitialIsland = server => {
+    let islands = achievementIslands(server);
+    if (!islands.contains('initialTemplate')) {
+        let template = $AchievementTemplateData.get(server.getLevel('minecraft:overworld')).getConfiguredTemplate();
+        islands.putString('initialTemplate', String(template.getName()));
+    }
+    return String(islands.getString('initialTemplate'));
+};
+let achievementBlockedByIsland = (state, criteria) => criteria.noOtto && state.contains('ottoOrigin');
 
 let achievementInitialize = player => {
     let state = achievementPlayerState(player.server, player.uuid);
+    if (!state.contains('ottoOrigin') && achievementInitialIsland(player.server) === 'otto') {
+        state.putString('ottoOrigin', 'world');
+    }
     if (!state.contains('routeVersion')) {
         let knownStart = achievementStat(player, $AchievementStats.PLAY_TIME) === 0;
         state.putInt('routeVersion', achievementBook.routeVersion);
@@ -86,16 +101,21 @@ let achievementSync = (player, state) => {
         let row = new $AchievementTag();
         let criteria = definition.criteria;
         row.putLong('earnedAt', awards.getLong(definition.id));
-        if ((criteria.route || criteria.earlyLock) && !state.getBoolean('knownStart')) {
+        if (!awards.contains(definition.id) && achievementBlockedByIsland(state, criteria)) {
+            row.putString('detail', String(state.getString('ottoOrigin')) === 'world'
+                ? '已禁用 · 本世界创建时选择了 otto 空岛'
+                : '已禁用 · 曾加入使用 otto 空岛的队伍');
+        } else if ((criteria.route || criteria.earlyLock) && !state.getBoolean('knownStart')) {
             row.putString('detailKey', 'info.kubejs.achievement.unverifiable');
             row.putString('detail', '无法验证');
         } else if (criteria.route) {
             row.putString('detail', achievementRouteDetail(state));
         } else if (criteria.earlyLock) {
             row.putString('detail', achievementEarlyLockDetail(state, criteria.minLevel));
+        } else if (criteria.noDeaths) {
+            row.putString('detail', '死亡次数 · ' + (state.getBoolean('finished')
+                ? state.getInt('deathsAtVictory') : achievementStat(player, $AchievementStats.DEATHS)));
         }
-        if (criteria.noDeaths) row.putString('detail', '死亡次数 · ' + (state.getBoolean('finished')
-            ? state.getInt('deathsAtVictory') : achievementStat(player, $AchievementStats.DEATHS)));
         packet.put(definition.id, row);
     });
     player.sendData('sdbf_achievements', packet);
@@ -105,7 +125,8 @@ let achievementAward = (state, criteria, player) => {
     let awards = achievementCompound(state, 'awards');
     let awarded = [];
     achievementBook.achievements.forEach(definition => {
-        if (awards.contains(definition.id) || !criteria(definition.criteria, definition)) return;
+        if (awards.contains(definition.id) || achievementBlockedByIsland(state, definition.criteria)
+            || !criteria(definition.criteria, definition)) return;
         awards.putLong(definition.id, Date.now());
         awarded.push(definition.title);
     });

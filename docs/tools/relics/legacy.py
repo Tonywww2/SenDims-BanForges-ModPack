@@ -86,8 +86,6 @@ def outfit(name,m,w,h,d):
             if name=='amethyst_altar':m.loot(x+1,y,z,'altar')
             other=list(pads(lo,hi))
             if other:m.guard(*min(other,key=lambda p:math.dist(p,(X-4,lo,Z-4))),mob)
-        if name=='deep_dark_temple':
-            for a,b in [(0,0),*POINTS]:m.hanger(X+a*13,h,Z+b*13,FRAME)
         if name=='sulfide_huts':
             for x in range(4,w-2,9):
                 for z in range(4,d-2,9):
@@ -115,7 +113,7 @@ def refit():
         offset[0]+=w//2
         offset[2]+=d//2
         if name=='apron_1':offset[1]+=4
-        site={'apron_1':'deep_shore','sulfide_huts':'deep_shore','deep_dark_temple':'deep_roof'}.get(path.stem,'deep_cave')
+        site={'apron_1':'deep_apron','sulfide_huts':'deep_shore','deep_dark_temple':'deep_temple'}.get(path.stem,'deep_cave')
         write(cfg,dict(type='slashblade_sendims:relic_site',site=site,deck=offset,templates=['sdbf:'+name],
             biomes=old['biomes'],step='top_layer_modification',spawn_overrides={},terrain_adaptation='none'))
 
