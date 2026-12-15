@@ -47,6 +47,7 @@
     "pinghud": "客户端 HUD Mixin。",
     "prism": "ItemBorders 的颜色渲染库，保留模组无服务端强制依赖。",
     "probejs": "开发辅助 API 导出工具，非纯客户端判定，本服务端不打包开发导出功能。",
+    "resolutionscaler": "GGTU 帧生成和超分辨率仅在客户端运行。",
     "searchables": "客户端搜索组件库，保留模组无服务端强制依赖。",
     "shouldersurfing": "客户端第三人称相机。",
     "sjc": "空入口，仅 JEI 拖放界面集成，复用 Scannable 自身协议。",

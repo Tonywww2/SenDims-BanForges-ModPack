@@ -289,7 +289,11 @@
 				"47C442362B73368D"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&4记得检查氧气是否充足"]
+			description: [
+				"&4记得检查氧气是否充足"
+				""
+				"{\"text\":\"实操 · 一阶火箭的供氧准备\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:rocket_oxygen\"}}"
+			]
 			icon: {
 				Count: 1
 				id: "ad_astra:tier_1_rocket"

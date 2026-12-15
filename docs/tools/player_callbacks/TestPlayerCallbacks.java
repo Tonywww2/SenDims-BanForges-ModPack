@@ -41,7 +41,7 @@ public final class TestPlayerCallbacks extends ClassLoader {
         new TestPlayerCallbacks().run(Path.of(args[0]), Path.of(args[1]));
     }
     private static byte[] particle(Path root) throws Exception {
-        Path jar = root.resolve("mods/ConfluenceOtherworld-forge-1.2.14-1.20.1-261210.jar");
+        Path jar = root.resolve("mods/ConfluenceOtherworld-forge-1.2.15-1.20.1-261212.jar");
         try (ZipFile z = new ZipFile(jar.toFile());
              ZipInputStream inner = new ZipInputStream(z.getInputStream(z.getEntry(PatchPlayerCallbacks.LIB)))) {
             for (ZipEntry e; (e = inner.getNextEntry()) != null; )

@@ -11,7 +11,7 @@ import curseforge
 from pack import TOOL, custom_files, digest, read_json, require, select_mods
 
 
-def client_files(settings, profile):
+def client_files(settings, profile, release=None):
     # Share directory safety and backup exclusions, not the dedicated server's client filters.
     rules = read_json(TOOL / "files.json")
     rules["required"].extend(settings["required"])
@@ -20,11 +20,18 @@ def client_files(settings, profile):
     refs = settings["shader_refs"]
     embedded = set(settings["embedded_assets"])
     present = set()
-    for path, src in curseforge.clean_overrides(custom_files(rules)):
+    for path, src in curseforge.clean_overrides(custom_files(rules, release)):
         if path == "options.txt":
             lines = src.read_text(encoding="utf-8-sig").splitlines()
             src = ("\n".join("lastServer:" if line.startswith("lastServer:") else line
                              for line in lines) + "\n").encode()
+        elif path == "config/resolutionscaler.json":
+            # Keep frame generation opt-in even if the developer enabled it locally.
+            cfg = read_json(src)
+            cfg.update(frameGenMode="OFF", upscalingEnabled=False, frameGenHudEnabled=False)
+            for key in ("customGpuLabel", "customShaderProfile", "shaderAaBackup"):
+                cfg.pop(key, None)
+            src = (json.dumps(cfg, ensure_ascii=False, indent=2) + "\n").encode()
         elif path in ("config/oculus.properties", "config/embeddium-shaders.properties"):
             text = src.read_bytes().decode("utf-8")
             for name, ref in refs.items():
@@ -93,7 +100,7 @@ def assemble(mc, forge, release, offline, refresh, shared):
                 shaders=list(settings["shader_refs"].values()), curseforge={}, review=[],
                 rejected_file_ids=settings.get("rejected_file_ids", []))
     cf_mods.resolve(mods, info, profile, offline, refresh, shared=shared, client=True)
-    entries = list(client_files(settings, profile))
+    entries = list(client_files(settings, profile, release))
     for path, mod in mods:
         if mod["mode"] == "bundled":
             entries.append(("overrides/mods/" + path.name, path))

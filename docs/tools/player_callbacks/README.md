@@ -1,6 +1,6 @@
 # Confluence 玩家动画重载回调
 
-适配 ConfluenceOtherworld 1.2.14（261210）内嵌的 Confluence Magic Lib 1.3.3。补丁仅改动 `PlayerGeoAnimatable`，不替换模组 JAR。
+适配 ConfluenceOtherworld 1.2.15（261212）内嵌的 Confluence Magic Lib 1.3.4。补丁仅改动 `PlayerGeoAnimatable`，不替换模组 JAR。
 
 ## 原因与修复
 

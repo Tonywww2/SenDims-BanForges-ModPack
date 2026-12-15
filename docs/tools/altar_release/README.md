@@ -1,6 +1,6 @@
 # Confluence 方块实体释放
 
-仅适用于项目内的 ConfluenceOtherworld 1.2.14-1.20.1-261210、GeckoLib 4.8.6 和 HotAI 1.0。补丁只涉及祭坛与保险箱的两个方块实体构造器。
+仅适用于项目内的 ConfluenceOtherworld 1.2.15-1.20.1-261212、GeckoLib 4.8.6 和 HotAI 1.0。补丁只涉及祭坛与保险箱的两个方块实体构造器。
 
 ## 证据与修复
 

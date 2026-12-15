@@ -1,7 +1,7 @@
 SDBF Stargate Journey / Tetra 挖掘崩溃修复 — 2026-10-28
 
-适用：Minecraft 1.20.1 Forge、Stargate.Journey-1.20.1-0.6.51.jar、HotAI 1.0。
-原星门模组 JAR SHA-256：4bed593c4762db6e3bbc0037c04e13e6f5950c183785e589ce5b392c8581eaaf
+适用：Minecraft 1.20.1 Forge、sgjourney-1.20.1-0.6.55.jar、HotAI 1.0。
+原星门模组 JAR SHA-256：cfaf939a4c2c8d6f49b21196cde128351f814cad9f9262cb3c9901c79cfacb77
 原始 StargateBlockState.class SHA-256：54227e7bca559dab73330456937b037b69b1661de5355b98418658556cdcf56f
 补丁 StargateBlockState.class SHA-256：fea2ab957806ec9a99b36a887feb468955829e88d34eec0cfd98d7873f3088a7
 

@@ -1,0 +1,222 @@
+--- a/src/main/resources/slashblade_sendims.mixins.json
++++ b/src/main/resources/slashblade_sendims.mixins.json
+@@ -285,6 +285,10 @@
+     "performance.SlashBladeFaceMixin",
+     "performance.ModernUiDx12SamplesMixin",
+     "performance.ModernUiDx12GlyphMixin",
++    "performance.Dx12CoreShaderMixin",
++    "performance.CarbonDx12Mixin",
++    "performance.IrisDx12DepthMixin",
++    "performance.IrisDx12PhotonMixin",
+     "performance.BladeBufferMixin",
+     "performance.BladePlainConsumerAccessor",
+     "performance.SlashBladeGroupMixin",
+--- a/src/main/java/com/tonywww/slashblade_sendims/mixin/SenDimsMixinConfigPlugin.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/SenDimsMixinConfigPlugin.java
+@@ -30,7 +30,11 @@
+                 || classLoader.getResource("org/embeddedt/modernfix/world/gen/FlatClimateTree.class") == null)) {
+             return false;
+         }
+-        if ((mixinClassName.endsWith(".ModernUiDx12SamplesMixin")
++        if ((mixinClassName.endsWith(".Dx12CoreShaderMixin")
++                || mixinClassName.endsWith(".CarbonDx12Mixin")
++                || mixinClassName.endsWith(".IrisDx12DepthMixin")
++                || mixinClassName.endsWith(".IrisDx12PhotonMixin")
++                || mixinClassName.endsWith(".ModernUiDx12SamplesMixin")
+                 || mixinClassName.endsWith(".ModernUiDx12GlyphMixin")
+                 || mixinClassName.endsWith(".SketchDx12FeaturesMixin"))
+                 && classLoader.getResource("dev/dx12gl/Dx12Config.class") == null) {
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/compat/Dx12Compatibility.java
+@@ -0,0 +1,13 @@
++package com.tonywww.slashblade_sendims.client.compat;
++
++import org.lwjgl.opengl.GL11C;
++
++/** Used at setup time on threads that already own the graphics context. */
++public final class Dx12Compatibility {
++    private Dx12Compatibility() {}
++
++    public static boolean active() {
++        return "dx12gl".equals(GL11C.glGetString(GL11C.GL_VENDOR))
++                && "Direct3D 12".equals(GL11C.glGetString(GL11C.GL_RENDERER));
++    }
++}
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/Dx12CoreShaderMixin.java
+@@ -0,0 +1,55 @@
++package com.tonywww.slashblade_sendims.mixin.performance;
++
++import com.mojang.blaze3d.platform.GlStateManager;
++import com.mojang.logging.LogUtils;
++import com.tonywww.slashblade_sendims.client.compat.Dx12Compatibility;
++import java.util.ArrayList;
++import java.util.List;
++import org.spongepowered.asm.mixin.Mixin;
++import org.spongepowered.asm.mixin.Unique;
++import org.spongepowered.asm.mixin.injection.At;
++import org.spongepowered.asm.mixin.injection.ModifyVariable;
++
++/** Both vanilla and CodeChickenLib pass their processed sources through this upload. */
++@Mixin(GlStateManager.class)
++public abstract class Dx12CoreShaderMixin {
++    @ModifyVariable(method = "glShaderSource", at = @At("HEAD"), argsOnly = true, require = 0)
++    private static List<String> sdbf$translateCoreSources(List<String> sources) {
++        for (int i = 0; i < sources.size(); i++) {
++            String input = sources.get(i);
++            String fixed = sdbf$translateCoreShader(input);
++            if (fixed == input) continue;
++            List<String> copy = new ArrayList<>(sources);
++            copy.set(i, fixed);
++            return copy;
++        }
++        return sources;
++    }
++
++    @Unique
++    private static String sdbf$translateCoreShader(String source) {
++        if (source.contains("float depth = texture2D(depthTex, texCoord0).r;")
++                && source.contains("uniform mat4 invProjMat;") && source.contains("float scanlines()")
++                && Dx12Compatibility.active()) {
++            LogUtils.getLogger().info("DX12 compatibility: using GLSL core texture sampling for Scannable.");
++            return source.replace("texture2D(depthTex, texCoord0)", "texture(depthTex, texCoord0)");
++        }
++        String header = "vec3 shieldEffect(float shapePos) {";
++        int start = source.indexOf(header);
++        if (start < 0 || !source.contains("uniform vec3 EffectColour;") || !Dx12Compatibility.active()) return source;
++        String call = "fragColor = vec4(shieldEffect(shape), 1);";
++        int end = source.indexOf("\n}", start);
++        if (end < 0 || source.indexOf(call, end) < 0) return source;
++        String body = source.substring(start, end);
++        if (!body.contains("return c;") || !body.contains("discard;")) return source;
++
++        // Keep discard in main. glslang's translated HLSL otherwise has a non-void function
++        // that can reach its end after discard, rejected by both DXC and FXC.
++        String patch = body.replace(header, "vec4 shieldEffect(float shapePos) {")
++                .replace("return c;", "return vec4(c, 1.0);")
++                .replace("discard;", "return vec4(0.0);");
++        LogUtils.getLogger().info("DX12 compatibility: moving Draconic Evolution energy core discard to main.");
++        return source.substring(0, start) + patch + source.substring(end)
++                .replace(call, "fragColor = shieldEffect(shape); if (fragColor.a == 0.0) discard;");
++    }
++}
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/CarbonDx12Mixin.java
+@@ -0,0 +1,38 @@
++package com.tonywww.slashblade_sendims.mixin.performance;
++
++import com.mojang.logging.LogUtils;
++import com.tonywww.slashblade_sendims.client.compat.Dx12Compatibility;
++import net.minecraft.client.renderer.GameRenderer;
++import net.minecraft.client.renderer.ShaderInstance;
++import org.lwjgl.opengl.GL20C;
++import org.spongepowered.asm.mixin.Mixin;
++import org.spongepowered.asm.mixin.Pseudo;
++import org.spongepowered.asm.mixin.Shadow;
++import org.spongepowered.asm.mixin.Unique;
++import org.spongepowered.asm.mixin.injection.At;
++import org.spongepowered.asm.mixin.injection.Inject;
++import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
++
++/** Carbon needs to read and relink live Iris shaders. Fail over before any item draws are queued. */
++@Pseudo
++@Mixin(targets = "first.carbon.compat.IrisCompatibility", remap = false)
++public abstract class CarbonDx12Mixin {
++    @Shadow private boolean active;
++    @Shadow private boolean blocked;
++    @Shadow public int generation;
++    @Unique private int sdbf$checkedGeneration = Integer.MIN_VALUE;
++
++    @Inject(method = "beginFrame()V", at = @At("RETURN"), require = 0)
++    private void sdbf$checkProgramQueries(CallbackInfo ci) {
++        if (!active || blocked || generation == sdbf$checkedGeneration) return;
++        ShaderInstance shader = GameRenderer.getPositionShader();
++        if (shader == null || shader.getId() <= 0) return;
++        sdbf$checkedGeneration = generation;
++        if (!Dx12Compatibility.active()) return;
++        int count = GL20C.glGetProgrami(shader.getId(), GL20C.GL_ATTACHED_SHADERS);
++        if (count == 0) {
++            blocked = true;
++            LogUtils.getLogger().info("DX12 compatibility: attached shaders unavailable. Using native Iris item submissions.");
++        }
++    }
++}
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/IrisDx12DepthMixin.java
+@@ -0,0 +1,41 @@
++package com.tonywww.slashblade_sendims.mixin.performance;
++
++import com.mojang.logging.LogUtils;
++import com.tonywww.slashblade_sendims.client.compat.Dx12Compatibility;
++import org.lwjgl.opengl.GL;
++import org.spongepowered.asm.mixin.Mixin;
++import org.spongepowered.asm.mixin.Pseudo;
++import org.spongepowered.asm.mixin.Shadow;
++import org.spongepowered.asm.mixin.Unique;
++import org.spongepowered.asm.mixin.injection.At;
++import org.spongepowered.asm.mixin.injection.Inject;
++import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
++
++/** Reuse the matching depth allocations Emberlens already made in DepthTexture.resize. */
++@Pseudo
++@Mixin(targets = "net.irisshaders.iris.targets.RenderTargets", remap = false)
++public abstract class IrisDx12DepthMixin {
++    @Shadow private boolean translucentDepthDirty;
++    @Shadow private boolean handDepthDirty;
++    @Unique private boolean sdbf$reuseDepth;
++
++    @Inject(method = "<init>", at = @At("RETURN"), require = 0)
++    private void sdbf$checkDepthCopy(CallbackInfo ci) {
++        sdbf$reuseDepth = Dx12Compatibility.active() && GL.getCapabilities().glCopyImageSubData != 0L;
++        if (sdbf$reuseDepth) {
++            LogUtils.getLogger().info("DX12 compatibility: preserving Iris scene depth allocations on first copy and resize.");
++        }
++    }
++
++    // The first copy after allocation or resize uses glCopyTexImage2D, which redefines
++    // depthtex1/2. Keep the original format and use the same copy strategy as later frames.
++    @Inject(method = "copyPreTranslucentDepth()V", at = @At("HEAD"), require = 0)
++    private void sdbf$copyOpaqueDepth(CallbackInfo ci) {
++        if (sdbf$reuseDepth) translucentDepthDirty = false;
++    }
++
++    @Inject(method = "copyPreHandDepth()V", at = @At("HEAD"), require = 0)
++    private void sdbf$copyHandDepth(CallbackInfo ci) {
++        if (sdbf$reuseDepth) handDepthDirty = false;
++    }
++}
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/IrisDx12PhotonMixin.java
+@@ -0,0 +1,32 @@
++package com.tonywww.slashblade_sendims.mixin.performance;
++
++import com.mojang.blaze3d.systems.RenderSystem;
++import com.mojang.logging.LogUtils;
++import com.tonywww.slashblade_sendims.client.compat.Dx12Compatibility;
++import java.nio.file.Path;
++import org.spongepowered.asm.mixin.Mixin;
++import org.spongepowered.asm.mixin.Pseudo;
++import org.spongepowered.asm.mixin.injection.At;
++import org.spongepowered.asm.mixin.injection.Inject;
++import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
++
++/** Use Iris's compatibility color binding for Photon basic draws, including AE2 drive LEDs. */
++@Pseudo
++@Mixin(targets = "net.irisshaders.iris.shaderpack.include.IncludeGraph", remap = false)
++public abstract class IrisDx12PhotonMixin {
++    @Inject(method = "readFile(Ljava/nio/file/Path;)Ljava/lang/String;", at = @At("RETURN"),
++            cancellable = true, require = 0)
++    private static void sdbf$bindBasicColor(Path path, CallbackInfoReturnable<String> cir) {
++        if (!path.endsWith("program/gbuffers_basic.vsh")) return;
++        String source = cir.getReturnValue();
++        if (source == null || !source.contains("Photon Shader by SixthSurge")
++                || !source.contains("in vec4 vaColor;") || !source.contains("tint = vaColor;")
++                || !source.contains("#ifdef PROGRAM_GBUFFERS_LINE")
++                || !RenderSystem.isOnRenderThread() || !Dx12Compatibility.active()) return;
++
++        // The same include is used by the core-profile line program. Keep its explicit input.
++        cir.setReturnValue(source.replace("in vec4 vaColor;",
++                "#ifdef PROGRAM_GBUFFERS_LINE\nin vec4 vaColor;\n#else\n#define vaColor gl_Color\n#endif"));
++        LogUtils.getLogger().info("DX12 compatibility: binding Photon basic vertex colors through Iris.");
++    }
++}

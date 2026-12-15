@@ -19,7 +19,7 @@ public final class PatchAltar implements Opcodes {
     static final String SINGLETON=GEO+"animatable/SingletonGeoAnimatable";
     static final String PACKET=GEO+"network/packet/BlockEntityAnimTriggerPacket";
     static final Map<String,String> INPUTS=Map.of(
-        PREFIX+"crafting/AltarBlock$BEntity","a3e213695cc709ef125318510428ecb60dc43e1bc0f8715aafd7e40140923721",
+        PREFIX+"crafting/AltarBlock$BEntity","fcb23005d9cb0ed63c7e759ceafc593d24257c40106800cb3e07643477a4dde0",
         PREFIX+"SafeBlock$BEntity","c57f48681289fbadebecf53c281f1bc6833fc92dc557b217ff4c75eb3f53c788");
 
     static void check(boolean ok,String msg){if(!ok)throw new AssertionError(msg);}
@@ -83,7 +83,7 @@ public final class PatchAltar implements Opcodes {
     public static void main(String[]args)throws Exception{
         Path mods=Path.of(args[0]).resolve("mods"),build=Path.of(args[1]);
         try(var geo=new JarFile(mods.resolve("geckolib-forge-1.20.1-4.8.6.jar").toFile());
-            var con=new JarFile(mods.resolve("ConfluenceOtherworld-forge-1.2.14-1.20.1-261210.jar").toFile())){
+            var con=new JarFile(mods.resolve("ConfluenceOtherworld-forge-1.2.15-1.20.1-261212.jar").toFile())){
             verifyProtocol(geo);
             for(String owner:new TreeSet<>(INPUTS.keySet()))build(owner,read(con,owner),build);
         }

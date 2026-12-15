@@ -22,8 +22,8 @@ public final class PatchCaves {
     static final String MATH = "org/confluence/lib/util/LibMathUtils";
     static final String GEO = "org/confluence/lib/util/LibGeometryUtils";
     static final String BODY = "lambda$findGenerationPoint$0";
-    static final String JAR = "mods/ConfluenceOtherworld-forge-1.2.14-1.20.1-261210.jar";
-    static final String EMBED = "META-INF/jarjar/org.confluence.lib.confluence_magic_lib-1.3.3.jar";
+    static final String JAR = "mods/ConfluenceOtherworld-forge-1.2.15-1.20.1-261212.jar";
+    static final String EMBED = "META-INF/jarjar/org.confluence.lib.confluence_magic_lib-1.3.4.jar";
     static final String[] NAMES = {"MarbleCaveStructure","GraniteCaveStructure","ShimmerLakeStructure","CrimsonCaveStructure"};
     static final String[] HASHES = {
         "e025f7071d228189bbd45cc9b88efb1a48a31a5d1872a78ded46341b8de72d9a",

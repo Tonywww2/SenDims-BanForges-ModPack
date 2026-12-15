@@ -52,6 +52,8 @@
 		grinderCacheMiB = 2
 		#Reuse OBJ face math scratch data. Live vertices, UV, light and render override events are preserved.
 		slashbladeObjSubmission = true
+		#Reuse matching SlashBlade triangle batches after checking pose, live geometry, light and shader attributes. Requires slashbladeObjSubmission.
+		slashbladeBatches = true
 		#Client only. Restart Minecraft after changing this setting.
 		#OFF loads and renders the normal models. TEXTURE and NAME_ONLY skip loading SlashBlade OBJ models.
 		#TEXTURE shows flat items and blade names. NAME_ONLY shows blade names in place of blade sprites.

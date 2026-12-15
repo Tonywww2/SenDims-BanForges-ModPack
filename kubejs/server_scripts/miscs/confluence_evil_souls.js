@@ -28,7 +28,7 @@ let evilSoulHardmode = () => {
 };
 
 let canDropEvilSoul = entity => entity instanceof $EvilSoulEnemy
-    && !entity.getType().is(EVIL_SOUL_EXCLUDED)
+    && !entity.getEntityType().is(EVIL_SOUL_EXCLUDED)
     && evilSoulHardmode();
 
 LootJS.modifiers(event => {

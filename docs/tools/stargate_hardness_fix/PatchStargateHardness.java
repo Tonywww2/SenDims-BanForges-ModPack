@@ -21,7 +21,7 @@ public final class PatchStargateHardness implements Opcodes {
     static final String METHOD = "m_60800_";
     static final String DESC = "(L" + GETTER + ";L" + POS + ";)F";
     static final String ORIGINAL_SHA = "54227e7bca559dab73330456937b037b69b1661de5355b98418658556cdcf56f";
-    static final String RING_SHA = "f109fcc4d2579f4534f5cfef3ffd656c1ff969054fd2b5325b21dcabf054a0f1";
+    static final String RING_SHA = "52f4a0b78005b32cbe41bf1d44fbc36fc46cc54989d360d5dd1a42ccf59c9d86";
     static int checks;
 
     static void check(boolean valid, String label) {
@@ -107,7 +107,7 @@ public final class PatchStargateHardness implements Opcodes {
     public static void main(String[] args) throws Exception {
         Path root = Path.of(args[0]), build = Path.of(args[1]);
         byte[] original, ring;
-        Path jarPath = root.resolve("mods/Stargate.Journey-1.20.1-0.6.51.jar");
+        Path jarPath = root.resolve("mods/sgjourney-1.20.1-0.6.55.jar");
         try (JarFile jar = new JarFile(jarPath.toFile())) {
             original = jar.getInputStream(jar.getJarEntry(OWNER + ".class")).readAllBytes();
             ring = jar.getInputStream(jar.getJarEntry(RING + ".class")).readAllBytes();

@@ -18,7 +18,7 @@ $version='1.20.1-20230612.114412'
 $entries=@(
     $classes
     Join-Path $PrismLibraries "net\minecraft\client\$version\client-$version-srg.jar"
-    Join-Path $root 'mods\ConfluenceOtherworld-forge-1.2.14-1.20.1-261210.jar'
+    Join-Path $root 'mods\ConfluenceOtherworld-forge-1.2.15-1.20.1-261212.jar'
     Join-Path $root 'mods\hotai-1.0.jar'
     foreach ($name in @('asm','asm-tree','asm-analysis','asm-commons','asm-util')) {
         Join-Path $PrismLibraries "org\ow2\asm\$name\9.7.1\$name-9.7.1.jar"

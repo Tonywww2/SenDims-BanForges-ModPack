@@ -3,6 +3,7 @@ from datetime import date
 import json
 from pathlib import Path
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 import zipfile
@@ -14,6 +15,57 @@ import release
 
 
 class ReleaseTests(unittest.TestCase):
+    def test_version_is_generated_even_if_missing_or_stale(self):
+        rules = pack.read_json(pack.TOOL / "files.json")
+        rules.update(required=["config"], optional=[])
+        with tempfile.TemporaryDirectory() as tmp, patch.object(pack, "ROOT", Path(tmp)):
+            marker = Path(tmp) / pack.VERSION_FILE
+            marker.parent.mkdir()
+            for existing in (None, b"pr261212\r\n"):
+                if existing:
+                    marker.write_bytes(existing)
+                self.assertEqual(list(pack.custom_files(rules, "pr_261214")),
+                                 [(pack.VERSION_FILE, b"pr_261214\r\n")])
+                self.assertEqual(marker.read_bytes() if marker.exists() else None, existing)
+
+    def test_version_commit_and_rollback(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(pack, "ROOT", Path(tmp)):
+            root = Path(tmp)
+            marker = root / pack.VERSION_FILE
+            marker.parent.mkdir()
+            work, final = root / "stage/result", root / "published"
+            work.mkdir(parents=True)
+            release.publish(work, final, "261214")
+            self.assertTrue(final.is_dir())
+            self.assertEqual(marker.read_bytes(), b"261214\r\n")
+            work.mkdir()
+            with patch.object(Path, "replace", side_effect=PermissionError), self.assertRaises(PermissionError):
+                release.publish(work, root / "failed", "pr_261215")
+            self.assertFalse((root / "failed").exists())
+            self.assertEqual(marker.read_bytes(), b"261214\r\n")
+
+    def test_preview_updates_version_but_plan_and_failed_build_do_not(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(pack, "ROOT", Path(tmp)), \
+                patch.object(release, "OUTPUT", Path(tmp) / "packs"), \
+                patch.object(pack, "versions", return_value=("1.20.1", "47.4.28")):
+            marker = Path(tmp) / pack.VERSION_FILE
+            marker.parent.mkdir()
+            marker.write_bytes(b"old")
+            item = dict(file="unknown.jar", mode="pending", note="unmatched", sha256="a")
+            bundle = ([], dict(included=[item], review=[]), [])
+            opts = SimpleNamespace(plan=True, offline=True, refresh=False, test=None)
+            with patch.object(client, "assemble", return_value=bundle):
+                with self.assertRaises(ValueError):
+                    release.run("client", "pr_261214", opts)
+                self.assertEqual(marker.read_bytes(), b"old")
+                opts.plan = False
+                with patch.object(release, "write_client", side_effect=ValueError), self.assertRaises(ValueError):
+                    release.run("client", "pr_261214", opts)
+                self.assertEqual(marker.read_bytes(), b"old")
+                with patch.object(release, "write_client", side_effect=lambda path, _: path.touch()):
+                    self.assertEqual(release.run("client", "pr_261214", opts), 2)
+                self.assertEqual(marker.read_bytes(), b"pr_261214\r\n")
+
     def test_client_shader_policy(self):
         settings = pack.read_json(pack.TOOL / "client.json")
         self.assertEqual(set(settings["shader_refs"]), {"ComplementaryUnbound_sc.zip"})

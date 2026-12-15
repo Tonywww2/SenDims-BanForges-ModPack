@@ -1,8 +1,8 @@
 diff --git a/build.gradle b/build.gradle
-index ab313d0320c045e39301a2606262c45e75a74b16..7283955422628ca00eb13078d7dc9ae7007f10a8 100644
+index 7ab13c98116241e4d8f127eda621042c46f0a151..f065dced11648e0d09b1fce89ac5badac0b350e7 100644
 --- a/build.gradle
 +++ b/build.gradle
-@@ -222,6 +222,19 @@ repositories {
+@@ -222,6 +222,19 @@
  
  }
  
@@ -22,7 +22,7 @@ index ab313d0320c045e39301a2606262c45e75a74b16..7283955422628ca00eb13078d7dc9ae7
  dependencies {
      minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
  
-@@ -298,6 +311,11 @@ dependencies {
+@@ -303,6 +316,11 @@
  
      runtimeOnly fg.deobf("curse.maven:architectury-api-419699:5137938")
      runtimeOnly fg.deobf("curse.maven:ftb-library-forge-404465:6807424")
@@ -34,7 +34,7 @@ index ab313d0320c045e39301a2606262c45e75a74b16..7283955422628ca00eb13078d7dc9ae7
      implementation fg.deobf("curse.maven:ftb-quests-forge-289412:8078538")
      implementation fg.deobf("curse.maven:ftb-teams-forge-404468:7499810")
  
-@@ -427,6 +445,8 @@ publishing {
+@@ -432,6 +450,8 @@
      }
  }
  
@@ -369,10 +369,10 @@ index 0000000000000000000000000000000000000000..0b15315ada3288a092d37ea144eaf753
 +}
 diff --git a/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoClient.java b/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoClient.java
 new file mode 100644
-index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e8c7aa085
+index 0000000000000000000000000000000000000000..cc29519ee637b5a0bd6b399ae6166162709e7487
 --- /dev/null
 +++ b/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoClient.java
-@@ -0,0 +1,303 @@
+@@ -0,0 +1,326 @@
 +package com.tonywww.slashblade_sendims.tutorial;
 +
 +import com.tonywww.slashblade_sendims.SenDims;
@@ -382,6 +382,10 @@ index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e
 +import net.minecraft.client.gui.GuiGraphics;
 +import net.minecraft.client.gui.components.EditBox;
 +import net.minecraft.client.gui.screens.Screen;
++import net.minecraft.client.gui.screens.inventory.AbstractFurnaceScreen;
++import net.minecraft.client.gui.screens.inventory.AnvilScreen;
++import net.minecraft.client.gui.screens.inventory.CraftingScreen;
++import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 +import net.minecraft.client.player.LocalPlayer;
 +import net.minecraft.network.chat.Component;
 +import net.minecraft.resources.ResourceLocation;
@@ -411,7 +415,8 @@ index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e
 +    private record Candidate(int n, int priority, int at) {}
 +    private static int time, next, unsafe, requested = -1, deadline, card = -1, life, active = -1,
 +        automatic = -1, version, idle, mode = MANUAL, held = -1, selected = -1;
-+    private static boolean replay, initialized;
++    private static final int ROCKET_OXYGEN = BY_ID.get("sdbf:rocket_oxygen");
++    private static boolean replay, initialized, rocketPickup;
 +    private static Screen lastScreen;
 +    private static final Minecraft MC = Minecraft.getInstance();
 +    private static void replace(Set<Integer> target, Set<Integer> values) {
@@ -421,11 +426,13 @@ index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e
 +        int n = m.n();
 +        switch (m.kind()) {
 +            case STATUS -> {
++                rocketPickup = false;
 +                mode = n; replace(hints,m.values());
 +                pending.clear(); card = requested = -1;
 +            }
 +            case ACTIVE -> automatic = n;
 +            case BASE -> {
++                rocketPickup = false;
 +                replace(ready,m.values());
 +                selected = held = -1; initialized = true;
 +                context = Set.of(); AutoContext.reset();
@@ -433,6 +440,12 @@ index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e
 +            case CHANGE -> {
 +                for (int i : m.values()) if (!ready.contains(i) && valid(i)
 +                    && i != 3 && i != 19 && i != 70 && i != 134) {
++                    // Keep this one preflight reminder until the current lesson and
++                    // crafting screen close. A login inventory baseline is not a pickup.
++                    if (i == ROCKET_OXYGEN) {
++                        rocketPickup = !waiting.contains(i) && !suppressed(i);
++                        continue;
++                    }
 +                    int weight = switch (i) {
 +                        case 6 -> 5;
 +                        case 35,36,58 -> 1;
@@ -468,11 +481,12 @@ index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e
 +        ready.clear(); visited.clear(); done.clear(); hints.clear(); waiting.clear(); pending.clear();
 +        time = next = unsafe = idle = 0;
 +        automatic = active = requested = card = selected = held = -1;
-+        context = Set.of(); initialized = false; mode = MANUAL; lastScreen = null;
++        context = Set.of(); rocketPickup = false; initialized = false; mode = MANUAL; lastScreen = null;
 +        AutoContext.reset();
 +    }
 +    public static void started(ResourceLocation id, boolean manual, boolean playing) {
 +        active = index(id);
++        if (active == ROCKET_OXYGEN) rocketPickup = false;
 +        replay = playing;
 +        if (manual || playing) automatic = -1;
 +        if (valid(active)) {
@@ -495,7 +509,7 @@ index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e
 +            if (n == active && priority >= 6) idle = time;
 +            return;
 +        }
-+        if (time < next && priority < 6) return;
++        if (time < next && priority < 6 && n != ROCKET_OXYGEN) return;
 +        Candidate prev = pending.get(n);
 +        if (prev == null || prev.priority < priority) pending.put(n,new Candidate(n,priority,time));
 +    }
@@ -516,7 +530,12 @@ index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e
 +    }
 +    private static void choose(LocalPlayer p) {
 +        if (requested >= 0 && time >= deadline) requested = -1;
-+        if (pending.isEmpty() || requested >= 0 || card >= 0 || GuideRuntime.active()) return;
++        if (requested >= 0 || card >= 0 || GuideRuntime.active()) return;
++        if (rocketPickup && MC.screen == null) {
++            rocketPickup = false;
++            if (ready.contains(ROCKET_OXYGEN)) offer(ROCKET_OXYGEN, 5);
++        }
++        if (pending.isEmpty()) return;
 +        Candidate best = null;
 +        int score = -1;
 +        var it = pending.values().iterator();
@@ -587,7 +606,11 @@ index 0000000000000000000000000000000000000000..ca883735c031896b38b01d27062add3e
 +            pending.clear();
 +            if (automatic == active && valid(active) && !replay) {
 +                int v = GuideRuntime.version();
-+                if (version != v || context.contains(active) && MC.screen != null || held == active && p.isUsingItem()) idle = time;
++                boolean preparing = active == ROCKET_OXYGEN && (MC.screen instanceof CraftingScreen
++                    || MC.screen instanceof AnvilScreen
++                    || MC.screen instanceof InventoryScreen
++                    || MC.screen instanceof AbstractFurnaceScreen<?>);
++                if (preparing || version != v || context.contains(active) && MC.screen != null || held == active && p.isUsingItem()) idle = time;
 +                version = v;
 +                if (time - idle >= 400) { send(LATER,active); idle = time; }
 +            }
@@ -982,10 +1005,10 @@ index 0000000000000000000000000000000000000000..50606a6f31d035ea6072824074a95473
 +}
 diff --git a/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoRules.java b/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoRules.java
 new file mode 100644
-index 0000000000000000000000000000000000000000..a24d99ca0d78dac7873b9d8ea939a4aaa410a944
+index 0000000000000000000000000000000000000000..14183c5c56134859a3a4a5d6b2185ba2813c10f9
 --- /dev/null
 +++ b/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoRules.java
-@@ -0,0 +1,187 @@
+@@ -0,0 +1,190 @@
 +package com.tonywww.slashblade_sendims.tutorial;
 +
 +import com.google.gson.Gson;
@@ -1038,6 +1061,11 @@ index 0000000000000000000000000000000000000000..a24d99ca0d78dac7873b9d8ea939a4aa
 +    static boolean blade(ItemStack s) {
 +        return !s.isEmpty() && s.getCapability(ItemSlashBlade.BLADESTATE).isPresent();
 +    }
++    static boolean spaceBreathing(ItemStack stack) {
++        return stack.hasTag() && EnchantmentHelper.getEnchantments(stack).entrySet().stream()
++            .anyMatch(e -> e.getValue() > 0 && "ad_astra_giselle_addon:space_breathing"
++                .equals(String.valueOf(ForgeRegistries.ENCHANTMENTS.getKey(e.getKey()))));
++    }
 +    static int item(ItemStack s) {
 +        if (s.isEmpty()) return -1;
 +        String k = id(s);
@@ -1063,9 +1091,7 @@ index 0000000000000000000000000000000000000000..a24d99ca0d78dac7873b9d8ea939a4aa
 +        if (k.startsWith("confluence:") && (k.endsWith("_fishing_pole") || k.endsWith("_fishing_rod")
 +                || k.endsWith("_fishing_hook"))) return ITEMS.get("@pole");
 +        if ((k.startsWith("terra_curio:") || k.startsWith("confluence:")) && tagged(s,"curios:accessory")) return ITEMS.get("@curio");
-+        if ((s.is(Items.ENCHANTED_BOOK) || s.getItem() instanceof ArmorItem) && s.hasTag()
-+            && EnchantmentHelper.getEnchantments(s).keySet().stream().anyMatch(e ->
-+                "ad_astra_giselle_addon:space_breathing".equals(String.valueOf(ForgeRegistries.ENCHANTMENTS.getKey(e)))))
++        if ((s.is(Items.ENCHANTED_BOOK) || s.getItem() instanceof ArmorItem) && spaceBreathing(s))
 +            return ITEMS.get("@oxygen");
 +        var state = s.getCapability(ItemSlashBlade.BLADESTATE).orElse(null);
 +        if (state != null) {
@@ -1511,10 +1537,10 @@ index 0000000000000000000000000000000000000000..a641fdaa56ca654c310055b606ea2d0a
 +}
 diff --git a/src/main/java/com/tonywww/slashblade_sendims/tutorial/Lessons.java b/src/main/java/com/tonywww/slashblade_sendims/tutorial/Lessons.java
 new file mode 100644
-index 0000000000000000000000000000000000000000..3b40bb93dea9020a5827611deef4afa0a11b4d7e
+index 0000000000000000000000000000000000000000..12d47705f6b8ead73e62f45408688abc6df504e1
 --- /dev/null
 +++ b/src/main/java/com/tonywww/slashblade_sendims/tutorial/Lessons.java
-@@ -0,0 +1,328 @@
+@@ -0,0 +1,340 @@
 +package com.tonywww.slashblade_sendims.tutorial;
 +
 +import com.tonywww.slashblade_sendims.SenDims;
@@ -1531,12 +1557,12 @@ index 0000000000000000000000000000000000000000..3b40bb93dea9020a5827611deef4afa0
 +import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 +import net.minecraft.client.gui.screens.inventory.MerchantScreen;
 +import net.minecraft.nbt.CompoundTag;
++import net.minecraft.world.entity.EquipmentSlot;
 +import net.minecraft.world.entity.player.Player;
 +import net.minecraft.world.inventory.AnvilMenu;
 +import net.minecraft.world.item.ArmorItem;
 +import net.minecraft.world.item.ItemStack;
 +import net.minecraft.world.item.Items;
-+import net.minecraft.world.item.enchantment.EnchantmentHelper;
 +import top.theillusivec4.curios.api.CuriosApi;
 +import appeng.api.stacks.AEItemKey;
 +import net.minecraftforge.api.distmarker.Dist;
@@ -1592,6 +1618,18 @@ index 0000000000000000000000000000000000000000..3b40bb93dea9020a5827611deef4afa0
 +        for (var stack : p.getInventory().items)
 +            if (!stack.isEmpty() && id(stack).equals(item)) n += stack.getCount();
 +        return n;
++    }
++    // Only count items the player has taken, never the anvil preview. A used book is
++    // consumed, so an already enchanted helmet also satisfies the crafting step.
++    private static boolean hasSpaceGear(Player player, boolean allowBook) {
++        var inventory = player.getInventory();
++        for (int i = 0; i < inventory.getContainerSize(); i++) {
++            ItemStack stack = inventory.getItem(i);
++            if (stack.isEmpty() || !stack.hasTag()) continue;
++            if ((allowBook && stack.is(Items.ENCHANTED_BOOK) || stack.canEquip(EquipmentSlot.HEAD, player))
++                    && AutoRules.spaceBreathing(stack)) return true;
++        }
++        return false;
 +    }
 +    private static void machineInput(String name, Predicate<String> matches) {
 +        register(name, p -> {
@@ -1664,9 +1702,9 @@ index 0000000000000000000000000000000000000000..3b40bb93dea9020a5827611deef4afa0
 +            long value(Player p) { return count(p, "pneumaticcraft:ingot_iron_compressed"); }
 +            boolean changed(long now) { return now > before; }
 +        });
-+        register("space_helmet", p -> EnchantmentHelper.getEnchantments(p.getInventory().armor.get(3))
-+            .keySet().stream().anyMatch(enchantment -> "ad_astra_giselle_addon:space_breathing"
-+                .equals(String.valueOf(ForgeRegistries.ENCHANTMENTS.getKey(enchantment)))));
++        register("space_book_or_helmet", p -> hasSpaceGear(p, true));
++        register("space_helmet_owned", p -> hasSpaceGear(p, false));
++        register("space_helmet", p -> AutoRules.spaceBreathing(p.getItemBySlot(EquipmentSlot.HEAD)));
 +        register("target_saved", p -> {
 +            var stack = p.getMainHandItem();
 +            String item = id(stack);
@@ -2034,10 +2072,10 @@ index 0000000000000000000000000000000000000000..741e3d6de2fd7ac3608941ed35210eb7
 +}
 diff --git a/src/main/resources/assets/sdbf_guide/auto.json b/src/main/resources/assets/sdbf_guide/auto.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..6933660a164fc1795098cbf0412140a1982adf8a
+index 0000000000000000000000000000000000000000..c9bd245de794615b52ebdfc1d432c21a0b9f9a60
 --- /dev/null
 +++ b/src/main/resources/assets/sdbf_guide/auto.json
-@@ -0,0 +1,166 @@
+@@ -0,0 +1,167 @@
 +[
 +  {"index": 0, "target": "aether_redux:golden_swet_ball", "ponder": true, "attached": false, "related": [], "items": [], "zh": ["搭建结构召唤仪式", "先按配方摆出十字形底座，四角放辅料。潜行右键核心预览缺少的方块。"], "en": ["Summoning", "Build the cross with the base blocks. Fill all four corners before activating the center."]},
 +  {"index": 1, "target": "tofucraft:tofustick", "ponder": true, "attached": false, "related": [], "items": ["tofucraft:tofustick"], "zh": ["搭建传送门仪式", "在主世界铺满 3×3 烤豆腐块，共 9 块。把苔藓放在正中央的烤豆腐上方。"], "en": ["Tofu portal", "Lay a solid 3×3 floor of grilled tofu in the Overworld. Put moss above its center."]},
@@ -2202,7 +2240,8 @@ index 0000000000000000000000000000000000000000..6933660a164fc1795098cbf0412140a1
 +  {"index": 160, "target": "dustandash:dust_source", "ponder": true, "attached": false, "related": [], "items": ["dustandash:dust_source"], "zh": ["让灰尘落在木板上", "用木板等表面粗糙的方块做落点。"], "en": ["Catching dust on planks", "Place a rough surface such as planks below."]},
 +  {"index": 161, "target": "sdbf:inscriber", "ponder": false, "attached": false, "related": [], "items": ["ae2:inscriber"], "zh": ["压印器的输入与输出", "为压印器供电或接入有电的 ME 网络，打开界面。"], "en": ["Inscriber inputs and outputs", "Connect the Inscriber to power or a powered ME network and open it."]},
 +  {"index": 162, "target": "sdbf:portable_power", "ponder": false, "attached": false, "related": [], "items": ["integrateddynamics:energy_battery"], "zh": ["切换能量电池模式", "把充过电的能量电池拿在主手，准星对空。"], "en": ["Switching battery mode", "Charge an Energy Battery, hold it and aim into the air."]},
-+  {"index": 163, "target": "riichi_mahjong_forge:mahjong_altar", "ponder": true, "attached": false, "related": [], "items": ["riichi_mahjong_forge:mahjong_altar"], "zh": ["麻将祭坛的番数与产物", "放下麻将祭坛，顶部留空。"], "en": ["Mahjong altar payouts", "Place a Mahjong Altar with room above."]}
++  {"index": 163, "target": "riichi_mahjong_forge:mahjong_altar", "ponder": true, "attached": false, "related": [], "items": ["riichi_mahjong_forge:mahjong_altar"], "zh": ["麻将祭坛的番数与产物", "放下麻将祭坛，顶部留空。"], "en": ["Mahjong altar payouts", "Place a Mahjong Altar with room above."]},
++  {"index": 164, "target": "sdbf:rocket_oxygen", "ponder": false, "attached": false, "related": [], "items": ["ad_astra:tier_1_rocket"], "zh": ["一阶火箭的供氧准备", "首次登月前，先做「太空呼吸」附魔书和氧气罐，再用铁砧给头盔附魔。"], "en": ["Oxygen for your Tier 1 rocket", "Before your first lunar flight, craft a Space Breathing book and an oxygen can. Then enchant your helmet at an anvil."]}
 +]
 diff --git a/src/main/resources/assets/sdbf_guide/lang/en_us.json b/src/main/resources/assets/sdbf_guide/lang/en_us.json
 index 6b1b71cfb113eaed3c6f5c88b198b41baafb591f..70653049abecef113395667f868ee2feff318239 100644
@@ -14145,6 +14184,87 @@ index 0000000000000000000000000000000000000000..6d7b343b0b09a6cb7f91be8e984a4473
 +    }
 +  ]
 +}
+diff --git a/src/main/resources/data/sdbf/sdbf_guides/rocket_oxygen.json b/src/main/resources/data/sdbf/sdbf_guides/rocket_oxygen.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..d86b49a5a050a014492b2a0e85a355c68ff79330
+--- /dev/null
++++ b/src/main/resources/data/sdbf/sdbf_guides/rocket_oxygen.json
+@@ -0,0 +1,75 @@
++{
++  "title": {
++    "zh_cn": "一阶火箭的供氧准备",
++    "en_us": "Oxygen for your Tier 1 rocket"
++  },
++  "player_open": true,
++  "steps": [
++    {
++      "id": "prepare",
++      "text": {
++        "zh_cn": "首次登月前，先做「太空呼吸」附魔书和氧气罐，再用铁砧给头盔附魔。",
++        "en_us": "Before your first lunar flight, craft a Space Breathing book and an oxygen can. Then enchant your helmet at an anvil."
++      },
++      "done": {
++        "type": "timer",
++        "seconds": 6
++      }
++    },
++    {
++      "id": "book",
++      "text": {
++        "zh_cn": "制作「太空呼吸」附魔书。工作台中间放书，正上方放航天服，其余 7 格放月石。苔藓复合圆石连续烧两次就能得到月石。",
++        "en_us": "Craft the Space Breathing book. Put a book in the center, a space suit above it and moon stone in the other 7 slots. Smelt mossy composite cobblestone twice for moon stone."
++      },
++      "done": {
++        "type": "custom",
++        "name": "sdbf:space_book_or_helmet"
++      }
++    },
++    {
++      "id": "can",
++      "text": {
++        "zh_cn": "制作氧气罐（氧气瓶）。顶排中间放 1 根铁棒，中排两侧和底排放 5 块铁板。普通流体储罐不能供氧。",
++        "en_us": "Craft an oxygen can. Put an iron rod at the top center and 5 iron plates along the sides and bottom. A gas tank cannot supply your helmet."
++      },
++      "done": {
++        "type": "has_item",
++        "item": "#ad_astra_giselle_addon:oxygen_cans"
++      }
++    },
++    {
++      "id": "anvil",
++      "text": {
++        "zh_cn": "打开铁砧，左格放可附魔的头盔，右格放「太空呼吸」附魔书。消耗经验等级，取出附魔后的头盔。",
++        "en_us": "At an anvil, put an enchantable helmet on the left and the Space Breathing book on the right. Spend the required levels and take the enchanted helmet."
++      },
++      "done": {
++        "type": "custom",
++        "name": "sdbf:space_helmet_owned"
++      }
++    },
++    {
++      "id": "wear",
++      "text": {
++        "zh_cn": "把附有「太空呼吸」的头盔戴到头部装备栏。",
++        "en_us": "Equip the helmet enchanted with Space Breathing in your head slot."
++      },
++      "done": {
++        "type": "custom",
++        "name": "sdbf:space_helmet"
++      }
++    },
++    {
++      "id": "fill",
++      "text": {
++        "zh_cn": "出发前用氧气装载机给氧气罐充满氧，放回随身背包，并为返程留足氧气。空罐无法供氧。",
++        "en_us": "Fill the can at an Oxygen Loader before launch. Carry it in your inventory and reserve oxygen for the return trip. Empty cans cannot supply oxygen."
++      },
++      "done": {
++        "type": "timer",
++        "seconds": 8
++      }
++    }
++  ]
++}
 diff --git a/src/main/resources/data/sdbf/sdbf_guides/scanner.json b/src/main/resources/data/sdbf/sdbf_guides/scanner.json
 new file mode 100644
 index 0000000000000000000000000000000000000000..599d9702f5f3407767defada14f9ce003900e6f6
@@ -18094,18 +18214,18 @@ index 0000000000000000000000000000000000000000..412b54a4306f19b0b5ae0a48e3c93e1a
 +  ]
 +}
 diff --git a/src/main/resources/slashblade_sendims.mixins.json b/src/main/resources/slashblade_sendims.mixins.json
-index 29f78200fbd106b2762e987d539179dc92b4f8d8..3422e2fed1bfb11ffd195d7cad32e6435076cf05 100644
+index d0f28040ed13499fb9911cccd119c2a9ed0469f6..1f4c265b5947a8842dc79ac84471cb289664a478 100644
 --- a/src/main/resources/slashblade_sendims.mixins.json
 +++ b/src/main/resources/slashblade_sendims.mixins.json
-@@ -207,6 +207,8 @@
+@@ -223,6 +223,8 @@
      "lsp.MixinDualBladeMain"
    ],
    "client": [
 +    "tutorial.ContainerMarker",
 +    "tutorial.NetworkView",
+     "skyblockbuilder.SkyblockPreviewScreenAccessor",
+     "skyblockbuilder.SkyblockPreviewRegistryMixin",
      "minecraft.MinecraftWindowTitleMixin",
-     "debug.PlacementDebugClientGameModeMixin",
-     "debug.PlacementDebugClientPacketMixin",
 diff --git a/tools/tutorials/routes.py b/tools/tutorials/routes.py
 new file mode 100644
 index 0000000000000000000000000000000000000000..b2678fa83837f15d7788450e4410ffc3b8478dd1

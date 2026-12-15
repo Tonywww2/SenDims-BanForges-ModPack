@@ -100,6 +100,19 @@ def write_client(path, bundle):
     path.with_suffix(".md").write_text(client.report(info), encoding="utf-8")
 
 
+def publish(work, final, tag):
+    """Commit the version only after all ZIPs, tests and cross-checks succeeded."""
+    target = pack.ROOT / pack.VERSION_FILE
+    staged = work.parent / target.name
+    staged.write_bytes(pack.version_bytes(tag))
+    work.rename(final)
+    try:
+        staged.replace(target)
+    except OSError:
+        final.rename(work)
+        raise
+
+
 def run(target, tag, opts):
     mc, forge = pack.versions()
     print(f"\n{TITLES[target]}  |  SDBF_{tag}  |  Minecraft {mc}  |  Forge {forge}")
@@ -161,7 +174,8 @@ def run(target, tag, opts):
             summary += ["- " + s for s in cli[1]["review"]]
         summary += ["", "## SHA-256", ""] + [f"- {p.name}  {pack.digest(p)}" for p in paths]
         (work / "README.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
-        work.rename(final)
+        publish(work, final, tag)
+    print(f"已写入 {pack.VERSION_FILE}  {tag}")
     print("\n输出目录  " + str(final))
     for path in paths:
         print(f"  {path.name}  {(final / path.name).stat().st_size / 1048576:.1f} MiB")

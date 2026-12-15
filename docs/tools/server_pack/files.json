@@ -52,6 +52,7 @@
     "config/yes_steve_model-client.toml",
     "config/serverconfigs/simplelogin-server.toml",
     "config/oculus.properties",
+    "config/resolutionscaler.json",
     "config/resourceful-config-web.json",
     "config/lightspeed-common.toml",
     "config/xaero/*/profiles",

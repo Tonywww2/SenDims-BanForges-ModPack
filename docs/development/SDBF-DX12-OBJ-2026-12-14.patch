@@ -1,0 +1,177 @@
+--- a/build.gradle
++++ b/build.gradle
+@@ -257,7 +257,7 @@
+ 
+     implementation fg.deobf("curse.maven:lendercataclysm-551586:7908487")
+ 
+-    implementation fg.deobf("curse.maven:slashblade-resharped-1022428:8018222")
++    implementation fg.deobf("curse.maven:slashblade-resharped-1022428:9864144")
+     implementation fg.deobf("curse.maven:the-last-smith-306385:7564978")
+ 
+     implementation fg.deobf("curse.maven:zeta-968868:6432578")
+--- a/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/SlashBladeFaceMixin.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/SlashBladeFaceMixin.java
+@@ -4,6 +4,7 @@
+ import com.tonywww.slashblade_sendims.client.performance.ClientPerformanceOptions;
+ import com.tonywww.slashblade_sendims.client.performance.ObjFaceEmitter;
+ import mods.flammpfeil.slashblade.client.renderer.model.obj.Face;
++import org.joml.Matrix3f;
+ import org.joml.Matrix4f;
+ import org.spongepowered.asm.mixin.Mixin;
+ import org.spongepowered.asm.mixin.Unique;
+@@ -15,10 +16,11 @@
+ public abstract class SlashBladeFaceMixin {
+     @Unique private static final ThreadLocal<ObjFaceEmitter> sdbf$emitter = ThreadLocal.withInitial(ObjFaceEmitter::new);
+ 
+-    @Inject(method = "addFaceForRender(Lcom/mojang/blaze3d/vertex/VertexConsumer;FLorg/joml/Matrix4f;II)V",
++    @Inject(method = "addFaceForRender(Lcom/mojang/blaze3d/vertex/VertexConsumer;FLorg/joml/Matrix4f;Lorg/joml/Matrix3f;II)V",
+             at = @At("HEAD"), cancellable = true)
+-    private void sdbf$submit(VertexConsumer consumer, float offset, Matrix4f pose, int light, int color, CallbackInfo callback) {
++    private void sdbf$submit(VertexConsumer consumer, float offset, Matrix4f pose, Matrix3f normalMatrix,
++                             int light, int color, CallbackInfo callback) {
+         if (!ClientPerformanceOptions.slashbladeObj) return;
+-        if (sdbf$emitter.get().render((Face) (Object) this, consumer, offset, pose, light, color)) callback.cancel();
++        if (sdbf$emitter.get().render((Face) (Object) this, consumer, offset, pose, normalMatrix, light, color)) callback.cancel();
+     }
+ }
+--- a/src/main/java/com/tonywww/slashblade_sendims/client/performance/ObjFaceEmitter.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/performance/ObjFaceEmitter.java
+@@ -10,49 +10,42 @@
+ import org.joml.Vector3f;
+ import org.joml.Vector4f;
+ 
+-/** Reads live face data. Only temporary math objects are reused; custom alpha callbacks fall back. */
++/** Submits live OBJ data without retaining the model, render layer or consumer between draws. */
+ public final class ObjFaceEmitter {
+-    private final Matrix3f normalMatrix = new Matrix3f();
++    private final Vector4f position = new Vector4f();
+     private final Vector3f normal = new Vector3f();
+     private boolean rendering;
+ 
+-    public boolean render(Face face, VertexConsumer consumer, float offset, Matrix4f pose, int light, int color) {
++    public boolean render(Face face, VertexConsumer consumer, float offset, Matrix4f pose, Matrix3f normalMatrix,
++                          int light, int color) {
+         if (rendering || face.getClass() != Face.class || Face.alphaOverride != Face.alphaNoOverride
+                 || face.vertices == null || face.vertices.length < 3
+                 || (face.textureCoordinates != null && face.textureCoordinates.length != 0
+-                    && face.textureCoordinates.length < face.vertices.length)
+-                || (face.vertexNormals != null && face.vertexNormals.length < face.vertices.length)) return false;
++                    && face.textureCoordinates.length < face.vertices.length)) return false;
+         rendering = true;
+         try {
+             if (face.faceNormal == null) face.faceNormal = face.calculateFaceNormal();
+-            normalMatrix.set(pose);
+             TextureCoordinate[] texture = face.textureCoordinates;
++            Vertex[] normals = face.vertexNormals;
++            // SlashBlade 1.9.67 precomputes the inset direction before applying the live UV transform.
++            boolean[] uSign = face.texUSign, vSign = face.texVSign;
+             Vector4f uv = Face.uvOperator;
+-            float averageU = 0, averageV = 0;
+-            if (texture != null && texture.length > 0) {
+-                for (TextureCoordinate coordinate : texture) {
+-                    averageU += coordinate.u * uv.x() + uv.z();
+-                    averageV += coordinate.v * uv.y() + uv.w();
++            float red = (color >> 16 & 255) / 255.0f, green = (color >> 8 & 255) / 255.0f;
++            float blue = (color & 255) / 255.0f, alpha = (color >>> 24) / 255.0f;
++            for (int i = 0; i < face.vertices.length; i++) {
++                Vertex vertex = face.vertices[i];
++                position.set(vertex.x, vertex.y, vertex.z, 1.0f).mul(pose);
++                float u = 0, v = 0;
++                if (texture != null && texture.length > 0) {
++                    u = texture[i].u * uv.x() + uv.z() + (uSign != null && i < uSign.length && uSign[i] ? -offset : offset);
++                    v = texture[i].v * uv.y() + uv.w() + (vSign != null && i < vSign.length && vSign[i] ? -offset : offset);
+                 }
+-                averageU /= texture.length;
+-                averageV /= texture.length;
+-            }
+-            int red = color >> 16 & 255, green = color >> 8 & 255, blue = color & 255, alpha = color >>> 24;
+-            for (int index = 0; index < face.vertices.length; index++) {
+-                Vertex vertex = face.vertices[index];
+-                consumer.vertex(pose, vertex.x, vertex.y, vertex.z);
+-                consumer.color(red, green, blue, alpha);
+-                if (texture != null && texture.length > 0) {
+-                    float u = texture[index].u * uv.x() + uv.z();
+-                    float v = texture[index].v * uv.y() + uv.w();
+-                    consumer.uv(u + (u > averageU ? -offset : offset), v + (v > averageV ? -offset : offset));
+-                } else consumer.uv(0, 0);
+-                consumer.overlayCoords(OverlayTexture.NO_OVERLAY);
+-                consumer.uv2(light);
+-                Vertex sourceNormal = face.vertexNormals == null ? face.faceNormal : face.vertexNormals[index];
+-                normal.set(sourceNormal.x, sourceNormal.y, sourceNormal.z).mul(normalMatrix).normalize();
+-                consumer.normal(normal.x, normal.y, normal.z);
+-                consumer.endVertex();
++                Vertex source = normals != null && i < normals.length && normals[i] != null ? normals[i] : face.faceNormal;
++                normal.set(source.x, source.y, source.z);
++                if (normalMatrix != null) normal.mul(normalMatrix);
++                if (normal.lengthSquared() > 0) normal.normalize();
++                consumer.vertex(position.x, position.y, position.z, red, green, blue, alpha, u, v,
++                        OverlayTexture.NO_OVERLAY, light, normal.x, normal.y, normal.z);
+             }
+             if (ClientPerformanceOptions.diagnostics) RenderOptimizationCounters.objFaces++;
+             return true;
+--- a/src/main/java/com/tonywww/slashblade_sendims/client/HolySwordArtClient.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/HolySwordArtClient.java
+@@ -23,9 +23,9 @@
+         event.enqueueWork(() -> {
+             ResourceLocation motion = new ResourceLocation(SlashBlade.MODID, "model/pa/player_motion.vmd");
+             var animations = PlayerAnimationOverrider.getInstance().getAnimation();
+-            animations.put(HolySwordArts.CALIBURN, new VmdAnimation(motion, 400, 409, false));
+-            animations.put(HolySwordArts.CALIBURN_FINISH, new VmdAnimation(motion, 1600, 1621, false));
+-            animations.put(HolySwordArts.EXCALIBUR, new VmdAnimation(motion, 1600, 1618, false));
++            animations.put(HolySwordArts.CALIBURN, () -> new VmdAnimation(motion, 400, 409, false));
++            animations.put(HolySwordArts.CALIBURN_FINISH, () -> new VmdAnimation(motion, 1600, 1621, false));
++            animations.put(HolySwordArts.EXCALIBUR, () -> new VmdAnimation(motion, 1600, 1618, false));
+         });
+     }
+ }
+--- a/src/main/java/com/tonywww/slashblade_sendims/client/NamelessArtClient.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/NamelessArtClient.java
+@@ -73,8 +73,8 @@
+             event.enqueueWork(() -> {
+                 ResourceLocation motion = new ResourceLocation(SlashBlade.MODID, "model/pa/player_motion.vmd");
+                 var animations = PlayerAnimationOverrider.getInstance().getAnimation();
+-                animations.put(NamelessThreefold.ID, new VmdAnimation(motion, 400, 451, false));
+-                animations.put(NamelessThreefold.PURSUIT_ID, new VmdAnimation(motion, 918, 957, false));
++                animations.put(NamelessThreefold.ID, () -> new VmdAnimation(motion, 400, 451, false));
++                animations.put(NamelessThreefold.PURSUIT_ID, () -> new VmdAnimation(motion, 918, 957, false));
+             });
+         }
+     }
+--- a/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/HealBuffBlockMixin.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/HealBuffBlockMixin.java
+@@ -16,7 +16,7 @@
+ @Mixin(targets = "org.confluence.mod.common.event.game.entity.LivingEntityEvents", remap = false)
+ public abstract class HealBuffBlockMixin {
+     @ModifyConstant(
+-            method = "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++            method = "heal$Lowest(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
+             constant = @Constant(floatValue = 1.1f),
+             remap = false)
+     private static float sendims$cozyFireMultiplier(float original) {
+@@ -24,7 +24,7 @@
+     }
+ 
+     @ModifyConstant(
+-            method = "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++            method = "heal$Lowest(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
+             constant = @Constant(floatValue = 1.2f),
+             slice = @Slice(from = @At(value = "FIELD", remap = false,
+                     target = "Lorg/confluence/mod/common/init/ModEffects;HEART_LANTERN:Lnet/minecraftforge/registries/RegistryObject;")),
+--- a/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/VitalCrystalMixin.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/confluence/VitalCrystalMixin.java
+@@ -7,13 +7,13 @@
+ 
+ /**
+  * 活力水晶：受到的所有治疗 ×1.2 → ×1.05（作用于全部治疗，包括持刀回血、药水、再生）。
+- * LivingEntityEvents.heal 里第一个 1.2f 是活力水晶，第二个是红心灯笼，只改第一个。
++ * LivingEntityEvents.heal$Lowest 里第一个 1.2f 是活力水晶，第二个是红心灯笼，只改第一个。
+  */
+ @Pseudo
+ @Mixin(targets = "org.confluence.mod.common.event.game.entity.LivingEntityEvents", remap = false)
+ public abstract class VitalCrystalMixin {
+     @ModifyConstant(
+-            method = "heal(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
++            method = "heal$Lowest(Lorg/mesdag/portlib/event/entity/living/PortLivingHealEvent;)V",
+             constant = @Constant(floatValue = 1.2f, ordinal = 0),
+             remap = false)
+     private static float sendims$vitalCrystalMultiplier(float original) {

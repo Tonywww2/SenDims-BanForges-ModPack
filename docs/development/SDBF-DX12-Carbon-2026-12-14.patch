@@ -1,0 +1,413 @@
+--- a/src/main/resources/slashblade_sendims.mixins.json
++++ b/src/main/resources/slashblade_sendims.mixins.json
+@@ -287,6 +287,8 @@
+     "performance.ModernUiDx12GlyphMixin",
+     "performance.Dx12CoreShaderMixin",
+     "performance.CarbonDx12Mixin",
++    "performance.CarbonDx12DropsMixin",
++    "performance.IrisCarbonDx12Mixin",
+     "performance.IrisDx12DepthMixin",
+     "performance.IrisDx12PhotonMixin",
+     "performance.BladeBufferMixin",
+--- a/src/main/java/com/tonywww/slashblade_sendims/mixin/SenDimsMixinConfigPlugin.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/SenDimsMixinConfigPlugin.java
+@@ -32,12 +32,18 @@
+         }
+         if ((mixinClassName.endsWith(".Dx12CoreShaderMixin")
+                 || mixinClassName.endsWith(".CarbonDx12Mixin")
++                || mixinClassName.endsWith(".CarbonDx12DropsMixin")
++                || mixinClassName.endsWith(".IrisCarbonDx12Mixin")
+                 || mixinClassName.endsWith(".IrisDx12DepthMixin")
+                 || mixinClassName.endsWith(".IrisDx12PhotonMixin")
+                 || mixinClassName.endsWith(".ModernUiDx12SamplesMixin")
+                 || mixinClassName.endsWith(".ModernUiDx12GlyphMixin")
+                 || mixinClassName.endsWith(".SketchDx12FeaturesMixin"))
+                 && classLoader.getResource("dev/dx12gl/Dx12Config.class") == null) {
++            return false;
++        }
++        if (mixinClassName.endsWith(".IrisCarbonDx12Mixin")
++                && classLoader.getResource("first/carbon/compat/IrisCompatibility.class") == null) {
+             return false;
+         }
+         if (mixinClassName.endsWith(".CosmicCrystalDamageMixin")
+--- a/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/CarbonDx12Mixin.java
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/CarbonDx12Mixin.java
+@@ -1,10 +1,10 @@
+ package com.tonywww.slashblade_sendims.mixin.performance;
+ 
+-import com.mojang.logging.LogUtils;
++import com.mojang.blaze3d.vertex.VertexFormat;
++import com.tonywww.slashblade_sendims.client.compat.CarbonDx12Batch;
+ import com.tonywww.slashblade_sendims.client.compat.Dx12Compatibility;
+-import net.minecraft.client.renderer.GameRenderer;
+ import net.minecraft.client.renderer.ShaderInstance;
+-import org.lwjgl.opengl.GL20C;
++import org.joml.Vector3f;
+ import org.spongepowered.asm.mixin.Mixin;
+ import org.spongepowered.asm.mixin.Pseudo;
+ import org.spongepowered.asm.mixin.Shadow;
+@@ -13,26 +13,38 @@
+ import org.spongepowered.asm.mixin.injection.Inject;
+ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+ 
+-/** Carbon needs to read and relink live Iris shaders. Fail over before any item draws are queued. */
+ @Pseudo
+ @Mixin(targets = "first.carbon.compat.IrisCompatibility", remap = false)
+ public abstract class CarbonDx12Mixin {
+-    @Shadow private boolean active;
+-    @Shadow private boolean blocked;
+-    @Shadow public int generation;
+-    @Unique private int sdbf$checkedGeneration = Integer.MIN_VALUE;
++    @Shadow public int draws;
++    @Unique private CarbonDx12Batch sdbf$batch;
+ 
+-    @Inject(method = "beginFrame()V", at = @At("RETURN"), require = 0)
+-    private void sdbf$checkProgramQueries(CallbackInfo ci) {
+-        if (!active || blocked || generation == sdbf$checkedGeneration) return;
+-        ShaderInstance shader = GameRenderer.getPositionShader();
+-        if (shader == null || shader.getId() <= 0) return;
+-        sdbf$checkedGeneration = generation;
+-        if (!Dx12Compatibility.active()) return;
+-        int count = GL20C.glGetProgrami(shader.getId(), GL20C.GL_ATTACHED_SHADERS);
+-        if (count == 0) {
+-            blocked = true;
+-            LogUtils.getLogger().info("DX12 compatibility: attached shaders unavailable. Using native Iris item submissions.");
++    @Inject(method = "draw", at = @At("HEAD"), cancellable = true, require = 0)
++    private void sdbf$draw(ShaderInstance shader, int mode, int data, int vertex, int index,
++                           VertexFormat format, int indices, int count, Vector3f camera, float clock,
++                           float scale, Vector3f center, Vector3f halfSize, boolean flat, CallbackInfo ci) {
++        if (sdbf$batch == null) {
++            if (!Dx12Compatibility.active()) return;
++            sdbf$batch = new CarbonDx12Batch();
++            if (Boolean.getBoolean("sdbf.carbonDiagnostics")) {
++                com.mojang.logging.LogUtils.getLogger().info("Carbon DX12 first shader={} type={}",
++                        shader.getName(), shader.getClass().getName());
++            }
++        }
++        if (sdbf$batch.draw(shader.getId(), mode, data, vertex, index, format, indices, count,
++                camera, clock, scale, center, halfSize, flat)) {
++            draws++;
++            ci.cancel();
+         }
+     }
++
++    @Inject(method = "releaseMesh(I)V", at = @At("HEAD"), require = 0)
++    private void sdbf$release(int vertex, CallbackInfo ci) {
++        if (sdbf$batch != null) sdbf$batch.release(vertex);
++    }
++
++    @Inject(method = "invalidate()V", at = @At("HEAD"), require = 0)
++    private void sdbf$invalidate(CallbackInfo ci) {
++        if (sdbf$batch != null) sdbf$batch.clear();
++    }
+ }
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/IrisCarbonDx12Mixin.java
+@@ -0,0 +1,23 @@
++package com.tonywww.slashblade_sendims.mixin.performance;
++
++import com.mojang.blaze3d.platform.GlStateManager;
++import com.tonywww.slashblade_sendims.client.compat.CarbonDx12Shader;
++import java.util.List;
++import org.spongepowered.asm.mixin.Mixin;
++import org.spongepowered.asm.mixin.injection.At;
++import org.spongepowered.asm.mixin.injection.ModifyVariable;
++
++/** Use the final Iris attribute names after preprocessing, just before the GLSL upload. */
++@Mixin(GlStateManager.class)
++public abstract class IrisCarbonDx12Mixin {
++    @ModifyVariable(method = "glShaderSource", at = @At("HEAD"), argsOnly = true, require = 1)
++    private static List<String> sdbf$carbonVertex(List<String> parts) {
++        for (String part : parts) {
++            if (!part.contains("iris_Position")) continue;
++            String source = parts.size() == 1 ? part : String.join("", parts);
++            String patched = CarbonDx12Shader.patch(source);
++            return patched == source ? parts : List.of(patched);
++        }
++        return parts;
++    }
++}
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/compat/CarbonDx12Shader.java
+@@ -0,0 +1,94 @@
++package com.tonywww.slashblade_sendims.client.compat;
++
++import com.mojang.logging.LogUtils;
++import net.minecraftforge.fml.ModList;
++import java.io.IOException;
++import java.nio.file.Files;
++import java.util.regex.Matcher;
++import java.util.regex.Pattern;
++
++/** Reuse Carbon's installed transform code in Iris's original program. The DX12 bridge
++ * cannot read back linked shader sources, active interfaces or live uniform values. */
++public final class CarbonDx12Shader {
++    // Reserved for these entity programs only. Photon SDBF uses no storage buffer here.
++    static final int SLOT = 15;
++    private static final Pattern VERSION = Pattern.compile("(?m)^#version\\s+(\\d+)[^\\r\\n]*");
++    private static final Pattern MAIN = Pattern.compile("\\bvoid\\s+main\\s*\\(\\s*(?:void\\s*)?\\)");
++    private static final Pattern INPUT = Pattern.compile("\\bin\\s+(\\w+)\\s+(iris_Position|iris_Normal|iris_UV1|iris_UV2|iris_Entity|at_tangent)\\s*;");
++    private static final Pattern ATTRIBUTE = Pattern.compile("\\b(iris_Position|iris_Normal|iris_UV1|iris_UV2|iris_Entity|at_tangent)\\b");
++    private static final String[] NAMES = {"iris_Position", "iris_Normal", "iris_UV1", "iris_UV2", "iris_Entity", "at_tangent"};
++    private static final String[] TYPES = {"vec3", "vec3", "ivec2", "ivec2", "ivec3", "vec4"};
++    private static String bridge;
++
++    private CarbonDx12Shader() {}
++
++    public static String patch(String source) {
++        // Emberbium also has iris_Entity, but computes it from packed terrain data.
++        // Only use the Iris entity vertex format or its separate enchantment pass.
++        if (!source.contains("in vec3 iris_Position;") || source.contains("sdbfCarbonMode")
++                || source.contains(" buffer ") || source.contains("_ember_Position")) return source;
++        if (!source.contains("iris_GlintAlpha") && !(source.contains("in ivec3 iris_Entity;")
++                && source.contains("in vec3 iris_Normal;"))) return source;
++        if (!Dx12Compatibility.active()) return source;
++        Matcher version = VERSION.matcher(source);
++        if (!version.find() || !MAIN.matcher(source).find()) return source;
++        if (bridge == null) bridge = readTransform();
++        if (bridge.isEmpty()) return source;
++
++        String[] types = TYPES.clone();
++        boolean[] declared = new boolean[NAMES.length];
++        Matcher input = INPUT.matcher(source);
++        while (input.find()) {
++            for (int i = 0; i < NAMES.length; i++) {
++                if (NAMES[i].equals(input.group(2))) {
++                    declared[i] = true;
++                    types[i] = input.group(1);
++                }
++            }
++        }
++        StringBuilder declarations = new StringBuilder();
++        StringBuilder normal = new StringBuilder();
++        for (int i = 0; i < NAMES.length; i++) {
++            if (!declared[i]) declarations.append("in ").append(types[i]).append(' ').append(NAMES[i]).append(";\n");
++            declarations.append(types[i]).append(" carbon_").append(NAMES[i]).append(";\n");
++            normal.append("carbon_").append(NAMES[i]).append(" = ").append(NAMES[i]).append(";\n");
++        }
++        // Rename uses, preserving the original vertex inputs and their explicit locations.
++        String body = ATTRIBUTE.matcher(source).replaceAll("carbon_$1");
++        body = body.replaceAll("(\\bin\\s+\\w+\\s+)carbon_(iris_Position|iris_Normal|iris_UV1|iris_UV2|iris_Entity|at_tangent)(\\s*;)", "$1$2$3");
++        body = MAIN.matcher(body).replaceFirst("void carbon_original_main()");
++        if (Integer.parseInt(version.group(1)) < 430) body = VERSION.matcher(body).replaceFirst("#version 430 core");
++        Matcher first = INPUT.matcher(body);
++        if (!first.find()) return source;
++        int firstInput = first.start();
++        int line = body.lastIndexOf('\n', firstInput) + 1;
++        String transforms = bridge.substring(bridge.indexOf("uint carbon_base;"));
++        String uniforms = bridge.substring(0, bridge.indexOf("uint carbon_base;"));
++        return body.substring(0, line)
++                + "\nuniform int sdbfCarbonMode;\n" + uniforms
++                + "\nlayout(std430, binding = " + SLOT + ") readonly buffer SdbfCarbonData { uint carbon_data[]; };\n"
++                + declarations + body.substring(line) + "\n"
++                + transforms.replace("CARBON_UV1_TYPE", types[2]).replace("CARBON_UV2_TYPE", types[3])
++                + "\nvoid main() {\nif (sdbfCarbonMode == 0) {\n" + normal
++                + "carbon_original_main();\n} else { sdbfCarbonMain(); }\n}\n";
++    }
++
++    private static String readTransform() {
++        var mod = ModList.get().getModFileById("carbon");
++        if (mod == null) return "";
++        try {
++            String glsl = Files.readString(mod.getFile().findResource("assets/carbon/shaders/iris_instancing.glsl"));
++            if (!glsl.contains("uint carbon_base;") || !glsl.contains("void main()") || !glsl.contains("carbon_original_main();")) return "";
++            // Carbon specializes per program. Keep its five modes in one program instead,
++            // with selector zero reserved for Iris draws outside a Carbon batch.
++            return glsl.replace("void main()", "void sdbfCarbonMain()")
++                    .replaceAll("(?m)^#if CARBON_MODE == ([0-4])\\s*$", "if (sdbfCarbonMode - 1 == $1) {")
++                    .replaceAll("(?m)^#elif CARBON_MODE == ([0-4])\\s*$", "} else if (sdbfCarbonMode - 1 == $1) {")
++                    .replaceAll("(?m)^#else\\s*$", "} else {")
++                    .replaceAll("(?m)^#endif\\s*$", "}");
++        } catch (IOException e) {
++            LogUtils.getLogger().error("Cannot read Carbon's Iris instance transform", e);
++            return "";
++        }
++    }
++}
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/client/compat/CarbonDx12Batch.java
+@@ -0,0 +1,132 @@
++package com.tonywww.slashblade_sendims.client.compat;
++
++import com.mojang.blaze3d.vertex.VertexFormat;
++import com.mojang.blaze3d.vertex.VertexFormatElement;
++import com.mojang.logging.LogUtils;
++import it.unimi.dsi.fastutil.ints.Int2IntOpenHashMap;
++import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
++import org.joml.Vector3f;
++import org.slf4j.Logger;
++
++import static org.lwjgl.opengl.GL43.*;
++
++/** Carbon owns the meshes, index buffers, instance data, and surrounding GL state.
++ * Iris has already applied its program, uniforms and texture bindings for this draw. */
++public final class CarbonDx12Batch {
++    private static final Logger LOG = LogUtils.getLogger();
++    private static final boolean DIAGNOSTICS = Boolean.getBoolean("sdbf.carbonDiagnostics");
++    private final Int2ObjectOpenHashMap<Bindings> programs = new Int2ObjectOpenHashMap<>();
++
++    private static final class Bindings {
++        final int selector, camera, clock, scale, center, halfSize, flat;
++        final Int2IntOpenHashMap vaos = new Int2IntOpenHashMap();
++        long calls, instances;
++        int largest, modes;
++
++        Bindings(int id) {
++            selector = glGetUniformLocation(id, "sdbfCarbonMode");
++            camera = glGetUniformLocation(id, "carbonCamera");
++            clock = glGetUniformLocation(id, "carbonClock");
++            scale = glGetUniformLocation(id, "carbonScale");
++            center = glGetUniformLocation(id, "carbonCenter");
++            halfSize = glGetUniformLocation(id, "carbonHalfSize");
++            flat = glGetUniformLocation(id, "carbonFlat");
++            if (DIAGNOSTICS) LOG.info("Carbon DX12 program={} modeLocation={} camera={} clock={}", id, selector, camera, clock);
++        }
++    }
++
++    public boolean draw(int program, int mode, int data, int vertex, int index, VertexFormat format,
++                        int indices, int count, Vector3f camera, float clock, float scale,
++                        Vector3f center, Vector3f halfSize, boolean flat) {
++        Bindings b = programs.get(program);
++        if (b == null) {
++            b = new Bindings(program);
++            programs.put(program, b);
++        }
++        if (b.selector < 0 || mode < 0 || mode > 4) return false;
++        int vao = b.vaos.get(vertex);
++        if (vao == 0) {
++            vao = createVao(program, vertex, index, format);
++            b.vaos.put(vertex, vao);
++        } else {
++            glBindVertexArray(vao);
++        }
++        int slot = CarbonDx12Shader.SLOT;
++        int generic = glGetInteger(GL_SHADER_STORAGE_BUFFER_BINDING);
++        int previous = glGetIntegeri(GL_SHADER_STORAGE_BUFFER_BINDING, slot);
++        long size = previous == 0 ? 0 : glGetInteger64i(GL_SHADER_STORAGE_BUFFER_SIZE, slot);
++        long offset = size == 0 ? 0 : glGetInteger64i(GL_SHADER_STORAGE_BUFFER_START, slot);
++        glUseProgram(program);
++        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, slot, data);
++        try {
++            glUniform3f(b.camera, camera.x, camera.y, camera.z);
++            glUniform1f(b.clock, clock);
++            glUniform1f(b.scale, scale);
++            glUniform3f(b.center, center.x, center.y, center.z);
++            glUniform3f(b.halfSize, halfSize.x, halfSize.y, halfSize.z);
++            glUniform1i(b.flat, flat ? 1 : 0);
++            glUniform1i(b.selector, mode + 1);
++            glDrawElementsInstanced(GL_TRIANGLES, indices, GL_UNSIGNED_INT, 0L, count);
++            if (DIAGNOSTICS) {
++                b.calls++;
++                b.instances += count;
++                if (count > b.largest || (b.modes & (1 << mode)) == 0 || (b.calls & 4095L) == 0) {
++                    b.largest = Math.max(count, b.largest);
++                    b.modes |= 1 << mode;
++                    LOG.info("Carbon DX12 draw program={} mode={} indices={} count={} calls={} total={} max={} error={}",
++                            program, mode, indices, count, b.calls, b.instances, b.largest, glGetError());
++                }
++            }
++        } finally {
++            // Restore the ordinary branch before any non-Carbon user of this exact shader.
++            glUniform1i(b.selector, 0);
++            if (size > 0) glBindBufferRange(GL_SHADER_STORAGE_BUFFER, slot, previous, offset, size);
++            else glBindBufferBase(GL_SHADER_STORAGE_BUFFER, slot, previous);
++            glBindBuffer(GL_SHADER_STORAGE_BUFFER, generic);
++        }
++        return true;
++    }
++
++    private static int createVao(int program, int vertex, int index, VertexFormat format) {
++        int vao = glGenVertexArrays();
++        glBindVertexArray(vao);
++        glBindBuffer(GL_ARRAY_BUFFER, vertex);
++        var names = format.getElementAttributeNames();
++        var elements = format.getElements();
++        for (int i = 0; i < elements.size(); i++) {
++            VertexFormatElement element = elements.get(i);
++            String name = names.get(i);
++            if (name.equals("Position") || name.equals("Color") || name.equals("Normal") || name.startsWith("UV")) {
++                name = "iris_" + name;
++            }
++            int location = glGetAttribLocation(program, name);
++            if (location < 0) continue;
++            int type = element.getType().getGlType();
++            if (name.equals("iris_UV1") || name.equals("iris_UV2") || name.equals("iris_Entity")) {
++                glVertexAttribIPointer(location, element.getCount(), type, format.getVertexSize(), format.getOffset(i));
++            } else {
++                glVertexAttribPointer(location, element.getCount(), type, type == GL_BYTE || type == GL_UNSIGNED_BYTE,
++                        format.getVertexSize(), format.getOffset(i));
++            }
++            glEnableVertexAttribArray(location);
++        }
++        glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, index);
++        return vao;
++    }
++
++    public void release(int vertex) {
++        for (Bindings b : programs.values()) {
++            int vao = b.vaos.remove(vertex);
++            if (vao != 0) glDeleteVertexArrays(vao);
++        }
++    }
++
++    public void clear() {
++        programs.forEach((id, b) -> {
++            if (DIAGNOSTICS) LOG.info("Carbon DX12 released program={} calls={} instances={} max={} modes={}",
++                    id, b.calls, b.instances, b.largest, b.modes);
++            for (int vao : b.vaos.values()) glDeleteVertexArrays(vao);
++        });
++        programs.clear();
++    }
++}
+--- /dev/null
++++ b/src/main/java/com/tonywww/slashblade_sendims/mixin/performance/CarbonDx12DropsMixin.java
+@@ -0,0 +1,49 @@
++package com.tonywww.slashblade_sendims.mixin.performance;
++
++import net.minecraft.client.Minecraft;
++import com.tonywww.slashblade_sendims.client.compat.Dx12Compatibility;
++import org.spongepowered.asm.mixin.Mixin;
++import org.spongepowered.asm.mixin.Pseudo;
++import org.spongepowered.asm.mixin.Unique;
++import org.spongepowered.asm.mixin.injection.At;
++import org.spongepowered.asm.mixin.injection.Constant;
++import org.spongepowered.asm.mixin.injection.Inject;
++import org.spongepowered.asm.mixin.injection.ModifyConstant;
++import org.spongepowered.asm.mixin.injection.Slice;
++import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
++
++/** Use Carbon's vertex-stage entity transforms directly on DX12. This keeps the
++ * instanced draw and removes the extra per-mesh compute dispatch and barrier. */
++@Pseudo
++@Mixin(targets = "first.carbon.client.DroppedItemBatchRenderer", remap = false)
++public abstract class CarbonDx12DropsMixin {
++    @Unique private Boolean sdbf$useVertexTransforms;
++
++    @Unique private boolean sdbf$pendingEntities;
++
++    @Inject(method = "flush()V", at = @At("HEAD"), require = 1)
++    private void sdbf$beginFlush(CallbackInfo ci) {
++        sdbf$pendingEntities = true;
++    }
++
++    // The Forge AFTER_ENTITIES callback can run before the remaining buffered
++    // entity geometry has been submitted. End that batch before the first item.
++    @Inject(method = "flush()V", at = @At(value = "INVOKE",
++            target = "Lfirst/carbon/client/GpuDroppedItemBatch;upload()J"), require = 0)
++    private void sdbf$finishEntities(CallbackInfo ci) {
++        if (sdbf$pendingEntities && Boolean.TRUE.equals(sdbf$useVertexTransforms)) {
++            sdbf$pendingEntities = false;
++            Minecraft.getInstance().renderBuffers().bufferSource().endBatch();
++        }
++    }
++
++    @ModifyConstant(method = "flush()V", constant = @Constant(intValue = 1),
++            slice = @Slice(
++                    from = @At(value = "FIELD", target = "Lfirst/carbon/client/DroppedItemBatchRenderer;processor:Lfirst/carbon/client/GpuDroppedInstanceProcessor;", ordinal = 0),
++                    to = @At(value = "FIELD", target = "Lfirst/carbon/client/GpuDroppedItemBatch;processed:Z", ordinal = 0)),
++            require = 0, allow = 1)
++    private int sdbf$prepareOnVertexStage(int useCompute) {
++        if (sdbf$useVertexTransforms == null) sdbf$useVertexTransforms = Dx12Compatibility.active();
++        return sdbf$useVertexTransforms ? 0 : useCompute;
++    }
++}

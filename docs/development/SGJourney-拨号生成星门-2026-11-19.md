@@ -1,6 +1,6 @@
 # SGJourney：拨号时生成星门
 
-日期：2026-11-19。环境：Stargate Journey 0.6.52，Minecraft 1.20.1，Forge 47.4.x，特供模组 slashblade_sendims 1.1.4。
+初版 2026-11-19，最近验证于 2026-12-15。当前环境为 Stargate Journey 0.6.55、Minecraft 1.20.1、Forge 47.4.28、特供模组 slashblade_sendims 1.2.1。
 
 ## 目标
 
@@ -16,7 +16,7 @@
 
 ## 拨号时的处理
 
-特供模组在 `compat/sgjourney/StargateAutoGen` 监听 SGJourney 的 `StargateEvent.Dial`（拨号流程开头触发）。只在装了 SGJourney 时注册；SGJourney 只作为编译期依赖（`libs/Stargate.Journey-1.20.1-0.6.52.jar`）。
+特供模组在 `compat/sgjourney/StargateAutoGen` 监听 SGJourney 的 `StargateEvent.Dial`，只在装了 SGJourney 时注册。2026-12-15 起，编译期依赖使用与实例相同的 `libs/sgjourney-1.20.1-0.6.55.jar`。`StargateEvent.getStargate()` 的返回类型已移到 `net.povstalec.sgjourney.api.stargate.Stargate`。使用旧包名编译的监听器会在执行拨号时触发 `NoSuchMethodError`。门环方块的同名三参数方法不受此项变化影响。
 
 满足以下条件才生成：
 
@@ -25,7 +25,7 @@
 3. 星门网络里该恒星系没有星门。先对恒星系的每个维度调用一次 `StargateNetwork.findStargatesInLevel`，有尚未登记的自然星门就直接使用。
 4. 恒星系里有可用维度：服务器上存在、在星门网络内、路径不以 `_orbit` 结尾、不在排除列表里。取第一个。
 
-不取消事件。星门建好并登记后，原模组的拨号流程照常查找并连接，第一次拨号就能接通。
+监听器不取消事件。星门建好并登记后，原模组继续查找目标并检查能量等连接条件。起点能量不足时，目标星门也可能已经生成，补充能量后可再次拨号。
 
 ## 选址
 
@@ -48,6 +48,14 @@ Stargate auto-generation: solar system <恒星系> has a new Stargate in <维度
 ## 主题基座
 
 由通用基座 `stargate_pedestal_1` 替换方块得到，形状不变，星门底座的覆盖方块一并替换。模板在 `kubejs/data/sdbf/structures/stargate/autogen/`，模板池在 `kubejs/data/sdbf/worldgen/template_pool/stargate/autogen/`。
+
+### 未连接星门的 UUID
+
+未连接的星门应省略 `ConnectionID`。SGJourney 0.6.55 会把该字段中的字符串解析成 UUID，旧占位值 `sgjourney:empty` 会触发 `Unable to load Stargate Connection UUID`。八份自定义基座已经移除这个字段。
+
+2026-12-15 将 SGJourney 0.6.55 自带的 26 份受影响模板以原资源路径放入 `kubejs/data/sgjourney/structures/stargate/`，涵盖 23 份银河系、2 份经典和 1 份飞马座星门。每份模板仅删除一个值为 `sgjourney:empty` 的 `ConnectionID` 字符串，解压后的其余字节与原文件相同。其他字段中的同名占位值按原样保留。已有存档和模组 JAR 均未修改。
+
+更新 SGJourney 时按[覆盖文件清单和哈希](../archive/sgjourney-uuid-20261215/overrides.json)检查上游模板。上游已修复的模板移除对应覆盖文件。仍有占位值的模板应以新版资源为基础重新生成，避免旧文件遮盖上游改动。
 
 | 维度 | 模板 | 石砖 → | 裂纹石砖 → | 石砖楼梯 → | 石砖台阶 → |
 | --- | --- | --- | --- | --- | --- |
@@ -74,6 +82,16 @@ Stargate auto-generation: solar system <恒星系> has a new Stargate in <维度
 | `themePoolPrefix` | `sdbf:stargate/autogen/` | 主题模板池前缀 |
 
 ## 验证
+
+2026-12-15 在独立实例中触发实际的 Forge 拨号事件。月球八位地址和火星七位地址在模拟、首次执行、重复执行后，目标恒星系的星门数量依次为 0、1、1。两座星门均位于星球表面维度。空载起点随后拨火星返回能量不足，目标门数量仍为 1。详见[拨号事件日志](../archive/sgjourney-0655-20261215/dial/latest.log)。
+
+另在新测试世界给主世界起点充入 5,000,000 FE。火星星门数为 0 时调用 `Dialing.dialStargate`，首次拨号生成 1 座目标门并返回 `connection_established.interstellar`。经过 50、195、325 个游戏刻时，起点的连接 ID 相同，`connected` 和 `open` 均为真。此次验证到虫洞开启，未测试玩家穿越。详见[供能拨号日志](../archive/sgjourney-0655-20261215/powered/latest.log)。
+
+门环硬度 HotAI 补丁保持不变。使用 0.6.55 的硬度和门环查找字节码、模拟的 Minecraft 和 Forge 接口完成了 [10 项结构检查和 3882 项行为检查](../archive/sgjourney-0655-20261215/hardness.log)。
+
+在隔离世界中用 `/place template` 逐一放置 26 份覆盖模板，星门方块全部匹配且连接 ID 均为空。主世界至火星的虫洞在放置前后保持开启，三次读取到的连接 UUID 一致。整轮[游戏日志](../archive/sgjourney-uuid-20261215/natural/latest.log)未出现无效星门连接 UUID 错误。
+
+### 手动复测
 
 在新世界里，从主世界星门拨上述维度的地址（星图同步的银河系地址）：
 

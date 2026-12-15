@@ -1,6 +1,6 @@
 # 汇流洞穴生成补丁
 
-适用于 Minecraft 1.20.1、ConfluenceOtherworld 1.2.14-1.20.1-261210、内嵌 Confluence Magic Lib 1.3.3 和 HotAI 1.0。构建时读取本机模组，并核对四个目标类和形状函数库的 SHA-256。只安装四份差量。[旧版 1.2.13 实测结果](../../development/SDBF-confluence-caves-2026-12-11.md) · [安装清单](../runtime_memory/patches.json)
+适用于 Minecraft 1.20.1、ConfluenceOtherworld 1.2.15-1.20.1-261212、内嵌 Confluence Magic Lib 1.3.4 和 HotAI 1.0。构建时读取本机模组，并核对四个目标类和形状函数库的 SHA-256。只安装四份差量。[旧版 1.2.13 实测结果](../../development/SDBF-confluence-caves-2026-12-11.md) · [安装清单](../runtime_memory/patches.json)
 
 ## 生效范围
 

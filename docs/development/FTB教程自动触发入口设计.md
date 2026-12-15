@@ -1,10 +1,10 @@
 # SDBF 教程自动触发入口设计
 
-2026-12-12 · 教程已并入 SenDims，逐课验收见测试清单
+2026-12-14 · 教程已并入 SenDims，逐课验收见测试清单
 
 ## 当前实现与验收
 
-运行时已接入 141 个独立入口和 23 个随课目标。下面保留初始设计用于对照。逐条验收以 [交互清单](./FTB教程全量测试清单.html) 的“自动触发”页或 [文字清单](./FTB教程全量测试清单.md) 为准。AT001～AT164 与本页编号逐一对应。AR01～AR15 检查通用行为，A01～A03 检查旧改刀入口。
+运行时已接入 142 个独立入口和 23 个随课目标。下面保留初始设计用于对照。逐条验收以 [交互清单](./FTB教程全量测试清单.html) 的“自动触发”页或 [文字清单](./FTB教程全量测试清单.md) 为准。AT001～AT164 沿用初始编号，AT165 为一阶火箭供氧准备。AR01～AR15 检查通用行为，A01～A03 检查旧改刀入口。
 
 | 操作 | 实际行为 |
 | --- | --- |
@@ -23,9 +23,18 @@
 
 - 功能代码在 SenDims 的 `com.tonywww.slashblade_sendims.tutorial` 包内，两个外部适配位于 `mixin.tutorial`。原生引导运行时直接处理开始、完结、回放、暂停与按键。
 - `assets/sdbf_guide/auto.json` 保存入口表，index 从 0 开始。独立入口仍按目标 ID 持久化，保留 `PlayerPersisted.sdbf_auto`、原 SenDims 引导进度和旧版展开、稍后按键的配置名。
-- `data/sdbf/sdbf_guides/` 与 `data/slashblade_sendims/sdbf_guides/` 共 107 份实操。57 个演示使用同一个 Ponder 插件。重生成演示时在 SenDims 下运行 `python tools/tutorials/scenes.py`，需 nbtlib。单独调整语言时保留旧翻译键。
+- `data/sdbf/sdbf_guides/` 与 `data/slashblade_sendims/sdbf_guides/` 共 108 份实操。57 个演示使用同一个 Ponder 插件。重生成演示时在 SenDims 下运行 `python tools/tutorials/scenes.py`，需 nbtlib。单独调整语言时保留旧翻译键。
 - [本次源码补丁](./SenDims-Tutorials.patch) 基于本次整合时的 SenDims 开发目录，包含 Java、构建配置、生成工具和资源。它不包含整合包原先另行热修复的刀光、汇流等改动。请保留那些修复。不要用其他版本直接覆盖游戏中的 JAR。
 - 原开发仓库合并前使用 `git apply --check <补丁路径>`，确认匹配再执行 `git apply <补丁路径>`。已合并的工作副本无需重复应用。用 JDK 17 在该项目运行 `gradlew.bat build -PsdbfModsDir=<实例的mods目录>`。有离线 Ponder API 时可加 `-PsdbfPonderJar=<API文件>`。这些外部 API 只在编译时读取。
+
+## AT165 · 一阶火箭的供氧准备
+
+从 NASA 工作台取走或拾取 `ad_astra:tier_1_rocket` 后关闭界面，首次入包即可启动 `sdbf:rocket_oxygen`。此入口不等普通取物的 45 秒间隔。已有引导时先等它结束，期间须保留火箭。首次登录不会扫描已有火箭补课。手动回放位于「后勤准备 › 工业 › 一阶火箭」，不改变任务前置或奖励。
+
+1. 总览后制作太空呼吸附魔书。校验 `minecraft:enchanted_book` 中的 `ad_astra_giselle_addon:space_breathing`，已有附魔头盔时跳过制书。
+2. 制作氧气罐，匹配 `#ad_astra_giselle_addon:oxygen_cans`。普通储罐和大型储罐均不通过。氧气余量仍由玩家检查。
+3. 在铁砧左侧放头盔，右侧放附魔书。取走成品并戴好，最后提示用氧气装载机充氧。仅有输出预览不会推进。
+4. 原 AT153 保留发射前的供氧和耐火检查，AT157 负责装载机操作。三课进度独立。
 
 ## 初始设计
 

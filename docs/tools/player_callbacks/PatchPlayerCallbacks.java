@@ -17,12 +17,12 @@ import static org.objectweb.asm.Opcodes.*;
 /** Replace the sole strong registration, leaving the original reset method intact. */
 public final class PatchPlayerCallbacks {
     static final String TARGET = "org/confluence/lib/api/animation/third_person/PlayerGeoAnimatable";
-    static final String LIB = "META-INF/jarjar/org.confluence.lib.confluence_magic_lib-1.3.3.jar";
+    static final String LIB = "META-INF/jarjar/org.confluence.lib.confluence_magic_lib-1.3.4.jar";
     static final String HASH = "4e8c0496a46d3339a07357fe1d7f758b93b63fdf3e57963349fec7e41c509303";
 
     public static void main(String[] args) throws Exception {
         Path mods = Path.of(args[0]).resolve("mods"), output = Path.of(args[1]);
-        Path jar = mods.resolve("ConfluenceOtherworld-forge-1.2.14-1.20.1-261210.jar");
+        Path jar = mods.resolve("ConfluenceOtherworld-forge-1.2.15-1.20.1-261212.jar");
         byte[] original = source(jar);
         require(HASH.equals(HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(original))),
             "Unsupported Confluence Magic Lib PlayerGeoAnimatable");

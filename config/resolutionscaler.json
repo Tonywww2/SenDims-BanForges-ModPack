@@ -1,0 +1,15 @@
+{
+  "configVersion": 1,
+  "upscalingEnabled": false,
+  "frameGenMode": "OFF",
+  "frameGenQuality": "QUALITY",
+  "frameGenHudEnabled": false,
+  "frameGenAutoDisable": false,
+  "frameGenLockToRefresh": false,
+  "frameGenLowLatency": true,
+  "disableShaderAntiAliasing": false,
+  "disableShaderPostEffects": false,
+  "shaderPresetSync": false,
+  "performanceOverlayEnabled": false,
+  "chatNotifications": false
+}

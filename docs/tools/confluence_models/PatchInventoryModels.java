@@ -64,7 +64,7 @@ public final class PatchInventoryModels {
     }
 
     public static void main(String[] args) throws Exception {
-        Path jar = Path.of(args[0], "mods", "ConfluenceOtherworld-forge-1.2.14-1.20.1-261210.jar");
+        Path jar = Path.of(args[0], "mods", "ConfluenceOtherworld-forge-1.2.15-1.20.1-261212.jar");
         try (JarFile con = new JarFile(jar.toFile())) {
             build(OWNER, read(con, OWNER), Path.of(args[1]));
         }

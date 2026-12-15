@@ -21,6 +21,7 @@ ROOT = TOOL.parents[2]
 CACHE = ROOT / ".cache" / "server-pack"
 OUTPUT = ROOT / "docs" / "releases" / "server"
 LIBS = ROOT.parents[2] / "libraries"
+VERSION_FILE = "config/sdbf_version.txt"
 
 
 def require(ok, detail):
@@ -207,7 +208,11 @@ def filtered(name, rules, is_dir):
     return any(fnmatch.fnmatchcase(name.casefold(), p) for p in rules["exclude_paths"])
 
 
-def custom_files(settings):
+def version_bytes(release):
+    return (release + "\r\n").encode("utf-8")
+
+
+def custom_files(settings, release=None):
     rules = {key: [s.casefold() for s in values] for key, values in settings.items()}
     targets = set()
 
@@ -220,6 +225,9 @@ def custom_files(settings):
         require(not stat.S_ISLNK(attrs.st_mode) and not
                 getattr(attrs, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT,
                 f"不允许链接或重解析点 {rel}")
+        if release and rel.casefold() == VERSION_FILE:
+            require(not directory, f"版本文件路径被目录占用 {rel}")
+            return
         if directory:
             for child in sorted(path.iterdir()):
                 yield from visit(child)
@@ -238,6 +246,9 @@ def custom_files(settings):
             require((ROOT / name).exists(), f"缺少必需文件或目录 {name}")
         if (ROOT / name).exists():
             yield from visit(ROOT / name)
+    # Generate from the normalized tag, even if the instance has no version file yet.
+    if release:
+        yield VERSION_FILE, version_bytes(release)
 
 
 def assemble(mc, forge, offline, public=False, refresh=False, release=None, shared=None):
@@ -256,7 +267,7 @@ def assemble(mc, forge, offline, public=False, refresh=False, release=None, shar
                 "安装 OfflinePassForge 时要求 online-mode=true")
     entries = [("server.properties", props)]
     require(len({p.name.casefold() for p, _ in mods}) == len(mods), "发现重名模组文件")
-    entries.extend(custom_files(settings))
+    entries.extend(custom_files(settings, release))
     manifest = dict(minecraft=mc, forge=forge, included=[m for _, m in mods], excluded=skipped)
     if release:
         manifest["release"] = release
