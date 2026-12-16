@@ -607,7 +607,7 @@
 				"使用&6裂纹砖块&r建造3x3平台，在中心放置&6红砖块&r"
 				"使用&6深渊证章&r右键&6红砖块&r激活传送"
 				""
-				"{\"text\":\"演示 · 深境一层传送平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder biomemakeover:cracked_bricks\"}}"
+				"{\"text\":\"演示 · 前往深境一层\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder biomemakeover:cracked_bricks\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "minecraft:deepslate"
@@ -978,7 +978,7 @@
 			description: [
 				"在加工台上粉碎铁锭和木炭，将其混合得到"
 				""
-				"{\"text\":\"演示 · 加工台制粉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:high_carbon_iron_dust\"}}"
+				"{\"text\":\"演示 · 锤碎、混合与烧制\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:high_carbon_iron_dust\"}}"
 				"{\"text\":\"实操 · 加工台制粉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:powder_steel\"}}"
 			]
 			id: "6D59E62FF5432802"
@@ -1220,7 +1220,7 @@
 				"·&c祭坛要用神锤才能拆&r，用别的工具拆会受重伤"
 				"·&b暗影珠&r、&b猩红之心&r：每打碎第 3 个召唤一次首领"
 				""
-				"{\"text\":\"演示 · 两种祭坛与邪恶之源\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
+				"{\"text\":\"演示 · 识别腐化与猩红洞穴\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
 			]
 			hide_dependency_lines: true
 			icon: "confluence:demon_altar"
@@ -1241,7 +1241,7 @@
 				"·召唤：&b可疑眼球&r（祭坛合成），夜里在深境一层或空岛使用"
 				"·空岛的夜里也可能自然出现"
 				""
-				"{\"text\":\"演示 · 两种祭坛与邪恶之源\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
+				"{\"text\":\"演示 · 识别腐化与猩红洞穴\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
 				"{\"text\":\"实操 · 克苏鲁之眼的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_eye\"}}"
 			]
 			icon: "confluence:suspicious_looking_eye"
@@ -1263,7 +1263,7 @@
 				"·召唤：&b蠕虫诱饵&r（祭坛合成），在腐化洞穴使用"
 				"·或打碎第 3 个暗影珠"
 				""
-				"{\"text\":\"演示 · 两种祭坛与邪恶之源\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
+				"{\"text\":\"演示 · 识别腐化与猩红洞穴\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
 				"{\"text\":\"实操 · 世界吞噬怪的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_worm\"}}"
 			]
 			icon: "confluence:worm_food"
@@ -1285,7 +1285,7 @@
 				"·召唤：&b血腥脊椎&r（祭坛合成），在猩红洞穴使用"
 				"·或打碎第 3 个猩红之心"
 				""
-				"{\"text\":\"演示 · 两种祭坛与邪恶之源\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
+				"{\"text\":\"演示 · 识别腐化与猩红洞穴\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"
 				"{\"text\":\"实操 · 克苏鲁之脑的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_brain\"}}"
 			]
 			icon: "confluence:bloody_spine"

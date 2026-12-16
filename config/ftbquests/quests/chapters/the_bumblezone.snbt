@@ -91,7 +91,7 @@
 				""
 				"&c警告：黄蜂领域的永恒圣所的战斗强度较高。"
 				""
-				"{\"text\":\"演示 · 从蜂巢进入\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade_sendims:the_nectar_quest\"}}"
+				"{\"text\":\"演示 · 从蜂巢进入黄蜂领域\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade_sendims:the_nectar_quest\"}}"
 				"{\"text\":\"实操 · 进入黄蜂领域\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:enter_bumble\"}}"
 			]
 			hide_dependent_lines: true

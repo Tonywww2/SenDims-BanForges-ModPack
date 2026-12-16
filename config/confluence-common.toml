@@ -169,10 +169,6 @@
 	showMoneyDrops = true
 	dropsTombstone = false
 	#Range: > 0
-	defaultRespawnTimeMin = 3
-	#Range: > 0
-	defaultRespawnTimeMax = 8
-	#Range: > 0
 	bossRespawnTimeMin = 9
 	#Range: > 0
 	bossRespawnTimeMax = 18

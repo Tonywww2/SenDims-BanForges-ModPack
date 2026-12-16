@@ -1528,7 +1528,7 @@
 				""
 				"注意：确保你使用的是耀魂宝珠，而不是耀魂铁锭"
 				""
-				"{\"text\":\"演示 · 刀挂台复制 SA\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_sphere\"}}"
+				"{\"text\":\"演示 · 在刀挂台复制 SA\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_sphere\"}}"
 				"{\"text\":\"实操 · 核对 SA 复制条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:copy_sa\"}}"
 			]
 			icon: "slashblade:proudsoul_sphere"
@@ -1570,7 +1570,7 @@
 				""
 				"注意：大多数的&bSE&r都无法被复制。"
 				""
-				"{\"text\":\"演示 · 刀挂台复制 SE\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_crystal\"}}"
+				"{\"text\":\"演示 · 在刀挂台复制 SE\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_crystal\"}}"
 				"{\"text\":\"实操 · 核对 SE 复制条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:copy_se\"}}"
 			]
 			icon: "slashblade:proudsoul_crystal"

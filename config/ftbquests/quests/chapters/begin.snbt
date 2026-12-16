@@ -655,7 +655,7 @@
 				"·右键对话"
 				"·住所的要求见「泰拉指南」"
 				""
-				"{\"text\":\"演示 · 为 NPC 搭建住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"演示 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
 				"{\"text\":\"实操 · 找到向导\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_guide\"}}"
 			]
 			icon: "confluence:guide_spawn_egg"
@@ -679,7 +679,7 @@
 				"往盆栽盆中放入&b斧头&r后，可以全自动砍伐（直到斧头损坏）。"
 				"放入&b漏斗&r后，可以将产物自动输出到下方的容器之中（箱子）。"
 				""
-				"{\"text\":\"演示 · 盆栽自动伐木\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder bonsaitrees3:bonsaipot\"}}"
+				"{\"text\":\"演示 · 让盆栽自动伐木\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder bonsaitrees3:bonsaipot\"}}"
 			]
 			id: "5142DCD34AFA1CC0"
 			quest_enhance_disable_scroll_paging: false
@@ -755,8 +755,8 @@
 				""
 				"{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"
 				""
-				"{\"text\":\"观看通用结构召唤仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether_redux:golden_swet_ball\"}}"
-				"{\"text\":\"观看传送门搭建\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
+				"{\"text\":\"演示 · 搭建结构召唤仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether_redux:golden_swet_ball\"}}"
+				"{\"text\":\"演示 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "ae2:fluix_pearl"
@@ -788,7 +788,7 @@
 				""
 				"使用&6木棍&r右键&6哭泣的黑曜石&r激活传送"
 				""
-				"{\"text\":\"观看返回仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:crying_obsidian\"}}"
+				"{\"text\":\"演示 · 使用返回仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:crying_obsidian\"}}"
 			]
 			icon: "minecraft:grass_block"
 			id: "0191BEFB99BFD5D5"
@@ -919,7 +919,7 @@
 				""
 				"&m感觉不如直接去拐卖"
 				""
-				"{\"text\":\"演示 · 繁殖所投食与产出\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:breeder\"}}"
+				"{\"text\":\"演示 · 使用村民繁殖所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:breeder\"}}"
 				"{\"text\":\"实操 · 使用繁殖所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:breeder\"}}"
 			]
 			id: "6A7DADE65BB55882"
@@ -1102,7 +1102,7 @@
 				""
 				"大多数物品通常有&b多种来源/用途&r，可以在&b顶部的标签页&r切换配方类型显示。"
 				""
-				"{\"text\":\"开始 JEI 配方与用途练习\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
+				"{\"text\":\"实操 · 用 JEI 查看配方和用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "0A8EC9EE7934E1C0"
@@ -1199,7 +1199,7 @@
 				"棋盘格平台的厚度只有&b一层&r，而工业平台的厚度有&b六层&r，可以根据自己的喜好选择。"
 				"平台自带的光照&b可能不充足&r，请&c小心刷怪&r！"
 				""
-				"{\"text\":\"演示 · 预览并展开工业平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder industrial_platform:industrial_platform\"}}"
+				"{\"text\":\"演示 · 预览与展开工业平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder industrial_platform:industrial_platform\"}}"
 			]
 			icon: "industrial_platform:industrial_platform"
 			id: "2BF3D5C780608F8D"

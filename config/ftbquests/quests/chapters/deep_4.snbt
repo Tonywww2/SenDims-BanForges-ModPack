@@ -208,7 +208,7 @@
 				""
 				"使用&b纸&r，让&b真实的宝石&r成为你的助力。"
 				""
-				"{\"text\":\"演示 · 从宝石到填充物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder deeprealm_4th:base_container\"}}"
+				"{\"text\":\"演示 · 把宝石制成填充物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder deeprealm_4th:base_container\"}}"
 				"{\"text\":\"实操 · 加工宝石与装入躯体\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:astral_body\"}}"
 			]
 			hide_dependent_lines: true
@@ -234,7 +234,7 @@
 				""
 				"躯体中已有的填充物会一并迁入。6×6 的密集格盘，四邻完整的格子更多。"
 				""
-				"{\"text\":\"演示 · 6×6 星界卢恩\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:astral_rune\"}}"
+				"{\"text\":\"演示 · 星界卢恩的盘面与迁移\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:astral_rune\"}}"
 				"{\"text\":\"实操 · 锻造星界卢恩\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:forge_astral_rune\"}}"
 			]
 			id: "07C0937F6FDE318B"
@@ -257,7 +257,7 @@
 				""
 				"躯体中已有的填充物会一并迁入。两条十格长轴加中央汇流区，适合直线与边界类填充物。"
 				""
-				"{\"text\":\"演示 · 双长轴星界框架\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:astral_frame\"}}"
+				"{\"text\":\"演示 · 星界框架的盘面与迁移\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:astral_frame\"}}"
 				"{\"text\":\"实操 · 锻造星界框架\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:forge_astral_frame\"}}"
 			]
 			id: "5DAF8DD2570465F3"

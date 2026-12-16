@@ -359,7 +359,7 @@
 				""
 				"&m或者？&r"
 				""
-				"{\"text\":\"演示 · 压缩铁与压力室\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder pneumaticcraft:ingot_iron_compressed\"}}"
+				"{\"text\":\"演示 · 从首批压缩铁到压力室\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder pneumaticcraft:ingot_iron_compressed\"}}"
 				"{\"text\":\"实操 · 压力室加工压缩铁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:pressure_steel\"}}"
 			]
 			hide_dependent_lines: true

@@ -16,7 +16,7 @@
 				"·汇流来世带来的城镇、钱币、提炼、微光和钓鱼系统"
 				"·本章节全部是可选内容"
 				""
-				"{\"text\":\"演示 · 为 NPC 搭建住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"演示 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
 				"{\"text\":\"实操 · 泰拉城镇入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_intro\"}}"
 			]
 			icon: "confluence:guide_spawn_egg"
@@ -40,7 +40,7 @@
 				"·要有椅子或床、桌子或工作台，光线足够亮"
 				"·满足条件的 NPC 会陆续入住"
 				""
-				"{\"text\":\"演示 · 为 NPC 搭建住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"演示 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
 				"{\"text\":\"实操 · 检查 NPC 住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:vacant_room\"}}"
 			]
 			icon: "minecraft:oak_door"
@@ -123,7 +123,7 @@
 				"·只在主世界地下、深境一层的箱子里找到"
 				"·放入泥沙、雪泥、海洋沙砾、沙漠化石，提炼出矿石和各种材料"
 				""
-				"{\"text\":\"演示 · 提炼机投料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:extractinator\"}}"
+				"{\"text\":\"演示 · 向提炼机投料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:extractinator\"}}"
 			]
 			id: "693E2BF1910E72DF"
 			quest_enhance_disable_scroll_paging: false
@@ -143,7 +143,7 @@
 				"·部分嬗变要先进入困难模式"
 				"·活力水晶、神盾果、仙馔密酒、黏性蠕虫、星系珍珠靠嬗变获得"
 				""
-				"{\"text\":\"演示 · 微光嬗变\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:bottomless_shimmer_bucket\"}}"
+				"{\"text\":\"演示 · 向微光湖投掷物品\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:bottomless_shimmer_bucket\"}}"
 			]
 			icon: "confluence:bottomless_shimmer_bucket"
 			id: "5F72300B55FEB8BF"

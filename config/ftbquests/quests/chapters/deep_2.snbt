@@ -55,7 +55,7 @@
 				"使用&6岗哨石&r建造3x3平台，在中心放置&6岗哨基石&r"
 				"使用&6变量卡&r右键&6岗哨基石&r激活传送"
 				""
-				"{\"text\":\"演示 · 岗哨平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether:sentry_stone\"}}"
+				"{\"text\":\"演示 · 岗哨平台前往深境二层\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether:sentry_stone\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "integrateddynamics:menril_sapling"
@@ -676,7 +676,7 @@
 				"·秘银或山铜可以做&b困难模式砧&r，召唤机械首领的装置在这里合成"
 				"·深境一层腐化、猩红洞穴的怪掉&b暗影之魂&r，神圣之地的怪掉&b光明之魂&r"
 				""
-				"{\"text\":\"演示 · 开启困难模式矿物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
+				"{\"text\":\"演示 · 解锁矿物与机械首领\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -704,7 +704,7 @@
 				"·召唤：&b地震锤&r（困难模式砧合成），夜里在深境二层使用"
 				"·掉落神圣锭、&b力量之魂&r"
 				""
-				"{\"text\":\"演示 · 开启困难模式矿物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
+				"{\"text\":\"演示 · 解锁矿物与机械首领\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
 				"{\"text\":\"实操 · 毁灭者的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_destroyer\"}}"
 			]
 			icon: "confluence:earthshaker_device"
@@ -727,7 +727,7 @@
 				"·激光眼和魔焰眼都要击败"
 				"·掉落神圣锭、&b视域之魂&r"
 				""
-				"{\"text\":\"演示 · 开启困难模式矿物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
+				"{\"text\":\"演示 · 解锁矿物与机械首领\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
 				"{\"text\":\"实操 · 双子魔眼的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_twins\"}}"
 			]
 			icon: "confluence:dual_flash_lighthouse"

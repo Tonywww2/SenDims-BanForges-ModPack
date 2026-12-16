@@ -41,7 +41,7 @@
 				""
 				"&7tip：宝石的获取请查阅拔刀剑篇章的首领部分"
 				""
-				"{\"text\":\"演示 · 砸碎宝石与回收\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder apotheosis:gem_dust\"}}"
+				"{\"text\":\"演示 · 用铁砧砸取宝石粉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder apotheosis:gem_dust\"}}"
 			]
 			icon: "apotheosis:gem_dust"
 			id: "77ABEFEE93012F0A"
@@ -291,7 +291,7 @@
 				""
 				"可以用&4捕捉附魔&r获取刷怪蛋"
 				""
-				"{\"text\":\"演示 · 改造刷怪笼\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:spawner\"}}"
+				"{\"text\":\"演示 · 采集与改造刷怪笼\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:spawner\"}}"
 			]
 			hide_dependency_lines: true
 			id: "12CBC73AFDD99F2C"

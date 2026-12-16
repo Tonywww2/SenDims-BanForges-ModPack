@@ -41,8 +41,8 @@
 				""
 				"使用更高级的材料可以使你的工具获得更好的属性。"
 				""
-				"{\"text\":\"观看加工台搭建\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tetra:basic_workbench\"}}"
-				"{\"text\":\"开始拔刀剑改造练习\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
+				"{\"text\":\"演示 · 把工作台改造成 Tetra 加工台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tetra:basic_workbench\"}}"
+				"{\"text\":\"实操 · 改造拔刀剑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
 			]
 			icon: {
 				Count: 1
@@ -229,7 +229,7 @@
 				"注意：前期那些&b过于基础的拔刀剑&r并不能进行改造，无铭「无名」是第一把可以被改造的拔刀剑。"
 				"&m或许还有其他的刀&r"
 				""
-				"{\"text\":\"开始拔刀剑改造练习\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
+				"{\"text\":\"实操 · 改造拔刀剑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
 			]
 			id: "51E136B4E1C27308"
 			quest_enhance_disable_scroll_paging: false

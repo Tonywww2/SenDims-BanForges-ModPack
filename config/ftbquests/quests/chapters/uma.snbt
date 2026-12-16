@@ -116,7 +116,7 @@
 				""
 				"通过置入两个&a马娘的意志&r于两侧槽位，作为因子继承的“父辈”。"
 				""
-				"{\"text\":\"演示 · 女神像的槽位与继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder umapyoi:three_goddess\"}}"
+				"{\"text\":\"演示 · 激活马娘之魂与继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder umapyoi:three_goddess\"}}"
 				"{\"text\":\"实操 · 激活与因子继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_goddess\"}}"
 			]
 			id: "5F0A0C96A6AD7CF1"
@@ -358,7 +358,7 @@
 				"技能书能让马娘之魂在技能学习台中学习不同技能。"
 				"训练书能在使用后增加马娘之魂的属性。"
 				""
-				"{\"text\":\"实操 · 区分技能书和训练书\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_books\"}}"
+				"{\"text\":\"实操 · 区分技能书与训练书\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_books\"}}"
 			]
 			id: "318497B5AECDACE3"
 			quest_enhance_disable_scroll_paging: false

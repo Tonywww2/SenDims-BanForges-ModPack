@@ -68,7 +68,7 @@
 				"&c警告：暮色的难度相比同阶段的其他维度更高。&r"
 				"&c特别是巫妖之后的敌人。&r"
 				""
-				"{\"text\":\"演示 · 花池与落点\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:diamond\"}}"
+				"{\"text\":\"演示 · 暮色花池与城堡落点\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:diamond\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "twilightforest:twilight_portal_miniature_structure"
@@ -664,7 +664,7 @@
 				""
 				"拿到灯之后，荆棘高地的酸雨也不再伤害你。"
 				""
-				"{\"text\":\"演示 · 用灯开路\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:lamp_of_cinders\"}}"
+				"{\"text\":\"演示 · 用余烬之灯离开城堡\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:lamp_of_cinders\"}}"
 			]
 			id: "6442E0C760FAF02B"
 			quest_enhance_disable_scroll_paging: false
@@ -1246,7 +1246,7 @@
 				"四色碎片 + 紫色城堡符文砖 → &6终焉符文核心&r"
 				"8个城堡残响 + 耀魂 → &6终焉符印&r"
 				""
-				"{\"text\":\"演示 · 主厅门的方位\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:castle_rune_shard_violet\"}}"
+				"{\"text\":\"演示 · 主厅四色路线示意\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:castle_rune_shard_violet\"}}"
 				"{\"text\":\"实操 · 找齐四色符文碎片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:castle_keys\"}}"
 			]
 			icon: "kubejs:castle_rune_shard_violet"
@@ -1313,7 +1313,7 @@
 				""
 				"[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
 				""
-				"{\"text\":\"演示 · 暮刃守卫仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:finale_sigil\"}}"
+				"{\"text\":\"演示 · 暮刃守卫的三层仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:finale_sigil\"}}"
 			]
 			icon: "kubejs:finale_sigil"
 			id: "34296A83D4A8142A"
@@ -1366,7 +1366,7 @@
 				""
 				"在云层下方的&b肥沃泥土&r上使用魔豆，顺着长出的豆茎爬上云端。"
 				""
-				"{\"text\":\"演示 · 种植魔豆\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:magic_beans\"}}"
+				"{\"text\":\"演示 · 从肥沃泥土登云\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:magic_beans\"}}"
 			]
 			id: "130E888E57C723AC"
 			quest_enhance_disable_scroll_paging: false
