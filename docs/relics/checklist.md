@@ -172,15 +172,17 @@
 
 ### 暮色 · `twilightforest:twilight_forest`
 
-- [ ] **F21 古文明伐木场（1 桶，3 个守卫点）**　`/locate structure sdbf:relics/mill`　穿过原木滚筒和吊臂，从锯线下方绕到工具房上层，寻找木料专精卷轴。核对卷轴能被 Tetra 识别。
+- [ ] **F21 古文明伐木场（1 桶，3 个守卫点）**　`/locate structure sdbf:relics/mill`　穿过原木滚筒和吊臂，从锯线下方绕到工具房上层，寻找木料专精卷轴。核对卷轴能被 Tetra 识别。 原木线、锯房和吊臂不应穿进暮色地标。雪林中检查木地板没有被湖水或石岸覆盖。
 
 ### 天境 · `aether:the_aether`
 
 - [ ] **F22 栖云观（3 桶，4 个守卫点）**　`/locate structure sdbf:relics/cloud`　白石门与冰蓝檐翼悬在岛底。循外梯到云层上方的下廊，回到正立的庭院，绕至供桌后方。
-- [ ] **F23 云下物候站（2 桶，2 个守卫点）**　`/locate structure sdbf:relics/ecology`　从试种露台进标本间，沿中央井下梯到岛底的采样台，回收蓝莓、食物和树苗。
-- [ ] **F24 浮岛勘价站（2 桶，2 个守卫点）**　`/locate structure sdbf:relics/assay`　在双采样头之间找下望井。从下层向外看云海，在井口下方找矿物样品。
+- [ ] **F23 云下物候站（2 桶，2 个守卫点）**　`/locate structure sdbf:relics/ecology`　从试种露台进标本间，沿中央井下梯到岛底的采样台，回收蓝莓、食物和树苗。 检查最低舱底与世界底界至少相隔 12 格，吊索仍能接到岛底。
+- [ ] **F24 浮岛勘价站（2 桶，2 个守卫点）**　`/locate structure sdbf:relics/assay`　在双采样头之间找下望井。从下层向外看云海，在井口下方找矿物样品。 检查最低舱底与世界底界至少相隔 12 格，吊索仍能接到岛底。
 
 ### 月球 · `ad_astra:moon`
+
+七个结构池间距已经调整。旧版坐标只适合检查已生成的存档，新区块请重新定位。见[间距表](siting.md)。
 
 - [ ] **F25 月面油井（1 桶，3 个守卫点）**　`/locate structure sdbf:relics/oil`　从月岩坡走上井台，绕开取样轨和切石工位，沿井架侧梯到高处交接台。
 - [ ] **F26 月面大空港（6 桶，8 个守卫点）**　`/locate structure sdbf:relics/moon_port`　越过行李带，从悬挂的有翼飞船剪影下方沿地面箭头走向安检和登机廊。可沿地面找三架残机，也可上高架，经机库夹层至塔台外。
@@ -198,8 +200,8 @@
 
 - [ ] **F30 门瑞欧寺（4 桶，6 个守卫点）**　`/locate structure sdbf:relics/menril`　从临水双埠进山门。穿过月门去青幡藏书楼，沿外廊避开水道，登上四层塔俯瞰庭院。从双埠下船并走回水边。
 - [ ] **F31 门瑞欧数据中心（2 桶，4 个守卫点）**　`/locate structure sdbf:relics/data`　穿过 12 排搬空的机架，沿地面轮廓找拆柜区。由两端登上桥架，留意上层遗留的线材。
-- [ ] **F32 断藤桥**　`/locate structure sdbf:world_tree/broken_vine_bridge`　区分预设断口和区块接缝，核对两侧落点。
-- [ ] **F33 树冠瞭望台**　`/locate structure sdbf:world_tree/canopy_lookout`　检查树冠支撑、入口和视野，排查树干堵路。
+- [ ] **F32 树冠结构池**　只应包含树冠瞭望台。检查已移除的断藤桥不再出现在定位候选中。
+- [ ] **F33 树冠瞭望台**　`/locate structure sdbf:world_tree/canopy_lookout`　检查树冠支撑、入口和视野，排查树干堵路。 核对四根支桩落在实木上，上层平台至少两面能望出林冠，树叶没有穿进屋顶。
 - [ ] **F34 旧苇码头**　`/locate structure sdbf:world_tree/old_reed_landing`　检查水面与踏板高度，确认标本和箱子位置。
 - [ ] **F35 树脂收集站**　`/locate structure sdbf:world_tree/resin_collection_station`　核对采集设备、工作台和门瑞欧材料。
 - [ ] **F36 树根祭坛**　`/locate structure sdbf:world_tree/root_shrine`　检查祭坛主体、树根穿插和敌人活动空间。

@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 746218233,
+    "separation": 64,
+    "spacing": 112
+  },
+  "structures": [
+    {
+      "structure": "tetra:regular_ruin",
+      "weight": 1
+    },
+    {
+      "structure": "tetra:extractor_ruin",
+      "weight": 1
+    }
+  ]
+}

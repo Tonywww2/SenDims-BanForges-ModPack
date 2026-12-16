@@ -15,8 +15,8 @@
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 20,
-    "separation": 10,
+    "spacing": 160,
+    "separation": 80,
     "salt": 121226013,
     "exclusion_zone": {
       "other_set": "sdbf:relics/moon_port",

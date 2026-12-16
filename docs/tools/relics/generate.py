@@ -11,6 +11,7 @@ from revision import revise,anchors
 from heritage import conservation
 from treewalk import treewalk
 from quarries import quarries
+from equipment import install as install_equipment
 import sys
 
 def biomes(domain,ids):
@@ -42,6 +43,7 @@ def deep_sites():
                        separation=14,salt=121226010,
                        exclusion_zone=dict(other_set='sdbf:deep_realm_1/dungeon',chunk_count=16))))
 MOON=['ad_astra:lunar_wastelands']
+MOON_SCALE=8
 MARS=biomes('ad_astra','martian_canyon_creek martian_polar_caps martian_wastelands')
 CLOUD='#aether:is_aether'
 TREE='#sdbf:world_tree_sea'
@@ -60,6 +62,7 @@ def martian_buffers(radius):
     return [('ad_astra:mars_temple',radius),('dungeons_arise:major_structures',radius)]
 
 BUFFERS={
+    'mill':[('confluence:ice_thorn',3)],
     'oil':[('relics/lunar_bases',6),*lunar_buffers(3,3,4)],
     'moon_port':lunar_buffers(8,8,8),
     **{key:lunar_buffers(5,6,6) for key in ('habitat','field_lab','farm')},
@@ -82,6 +85,8 @@ def register(key,title,site,scope,spacing,tier,stock,models,group=None):
         anchor,size,parts=emit(m,name)
         ties=anchors(m,site)
         if ties:parts['ties']=ties
+        if key=='mill':parts['landmark_clearance']=6
+        if key in ('ecology','assay'):parts['bottom_clearance']=12
         if key in BUFFERS:
             parts['buffers']=[dict(set=k if ':' in k else 'sdbf:'+k,radius=r) for k,r in BUFFERS[key]]
         if ids and anchor!=deck:raise ValueError('deck mismatch')
@@ -111,10 +116,10 @@ def generate(colonies_only=False):
     register('cloud','栖云观','cloud',CLOUD,29,1,'aether:ambrosium_shard aether:skyroot_planks feather paper',[shrine('cloud')])
     register('ecology','云下物候站','cloud',CLOUD,19,1,'aether:blue_berry aether:skyroot_sapling apple bread feather',[aerial('ecology')],'cloud_stations')
     register('assay','浮岛勘价站','cloud',CLOUD,19,1,'aether:ambrosium_shard aether:holystone aether:zanite_gemstone bread',[aerial('assay')],'cloud_stations')
-    register('oil','月面油井','surface',MOON,25,2,'coal iron_ingot bucket ad_astra:moon_stone',[rig('oil')])
-    register('moon_port','月面大空港','surface',MOON,59,2,'iron_ingot paper redstone ad_astra:steel_ingot dried_kelp',[airport()])
+    register('oil','月面油井','surface',MOON,25*MOON_SCALE,2,'coal iron_ingot bucket ad_astra:moon_stone',[rig('oil')])
+    register('moon_port','月面大空港','surface',MOON,59*MOON_SCALE,2,'iron_ingot paper redstone ad_astra:steel_ingot dried_kelp',[airport()])
     for name,title,stock in [('habitat','月面居住区','bread baked_potato white_wool apple'),('field_lab','月面科研基地','glass redstone amethyst_shard ad_astra:moon_stone'),('farm','月面种植基地','potato pumpkin_seeds melon_seeds wheat bone_meal')]:
-        register(name,title,'surface',MOON,20,2,stock,[campus(name)],'lunar_bases')
+        register(name,title,'surface',MOON,20*MOON_SCALE,2,stock,[campus(name)],'lunar_bases')
     register('kiln','玄武熔炼窑','nether','#minecraft:is_nether',27,2,'quartz gold_nugget magma_cream basalt charcoal',[outpost('kiln')])
     register('brine','火星卤冰井','surface',MARS,25,2,'ice bucket raw_iron ad_astra:mars_stone',[rig('brine')])
     register('mars_port','赤沙货运港','surface',MARS,50,2,'ad_astra:steel_ingot redstone iron_ingot glass',[airport(True)])
@@ -156,7 +161,9 @@ def generate(colonies_only=False):
     lang.write_text(json.dumps(names,indent=4,ensure_ascii=False)+'\n',encoding='utf8')
     write(DOC/'sites.json',records)
     expand_belt()
-    if colonies_only:return
+    if colonies_only:
+        install_equipment(SETTLEMENTS)
+        return
     deep_sites()
     refresh()
     refit()
@@ -165,4 +172,5 @@ def generate(colonies_only=False):
     treewalk()
     quarries()
     routes()
+    install_equipment()
 if __name__=='__main__':generate('--colonies' in sys.argv)

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "ad_astra:moon_dungeon",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1361819893,
+    "spacing": 256,
+    "separation": 112,
+    "type": "minecraft:random_spread"
+  }
+}

@@ -31,6 +31,13 @@
       25
     ]
   ],
+  "landmark_clearance": 6,
+  "buffers": [
+    {
+      "set": "confluence:ice_thorn",
+      "radius": 3
+    }
+  ],
   "step": "top_layer_modification",
   "biomes": [
     "twilightforest:forest",

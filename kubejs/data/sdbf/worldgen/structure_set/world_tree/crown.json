@@ -3,10 +3,6 @@
     {
       "structure": "sdbf:world_tree/canopy_lookout",
       "weight": 1
-    },
-    {
-      "structure": "sdbf:world_tree/broken_vine_bridge",
-      "weight": 1
     }
   ],
   "placement": {

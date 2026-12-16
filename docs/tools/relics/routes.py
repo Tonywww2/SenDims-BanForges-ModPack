@@ -55,7 +55,10 @@ def routes():
                 hull(pack,e,ship)
                 if e.get('processors')=='minecraft:empty':e['processors']=base
             write(DATA/f'worldgen/template_pool/relics/{ship}.json',t)
-            write(DATA/f'worldgen/processor_list/relics/{ship}.json',dict(processors=[weather(changes)]))
+            processors=[weather(changes)]
+            if ship=='illager_galley':
+                processors.append(dict(processor_type='slashblade_sendims:station_rotation'))
+            write(DATA/f'worldgen/processor_list/relics/{ship}.json',dict(processors=processors))
             f=DATA/f'worldgen/structure/{ship}.json'
             doc=read(f)
             doc['start_pool']=base

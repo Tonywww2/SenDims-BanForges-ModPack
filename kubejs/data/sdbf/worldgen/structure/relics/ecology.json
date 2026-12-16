@@ -36,6 +36,7 @@
       9
     ]
   ],
+  "bottom_clearance": 12,
   "step": "top_layer_modification",
   "biomes": "#aether:is_aether",
   "spawn_overrides": {},

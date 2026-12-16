@@ -43,6 +43,9 @@
           }
         }
       ]
+    },
+    {
+      "processor_type": "slashblade_sendims:station_rotation"
     }
   ]
 }

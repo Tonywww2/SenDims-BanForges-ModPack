@@ -207,7 +207,7 @@
     "id": "sdbf:relics/oil",
     "group": "oil",
     "site": "surface",
-    "spacing": 25,
+    "spacing": 200,
     "size": [
       47,
       33,
@@ -232,7 +232,7 @@
     "id": "sdbf:relics/moon_port",
     "group": "moon_port",
     "site": "surface",
-    "spacing": 59,
+    "spacing": 472,
     "size": [
       239,
       34,
@@ -262,7 +262,7 @@
     "id": "sdbf:relics/habitat",
     "group": "lunar_bases",
     "site": "surface",
-    "spacing": 20,
+    "spacing": 160,
     "size": [
       143,
       30,
@@ -291,7 +291,7 @@
     "id": "sdbf:relics/field_lab",
     "group": "lunar_bases",
     "site": "surface",
-    "spacing": 20,
+    "spacing": 160,
     "size": [
       125,
       33,
@@ -320,7 +320,7 @@
     "id": "sdbf:relics/farm",
     "group": "lunar_bases",
     "site": "surface",
-    "spacing": 20,
+    "spacing": 160,
     "size": [
       141,
       21,

@@ -18,11 +18,13 @@
 
 维度 ID：`sdbf:deep_realm_level_2`。
 
-六类结构各有完好、残损、茂盛三种变体，共 18 个实际 NBT 模板。每个结构只有一个战利品箱；圣龛和旧渡口的茂盛变体将箱子放在隐藏研究室内。
+目前保留五类小型结构，每类有完好、残损、茂盛三种变体，共 15 个生效模板。每个结构只有一个战利品箱；圣龛和旧渡口的茂盛变体将箱子放在隐藏研究室内。
 
 实验室外墙、顶板和外侧底板使用 `quark:iron_plate`，保留深色观察窗、铜制采样管、树脂样品罐和研究记录。沉水采样舱在初始生成时密封且干燥；进入时需要先关闭上舱口、用桶排空夹层积水，再开启下舱口。
 
-## 总览
+## 旧版总览
+
+下图保留历史版本的六类结构。断藤桥已移除。现行的树冠瞭望台选址见[选址记录](../relics/siting.md)。
 
 ![六类小型结构](C:/Users/Tony/AppData/Roaming/PrismLauncher/instances/SenDimsBanForges/minecraft/docs/world_tree_small_structures/previews/overview.png)
 
@@ -60,12 +62,6 @@
 
 ![沉水采样舱](C:/Users/Tony/AppData/Roaming/PrismLauncher/instances/SenDimsBanForges/minecraft/docs/world_tree_small_structures/previews/05_submerged_sampling_capsule.png)
 
-### 06 断裂蔓桥
-
-35 × 9 格，两端接入同一冠层的粗枝，链索和桥面略有下垂。残损变体的中央缺口更大，桥头只有一个物资箱。
-
-![断裂蔓桥](C:/Users/Tony/AppData/Roaming/PrismLauncher/instances/SenDimsBanForges/minecraft/docs/world_tree_small_structures/previews/06_broken_vine_bridge.png)
-
 ## 战利品
 
 - 旅行箱：食物、照明、箭、线、们瑞欧浆果和少量晶体等。
@@ -80,12 +76,8 @@
 
 - 模板：`kubejs/data/sdbf/structures/world_tree/`。
 - 结构定义：`kubejs/data/sdbf/worldgen/structure/world_tree/`。
-- 稀疏随机分布：`kubejs/data/sdbf/worldgen/structure_set/world_tree/`，地表/水域区域间距 14 区块，冠层间距 16 区块；候选点仍须通过实际地形、树杈与空间检查。
+- 稀疏随机分布：`kubejs/data/sdbf/worldgen/structure_set/world_tree/`，地表和冠层间距 17 区块，水域间距 16 区块；候选点仍须通过实际地形、树杈与空间检查。
 - 战利品：`kubejs/data/sdbf/loot_tables/chests/world_tree/`。
-- Java：`local/world_tree_work/java/WorldTreeSmallStructure.java`，正式源码在已授权的 SlashBlade-SenDims 项目中。
-- 可复现模板和图片：`local/world_tree_work/build_small_structures.py`、`render_small_structures.py`。
-- 验证报告：`local/world_tree_work/verification/small_structures/`。
+- 正式源码位于 SlashBlade-SenDims 的 `worldgen/WorldTreeSmallStructure.java`。工位、地面嵌条与模板重建由 [遗址生成器](../tools/relics/generate.py) 维护。
 
-生成起点只接受世界树海生成器和本维度的三个群系。新增结构不使用地表最高叶片作为定位高度；候选点扫描次数有固定上限，支撑与模板写入裁剪到当前区块。原有维度配置、树形、蕴门原木概率和原有自然结构定位逻辑保留。
-
-六类小型结构已加入批准的模组装饰，全部提示改为英文 PneumaticCraft 警句板，研究日志也改为英文。对应三类拼图地牢已完成，详见 `docs/world_tree_dungeons/index.md`。更新后重新通过 18 模板注册检查、六个自然起点的实际生成、真实警句板文本保存、箱子及水下干燥检查。
+瞭望台会先确定四个实木落脚点，再按整座建筑范围内的树冠高度选定平台。支桩最长向下延伸 32 格。找不到稳固支撑、无遮挡的楼面或足够开阔的视线时会放弃这个候选点。

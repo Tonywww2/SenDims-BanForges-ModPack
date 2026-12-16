@@ -10,7 +10,6 @@ STATIONS={
     'canopy_village':(WOOD,'loom','hay_block'),
     'hollow_heart_corridors':(RUST,'smithing_table',BEAM),
     'sunken_root_observatory':(BLUE,'cartography_table','prismarine'),
-    'broken_vine_bridge':('spruce_planks','crafting_table','spruce_planks'),
     'canopy_lookout':('spruce_planks','cartography_table','bookshelf'),
     'old_reed_landing':('stripped_spruce_wood','loom','hay_block'),
     'resin_collection_station':(BLUE,'crafting_table','integrateddynamics:crystalized_menril_block'),
@@ -76,7 +75,7 @@ def districts():
         mobs={'research_base':['ad_astra:star_crawler'],'mining_base':['ad_astra:star_crawler','stray'],
               'habitation_base':['ad_astra:corrupted_lunarian'],'sunken_root_observatory':['drowned'],
               'canopy_village':['spider','skeleton'],'hollow_heart_corridors':['cave_spider','zombie'],
-              'resin_collection_station':['spider'],'canopy_lookout':['skeleton'],'broken_vine_bridge':['spider'],
+              'resin_collection_station':['spider'],'canopy_lookout':['skeleton'],
               'root_shrine':['husk'],'old_reed_landing':['drowned'],'submerged_sampling_capsule':['drowned']}[key]
         doc['spawn_overrides']={'monster':{'bounding_box':'piece','spawns':[
             dict(type=ident(mob),weight=5,minCount=1,maxCount=2) for mob in mobs]}}

@@ -3,7 +3,6 @@ from craft import *
 from districts import FLOORS
 
 INLAYS={
-    'broken_vine_bridge':('spruce_planks',LAMP),
     'canopy_lookout':(WOOD,LAMP),
     'old_reed_landing':(WOOD,LAMP),
     'resin_collection_station':(BLUE,SEA),
@@ -62,7 +61,8 @@ def inlay(path,dest):
 
 def treewalk():
     # The generator uses the segments /core_ and /entrance to validate a dungeon. Retain both.
-    for key in list(INLAYS)[:6]:
+    for key in INLAYS:
+        if not (DATA/f'worldgen/structure/world_tree/{key}.json').is_file():continue
         cfg=DATA/f'worldgen/structure/world_tree/{key}.json'
         doc=json.loads(cfg.read_text(encoding='utf8'))
         base=f'world_tree/{key}'
@@ -74,7 +74,8 @@ def treewalk():
             names.append('sdbf:'+target)
         doc['templates']=names
         write(cfg,doc)
-    for key in list(INLAYS)[6:]:
+    for key in INLAYS:
+        if not (DATA/f'worldgen/structure/world_tree_dungeons/{key}.json').is_file():continue
         base=f'world_tree_dungeons/{key}'
         pool=DATA/f'worldgen/template_pool/{base}/core.json'
         doc=json.loads(pool.read_text(encoding='utf8'))
