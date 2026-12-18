@@ -156,8 +156,8 @@
 				""
 				"别忘了给它供电，最简易的发电机是燃煤发电机。"
 				""
-				"{\"text\":\"演示 · 燃煤发电与电力高炉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
-				"{\"text\":\"实操 · 电力高炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:electric_steel\"}}"
+				"{\"text\":\"思索指南 · 燃煤发电与电力高炉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
+				"{\"text\":\"实操指南 · 电力高炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:electric_steel\"}}"
 			]
 			id: "15D102DE2394A495"
 			quest_enhance_disable_scroll_paging: false
@@ -185,10 +185,10 @@
 				""
 				"建议多准备一些。"
 				""
-				"{\"text\":\"演示 · 燃煤发电与电力高炉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
-				"{\"text\":\"演示 · 锤碎、混合与烧制\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:high_carbon_iron_dust\"}}"
-				"{\"text\":\"实操 · 电力高炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:electric_steel\"}}"
-				"{\"text\":\"实操 · 加工台制粉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:powder_steel\"}}"
+				"{\"text\":\"思索指南 · 燃煤发电与电力高炉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
+				"{\"text\":\"思索指南 · 锤碎、混合与烧制\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:high_carbon_iron_dust\"}}"
+				"{\"text\":\"实操指南 · 电力高炉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:electric_steel\"}}"
+				"{\"text\":\"实操指南 · 加工台制粉炼钢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:powder_steel\"}}"
 			]
 			icon: "thermal:steel_ingot"
 			id: "2F9AAEA563550E3F"
@@ -238,8 +238,8 @@
 				""
 				"不能被主动输入流体/物品，只能在机器中&b手动配置&r自动抽入。"
 				""
-				"{\"text\":\"演示 · 燃油精炼\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:fuel_refinery\"}}"
-				"{\"text\":\"实操 · 精炼一次发射的燃料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:rocket_fuel\"}}"
+				"{\"text\":\"思索指南 · 燃油精炼\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:fuel_refinery\"}}"
+				"{\"text\":\"实操指南 · 精炼一次发射的燃料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:rocket_fuel\"}}"
 			]
 			id: "606961105725FF7C"
 			quest_enhance_disable_scroll_paging: false
@@ -258,8 +258,8 @@
 				""
 				"&b月石&r可以使用熔炉制作。"
 				""
-				"{\"text\":\"演示 · 装填氧气罐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:oxygen_loader\"}}"
-				"{\"text\":\"实操 · 发射前的呼吸与耐火检查\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:space_breathing\"}}"
+				"{\"text\":\"思索指南 · 装填氧气罐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:oxygen_loader\"}}"
+				"{\"text\":\"实操指南 · 发射前的呼吸与耐火检查\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:space_breathing\"}}"
 			]
 			id: "293BC8386BEEE985"
 			quest_enhance_disable_scroll_paging: false
@@ -292,7 +292,7 @@
 			description: [
 				"&4记得检查氧气是否充足"
 				""
-				"{\"text\":\"实操 · 一阶火箭的供氧准备\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:rocket_oxygen\"}}"
+				"{\"text\":\"实操指南 · 一阶火箭的供氧准备\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:rocket_oxygen\"}}"
 			]
 			icon: {
 				Count: 1
@@ -716,8 +716,8 @@
 				""
 				"{image:sdbf:textures/gui/portal.png width:199 height:238 align:center fit:true}"
 				""
-				"{\"text\":\"演示 · 虫洞门框与目标坐标\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder wormhole:portal_stabilizer\"}}"
-				"{\"text\":\"实操 · 记录并写入传送坐标\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:wormhole_coords\"}}"
+				"{\"text\":\"思索指南 · 虫洞门框与目标坐标\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder wormhole:portal_stabilizer\"}}"
+				"{\"text\":\"实操指南 · 记录并写入传送坐标\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:wormhole_coords\"}}"
 			]
 			id: "4A6CCBA361F14167"
 			quest_enhance_disable_scroll_paging: false
@@ -797,8 +797,8 @@
 				""
 				"{quest_enhance_gif:quest_enhance:textures/ftb/basic_tech.gif}"
 				""
-				"{\"text\":\"演示 · 燃煤发电与电力高炉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
-				"{\"text\":\"实操 · 燃煤发电与充电槽\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:coal_power\"}}"
+				"{\"text\":\"思索指南 · 燃煤发电与电力高炉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:coal_generator\"}}"
+				"{\"text\":\"实操指南 · 燃煤发电与充电槽\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:coal_power\"}}"
 			]
 			id: "3BA3C4A36599BD29"
 			quest_enhance_disable_scroll_paging: false
@@ -884,8 +884,8 @@
 				""
 				"不能被主动输入流体/物品，只能在机器中&b手动配置&r自动抽入。"
 				""
-				"{\"text\":\"演示 · 装填氧气罐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:oxygen_loader\"}}"
-				"{\"text\":\"实操 · 给氧气罐充氧\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:oxygen_loader\"}}"
+				"{\"text\":\"思索指南 · 装填氧气罐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ad_astra:oxygen_loader\"}}"
+				"{\"text\":\"实操指南 · 给氧气罐充氧\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:oxygen_loader\"}}"
 			]
 			id: "7FDE4062BD2DC285"
 			quest_enhance_disable_scroll_paging: false
@@ -2000,8 +2000,8 @@
 				""
 				"你也可以使用生物燃油来增加产量。"
 				""
-				"{\"text\":\"演示 · 从液化石油气到塑料片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder pneumaticcraft:plastic\"}}"
-				"{\"text\":\"实操 · 从 LPG 到塑料片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:lpg_plastic\"}}"
+				"{\"text\":\"思索指南 · 从液化石油气到塑料片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder pneumaticcraft:plastic\"}}"
+				"{\"text\":\"实操指南 · 从 LPG 到塑料片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:lpg_plastic\"}}"
 			]
 			id: "04B58CD173EB1C47"
 			quest_enhance_disable_scroll_paging: false
@@ -2139,7 +2139,7 @@
 			description: [
 				"气动套装可以作为Tetra护甲的改造材料，可以让Tetra护甲像气动套装一样被改造。"
 				""
-				"{\"text\":\"实操 · 气动套装改造\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:pneumatic_armor\"}}"
+				"{\"text\":\"实操指南 · 气动套装改造\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:pneumatic_armor\"}}"
 			]
 			icon: {
 				Count: 1
@@ -2444,7 +2444,7 @@
 				""
 				"在聚合方块&e正下方隔一格&r（往下第二格）放一个&b信标&r，每次合成都会&e额外产出一份&r。"
 				""
-				"{\"text\":\"演示 · 聚合框架与投料顺序\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder dustandash:integrated_block\"}}"
+				"{\"text\":\"思索指南 · 聚合框架与投料顺序\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder dustandash:integrated_block\"}}"
 			]
 			hide_dependency_lines: true
 			id: "79292C56C8BD4C69"
@@ -2765,7 +2765,7 @@
 			description: [
 				"灰尘源会慢慢的在下方的粗糙方块（例如木板）上堆积灰尘。"
 				""
-				"{\"text\":\"演示 · 让灰尘落在木板上\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder dustandash:dust_source\"}}"
+				"{\"text\":\"思索指南 · 让灰尘落在木板上\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder dustandash:dust_source\"}}"
 			]
 			id: "6F45CA42A93272AE"
 			quest_enhance_disable_scroll_paging: false

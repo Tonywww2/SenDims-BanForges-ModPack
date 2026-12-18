@@ -68,7 +68,7 @@
 				"&c警告：暮色的难度相比同阶段的其他维度更高。&r"
 				"&c特别是巫妖之后的敌人。&r"
 				""
-				"{\"text\":\"演示 · 暮色花池与城堡落点\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:diamond\"}}"
+				"{\"text\":\"思索指南 · 暮色花池与城堡落点\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:diamond\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "twilightforest:twilight_portal_miniature_structure"
@@ -166,7 +166,7 @@
 				""
 				"娜迦的刷怪笼要在击败九头蛇之后才会生效。击败娜迦后，可以进入&b黑暗森林&r。"
 				""
-				"{\"text\":\"实操 · 娜迦的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_naga\"}}"
+				"{\"text\":\"实操指南 · 娜迦的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_naga\"}}"
 			]
 			id: "20FDE881446DF8AF"
 			quest_enhance_disable_scroll_paging: false
@@ -207,7 +207,7 @@
 				""
 				"击败巫妖后，可以进入&b积雪森林&r。"
 				""
-				"{\"text\":\"实操 · 巫妖的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_lich\"}}"
+				"{\"text\":\"实操指南 · 巫妖的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_lich\"}}"
 			]
 			id: "3AA758300110DA33"
 			quest_enhance_disable_scroll_paging: false
@@ -242,7 +242,7 @@
 				""
 				"黑暗森林的骑士要塞深处有一个&b奖杯基座&r，在上面放一个首领奖杯，就能打开要塞的主体。"
 				""
-				"{\"text\":\"实操 · 幻影骑士的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_knights\"}}"
+				"{\"text\":\"实操指南 · 幻影骑士的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_knights\"}}"
 			]
 			id: "6FC69F6C86DA91E0"
 			quest_enhance_disable_scroll_paging: false
@@ -276,7 +276,7 @@
 				""
 				"沼泽地下的迷宫深处住着米诺菇。击败它，吃下&6牛头人沙拉酱肉&r，身体就能适应火焰沼泽的高温。"
 				""
-				"{\"text\":\"实操 · 米诺菇的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_minoshroom\"}}"
+				"{\"text\":\"实操指南 · 米诺菇的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_minoshroom\"}}"
 			]
 			id: "2EDA6C0823CAF5BE"
 			quest_enhance_disable_scroll_paging: false
@@ -628,7 +628,7 @@
 			description: [
 				"在云上楼阁击败&b巨人矿工&r，拿到&6巨人镐&r。"
 				""
-				"{\"text\":\"实操 · 登云寻找巨人矿工\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:cloud_miner\"}}"
+				"{\"text\":\"实操指南 · 登云寻找巨人矿工\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:cloud_miner\"}}"
 			]
 			id: "2B54682ADC820C2A"
 			quest_enhance_disable_scroll_paging: false
@@ -664,7 +664,7 @@
 				""
 				"拿到灯之后，荆棘高地的酸雨也不再伤害你。"
 				""
-				"{\"text\":\"演示 · 用余烬之灯离开城堡\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:lamp_of_cinders\"}}"
+				"{\"text\":\"思索指南 · 用余烬之灯离开城堡\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:lamp_of_cinders\"}}"
 			]
 			id: "6442E0C760FAF02B"
 			quest_enhance_disable_scroll_paging: false
@@ -1246,8 +1246,8 @@
 				"四色碎片 + 紫色城堡符文砖 → &6终焉符文核心&r"
 				"8个城堡残响 + 耀魂 → &6终焉符印&r"
 				""
-				"{\"text\":\"演示 · 主厅四色路线示意\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:castle_rune_shard_violet\"}}"
-				"{\"text\":\"实操 · 找齐四色符文碎片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:castle_keys\"}}"
+				"{\"text\":\"思索指南 · 主厅四色路线示意\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:castle_rune_shard_violet\"}}"
+				"{\"text\":\"实操指南 · 找齐四色符文碎片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:castle_keys\"}}"
 			]
 			icon: "kubejs:castle_rune_shard_violet"
 			id: "0744B470A3294C51"
@@ -1313,7 +1313,7 @@
 				""
 				"[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
 				""
-				"{\"text\":\"演示 · 暮刃守卫的三层仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:finale_sigil\"}}"
+				"{\"text\":\"思索指南 · 暮刃守卫的三层仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:finale_sigil\"}}"
 			]
 			icon: "kubejs:finale_sigil"
 			id: "34296A83D4A8142A"
@@ -1366,7 +1366,7 @@
 				""
 				"在云层下方的&b肥沃泥土&r上使用魔豆，顺着长出的豆茎爬上云端。"
 				""
-				"{\"text\":\"演示 · 从肥沃泥土登云\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:magic_beans\"}}"
+				"{\"text\":\"思索指南 · 从肥沃泥土登云\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:magic_beans\"}}"
 			]
 			id: "130E888E57C723AC"
 			quest_enhance_disable_scroll_paging: false
@@ -1400,7 +1400,7 @@
 				""
 				"合成后，暮色森林的普通群系和沼泽迷宫就解锁了。解锁之前，普通森林里会被黑暗笼罩，沼泽会让你迅速饥饿。"
 				""
-				"{\"text\":\"实操 · 解除普通森林与沼泽限制\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:mazebreaker\"}}"
+				"{\"text\":\"实操指南 · 解除普通森林与沼泽限制\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:mazebreaker\"}}"
 			]
 			id: "1AC43C7A226EA9E4"
 			quest_enhance_disable_scroll_paging: false
@@ -1434,7 +1434,7 @@
 				"·使用后最大生命永久 +1，最多 15 个"
 				"·深境一层的洞穴里也有"
 				""
-				"{\"text\":\"实操 · 在两处寻找生命水晶\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:life_crystal\"}}"
+				"{\"text\":\"实操指南 · 在两处寻找生命水晶\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:life_crystal\"}}"
 			]
 			hide_dependency_lines: true
 			id: "426840C1DE6DCF94"
@@ -1454,7 +1454,7 @@
 				"·在深境一层的祭坛合成：小雪怪皮毛 + 蠕虫毒牙、椎骨等邪恶材料"
 				"·只能在暮色森林的积雪森林里使用"
 				""
-				"{\"text\":\"实操 · 鹿华的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_deer\"}}"
+				"{\"text\":\"实操指南 · 鹿华的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_deer\"}}"
 			]
 			id: "73458A1E4638B8C5"
 			quest_enhance_disable_scroll_paging: false

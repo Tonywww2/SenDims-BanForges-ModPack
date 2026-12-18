@@ -1,4 +1,4 @@
-472 possible biomes found:
+471 possible biomes found:
 - "sgjourney:abydos_desert"
 - "sgjourney:abydos_oasis"
 - "sgjourney:abydos_spires"

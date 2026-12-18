@@ -53,7 +53,7 @@
 				""
 				"出于某些原因，&e土卫六&r可以不使用呼吸设备。"
 				""
-				"{\"text\":\"实操 · 前往土卫六的两条路线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:titan_routes\"}}"
+				"{\"text\":\"实操指南 · 前往土卫六的两条路线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:titan_routes\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "titan_moon:hardened_tholin"

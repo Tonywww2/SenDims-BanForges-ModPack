@@ -110,7 +110,7 @@
 			description: [
 				"使用石砖构建一个门槛，然后使用深园催化石开启&b深园传送门&r。"
 				""
-				"{\"text\":\"演示 · 石砖与深园催化石\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder undergarden:catalyst\"}}"
+				"{\"text\":\"思索指南 · 石砖与深园催化石\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder undergarden:catalyst\"}}"
 			]
 			hide_dependent_lines: true
 			id: "35A8F36675442F8B"
@@ -468,7 +468,7 @@
 				""
 				"[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
 				""
-				"{\"text\":\"演示 · 武士 X 的三层仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder undergarden:utherium_crystal\"}}"
+				"{\"text\":\"思索指南 · 武士 X 的三层仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder undergarden:utherium_crystal\"}}"
 			]
 			icon: "slashblade:proudsoul_tiny"
 			id: "3CEF98F6DE8C6375"
@@ -756,7 +756,7 @@
 				"·只长在海洋层岸边的丛林草上"
 				"·使用后基础最大生命永久增加 0.5%，最多 20 个；要先用满 15 个生命水晶"
 				""
-				"{\"text\":\"实操 · 从生命水晶到生命果\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:life_fruit\"}}"
+				"{\"text\":\"实操指南 · 从生命水晶到生命果\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:life_fruit\"}}"
 			]
 			id: "58160638E10AE220"
 			quest_enhance_disable_scroll_paging: false

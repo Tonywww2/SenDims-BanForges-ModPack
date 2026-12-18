@@ -373,7 +373,7 @@
 				""
 				"竹子可以分解成竹材，但不要一次性用完哦，记得补种！"
 				""
-				"{\"text\":\"实操 · 开局采集与补种\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:island_harvest\"}}"
+				"{\"text\":\"实操指南 · 开局采集与补种\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:island_harvest\"}}"
 			]
 			icon: {
 				Count: 1
@@ -655,8 +655,8 @@
 				"·右键对话"
 				"·住所的要求见「泰拉指南」"
 				""
-				"{\"text\":\"演示 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
-				"{\"text\":\"实操 · 找到向导\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_guide\"}}"
+				"{\"text\":\"思索指南 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"实操指南 · 找到向导\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_guide\"}}"
 			]
 			icon: "confluence:guide_spawn_egg"
 			id: "10556FC86F67F1AD"
@@ -679,7 +679,7 @@
 				"往盆栽盆中放入&b斧头&r后，可以全自动砍伐（直到斧头损坏）。"
 				"放入&b漏斗&r后，可以将产物自动输出到下方的容器之中（箱子）。"
 				""
-				"{\"text\":\"演示 · 让盆栽自动伐木\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder bonsaitrees3:bonsaipot\"}}"
+				"{\"text\":\"思索指南 · 让盆栽自动伐木\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder bonsaitrees3:bonsaipot\"}}"
 			]
 			id: "5142DCD34AFA1CC0"
 			quest_enhance_disable_scroll_paging: false
@@ -755,8 +755,8 @@
 				""
 				"{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"
 				""
-				"{\"text\":\"演示 · 搭建结构召唤仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether_redux:golden_swet_ball\"}}"
-				"{\"text\":\"演示 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
+				"{\"text\":\"思索指南 · 搭建结构召唤仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether_redux:golden_swet_ball\"}}"
+				"{\"text\":\"思索指南 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "ae2:fluix_pearl"
@@ -788,7 +788,7 @@
 				""
 				"使用&6木棍&r右键&6哭泣的黑曜石&r激活传送"
 				""
-				"{\"text\":\"演示 · 使用返回仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:crying_obsidian\"}}"
+				"{\"text\":\"思索指南 · 使用返回仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:crying_obsidian\"}}"
 			]
 			icon: "minecraft:grass_block"
 			id: "0191BEFB99BFD5D5"
@@ -818,8 +818,8 @@
 				""
 				"&b绿宝石象征幸运，以其为材料的工具自带时运效果！"
 				""
-				"{\"text\":\"演示 · 收纳村民与选择职业\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:villager\"}}"
-				"{\"text\":\"实操 · 收纳村民\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:villager_pickup\"}}"
+				"{\"text\":\"思索指南 · 收纳村民与选择职业\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:villager\"}}"
+				"{\"text\":\"实操指南 · 收纳村民\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:villager_pickup\"}}"
 			]
 			icon: {
 				Count: 1
@@ -881,8 +881,8 @@
 				"制箭师可以木棍换绿宝石"
 				"图书管理员交换附魔书"
 				""
-				"{\"text\":\"演示 · 配置村民交易所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:trader\"}}"
-				"{\"text\":\"实操 · 刷新村民交易\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:trade_cycle\"}}"
+				"{\"text\":\"思索指南 · 配置村民交易所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:trader\"}}"
+				"{\"text\":\"实操指南 · 刷新村民交易\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:trade_cycle\"}}"
 			]
 			icon: "easy_villagers:trader"
 			id: "03324A922C738F3E"
@@ -919,8 +919,8 @@
 				""
 				"&m感觉不如直接去拐卖"
 				""
-				"{\"text\":\"演示 · 使用村民繁殖所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:breeder\"}}"
-				"{\"text\":\"实操 · 使用繁殖所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:breeder\"}}"
+				"{\"text\":\"思索指南 · 使用村民繁殖所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:breeder\"}}"
+				"{\"text\":\"实操指南 · 使用繁殖所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:breeder\"}}"
 			]
 			id: "6A7DADE65BB55882"
 			quest_enhance_disable_scroll_paging: false
@@ -1012,7 +1012,7 @@
 				""
 				"可以在熔炉内将苔藓毛豆石豆腐块烧制成烤豆腐块。"
 				""
-				"{\"text\":\"实操 · 烧制烤豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:grilled_tofu\"}}"
+				"{\"text\":\"实操指南 · 烧制烤豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:grilled_tofu\"}}"
 			]
 			id: "1CABE32AC23C7BDE"
 			quest_enhance_disable_scroll_paging: false
@@ -1042,7 +1042,7 @@
 				""
 				"如果你发现怪物的伤害过高了，&a请优先强化深境证章&r。"
 				""
-				"{\"text\":\"实操 · 深境证章的两种用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_basics\"}}"
+				"{\"text\":\"实操指南 · 深境证章的两种用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_basics\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "3CE4450A5B3933BB"
@@ -1102,7 +1102,7 @@
 				""
 				"大多数物品通常有&b多种来源/用途&r，可以在&b顶部的标签页&r切换配方类型显示。"
 				""
-				"{\"text\":\"实操 · 用 JEI 查看配方和用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
+				"{\"text\":\"实操指南 · 用 JEI 查看配方和用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "0A8EC9EE7934E1C0"
@@ -1124,7 +1124,7 @@
 				""
 				"&b提示：对着苔藓块使用骨粉可以让苔藓块长草。&r"
 				""
-				"{\"text\":\"实操 · 制作苔藓毛豆石豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:moss_tofu\"}}"
+				"{\"text\":\"实操指南 · 制作苔藓毛豆石豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:moss_tofu\"}}"
 			]
 			id: "032BDE012A2E0222"
 			quest_enhance_disable_scroll_paging: false
@@ -1199,7 +1199,7 @@
 				"棋盘格平台的厚度只有&b一层&r，而工业平台的厚度有&b六层&r，可以根据自己的喜好选择。"
 				"平台自带的光照&b可能不充足&r，请&c小心刷怪&r！"
 				""
-				"{\"text\":\"演示 · 预览与展开工业平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder industrial_platform:industrial_platform\"}}"
+				"{\"text\":\"思索指南 · 预览与展开工业平台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder industrial_platform:industrial_platform\"}}"
 			]
 			icon: "industrial_platform:industrial_platform"
 			id: "2BF3D5C780608F8D"
@@ -1228,7 +1228,7 @@
 				""
 				"{quest_enhance_gif:quest_enhance:textures/ftb/y_search.gif}"
 				""
-				"{\"text\":\"实操 · 搜索附近容器\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:find_items\"}}"
+				"{\"text\":\"实操指南 · 搜索附近容器\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:find_items\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "5AE24126BBBEAC66"
@@ -1281,6 +1281,7 @@
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					id: "5B947C964456823F"
 					item: "kubejs:difficulty_selector"
 					type: "item"
@@ -1301,7 +1302,11 @@
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
-			description: ["催熟收获你的第一颗树"]
+			description: [
+				"催熟收获你的第一颗树"
+				""
+				"{\"text\":\"实操指南 · 种植杜鹃树\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:azalea_tree\"}}"
+			]
 			icon: "minecraft:flowering_azalea"
 			id: "36DD50AE28ECF216"
 			quest_enhance_disable_scroll_paging: false
@@ -1362,36 +1367,6 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: 0.0d
-		}
-		{
-			description: [
-				"&e首先感谢您的游玩&r！"
-				""
-				"目前整合包还处于测试阶段阶段，虽然已经经过了数轮内部测试，但是仍然可能有许多的BUG或平衡性问题。"
-				"如果你遇到了问题，请通过QQ群/MCMOD/CurseForge/Github反馈！"
-				"如果你有任何的改进建议，请通过Github或QQ群反馈！"
-				""
-				"&e目前内容完成度（99%）：&r"
-				"·最终的天顶剑（完全毕业）还在制作中"
-				"·一些细节内容待调整"
-				"·暮色流程即将重做"
-				"·部分后期刀的合成材料需要调整，5把伪天顶中至少会有2把完全不需要发展任何的科技就可以制作。"
-			]
-			id: "0CD325E67D4FB42C"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "254A048012B2741F"
-				type: "xp"
-				xp: 77
-			}]
-			size: 2.0d
-			tasks: [{
-				id: "0634B66B3AE0B5BC"
-				type: "checkmark"
-			}]
-			title: "临时公告"
-			x: -4.0d
 			y: 0.0d
 		}
 		{

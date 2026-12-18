@@ -532,8 +532,8 @@
 				"·月球地表的陨石坑里有陨石矿，用熔炉烧成陨铁锭"
 				"·站在陨石矿上会着火"
 				""
-				"{\"text\":\"演示 · 在月面开采陨石矿\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:meteorite_ingot\"}}"
-				"{\"text\":\"实操 · 开采月面陨铁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:lunar_meteorite\"}}"
+				"{\"text\":\"思索指南 · 在月面开采陨石矿\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:meteorite_ingot\"}}"
+				"{\"text\":\"实操指南 · 开采月面陨铁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:lunar_meteorite\"}}"
 			]
 			hide_dependent_lines: true
 			id: "1F8AEE05DB050C58"

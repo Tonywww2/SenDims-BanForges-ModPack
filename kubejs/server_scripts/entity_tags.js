@@ -51,6 +51,7 @@ ServerEvents.tags("entity_type", event => {
         "confluence:wandering_eye_fish",
         "confluence:wyvern",
         "minecraft:zombie",
+        "confluence:slime_zombie",
         "minecraft:creeper",
         "ad_astra:sulfur_creeper",
         "minecraft:cave_spider",

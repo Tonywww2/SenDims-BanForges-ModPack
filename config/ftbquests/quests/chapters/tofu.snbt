@@ -34,7 +34,7 @@
 				""
 				"{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"
 				""
-				"{\"text\":\"演示 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
+				"{\"text\":\"思索指南 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "tofucraft:blocktofuishi"
@@ -124,8 +124,8 @@
 				""
 				"如果你找不到&b石豆腐块&r，可以将&b嫩豆腐块&r或者&b豆腐块&r放入&b加工台&r锻打。"
 				""
-				"{\"text\":\"演示 · 豆腐的两段锻打\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:blocktofuishi\"}}"
-				"{\"text\":\"实操 · 压制石豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tofu_stone\"}}"
+				"{\"text\":\"思索指南 · 豆腐的两段锻打\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:blocktofuishi\"}}"
+				"{\"text\":\"实操指南 · 压制石豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tofu_stone\"}}"
 			]
 			icon: "tofucraft:blocktofuishi"
 			id: "64402F8CC5046FCE"
@@ -195,8 +195,8 @@
 			description: [
 				"将&b石豆腐块&r放入&b加工台&r锻打。"
 				""
-				"{\"text\":\"演示 · 豆腐的两段锻打\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:blocktofuishi\"}}"
-				"{\"text\":\"实操 · 锻打钢豆腐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tofu_metal\"}}"
+				"{\"text\":\"思索指南 · 豆腐的两段锻打\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:blocktofuishi\"}}"
+				"{\"text\":\"实操指南 · 锻打钢豆腐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tofu_metal\"}}"
 			]
 			id: "3376AE50BC0EB9A5"
 			quest_enhance_disable_scroll_paging: false

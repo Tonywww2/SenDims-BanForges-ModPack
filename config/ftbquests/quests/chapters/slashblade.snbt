@@ -187,13 +187,14 @@
 				"&r&c没有马娘之魂为你提供行动力你将寸步难行！&r"
 				"这个任务的奖励包含一个基础的马娘之魂。"
 				""
-				"{\"text\":\"实操 · 行动力与恢复\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_stamina\"}}"
+				"{\"text\":\"实操指南 · 行动力与恢复\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_stamina\"}}"
 			]
 			icon: "umapyoi:large_energy_drink"
 			id: "2EA1B384A87A94DA"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
+					auto: "enabled"
 					id: "0050AA51A7CEE6E9"
 					item: {
 						Count: 1
@@ -248,8 +249,12 @@
 			size: 1.0d
 			subtitle: "重要"
 			tasks: [{
+				icon: "umapyoi:large_energy_drink"
 				id: "1AA47343764D4E7C"
-				type: "checkmark"
+				stat: "minecraft:play_time"
+				title: "自动完成"
+				type: "stat"
+				value: 1
 			}]
 			title: "行动力"
 			x: 2.5d
@@ -266,7 +271,7 @@
 				""
 				"在招架成功后，玩家会恢复大量的生命值，并且&b首领&r会进入硬直状态。&b首领&r在硬直期间受到的伤害&e大幅&r提升。"
 				""
-				"{\"text\":\"实操 · 识别首领的招架窗口\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_leader\"}}"
+				"{\"text\":\"实操指南 · 识别首领与招架\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_leader\"}}"
 			]
 			icon: "minecraft:zombie_head"
 			id: "57C686A75E491E21"
@@ -298,7 +303,7 @@
 				""
 				"在招架成功后，玩家会恢复大量的生命值，并且&b首领&r会进入硬直状态。&b首领&r在硬直期间受到的伤害&e大幅&r提升。"
 				""
-				"{\"text\":\"实操 · 练习招架\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_parry\"}}"
+				"{\"text\":\"实操指南 · 识别首领与招架\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_leader\"}}"
 			]
 			icon: {
 				Count: 1
@@ -330,7 +335,7 @@
 			description: [
 				"拔刀剑拥有一套类似于鬼泣的出招表，玩家可以通过操作打出不同的招式。"
 				""
-				"{\"text\":\"实操 · 剑技练习入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_moves\"}}"
+				"{\"text\":\"实操指南 · 剑技练习入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_moves\"}}"
 			]
 			icon: {
 				Count: 1
@@ -364,7 +369,7 @@
 				""
 				"如果当前拥有力量/饥饿等效果，或者通过其他方式进入强化状态，第4次攻击将会被强化为&e高伤害&r斩击，并且之后可以进行第5次攻击，进行三下&e高伤害&r的斩击。"
 				""
-				"{\"text\":\"实操 · 地面连击 A\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_combo_a\"}}"
+				"{\"text\":\"实操指南 · 地面连击 A\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_combo_a\"}}"
 			]
 			icon: {
 				Count: 1
@@ -392,7 +397,7 @@
 				""
 				"你可以通过在连击B的斩击中有节奏的输入攻击指令，提高连击B的斩击次数。"
 				""
-				"{\"text\":\"实操 · 地面连击 B\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_combo_b\"}}"
+				"{\"text\":\"实操指南 · 地面连击 B\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_combo_b\"}}"
 			]
 			icon: {
 				Count: 1
@@ -418,7 +423,7 @@
 				""
 				"连击C的只有一段攻击，造成两下&e高伤害&r的斩击。"
 				""
-				"{\"text\":\"实操 · 地面连击 C\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_combo_c\"}}"
+				"{\"text\":\"实操指南 · 地面连击 C\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_combo_c\"}}"
 			]
 			icon: {
 				Count: 1
@@ -451,7 +456,8 @@
 				"·后退+潜行+长按幻影剑：在锁定目标周围召唤幻影剑环，一定时间后飞入目标并穿透；"
 				"·潜行+后退，然后潜行+前进+长按幻影剑：在锁定目标头顶召唤五月雨幻影剑，如果没有锁定，则在前方召唤；"
 				""
-				"{\"text\":\"实操 · 特殊行动与幻影剑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_phantom\"}}"
+				"{\"text\":\"实操指南 · 特殊行动\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_phantom\"}}"
+				"{\"text\":\"实操指南 · 幻影剑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_summon\"}}"
 			]
 			icon: {
 				Count: 1
@@ -486,7 +492,7 @@
 				"·绝大多数的SE无法复制/转移；"
 				"·如果SE可以被复制，对着在&b刀挂台&r上的刀，左键敲击拥有[这把刀拥有的满级附魔（原版等级上限）]的&b耀魂结晶&r，复制SE；"
 				""
-				"{\"text\":\"实操 · SA 主动与 SE 被动\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_arts\"}}"
+				"{\"text\":\"实操指南 · SA 主动与 SE 被动\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_arts\"}}"
 			]
 			icon: "last_smith:sakura"
 			id: "6336CB1635142B6B"
@@ -506,7 +512,7 @@
 			description: [
 				"在研究台上不断研发图纸便能进一步合成拔刀剑。"
 				""
-				"{\"text\":\"实操 · 从木偶开始研究\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_research\"}}"
+				"{\"text\":\"实操指南 · 从木偶开始研究\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_research\"}}"
 			]
 			icon: {
 				Count: 1
@@ -726,7 +732,7 @@
 				""
 				"空坠斩：在空中时，潜行+后退+攻击，进行4次伤害不同的斩击。"
 				""
-				"{\"text\":\"实操 · 上斩、迅冲斩与空坠斩\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_special\"}}"
+				"{\"text\":\"实操指南 · 上斩、迅冲斩与空坠斩\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_special\"}}"
 			]
 			icon: {
 				Count: 1
@@ -762,7 +768,7 @@
 				"第1次攻击为两下&e中伤害&r的斩击。"
 				"第2次攻击为两下&e中伤害&r的斩击。"
 				""
-				"{\"text\":\"实操 · 空中连段 A 与 B\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_aerial\"}}"
+				"{\"text\":\"实操指南 · 空中连段 A 与 B\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_aerial\"}}"
 			]
 			icon: "minecraft:feather"
 			id: "40DA4195E4CAFAFC"
@@ -927,7 +933,7 @@
 				"到这里才是自定义刀剑的开始！"
 				"&7&m并非只有这一种获取方式&r"
 				""
-				"{\"text\":\"实操 · 折断银纸竹光\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:nameless\"}}"
+				"{\"text\":\"实操指南 · 折断银纸竹光\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:nameless\"}}"
 			]
 			id: "371880BF8A2A75FC"
 			quest_enhance_disable_scroll_paging: false
@@ -991,7 +997,7 @@
 				""
 				"&b提示：&r也可以使用两把封/印/妖刀（少部分的刀不行）合成无名，但是会清空数据。"
 				""
-				"{\"text\":\"实操 · 无名分支与数据保留\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:nameless_paths\"}}"
+				"{\"text\":\"实操指南 · 无名分支与数据保留\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:nameless_paths\"}}"
 			]
 			icon: {
 				Count: 1
@@ -1269,7 +1275,7 @@
 				""
 				"原版困难模式的50%怪物增伤已被移除。"
 				""
-				"{\"text\":\"实操 · 护甲、韧性与选招\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:armor_math\"}}"
+				"{\"text\":\"实操指南 · 护甲、韧性与选招\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:armor_math\"}}"
 			]
 			icon: {
 				Count: 1
@@ -1295,7 +1301,7 @@
 			description: [
 				"在铁砧上，可以将&a不同等级的耀魂&r敲入拔刀剑来提高&e锻造数&r，锻造越高武器伤害越高，每种耀魂的锻造上限也不同。"
 				""
-				"{\"text\":\"实操 · 铁砧精炼与锻造数\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:anvil_refine\"}}"
+				"{\"text\":\"实操指南 · 铁砧精炼与锻造数\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:anvil_refine\"}}"
 			]
 			icon: "slashblade:proudsoul_tiny"
 			id: "4D2B780AFDAB523E"
@@ -1528,8 +1534,8 @@
 				""
 				"注意：确保你使用的是耀魂宝珠，而不是耀魂铁锭"
 				""
-				"{\"text\":\"演示 · 在刀挂台复制 SA\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_sphere\"}}"
-				"{\"text\":\"实操 · 核对 SA 复制条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:copy_sa\"}}"
+				"{\"text\":\"思索指南 · 在刀挂台复制 SA\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_sphere\"}}"
+				"{\"text\":\"实操指南 · 核对 SA 复制条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:copy_sa\"}}"
 			]
 			icon: "slashblade:proudsoul_sphere"
 			id: "4110B5547F5D8BD8"
@@ -1570,8 +1576,8 @@
 				""
 				"注意：大多数的&bSE&r都无法被复制。"
 				""
-				"{\"text\":\"演示 · 在刀挂台复制 SE\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_crystal\"}}"
-				"{\"text\":\"实操 · 核对 SE 复制条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:copy_se\"}}"
+				"{\"text\":\"思索指南 · 在刀挂台复制 SE\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_crystal\"}}"
+				"{\"text\":\"实操指南 · 核对 SE 复制条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:copy_se\"}}"
 			]
 			icon: "slashblade:proudsoul_crystal"
 			id: "28AE103E3489DC0A"
@@ -1622,7 +1628,7 @@
 				""
 				"注意，只能制作&b剑技绝艺总纲&r已经吸收的&bSA&r。"
 				""
-				"{\"text\":\"实操 · 用绝艺总纲复制 SA\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:arts_manual\"}}"
+				"{\"text\":\"实操指南 · 用绝艺总纲复制 SA\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:arts_manual\"}}"
 			]
 			icon: {
 				Count: 1
@@ -2124,8 +2130,6 @@
 			description: [
 				"·在研究台研究&b泰拉刃&r得到，刀本身保留"
 				"·用来合成&b泰拉魔剑&r"
-				""
-				"{\"text\":\"实操 · 研究泰拉刃\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_blade_notes\"}}"
 			]
 			id: "5EE24DB22B000D74"
 			quest_enhance_disable_scroll_paging: false

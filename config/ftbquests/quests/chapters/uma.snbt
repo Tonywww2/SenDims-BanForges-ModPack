@@ -22,7 +22,7 @@
 				""
 				"简单来说，将马娘之魂培养到大约&bUD&r评级之后，同时如果技能组合适，继续培养马娘之魂的收益就会变的微乎其微。"
 				""
-				"{\"text\":\"实操 · 马娘之魂的成长路线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_intro\"}}"
+				"{\"text\":\"实操指南 · 马娘之魂的成长路线\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_intro\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "umapyoi:jewel"
@@ -72,8 +72,8 @@
 				""
 				"通过手持书 ，右键&a银色马娘召唤基座&r转变&e银色支援相册基座。&r"
 				""
-				"{\"text\":\"演示 · 银色基座与支援相册\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder umapyoi:silver_uma_pedestal\"}}"
-				"{\"text\":\"实操 · 使用银色召唤基座\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_summon\"}}"
+				"{\"text\":\"思索指南 · 银色基座与支援相册\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder umapyoi:silver_uma_pedestal\"}}"
+				"{\"text\":\"实操指南 · 使用银色召唤基座\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_summon\"}}"
 			]
 			id: "7D818AD425FC2A9D"
 			quest_enhance_disable_scroll_paging: false
@@ -116,8 +116,8 @@
 				""
 				"通过置入两个&a马娘的意志&r于两侧槽位，作为因子继承的“父辈”。"
 				""
-				"{\"text\":\"演示 · 激活马娘之魂与继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder umapyoi:three_goddess\"}}"
-				"{\"text\":\"实操 · 激活与因子继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_goddess\"}}"
+				"{\"text\":\"思索指南 · 激活马娘之魂与继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder umapyoi:three_goddess\"}}"
+				"{\"text\":\"实操指南 · 激活与因子继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_goddess\"}}"
 			]
 			id: "5F0A0C96A6AD7CF1"
 			quest_enhance_disable_scroll_paging: false
@@ -195,7 +195,7 @@
 				""
 				"训练的马娘之魂耐久度条降低至0时，无法再进行训练。"
 				""
-				"{\"text\":\"实操 · 使用训练设施\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_training\"}}"
+				"{\"text\":\"实操指南 · 使用训练设施\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_training\"}}"
 			]
 			id: "5F5FBCD93EB0B99C"
 			quest_enhance_disable_scroll_paging: false
@@ -219,7 +219,7 @@
 				""
 				"&7tip：本格化后的马娘之魂将无法再通过任何途径提升属性和学习技能！"
 				""
-				"{\"text\":\"实操 · 本格化前的最后检查\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_finalize\"}}"
+				"{\"text\":\"实操指南 · 本格化前的最后检查\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_finalize\"}}"
 			]
 			id: "3B260E8BEBD4BE0D"
 			quest_enhance_disable_scroll_paging: false
@@ -242,7 +242,7 @@
 			description: [
 				"放入马娘之魂和技能书，智力达标即可学会。"
 				""
-				"{\"text\":\"实操 · 学习马娘技能\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_skill\"}}"
+				"{\"text\":\"实操指南 · 学习马娘技能\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_skill\"}}"
 			]
 			id: "560791FD0B56E4DC"
 			quest_enhance_disable_scroll_paging: false
@@ -358,7 +358,7 @@
 				"技能书能让马娘之魂在技能学习台中学习不同技能。"
 				"训练书能在使用后增加马娘之魂的属性。"
 				""
-				"{\"text\":\"实操 · 区分技能书与训练书\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_books\"}}"
+				"{\"text\":\"实操指南 · 区分技能书与训练书\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_books\"}}"
 			]
 			id: "318497B5AECDACE3"
 			quest_enhance_disable_scroll_paging: false
@@ -505,7 +505,7 @@
 				""
 				"其他的的因子也很重要，这些便自行摸索吧。"
 				""
-				"{\"text\":\"实操 · 因子拆解与体质\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_factors\"}}"
+				"{\"text\":\"实操指南 · 因子拆解与体质\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_factors\"}}"
 			]
 			id: "124327202B8781FC"
 			quest_enhance_disable_scroll_paging: false
