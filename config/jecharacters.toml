@@ -1,7 +1,7 @@
 
 [General]
 	#Keyboard for the checker to use
-	#Allowed Values: QUANPIN, DAQIAN, XIAOHE, ZIRANMA, SOUGOU, GUOBIAO, MICROSOFT, PINYINPP, ZIGUANG
+	#Allowed Values: QUANPIN, DAQIAN, XIAOHE, ZIRANMA, SOUGOU, GUOBIAO, MICROSOFT, PINYINPP, ZIGUANG, ABC
 	enumKeyboard = "QUANPIN"
 	#Set to true to enable fuzzy spelling zh <=> z
 	enableFZh2z = true
@@ -25,4 +25,35 @@
 [Utilities]
 	#Set true to print verbose debug message
 	enableVerbose = false
+
+[ExtendedFuzzy]
+	#Set to true to enable extended fuzzy spelling l <=> n
+	enableFL2n = false
+	#Set to true to enable extended fuzzy spelling f <=> h
+	enableFF2h = false
+	#Set to true to enable extended fuzzy spelling r <=> l
+	enableFR2l = false
+	#Set to true to enable extended fuzzy spelling k <=> g
+	enableFK2g = false
+	#Set to true to enable extended fuzzy spelling iang <=> ian
+	enableFIang2ian = false
+	#Set to true to enable extended fuzzy spelling uang <=> uan
+	enableFUang2uan = false
+	#Polyphone matching policy: ANY or PRECISE
+	#Allowed Values: ANY, PRECISE
+	polyphoneMode = "ANY"
+
+[Shuangpin]
+	#Set to true to use a custom Shuangpin layout defined in jecharacters-shuangpin.json
+	useCustomShuangpin = false
+	#Active custom Shuangpin layout ID from jecharacters-shuangpin.json
+	activeCustomShuangpinId = ""
+
+[Ui]
+	#OreUI theme identifier: ore-dark or ore-light
+	themeId = "ore-dark"
+	#Disable smooth UI animations for reduced motion
+	reducedMotion = false
+	#Play UI feedback sounds in the JECH config screen
+	soundEnabled = true
 

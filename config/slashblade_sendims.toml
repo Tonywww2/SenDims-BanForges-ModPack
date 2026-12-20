@@ -80,6 +80,11 @@
 		integratedDynamicsCableOverlay = true
 		#Render players in the shader shadow pass while Yes Steve Model is installed. False skips them there; without YSM or a shader pack nothing changes.
 		ysmPlayerShadows = false
+		#Keep full shadows within this many blocks. Selected distant models cast lower-detail shadows. Zero keeps full detail everywhere.
+		#Range: 0 ~ 256
+		fullShadowRadius = 16
+		#Limit the world map write budget on shadow update frames. Large map changes can take longer to appear.
+		xaeroShadowBudget = true
 
 	[performance.hud]
 		#Batch UIQuest background slices; preserve the original stepped gradient and text/item ordering.

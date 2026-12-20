@@ -1300,7 +1300,7 @@
 		}
 		{
 			dependencies: [
-				"034D47E905861E48"
+				"0B0F1D8BE89F8980"
 				"3C1CB82ADF4FBBC1"
 			]
 			description: [
@@ -1311,7 +1311,7 @@
 				""
 				"仪式只能在&b终焉城堡顶端的中央平台&r上举行；平台附近已经有暮刃守卫时，无法再次召唤。"
 				""
-				"[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
+				"[ \"搭建方式见\", { \"text\": \"花园火石中的结构召唤仪式\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0B0F1D8BE89F8980\" } }, \"。\" ]"
 				""
 				"{\"text\":\"思索指南 · 暮刃守卫的三层仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:finale_sigil\"}}"
 			]

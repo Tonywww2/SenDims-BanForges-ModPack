@@ -142,6 +142,18 @@ def validate_new(items, mc, forge):
                 print("需从 CurseForge 手动获取", url, flush=True)
 
 
+def can_bundle_unmatched(item, profile):
+    # Only explicitly permitted, single-ID mods from the instance's mods folder.
+    ids = item["ids"]
+    return (item.get("origin") == "client" and len(ids) == 1
+            and ids[0] in profile.get("bundle_if_unmatched", ()))
+
+
+def bundle_warning(item):
+    return (f'{item["file"]}：未找到与本地 JAR 完全匹配的 CurseForge 文件，'
+            '已直接内附到 mods。若已上传，请联网重新打包；内附发布仍需平台审核。')
+
+
 def resolve(mods, manifest, profile, offline, refresh, *, shared=None, client=False):
     mc, forge = manifest["minecraft"], manifest["forge"]
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -179,6 +191,9 @@ def resolve(mods, manifest, profile, offline, refresh, *, shared=None, client=Fa
         if key in fresh:
             m.update(fresh[key])
             new.append(m)
+        elif "mode" not in m and can_bundle_unmatched(m, profile):
+            m.update(mode="bundled", bundled_unmatched=True, note=bundle_warning(m))
+            print("警告  " + m["note"], flush=True)
         elif "mode" not in m:
             m["mode"] = "pending"
             m["note"] = next((profile["pending_notes"][mid] for mid in m["ids"]
@@ -199,7 +214,8 @@ def resolve(mods, manifest, profile, offline, refresh, *, shared=None, client=Fa
     records = {m["sha256"]: m for m in matched}
     if shared is not None:
         shared.update(records)
-        shared.update({m["sha256"]: m for m in items if m["mode"] == "pending"})
+        # Share negative results in this run only. An upload may match on the next run.
+        shared.update({m["sha256"]: m for m in items if m["mode"] == "pending" or m.get("bundled_unmatched")})
     if not offline and query:
         for key in query:
             cache.pop(key, None)

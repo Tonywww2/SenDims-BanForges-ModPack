@@ -6,68 +6,6 @@
 	group: "70C8850B64AECE42"
 	icon: "minecraft:barrel"
 	id: "6E8533DE5023FA36"
-	images: [
-		{
-			dependency: "26B66FFB1E5C691C"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 5.0d
-			y: 1.5d
-		}
-		{
-			dependency: "26B66FFB1E5C691C"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 5.0d
-			y: -1.0d
-		}
-		{
-			dependency: "26B66FFB1E5C691C"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 7.5d
-			y: 1.5d
-		}
-		{
-			dependency: "6130B752208314B7"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 1.0d
-			x: 9.0d
-			y: 5.0d
-		}
-		{
-			dependency: "6130B752208314B7"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 1.0d
-			x: 1.5d
-			y: 12.5d
-		}
-		{
-			dependency: "26B66FFB1E5C691C"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 5.0d
-			y: -6.0d
-		}
-	]
 	order_index: 1
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -100,6 +38,12 @@
 	quests: [
 		{
 			dependencies: ["5748351A76910019"]
+			description: [
+				"打开背包，悬停在物品上使用「搜索附近容器」按键，可以定位存有同类物品的箱子。"
+				""
+				"{\"text\":\"实操指南 · 搜索附近容器\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:find_items\"}}"
+				"{\"text\":\"实操指南 · 用 JEI 从附近容器取料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_nearby\"}}"
+			]
 			hide_dependent_lines: true
 			icon: "minecraft:chest"
 			id: "26B66FFB1E5C691C"
@@ -462,14 +406,27 @@
 		}
 		{
 			dependencies: ["1A673E1DCFA4F798"]
+			description: [
+				"用线缆连接 ME 设备并供电。石英纤维只传输能量，不能传输物品数据。"
+				""
+				"{\"text\":\"思索指南 · 搭建最小 ME 仓储网络\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ae2:storage_bus\"}}"
+				"{\"text\":\"实操指南 · 验证 ME 网络读写\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:ae_access\"}}"
+			]
 			id: "5CD1E75078A2B2D3"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 8
-				id: "1DC2872DF151B98C"
-				item: "ae2:certus_quartz_crystal"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "1DC2872DF151B98C"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "34D353261F1500DD"
+					item: "ae2:certus_quartz_wrench"
+					type: "item"
+				}
+			]
 			subtitle: "基础的合成材料"
 			tasks: [{
 				id: "3270B85C9EBF67D7"
@@ -1071,7 +1028,7 @@
 			description: [
 				"&m它不是经验泵+高炉+喂食机+工作台+灵魂瓶+抽屉&r"
 				""
-				"使用红石火把和木桶合成。"
+				"用 1 个普通木桶和 1 个&b拉杆&r无序合成。"
 				""
 				"可以使用铜、铁、金、钻石等材料升级。"
 				""
@@ -1112,7 +1069,7 @@
 			description: [
 				"&m它不是经验泵+高炉+喂食机+工作台+灵魂瓶+抽屉&r"
 				""
-				"使用红石火把和箱子合成。"
+				"用 1 个普通箱子和 1 个&b拉杆&r无序合成。"
 				""
 				"可以使用铜、铁、金、钻石等材料升级。"
 				""
@@ -1187,45 +1144,6 @@
 				type: "item"
 			}]
 			x: 2.5d
-			y: 5.0d
-		}
-		{
-			dependencies: ["5CD1E75078A2B2D3"]
-			description: [
-				""
-				"{image:sdbf:textures/gui/ae_simple.png width:199 height:110 align:center fit:true}"
-				"任何靠在一起的、通过线缆连接的AE设备都可以算在一个AE网络内。"
-				"&7&m除了使用石英纤维连接的，它只能传输AE能量。&r&r"
-				"同一个网络内的设备可以共享能量，也可以在后续进行一些更高级的管理。"
-				""
-				"制作一个最简单的&b管理仓库的AE网络&r只需要三个部分："
-				""
-				"&a能源：&r最简易的能量来源是水晶共振发电机。"
-				"如果还需要额外的能量，则可以使用能源接收器将外部的FE能量加入AE网络之中。"
-				""
-				"&b存储：&r使用ME存储总线将外部的存储设备（箱子、木桶、抽屉管理器、存储控制器等）接入网络，是最快捷的向AE网络添加存储的方法。"
-				"如果希望更好的性能和拓展性，更建议使用驱动器和磁盘的组合。"
-				""
-				"&e终端：&rME终端是最基础的访问终端，玩家可以从中访问AE网络中的存储内容。"
-				"ME合成终端还拥有一个工作台，可以帮助你更快捷的合成。"
-				""
-				"{\"text\":\"思索指南 · 搭建最小 ME 仓储网络\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ae2:storage_bus\"}}"
-				"{\"text\":\"实操指南 · 验证 ME 网络读写\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:ae_access\"}}"
-			]
-			icon: "botania:cosmetic_questgiver_mark"
-			id: "566E7823AD05EC32"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "34D353261F1500DD"
-				item: "ae2:certus_quartz_wrench"
-				type: "item"
-			}]
-			tasks: [{
-				id: "109404728F7C9216"
-				type: "checkmark"
-			}]
-			title: "基础的AE网络"
-			x: 10.0d
 			y: 5.0d
 		}
 	]

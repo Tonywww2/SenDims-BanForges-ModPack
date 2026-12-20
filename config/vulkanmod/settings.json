@@ -1,0 +1,20 @@
+{
+  "videoMode": {
+    "width": -1,
+    "height": -1,
+    "bitDepth": -1,
+    "refreshRate": -1
+  },
+  "windowMode": 0,
+  "advCulling": 2,
+  "indirectDraw": true,
+  "uniqueOpaqueLayer": true,
+  "entityCulling": true,
+  "device": -1,
+  "ambientOcclusion": 1,
+  "frameQueueSize": 2,
+  "builderThreads": 0,
+  "backFaceCulling": true,
+  "textureAnimations": true,
+  "embeddiumSettingsImported": true
+}

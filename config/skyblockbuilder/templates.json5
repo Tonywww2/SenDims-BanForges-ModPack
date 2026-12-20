@@ -2,7 +2,8 @@
   // The default offset from 0, 0 to generate the islands
   // Can be used to generate them in the middle of .mca files
   // This applies on top of the "offset" defined in each template
-  "defaultOffset": 128,
+  // Template offsets below already center the occupied blocks in a 512 x 512 region.
+  "defaultOffset": 0,
   
   // The template which will be used for spawn only
   // Example: 
@@ -29,7 +30,7 @@
     "classic_moss": {
       "north": [],
       "east": [
-        [ 2, 6, 2 ]
+        [ 4, 9, 4 ]
       ],
       "south": [],
       "west": []
@@ -38,7 +39,7 @@
       "north": [],
       "east": [],
       "south": [
-        [ 2, 1, 2 ]
+        [ 9, 5, 5 ]
       ],
       "west": []
     },
@@ -48,6 +49,14 @@
       "south": [
         [ 2, 1, 2 ]
       ],
+      "west": []
+    },
+    "cloud_haven": {
+      "north": [
+        [ 16, 7, 34 ]
+      ],
+      "east": [],
+      "south": [],
       "west": []
     }
   },
@@ -75,23 +84,38 @@
   "templates": [
     {
       "name": "spawn_island",
+      "desc": "默认空岛 · 乱石环抱着苔地与水池。起步补给充足，适合初次游玩。",
       "file": "spawn_island.snbt",
+      "offset": [ 229, 0, 234 ],
       "spawns": "spawn"
     },
     {
       "name": "classic_moss",
+      "desc": "经典苔藓岛 · 一汪清水，几捆干草。从覆满苔藓的崖边搭出第一座桥。",
       "file": "classic_moss.nbt",
+      "offset": [ 247, 0, 249 ],
       "spawns": "classic_moss"
     },
     {
       "name": "small_flat",
+      "desc": "小型平地岛 · 方正的石台上只留一小片绿意。无需整地，开局就能规划产线。",
       "file": "small_flat.nbt",
+      "offset": [ 247, 0, 247 ],
       "spawns": "small_flat"
     },
     {
       "name": "otto",
+      "desc": "OTTO 空岛 · 自带熔炉与铁砧。选用此岛或加入其队伍后，本存档的部分成就将永久禁用。",
       "file": "otto.nbt",
+      "offset": [ 240, 0, 240 ],
       "spawns": "otto"
+    },
+    {
+      "name": "cloud_haven",
+      "desc": "云栖花庭 · 樱树、叠瀑与临风茶亭。岛上建材充足，箱内补给较少。",
+      "file": "cloud_haven.nbt",
+      "offset": [ 232, 0, 233 ],
+      "spawns": "cloud_haven"
     }
   ]
 }

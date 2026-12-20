@@ -6,98 +6,6 @@
 	group: "49FC4157519361C1"
 	icon: "minecraft:deepslate"
 	id: "3D1F39AAD8A724BA"
-	images: [
-		{
-			dependency: "59C711671F81AB45"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 21.0d
-			y: -1.5d
-		}
-		{
-			dependency: "6AE2EFEC0F3BE4BE"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 21.0d
-			y: -7.5d
-		}
-		{
-			dependency: "5CCEAB83DF5ACE81"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 24.0d
-			y: -10.5d
-		}
-		{
-			dependency: "4A7A22C5F8893EB8"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 27.0d
-			y: -13.5d
-		}
-		{
-			dependency: "2EADF063117EE157"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 18.0d
-			y: 1.5d
-		}
-		{
-			dependency: "2EADF063117EE157"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 21.0d
-			y: 2.0d
-		}
-		{
-			dependency: "2EADF063117EE157"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 12.0d
-			y: 17.0d
-		}
-		{
-			dependency: "2EADF063117EE157"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 12.0d
-			y: 20.0d
-		}
-		{
-			dependency: "2EADF063117EE157"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 12.0d
-			y: 10.5d
-		}
-	]
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -110,7 +18,7 @@
 		}
 		{
 			id: "48E82D2A6108C479"
-			linked_quest: "71F1943E6E3FCA17"
+			linked_quest: "52726CE2A2740BF7"
 			shape: "hexagon"
 			x: -3.0d
 			y: 0.0d
@@ -419,39 +327,6 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
-			description: [
-				"深境的第一层是一套复杂的洞穴系统："
-				"·上层：高密度的岩石层，夹杂着一部分小型洞穴，安全又贫瘠。&m除了...&r；"
-				"·中层：更加多样化的岩石层，拥有着大量的大型洞穴，各种前文明的结构，以及一些在此定居的主世界土著，充满着冒险与机遇；"
-				"·下层：在最底层，洞穴......；"
-				""
-				"·由于深境一层是一个地底世界，长距离的远征并不容易。使用传送设备记录坐标点，然后分批次探索会是更好的选择。"
-				""
-				"·不同的生物群系拥有不同的矿物分布，例如彩陶洞穴内可以找到大量的黄金。"
-				""
-				"{\"text\":\"实操指南 · 深境一层的分层探索\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_survey\"}}"
-			]
-			hide_dependent_lines: true
-			icon: "botania:cosmetic_questgiver_mark"
-			id: "2EADF063117EE157"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "5306C5B3F1075E96"
-				item: "minecraft:map"
-				type: "item"
-			}]
-			subtitle: "信息"
-			tasks: [{
-				id: "7C2857CCF82C28A2"
-				type: "checkmark"
-			}]
-			title: "深境一层的结构"
-			x: 3.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2EADF063117EE157"]
 			description: ["先驱者可以使用钻石激活"]
 			id: "6005126CA254EC52"
 			quest_enhance_disable_scroll_paging: false
@@ -479,31 +354,6 @@
 		{
 			dependencies: ["5BB642BD0BE40541"]
 			description: [
-				"结构羽毛笔是一种十分实用的道具，它可以帮助你快速定位到一些关键的建筑。"
-				""
-				""
-				"{\"text\":\"实操指南 · 使用结构羽毛笔\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:structure_quill\"}}"
-			]
-			icon: "slashblade_sendims:structure_quill"
-			id: "64D03E66319AF253"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "02CCC020BB630410"
-				item: "minecraft:map"
-				type: "item"
-			}]
-			tasks: [{
-				id: "30945BE4A7EAAD44"
-				type: "checkmark"
-			}]
-			title: "结构羽毛笔"
-			x: 6.0d
-			y: 15.0d
-		}
-		{
-			dependencies: ["64D03E66319AF253"]
-			description: [
 				"可以制作泥砖村庄的结构羽毛笔。"
 				""
 				"&c注意：&r两种村庄的生成范围不同，如果你发现一种太远了，可以尝试制作另一种村庄的结构羽毛笔。"
@@ -526,7 +376,7 @@
 			y: 21.0d
 		}
 		{
-			dependencies: ["64D03E66319AF253"]
+			dependencies: ["5BB642BD0BE40541"]
 			description: [
 				"可以制作石头村庄的结构羽毛笔。"
 				""
@@ -602,12 +452,16 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["71F1943E6E3FCA17"]
+			dependencies: ["52726CE2A2740BF7"]
 			description: [
 				"使用&6裂纹砖块&r建造3x3平台，在中心放置&6红砖块&r"
 				"使用&6深渊证章&r右键&6红砖块&r激活传送"
 				""
+				"深境一层的不同地层分布着不同矿物。准备远征时，可用&b结构羽毛笔&r定位目标建筑。"
+				""
 				"{\"text\":\"思索指南 · 前往深境一层\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder biomemakeover:cracked_bricks\"}}"
+				"{\"text\":\"实操指南 · 深境一层的分层探索\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_survey\"}}"
+				"{\"text\":\"实操指南 · 使用结构羽毛笔\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:structure_quill\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "minecraft:deepslate"
@@ -629,6 +483,18 @@
 				{
 					id: "011B4DF5C884D3F2"
 					item: "rodofdiscord:chaos_rod_1500"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5306C5B3F1075E96"
+					item: "minecraft:map"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "02CCC020BB630410"
+					item: "minecraft:map"
 					type: "item"
 				}
 			]
@@ -755,7 +621,7 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["64D03E66319AF253"]
+			dependencies: ["5BB642BD0BE40541"]
 			dependency_requirement: "one_completed"
 			description: ["可以制作瘟疫疯人院的结构羽毛笔。"]
 			id: "219853BE75550919"
@@ -873,7 +739,7 @@
 		{
 			dependencies: [
 				"1DE54DDD04540738"
-				"2EADF063117EE157"
+				"5BB642BD0BE40541"
 			]
 			id: "4F316EFF191CEBF5"
 			quest_enhance_disable_scroll_paging: false

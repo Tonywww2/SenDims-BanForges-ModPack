@@ -135,6 +135,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(1, () => {
         .addTexture("obsidian").addTexture("grainy").addTexture("crude").addTexture("default")
         .setTagMaterial('forge:obsidian')
         .setRequiredTool("hammer_dig", 3)
+        .addEffects("sdbf_enderference", 1)
         .addImprovements("arrested", 0)
         .setFeatures(["crying"])
         .build();

@@ -31,6 +31,10 @@
     {
         "tag": "forge:obsidian"
     },
+    "effects":
+    {
+        "sdbf_enderference": 1
+    },
     "improvements":
     {
         "arrested": 0

@@ -6,127 +6,6 @@
 	group: "6900D4BA6E5FB142"
 	icon: "minecraft:flowering_azalea"
 	id: "4A8CA01794599D76"
-	images: [
-		{
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 2.0d
-			x: 3.0d
-			y: -0.5d
-		}
-		{
-			dependency: "5748351A76910019"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 2.0d
-			x: 11.0d
-			y: -0.5d
-		}
-		{
-			dependency: "02003846DA642A0D"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 2.0d
-			x: 15.0d
-			y: -0.5d
-		}
-		{
-			dependency: "5748351A76910019"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: -90.0d
-			width: 1.0d
-			x: 6.0d
-			y: -3.0d
-		}
-		{
-			dependency: "5748351A76910019"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: -90.0d
-			width: 1.0d
-			x: 6.0d
-			y: -5.0d
-		}
-		{
-			dependency: "5748351A76910019"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: -90.0d
-			width: 1.0d
-			x: 6.0d
-			y: -7.0d
-		}
-		{
-			dependency: "5748351A76910019"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 1.0d
-			x: 9.0d
-			y: -6.0d
-		}
-		{
-			dependency: "13B6F6AC7608F794"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 1.0d
-			x: 21.0d
-			y: -0.5d
-		}
-		{
-			dependency: "13B6F6AC7608F794"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 1.0d
-			x: 25.0d
-			y: -0.5d
-		}
-		{
-			dependency: "6140B0BCEB7F9D64"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 1.0d
-			x: 27.0d
-			y: -0.5d
-		}
-		{
-			dependency: "52726CE2A2740BF7"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 0.0d
-			width: 1.0d
-			x: 31.0d
-			y: -0.5d
-		}
-		{
-			dependency: "52726CE2A2740BF7"
-			height: 0.5d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: -90.0d
-			width: 1.0d
-			x: 30.0d
-			y: -1.0d
-		}
-	]
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -147,13 +26,6 @@
 			id: "37F9308A7B690DE9"
 			linked_quest: "765A0F0A66F45570"
 			x: 26.0d
-			y: 0.0d
-		}
-		{
-			id: "4413A8820A84AB93"
-			linked_quest: "71F1943E6E3FCA17"
-			shape: "diamond"
-			x: 30.0d
 			y: 0.0d
 		}
 		{
@@ -178,12 +50,6 @@
 			size: 1.5d
 			x: 24.0d
 			y: 0.0d
-		}
-		{
-			id: "79C94B16167111AE"
-			linked_quest: "222077D4E6F647A3"
-			x: 2.0d
-			y: -4.0d
 		}
 		{
 			id: "0C4CCBAE17D0696D"
@@ -216,13 +82,6 @@
 			linked_quest: "1379B8D98C84F257"
 			x: 14.0d
 			y: -4.0d
-		}
-		{
-			id: "3123289EAAB1F36F"
-			linked_quest: "3EDB392D42EA5AF0"
-			shape: "diamond"
-			x: 6.0d
-			y: -8.0d
 		}
 		{
 			id: "4F16C21D034E197B"
@@ -499,15 +358,38 @@
 				"&8迈入深境...&r"
 				"&8迈入深境...&r"
 				"&0迈入深境......&r"
+				""
+				"&d深境证章&r也是可强化的饰品。打开「战斗辅助」查看各阶生命、伤害强化和突破材料。"
+				""
+				"{\"text\":\"实操指南 · 深境证章的两种用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_basics\"}}"
+				"{\"text\":\"实操指南 · 填充与突破深境证章\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_upgrade\"}}"
 			]
 			id: "52726CE2A2740BF7"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2CC03E7E229C6BE2"
-				table_id: 2163174655912441002L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2CC03E7E229C6BE2"
+					table_id: 2163174655912441002L
+					type: "choice"
+				}
+				{
+					id: "15DE28F6E035F007"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "397CB66B2E8FE251"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "346A4919C5BB4841"
+					table_id: 7269548285138339695L
+					type: "choice"
+				}
+			]
 			shape: "diamond"
 			subtitle: "重要|深境"
 			tasks: [{
@@ -530,6 +412,12 @@
 				"围绕不同的构筑，你打开了第一扇传送门"
 				""
 				"怎么出发？&b后续的任务&r和&b世界索引&r会给予你答案"
+				""
+				"&b结构召唤仪式&r按层搭建。先查看通用模板，再按目标任务的 A、B、C 材料和激活物品替换。传送门平台与返程平台的搭法见下方思索。"
+				""
+				"{\"text\":\"思索指南 · 搭建结构召唤仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether_redux:golden_swet_ball\"}}"
+				"{\"text\":\"思索指南 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
+				"{\"text\":\"思索指南 · 使用返回仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:crying_obsidian\"}}"
 			]
 			icon: "kubejs:garden_lighter"
 			id: "0B0F1D8BE89F8980"
@@ -595,6 +483,18 @@
 					item: "minecraft:stick"
 					type: "item"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2E7747E71CC14DC1"
+					table_id: 2163174655912441002L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D6585D9C8DC3764"
+					table_id: 2163174655912441002L
+					type: "choice"
+				}
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -653,7 +553,7 @@
 			description: [
 				"·进入主世界时出现在附近"
 				"·右键对话"
-				"·住所的要求见「泰拉指南」"
+				"·住所要求见「起始空岛 → 泰拉指南 → NPC 与住房」"
 				""
 				"{\"text\":\"思索指南 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
 				"{\"text\":\"实操指南 · 找到向导\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_guide\"}}"
@@ -710,104 +610,6 @@
 			}]
 			x: 14.0d
 			y: 2.0d
-		}
-		{
-			dependencies: ["0B0F1D8BE89F8980"]
-			description: [
-				"将一些方块组合摆成一种&b特殊的结构&r，并使用一些&b特殊的物品激活&r，可以产生不同的奇妙效果......"
-				"这个过程被称作&b结构召唤仪式&r。"
-				""
-				"&b通用结构&r（从下往上）："
-				"第一层"
-				"CAC"
-				"AAA"
-				"CAC"
-				""
-				"第二层"
-				" A 空 A"
-				"空 B 空 "
-				" A 空 A"
-				""
-				"第三层"
-				"空 A 空"
-				" A  A  A"
-				"空 A 空 "
-				""
-				"&b传送门结构&r（从下往上）："
-				"第一层"
-				"空空空"
-				"空空空"
-				"空空空"
-				""
-				"第二层"
-				"空空空 "
-				"空 B 空 "
-				"空空空"
-				""
-				"第三层"
-				" A  A  A"
-				" A  A  A"
-				" A  A  A "
-				""
-				""
-				"最后使用指定的物品点击第二层的\"B\"。"
-				"潜行时空手或手持激活物右键\"B\"可以预览整座结构；摆错时会在原位标出缺少的方块。"
-				""
-				"{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"
-				""
-				"{\"text\":\"思索指南 · 搭建结构召唤仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether_redux:golden_swet_ball\"}}"
-				"{\"text\":\"思索指南 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
-			]
-			hide_dependent_lines: true
-			icon: "ae2:fluix_pearl"
-			id: "034D47E905861E48"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2E7747E71CC14DC1"
-				table_id: 2163174655912441002L
-				type: "choice"
-			}]
-			shape: "diamond"
-			size: 1.0d
-			subtitle: "重要"
-			tasks: [{
-				id: "2377C119A89E61F6"
-				type: "checkmark"
-			}]
-			title: "结构召唤仪式"
-			x: 22.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["034D47E905861E48"]
-			description: [
-				"返回仪式会在传送门仪式的目的地生成。"
-				""
-				"它是由&6黑曜石&r建造的3x3平台，中心为&6哭泣的黑曜石&r"
-				""
-				"使用&6木棍&r右键&6哭泣的黑曜石&r激活传送"
-				""
-				"{\"text\":\"思索指南 · 使用返回仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:crying_obsidian\"}}"
-			]
-			icon: "minecraft:grass_block"
-			id: "0191BEFB99BFD5D5"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "3D6585D9C8DC3764"
-				table_id: 2163174655912441002L
-				type: "choice"
-			}]
-			shape: "diamond"
-			size: 1.0d
-			tasks: [{
-				id: "5B3AB99A64A876F0"
-				type: "checkmark"
-			}]
-			title: "返回仪式"
-			x: 22.0d
-			y: -2.0d
 		}
 		{
 			dependencies: ["73531FB69122489F"]
@@ -1034,36 +836,6 @@
 		{
 			dependencies: ["52726CE2A2740BF7"]
 			description: [
-				"TL;DR"
-				""
-				"&b深境证章&r除了用于进入深境一层以外，还是本整合包&b最为重要的饰品&r。"
-				""
-				"通过持续的使用材料强化它，可以为你提供&a巨额的基础生命值&r与大量的拔刀剑增伤。"
-				""
-				"如果你发现怪物的伤害过高了，&a请优先强化深境证章&r。"
-				""
-				"{\"text\":\"实操指南 · 深境证章的两种用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_basics\"}}"
-			]
-			icon: "botania:cosmetic_questgiver_mark"
-			id: "3CE4450A5B3933BB"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "15DE28F6E035F007"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "diamond"
-			tasks: [{
-				id: "5A8937EB42D47311"
-				type: "checkmark"
-			}]
-			title: "深境证章省流"
-			x: 28.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["71F1943E6E3FCA17"]
-			description: [
 				"对于前期来说，提升战斗力的方式有以下途径（高到低排列）："
 				"·强化&b深境证章&r的生命值：提供大量&b生命值&r"
 				"·使用高级材料替换&bTetra护甲&r的部件：提供大量&b护甲值&r"
@@ -1091,28 +863,6 @@
 			}]
 			title: "战斗力提升的方式"
 			x: 30.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["62C0631125654B3D"]
-			description: [
-				"对一个物品按&bR键&r，可以查看它的制作配方/来源。"
-				""
-				"对一个物品按&bU键&r，可以查看它作为合成原料的成品/用途。"
-				""
-				"大多数物品通常有&b多种来源/用途&r，可以在&b顶部的标签页&r切换配方类型显示。"
-				""
-				"{\"text\":\"实操指南 · 用 JEI 查看配方和用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
-			]
-			icon: "botania:cosmetic_questgiver_mark"
-			id: "0A8EC9EE7934E1C0"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0029C2D3937207AD"
-				type: "checkmark"
-			}]
-			title: "JEI的简单说明"
-			x: 0.0d
 			y: -2.0d
 		}
 		{
@@ -1151,6 +901,8 @@
 				"&b六边形&r：阶段性任务，能够开启某个新的阶段，解锁新的章节、功能等内容。"
 				""
 				"&e感叹号图标&r：信息任务，通常包含重要的信息，建议仔细阅读。"
+				""
+				"{\"text\":\"实操指南 · 用 JEI 查看配方和用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "1A6C2C2203C27C5F"
@@ -1223,26 +975,9 @@
 		}
 		{
 			description: [
-				"在背包内对着一种物品按y键时，会搜索玩家周围一定范围内的容器，然后将存在这种物品的容器标记。"
-				""
-				""
-				"{quest_enhance_gif:quest_enhance:textures/ftb/y_search.gif}"
-				""
-				"{\"text\":\"实操指南 · 搜索附近容器\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:find_items\"}}"
+				"记得先拿好箱子里面的锤子吧"
+				"开局会自动发放&b基础马娘之魂&r。将它装备到马娘之魂栏位，即可使用行动力。"
 			]
-			icon: "botania:cosmetic_questgiver_mark"
-			id: "5AE24126BBBEAC66"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "799CD25379BFFFAF"
-				type: "checkmark"
-			}]
-			title: "搜索附近容器的物品"
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			description: ["记得先拿好箱子里面的锤子吧"]
 			hide_dependent_lines: true
 			icon: "minecraft:moss_block"
 			id: "62C0631125654B3D"
@@ -1284,6 +1019,51 @@
 					auto: "enabled"
 					id: "5B947C964456823F"
 					item: "kubejs:difficulty_selector"
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "0050AA51A7CEE6E9"
+					item: {
+						Count: 1
+						id: "umapyoi:uma_soul"
+						tag: {
+							actionPoint: 4672
+							extraProperty: [I;
+								0
+								4
+								5
+								3400
+							]
+							growth: "retired"
+							maxProperty: [I;
+								18
+								18
+								18
+								18
+								18
+							]
+							motivation: "perfect"
+							name: "umapyoi:happy_meek"
+							property: [I;
+								4
+								1
+								1
+								1
+								6
+							]
+							propertyRate: [I;
+								6
+								6
+								6
+								6
+								6
+							]
+							ranking: "sr"
+							resultRanking: 4
+							skills: ["umapyoi:top_umamusme"]
+						}
+					}
 					type: "item"
 				}
 			]
@@ -1441,6 +1221,80 @@
 			}]
 			x: 6.0d
 			y: 6.0d
+		}
+		{
+			description: [
+				"泰拉城镇是一条可选支线。与向导交谈，为居民建造空房，再尝试交易、提炼、微光嬗变或钓鱼。"
+				"城镇居民的入住条件见「NPC 与住房」，渔夫委托见「钓鱼」。"
+				""
+				"{\"text\":\"思索指南 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"实操指南 · 泰拉城镇入门\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_intro\"}}"
+				"{\"text\":\"实操指南 · 钱币换算与用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_coins\"}}"
+				"{\"text\":\"思索指南 · 向提炼机投料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:extractinator\"}}"
+			]
+			icon: "confluence:guide_spawn_egg"
+			id: "4BD7697D6D72D38E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "52B60FB935414D49"
+				type: "checkmark"
+			}]
+			title: "泰拉指南"
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4BD7697D6D72D38E"]
+			description: [
+				"·NPC 要有空房才会搬来"
+				"·房屋要封闭，不能太小也不能太大（至少 3×3）"
+				"·要有椅子或床、桌子或工作台，光线足够亮"
+				"·满足条件的 NPC 会陆续入住"
+				""
+				"{\"text\":\"思索指南 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"
+				"{\"text\":\"实操指南 · 检查 NPC 住房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:vacant_room\"}}"
+				"{\"text\":\"实操指南 · 迎接商人\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_merchant\"}}"
+				"{\"text\":\"实操指南 · 护士入住与治疗\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:town_nurse\"}}"
+			]
+			icon: "minecraft:oak_door"
+			id: "34EDDB7717D6BF29"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "260332241891F02E"
+				type: "checkmark"
+			}]
+			title: "NPC 与住房"
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4BD7697D6D72D38E"]
+			description: [
+				"·泰拉的钓竿和鱼饵决定渔力，渔力越高越容易钓到稀有的鱼和宝匣"
+				"·宝匣右键打开"
+				""
+				"钓到任务鱼后，可以向渔夫交付当日委托。"
+				""
+				"{\"text\":\"实操指南 · 鱼饵、渔力与宝匣\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_fishing\"}}"
+				"{\"text\":\"实操指南 · 渔夫的每日委托\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:angler_daily\"}}"
+			]
+			icon: {
+				Count: 1
+				id: "confluence:wood_fishing_pole"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4754C9363F5D76FC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "12B64DB18F1C81F0"
+				type: "checkmark"
+			}]
+			title: "钓鱼"
+			x: 16.0d
+			y: 8.0d
 		}
 	]
 	title: "[I] 起始空岛"

@@ -1,5 +1,5 @@
 {
-	autofocus_id: "71F1943E6E3FCA17"
+	autofocus_id: "4413A8820A84AB93"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "battle_support"
@@ -9,7 +9,13 @@
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
-	quest_links: [ ]
+	quest_links: [{
+		id: "4413A8820A84AB93"
+		linked_quest: "52726CE2A2740BF7"
+		shape: "diamond"
+		x: 0.0d
+		y: 0.0d
+	}]
 	quests: [
 		{
 			dependencies: ["73531FB69122489F"]
@@ -483,7 +489,7 @@
 			y: 27.0d
 		}
 		{
-			dependencies: ["71F1943E6E3FCA17"]
+			dependencies: ["52726CE2A2740BF7"]
 			description: ["提示：你可以点击任务的需求查看所有可用的材料。"]
 			icon: "minecraft:diamond"
 			id: "15C68C343213D8FC"
@@ -506,65 +512,6 @@
 		}
 		{
 			dependencies: ["52726CE2A2740BF7"]
-			description: [
-				"注意：本任务的本体以及后续在“战斗辅助”章节"
-				""
-				"&d深境证章&r是前往&d深境&r的门票，他也可以为你提供大量的常驻属性"
-				""
-				"你可以消耗一些&b稀有材料&r，填充/填补&d深境证章&r，提高提供的属性"
-				"当你填充了一定数量的&b稀有材料&r之后，你将暂时无法继续填充/填补&d深境证章&r，直到你使用一些更为珍贵的&b突破材料&r突破当前的上限"
-				"&7每个阶段可以填充/填补64个材料&r"
-				""
-				"每一次突破，都会提高&d深境证章&r的填充/填补上限，并给予一些额外的特殊属性"
-				""
-				"用对应的材料材料右键&d深境证章&r吧"
-				""
-				"探索世界，慢慢填补&d深境证章&r吧......"
-				""
-				""
-				"{quest_enhance_gif:quest_enhance:textures/ftb/stack.gif}"
-				""
-				"{\"text\":\"实操指南 · 填充与突破深境证章\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_upgrade\"}}"
-			]
-			icon: {
-				Count: 1
-				id: "slashblade_sendims:deeprealm_certificate"
-				tag: {
-					deeprealm: {
-						damage_rate_progress: 0
-						health_progress: 0
-						rank: 0
-					}
-				}
-			}
-			id: "71F1943E6E3FCA17"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					id: "397CB66B2E8FE251"
-					type: "xp"
-					xp: 100
-				}
-				{
-					exclude_from_claim_all: true
-					id: "346A4919C5BB4841"
-					table_id: 7269548285138339695L
-					type: "choice"
-				}
-			]
-			shape: "hexagon"
-			size: 2.0d
-			subtitle: "重要"
-			tasks: [{
-				id: "21031CE0DA554B68"
-				type: "checkmark"
-			}]
-			title: "深境证章的信息"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["71F1943E6E3FCA17"]
 			description: ["提示：你可以点击任务的需求查看所有可用的材料。"]
 			icon: "minecraft:gold_ingot"
 			id: "4493C85E7045BD4E"
@@ -608,7 +555,7 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["71F1943E6E3FCA17"]
+			dependencies: ["52726CE2A2740BF7"]
 			description: ["提示：你可以点击任务的需求查看所有可用的材料。"]
 			icon: "cataclysm:witherite_ingot"
 			id: "421132E2C3F4644D"
@@ -1223,7 +1170,6 @@
 			dependencies: ["3864617F2C8F7BE0"]
 			id: "2597F04F3F0DAEB8"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "TBD"
 			tasks: [{
 				id: "1057F43BEB834ADF"
 				item: "apotheosis:ancient_material"

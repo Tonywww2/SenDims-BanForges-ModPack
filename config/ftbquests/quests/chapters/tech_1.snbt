@@ -6,28 +6,6 @@
 	group: "70C8850B64AECE42"
 	icon: "thermal:steel_ingot"
 	id: "524CE9039C21DC97"
-	images: [
-		{
-			dependency: "1DE54DDD04540738"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: -90.0d
-			width: 1.0d
-			x: 0.0d
-			y: 4.0d
-		}
-		{
-			dependency: "1DE54DDD04540738"
-			height: 1.0d
-			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
-			quest_enhance_exclude_from_box_selection: false
-			rotation: 90.0d
-			width: 1.0d
-			x: 0.0d
-			y: -4.0d
-		}
-	]
 	order_index: 0
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]

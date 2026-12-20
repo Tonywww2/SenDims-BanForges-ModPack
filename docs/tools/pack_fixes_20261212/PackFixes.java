@@ -63,6 +63,33 @@ public final class PackFixes {
     // The manifest pins the input class, even when a mod reuses its release name.
     private static void patch(ClassNode c, String kind) {
         int hits=0, expected=1;
+        if (kind.equals("sbtRegistries")) {
+            // The original dist guard runs too late for Mixin's class metadata
+            // lookup. Move only the two connection reads behind a common type.
+            var m = c.methods.stream().filter(method -> method.name.equals("sbt$createSbtCandidate"))
+                    .findFirst().orElseThrow();
+            var code = m.instructions;
+            for (var insn : code.toArray()) {
+                if (!(insn instanceof MethodInsnNode call) ||
+                        !call.owner.equals("net/minecraft/client/Minecraft") ||
+                        !call.name.equals("m_91087_")) continue;
+                var connection = call.getNext();
+                require(connection instanceof MethodInsnNode get && get.name.equals("m_91403_"), kind);
+                var use = connection.getNext();
+                if (use instanceof MethodInsnNode read && read.name.equals("m_105152_")) {
+                    code.remove(read);
+                } else {
+                    require(use.getOpcode() == IFNULL, kind);
+                }
+                code.remove(connection);
+                code.set(call, new MethodInsnNode(INVOKESTATIC,
+                        "com/tonywww/slashblade_sendims/compat/SlashBladeTetraRegistries",
+                        "clientRegistries", "()Lnet/minecraft/core/RegistryAccess;", false));
+                hits++;
+            }
+            require(hits == 2, kind);
+            return;
+        }
         if (kind.equals("vmd")) {
             // Old addons put a VmdAnimation into the supplier map. Never share playback state.
             require(!c.interfaces.contains("java/util/function/Supplier") && c.signature == null, kind);

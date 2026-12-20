@@ -4,7 +4,7 @@
   "preset": "QUALITY",
   "colorGrading": "OFF",
   "sharpnessPercent": 100,
-  "frameGenMode": "X2",
+  "frameGenMode": "AUTO_RESPONSIVE",
   "frameGenHudEnabled": false,
   "upscaleMode": "CLASSIC",
   "taauKernelShape": "CUBIC",
@@ -86,6 +86,7 @@
   "chatNotifications": false,
   "clothSettingsScreen": false,
   "developerMode": false,
+  "newYearDecorations": true,
   "uiTheme": {
     "accent": "GREEN",
     "opacity": 180,

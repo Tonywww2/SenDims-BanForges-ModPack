@@ -1,4 +1,7 @@
 {
+  "tetra.stats.sdbf_enderference": "Enderference",
+  "tetra.stats.sdbf_enderference.tooltip": "Hits apply Enderference for 5 seconds, preventing endermen and shulkers from teleporting. Further hits refresh the duration. Multiple parts do not stack.",
+  "info.kubejs.tetra_material.enderference": "Tetra trait · Enderference (blocks teleportation for 5s on hit)",
   "item.tetra.forged_description": "Found in structures deep underground on the Moon",
   "tetra.advancements.spelunking.ancient_ruins.description": "Find ancient ruins deep underground on the Moon",
   "tetra.improvement.head_hone/pickaxe_tier.name": "Hone: Fine Pick Point",

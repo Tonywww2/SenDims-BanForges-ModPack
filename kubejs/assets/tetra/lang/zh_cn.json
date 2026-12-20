@@ -1,4 +1,7 @@
 {
+  "tetra.stats.sdbf_enderference": "抑影",
+  "tetra.stats.sdbf_enderference.tooltip": "命中时施加 5 秒抑影，阻止末影人和潜影贝传送。再次命中刷新持续时间，多个部件不叠加。",
+  "info.kubejs.tetra_material.enderference": "Tetra 特性 · 抑影（命中后封锁传送 5 秒）",
   "item.tetra.forged_description": "可在月球的地下深处找到",
   "tetra.advancements.spelunking.ancient_ruins.description": "在月球的地下深处找到远古遗迹",
   "tetra.holo.quick_access.snooze_on": "暂停\n§7扫掠器",

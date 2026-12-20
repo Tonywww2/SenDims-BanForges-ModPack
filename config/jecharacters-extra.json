@@ -1,0 +1,21 @@
+{
+  "removals": [],
+  "contains": {
+    "additional": []
+  },
+  "equals": {
+    "additional": []
+  },
+  "suffix": {
+    "additional": []
+  },
+  "regExp": {
+    "additional": []
+  },
+  "startsWith": {
+    "additional": []
+  },
+  "lucene": {
+    "additional": []
+  }
+}

@@ -29,9 +29,15 @@ python build_photon_sdbf.py <原版 photon_v1.4.zip> <输出 photon_v1.4_sdbf.zi
 - `program/d4_deferred_shading.fsh` 在无环境反射时省去 5 号历史纹理的 mipmap，仍保留 TAA 所需的基础层。非主世界省去 11 号云历史的 mipmap。
 - `program/c1_blend_layers.fsh` 对不参与透明或发光层合成的像素跳过第二次云采样。闪电采样使用显式层级。动态模糊在采样线段覆盖同一颜色及深度像素时提前返回。
 - `program/final.fsh` 在材质不需要额外通道时使用 RG16。高光贴图、视差阴影、TAAU 或远景模组等需要完整缓冲时保留 RGBA16。可以独立开关自动法线。
-- [Emberlens 补丁](../pipeline_release/README.md) 负责色彩转换资源回收，独立于光影 ZIP。修改后需重启客户端。测试记录见[实施与验收](../../development/Photon-SDBF-implementation-2026-12-11.md)。
+- [Emberlens 补丁](../pipeline_release/README.md) 在跳过阴影绘制的帧保留光源体素图，修复彩色光照隔帧闪烁，并负责色彩转换资源回收。补丁独立于光影 ZIP，修改后需重启客户端。见[光源闪烁对照](../../archive/photon-flicker-20261219/results.md)和[实施与验收](../../development/Photon-SDBF-implementation-2026-12-11.md)。
 
 面向密集工厂的[工厂预设](presets/factory.txt)在性能预设上只关闭「照明 → 阴影 → 实体阴影」。生物等普通实体不再投射光影阴影，玩家独立投影设置保持开启。使用当前性能预设时可直接切换这一个选项，避免覆盖个人设置。切回常规效果时重新勾选即可。详见[实测和限制](../../development/Photon-SDBF-factory-2026-12-11.md)。
+
+## 彩色光照与阴影更新间隔
+
+使用整合包的 [Emberlens 管线补丁](../pipeline_release/README.md) 保留未重绘的光源体素图。Photon 的前置体素区域会随视线转动，阴影图和光照历史在跳帧时可能来自不同的相机位置。
+
+在 Emberlens 1.8.14 中，`shadow.csh` 仅在重绘阴影时调度，此时相机参数尚未刷新。因此它只标记重绘。随后 `begin.csh` 用更新后的相机和体素中心计算方块图原点。两个入口共用一张 1×1 的 RGBA32F 纹理。扩散程序分别换算方块图和上一帧光照的坐标，超出旧图范围的格子按空气处理。保留前方覆盖距离、体素分辨率和用户设置的阴影间隔。见[旋转与移动验证](../../archive/photon-rotation-20261219/results.md)。
 
 ## 自动生成法线
 

@@ -354,6 +354,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .setTints("bb8fce", "5b2c6f") 
         .addTexture("shiny").addTexture("crude")
         .addItemMaterial('integrateddynamics:crystalized_chorus_chunk')
+        .addEffects("sdbf_enderference", 1)
         .setRequiredTool("hammer_dig", 1)
         .build();
 
@@ -368,6 +369,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .setTints("273746", "1d8348") 
         .addTexture("metal").addTexture("heavy").addTexture("shiny")
         .addItemMaterial('enderio:end_steel_ingot')
+        .addEffects("sdbf_enderference", 1)
         .setRequiredTool("hammer_dig", 1)
         .addEffects("mana_resonance", [1, 0])
         .addEffects("fot:fe_store", 32000)

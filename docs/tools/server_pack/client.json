@@ -26,6 +26,7 @@
     "kubejs/jsconfig.json", "kubejs/docs", "kubejs/tools", "kubejs/python",
     "shaderpacks/photon_v1.4.zip", "shaderpacks/photon_v1.4.zip.txt",
     "shaderpacks/Tricked Shaders.zip", "shaderpacks/Tricked Shaders.zip.txt",
+    "shaderpacks/Tricked Shaders_sdbf.zip", "shaderpacks/Tricked Shaders_sdbf.zip.txt",
     "shaderpacks/ComplementaryReimagined*.zip", "shaderpacks/ComplementaryReimagined*.zip.txt"
   ],
   "shader_refs": {
@@ -37,7 +38,12 @@
       "sha256": "5cbf4d99bc7ce4f0df5c15974d276e0949bf6974d48d88a77d5e307b0b9be8af"
     }
   },
-  "embedded_assets": ["shaderpacks/photon_v1.4_sdbf.zip", "resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.20.1.zip"],
+  "shader_replacements": {"Tricked Shaders_sdbf.zip": "Tricked Shaders_sdbf_r2.zip"},
+  "embedded_assets": [
+    "shaderpacks/photon_v1.4_sdbf.zip",
+    "shaderpacks/Tricked Shaders_sdbf_r2.zip",
+    "resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.20.1.zip"
+  ],
   "review": {
     "lightspeed": "本版仅客户端内附。CurseForge 拒绝引用文件 10157352，内附方式仍需平台审核。",
     "tfthreadsafetyaddon": "该移植版已按本地例外名单内附，发布前需确认 CurseForge 第三方模组收录情况。",

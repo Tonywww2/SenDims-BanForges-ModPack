@@ -48,12 +48,14 @@
 			dependencies: [
 				"5DC17402B959C2E9"
 				"0C568583CC58DAA6"
-				"034D47E905861E48"
+				"0B0F1D8BE89F8980"
 			]
 			dependency_requirement: "one_completed"
 			description: [
 				"使用&6岗哨石&r建造3x3平台，在中心放置&6岗哨基石&r"
 				"使用&6变量卡&r右键&6岗哨基石&r激活传送"
+				""
+				"完成本任务后可领取&b强化版马娘之魂&r。与开局的基础版相比，五项属性各提升&b2档&r，行动力上限提升至&b9000&r。"
 				""
 				"{\"text\":\"思索指南 · 岗哨平台前往深境二层\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether:sentry_stone\"}}"
 			]
@@ -61,6 +63,50 @@
 			icon: "integrateddynamics:menril_sapling"
 			id: "3DA6E818573A9A69"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4D29EA819E771ABA"
+				item: {
+					Count: 1
+					id: "umapyoi:uma_soul"
+					tag: {
+						actionPoint: 9000
+						extraProperty: [I;
+							0
+							4
+							5
+							7304
+						]
+						growth: "retired"
+						maxProperty: [I;
+							18
+							18
+							18
+							18
+							18
+						]
+						motivation: "perfect"
+						name: "umapyoi:happy_meek"
+						property: [I;
+							6
+							3
+							3
+							3
+							8
+						]
+						propertyRate: [I;
+							6
+							6
+							6
+							6
+							6
+						]
+						ranking: "sr"
+						resultRanking: 4
+						skills: ["umapyoi:top_umamusme"]
+					}
+				}
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [
 				{

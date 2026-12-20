@@ -21,6 +21,7 @@ public final class PatchPipelineRelease {
     static final String COMPAT = "com/derenderpatcher/compat/ShaderCompat";
     static final String MIXIN = "com/derenderpatcher/mixins/MixinIrisRenderingPipeline";
     static final String IRIS = "net/irisshaders/iris/pipeline/IrisRenderingPipeline";
+    static final String EMBERLENS = "emberlens-mc1.20.1-1.8.14.jar";
     static final String BINDERS = "PIPELINE_WRITE_TARGET_BINDERS";
     static final String RELEASE = "sdbf$releasePipelineWriteTarget";
     static final String HOOK = "sdbf$onPipelineDestroy";
@@ -32,7 +33,7 @@ public final class PatchPipelineRelease {
         Path patcher = mods.resolve("derenderpatcher-1.20.1-1.3.0-forge.jar");
         byte[] originalCompat = checked(patcher, COMPAT, "48fa6544747ea82f0094eaadea89ed5494989d486a8c374968753bd6f0ded69b");
         byte[] originalMixin = checked(patcher, MIXIN, "2dfd3862da62a415f46590f346d4c953af99faad047a10d3e95c919fc9a6c24f");
-        ClassNode iris = read(checked(mods.resolve("emberlens-mc1.20.1-1.8.13.jar"), IRIS,
+        ClassNode iris = read(checked(mods.resolve(EMBERLENS), IRIS,
             "d8adc4df53f2c1500e7bff30aea848b32219c781e4fb4213ae25a0205e77791b"));
         require(iris.methods.stream().anyMatch(m -> m.name.equals("destroy") && m.desc.equals("()V")
             && (m.access & (ACC_PUBLIC | ACC_STATIC)) == ACC_PUBLIC), "Missing pipeline destructor");

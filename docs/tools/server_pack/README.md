@@ -33,8 +33,9 @@
 
 - [client.json](client.json) 控制客户端排除项、必要模组、光影和资源包。[curseforge.json](curseforge.json) 的发布排除规则和精确内附白名单由双端共用。服务端额外项、服务端专用的筛选规则不用于客户端。构建只读取当前实例的启用文件，不依赖桌面导出包、Prism 的 `.packignore` 或可能过时的 `mods/.index`。
 - 以实际 JAR 摘要查找 CurseForge 项目与文件 ID。限制第三方下载但已有 ID 的模组仍写入客户端清单，交由启动器获取。指定内附版本必须与 SHA-256 一致。遇到不匹配的文件请先查看报告。只在确认分发条件后添加新的例外。
+- 自有模组 SenDims（模组 ID 为 `slashblade_sendims`）优先引用与本地 JAR 完全匹配的 CurseForge 文件。没有匹配（离线时指本地缓存未命中）则把当前 JAR 写入客户端 `overrides/mods/` 和服务端附件 `mods/`，并在控制台和打包报告提醒。未匹配结果不会写入长期缓存；上传后联网重打即可切回文件 ID。内附不代表通过平台审核。
 - 仅客户端使用的内附例外写在 [client.json](client.json) 的 `approved_jars` 中，优先于 ID 缓存。LightSpeedRe 2.0.16 仅在客户端内附，服务端仍排除。已被平台拒绝的文件 ID 写入 `rejected_file_ids`，生成和检查客户端时都会拦截。下载成功无法证明文件仍可用于平台发布，内附也需单独核对审核要求。
-- 保留客户端按键、语言、资源包、专用补丁和配置，清空 `options.txt` 的 `lastServer`。排除 JEI 世界收藏和历史、Probe、备份、YSM、DLC3 及启用记录。Photon SDBF 和指定汉化资源包保留在 overrides，排除原版 Photon、Tricked 和 Complementary Reimagined。Complementary Unbound 使用官方引用，设置随官方文件名更名。添加或更换光影时请更新 `shader_refs` 的 ID、名称和 SHA-256，新增需内附的资源写入 `embedded_assets`。
+- 保留客户端按键、语言、资源包、专用补丁和配置，清空 `options.txt` 的 `lastServer`。排除 JEI 世界收藏和历史、Probe、备份、YSM、DLC3 及启用记录。Photon SDBF、Tricked Shaders SDBF r2（含同名设置文件，如有）和指定汉化资源包保留在 overrides。原版 Photon、原版 Tricked、旧版 Tricked Shaders SDBF 和 Complementary Reimagined 仍排除。若本地选择旧版 Tricked Shaders SDBF，只有导出包的配置会切到 r2；服务端不带光影。发布定制光影前请核对上游授权和署名。Complementary Unbound 使用官方引用，设置随官方文件名更名。添加或更换光影时请更新 `shader_refs` 的 ID、名称和 SHA-256，新增需内附的资源写入 `embedded_assets`。
 - 双端共用缓存，`--offline` 只用已核验的版本，`--refresh` 强制联网重新验证。双端模式检查游戏、Forge、发布版本、共有模组的 SHA-256 及项目和文件 ID，并比对服务端使用的配置、脚本和补丁。两端独有的文件分开处理。
 - 自动生成的客户端可用于导入测试。按 [CurseForge 审核规则](https://support.curseforge.com/support/solutions/articles/9000197279)，平台提交要求使用 CurseForge App 创建整合包，禁止手改其导出清单。可在 App 内导入测试、设置版本并重新导出，用菜单 6 比对引用和 overrides。该检查只读，不替代审核。不自动上传。请核对第三方文件的收录状态和分发许可，特别是 TFThreadSafetyAddon 移植版和 Photon SDBF。
 
@@ -61,7 +62,7 @@
 
 1. 从当前启用的文件和服务端额外模组计算 SHA-256。命中缓存就复用已验证的项目和文件 ID。其余文件复制到隔离目录，经 [packwiz curseforge detect](https://github.com/packwiz/packwiz/blob/main/curseforge/detect.go) 按指纹识别，再核对文件摘要。**请勿直接在实例中执行 detect，它会删除匹配的 JAR。** 构建机默认获取已锁定的 Windows x64 工具。若 GitHub 构建产物到期，可通过环境变量 `SDBF_PACKWIZ` 指定本机可信的 [packwiz](https://packwiz.infra.link/installation/) 可执行文件。
 2. 首次匹配时用 [packwiz-installer](https://packwiz.infra.link/tutorials/installing/packwiz-installer/) 试下载并校验，识别不允许自动分发的文件。首次构建会下载约一整套模组，下载的测试副本用完即清理。匹配结果缓存在 `.cache/server-pack/curseforge-lock.json`。常规构建只重查未匹配和内容变化的文件。发布前可用 `--refresh` 联网重新验证所有非内附文件。网络错误会中止验证。
-3. 仅允许 [curseforge.json](curseforge.json) 的 `approved_jars` 中文件名与 SHA-256 均匹配的例外原样进入 ZIP。更新例外版本需重新确认。其他无匹配文件列入同名报告，输出仅在 `curseforge/pending/`，文件名以 `PREVIEW-` 开头，退出码非零。等文件发布或主包中已移除对应内容后，重新联网打包。请勿上传预览包。
+3. 除上文的 SenDims 回退外，仅允许 [curseforge.json](curseforge.json) 的 `approved_jars` 中文件名与 SHA-256 均匹配的例外原样进入 ZIP。更新例外版本需重新确认。其他无匹配文件列入同名报告，输出仅在 `curseforge/pending/`，文件名以 `PREVIEW-` 开头，退出码非零。等文件发布或主包中已移除对应内容后，重新联网打包。请勿上传预览包。
 4. 解压到空目录。安装脚本按锁定的项目和文件 ID 获取自动项，并对全部模组执行 SHA-256 校验。手动项见 `MANUAL-MODS.txt`，从对应官方文件页下载到 `mods/` 或设置 `SDBF_CLIENT_MODS` 指向配套客户端的 mods 目录。这个目录也可以在本地测试时补齐预览包中的待处理文件。脚本仅复制指定文件，校验失败或缺件将停止启动。已齐全的后续启动会跳过模组下载。迁移版本时请使用新的空目录，避免混入旧模组。
 5. `server-pack/mods.lock` 每行依次记录 SHA-256、安装方式、目标文件名、项目 ID、文件 ID 和手动下载地址，使用竖线分隔。`server-pack/pack.toml` 和索引只包含可自动安装的文件。服主的安装器版本与摘要固定在 `InstallMods.java`。请保留这些文件。
 

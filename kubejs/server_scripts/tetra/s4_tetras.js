@@ -202,6 +202,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .setTints("4a5d6e", "2c3e50")
         .addTexture("metal").addTexture("heavy")
         .addItemMaterial('kubejs:anchor_shard')
+        .addEffects("sdbf_enderference", 1)
         .setRequiredTool("hammer_dig", 1)
         .build();
 

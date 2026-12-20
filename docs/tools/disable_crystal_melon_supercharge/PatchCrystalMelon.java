@@ -10,12 +10,12 @@ import org.badiff.io.DefaultSerialization;
 import youyihj.hotai.transformers.BytecodeTransformer;
 import youyihj.hotai.transformers.DiffTransformer;
 
-/** Disables only the Crystal Melon charging entry point in Darker Depths 2.0.9. */
+/** Disables only the Crystal Melon charging entry point in Darker Depths 2.1.5. */
 public final class PatchCrystalMelon implements Opcodes {
     static final String OWNER = "com/naterbobber/darkerdepths/events/PlayerEvents";
     static final String METHOD = "onApplySupercharge";
     static final String DESC = "(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem;)V";
-    static final String ORIGINAL_SHA = "0fd548a2b900b7a387ca607d9ceb7961b92c2a51771bbf5350229a67d639683a";
+    static final String ORIGINAL_SHA = "ad088ab415571ab4e898e07549633579c38c58cbc21fd467271fe51ac832b5bc";
 
     static void check(boolean valid, String label) {
         if (!valid) throw new AssertionError(label);
@@ -41,7 +41,7 @@ public final class PatchCrystalMelon implements Opcodes {
     public static void main(String[] args) throws Exception {
         Path root = Path.of(args[0]), build = Path.of(args[1]);
         byte[] original;
-        try (JarFile jar = new JarFile(root.resolve("mods/Darker Depths-1.20.1-2.0.9.jar").toFile())) {
+        try (JarFile jar = new JarFile(root.resolve("mods/Darker Depths-1.20.1-2.1.5.jar").toFile())) {
             original = jar.getInputStream(jar.getJarEntry(OWNER + ".class")).readAllBytes();
         }
         check(sha(original).equals(ORIGINAL_SHA), "supported original class SHA256");
@@ -94,7 +94,7 @@ public final class PatchCrystalMelon implements Opcodes {
         Path output = build.resolve("release/hotai/" + OWNER + ".class");
         Files.createDirectories(output.getParent());
         Files.write(output, patched);
-        String result = "Darker Depths 1.20.1-2.0.9; HotAI 1.0\n"
+        String result = "Darker Depths 1.20.1-2.1.5; HotAI 1.0\n"
                 + "Original class SHA256: " + sha(original) + "\n"
                 + "Patched class SHA256: " + sha(patched) + "\n"
                 + "Only onApplySupercharge is disabled. All structural and HotAI round-trip checks passed.\n"

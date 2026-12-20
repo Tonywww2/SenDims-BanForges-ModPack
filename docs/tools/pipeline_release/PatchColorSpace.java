@@ -3,7 +3,7 @@ import org.objectweb.asm.tree.*;
 import static org.objectweb.asm.Opcodes.*;
 import static java.util.Objects.requireNonNull;
 
-/** Emberlens 1.8.13. Skip the unused sRGB pass and release non-sRGB GL objects on reload. */
+/** Emberlens 1.8.14. Color converter lifetime and shadow image retention share a pipeline delta. */
 public final class PatchColorSpace {
     private static final String IRIS = PatchPipelineRelease.IRIS;
     private static final String BASE = "net/irisshaders/iris/pathways/colorspace/";
@@ -79,8 +79,26 @@ public final class PatchColorSpace {
         destroy.instructions.insert(requireNonNull(finalPass), hook);
     }
 
+    private static void patchShadowImagePattern(ClassNode c) {
+        MethodNode classify = method(c, "writtenOnlyByShadowPass",
+                "(Lnet/irisshaders/iris/shaderpack/programs/ProgramSet;Ljava/lang/String;)Z");
+        // The concat recipe wraps Pattern.quote(imageName) in backspaces.
+        // Use regex word boundaries so a skipped shadow frame keeps its voxel map.
+        int changes = 0;
+        for (var n : classify.instructions) {
+            if (n instanceof InvokeDynamicInsnNode concat
+                    && concat.bsm.getOwner().equals("java/lang/invoke/StringConcatFactory")
+                    && concat.bsm.getName().equals("makeConcatWithConstants")
+                    && concat.bsmArgs.length == 1 && "\b\001\b".equals(concat.bsmArgs[0])) {
+                concat.bsmArgs[0] = "\\b\001\\b";
+                changes++;
+            }
+        }
+        PatchPipelineRelease.require(changes == 1, "Unexpected shadow image pattern");
+    }
+
     public static void main(String[] args) throws Exception {
-        Path jar = Path.of(args[0], "mods", "emberlens-mc1.20.1-1.8.13.jar");
+        Path jar = Path.of(args[0], "mods", PatchPipelineRelease.EMBERLENS);
         Path output = Path.of(args[1]);
         byte[] source = PatchPipelineRelease.checked(jar, TYPE, "3741e1bc81c45685b33853ced30169ded0c274ccd535267fb627af3ef76ea7de");
         ClassNode converter = PatchPipelineRelease.read(source);
@@ -89,7 +107,8 @@ public final class PatchColorSpace {
         source = PatchPipelineRelease.checked(jar, IRIS, "d8adc4df53f2c1500e7bff30aea848b32219c781e4fb4213ae25a0205e77791b");
         ClassNode pipeline = PatchPipelineRelease.read(source);
         patchPipeline(pipeline);
+        patchShadowImagePattern(pipeline);
         PatchPipelineRelease.stagePatched(output, source, pipeline);
-        System.out.println("PASS Emberlens color-space cleanup, bytecode and HotAI restart");
+        System.out.println("PASS Emberlens color-space cleanup, shadow image pattern, bytecode and HotAI restart");
     }
 }

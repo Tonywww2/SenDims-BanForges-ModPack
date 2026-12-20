@@ -37,7 +37,10 @@ def client_files(settings, profile, release=None):
             for name, ref in refs.items():
                 text = text.replace("shaderPack=" + name, "shaderPack=" + ref["filename"])
             def select_shader(match):
-                selected = "shaderpacks/" + match[1].replace("\\ ", " ")
+                filename = match[1].replace("\\ ", " ")
+                if replacement := settings.get("shader_replacements", {}).get(filename):
+                    return "shaderPack=" + replacement
+                selected = "shaderpacks/" + filename
                 if any(fnmatch.fnmatchcase(selected.casefold(), pattern.casefold()) for pattern in settings["exclude_paths"]):
                     return "shaderPack=photon_v1.4_sdbf.zip"
                 return match[0]

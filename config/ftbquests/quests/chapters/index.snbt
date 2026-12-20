@@ -16,7 +16,7 @@
 		x: 5.0d
 		y: 0.27d
 	}]
-	order_index: 3
+	order_index: 2
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [
@@ -432,37 +432,6 @@
 	quests: [
 		{
 			description: [
-				""
-				""
-				"{image:sdbf:textures/gui/task_info.png width:195 height:91 align:center}"
-				""
-				"Ctrl+鼠标滚轮可以缩放任务视图的大小。"
-				""
-				"{\"text\":\"实操指南 · 任务书缩放与导航\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:quest_book\"}}"
-			]
-			hide_dependent_lines: true
-			icon: "botania:cosmetic_questgiver_mark"
-			id: "222077D4E6F647A3"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "71D96E75D08EC925"
-				table_id: 2163174655912441002L
-				type: "choice"
-			}]
-			shape: "gear"
-			size: 2.0d
-			subtitle: "重要"
-			tasks: [{
-				id: "683003D90E47A802"
-				type: "checkmark"
-			}]
-			title: "任务信息"
-			x: -25.0d
-			y: 5.0d
-		}
-		{
-			description: [
 				"&e本整合包强烈不推荐在常规游玩时使用作弊指令！"
 				"以下的指令都是经过仔细配置的，它们都拥有合理的冷却时间与功能性。&r"
 				""
@@ -473,15 +442,27 @@
 				"·/sethome：设置一个家。"
 				"·/home：返回设置过的家。"
 				"·/skyblock home：返回空岛的出生点。"
+				""
+				"在任务地图空白处按住 &eCtrl&r 并滚动鼠标滚轮，即可缩放任务视图。"
+				""
+				"{\"text\":\"实操指南 · 任务书缩放与导航\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:quest_book\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "2AB981A4A033541D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "6DF67BCB21CCED07"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "6DF67BCB21CCED07"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71D96E75D08EC925"
+					table_id: 2163174655912441002L
+					type: "choice"
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{

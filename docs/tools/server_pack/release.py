@@ -172,6 +172,10 @@ def run(target, tag, opts):
             summary += ["", "## 平台审核提示", "",
                         "客户端为自动生成的 CurseForge 格式包。官方提交要求使用 CurseForge App 导出。"]
             summary += ["- " + s for s in cli[1]["review"]]
+        fallback_warnings = sorted({i["note"] for bundle in (cli, srv) if bundle
+                                    for i in bundle[1]["included"] if i.get("bundled_unmatched")})
+        if fallback_warnings:
+            summary += ["", "## 未匹配的自有模组已直接内附", ""] + ["- " + s for s in fallback_warnings]
         summary += ["", "## SHA-256", ""] + [f"- {p.name}  {pack.digest(p)}" for p in paths]
         (work / "README.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
         publish(work, final, tag)

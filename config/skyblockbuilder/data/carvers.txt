@@ -13,6 +13,10 @@ confluence:dry_sea_carver
 confluence:glowing_mushroom_cave_carver
 confluence:jungle_cave_carver
 confluence:wavy_cave_carver
+darkerdepths:duskrock_carver
+darkerdepths:magma_carver
+darkerdepths:magma_line_carver
+darkerdepths:tuff_carver
 midnight:midnight_cave
 minecraft:canyon
 minecraft:cave

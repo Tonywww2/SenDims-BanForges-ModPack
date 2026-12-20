@@ -1,6 +1,12 @@
-# 光影管线的回调与色彩转换资源释放
+# 光影管线的阴影纹理保留与资源释放
 
-构建器校验输入类的 SHA-256，生成两组客户端 HotAI 增量。DE Render Patcher 1.3.0 的回调修复与 Emberlens 1.8.13 的色彩转换修复各有两个文件。后者独立于 DE，适用于所有通过这版 Emberlens 渲染的光影包。
+构建器校验输入类的 SHA-256，生成两组客户端 HotAI 增量。DE Render Patcher 1.3.0 的回调修复与 Emberlens 1.8.14 的管线修复各有两个文件。后者独立于 DE，适用于所有通过这版 Emberlens 渲染的光影包。
+
+## Emberlens 阴影纹理
+
+启用彩色光照时，Photon 在阴影阶段写入 `voxel_img`。当 `shadowInterval=2` 时，Emberlens 每隔一帧跳过阴影绘制，但光照扩散仍逐帧运行。`writtenOnlyByShadowPass` 原来把退格字符放在纹理名两侧，无法识别仅在阴影阶段写入的纹理，导致光照扩散在跳帧时读到全空的体素图。
+
+`PatchColorSpace.patchShadowImagePattern` 把字符串拼接模板的两个退格字符改为正则词边界。沿用 Emberlens 原有的纹理分类和清理流程，只在跳过阴影时保留阴影专用纹理。下一次实际绘制阴影时仍清空并重建。此修复和下方的资源释放共用 `IrisRenderingPipeline.badiff`，更新时应一起构建。见[逐帧 GPU 对照](../../archive/photon-flicker-20261219/results.md)。
 
 ## Emberlens 色彩转换
 
@@ -37,7 +43,7 @@ DE Render Patcher 回调
 - `hotai/com/derenderpatcher/compat/ShaderCompat.badiff`
 - `hotai/com/derenderpatcher/mixins/MixinIrisRenderingPipeline.badiff`
 
-Emberlens 色彩转换
+Emberlens 阴影纹理与色彩转换
 
 - `hotai/net/irisshaders/iris/pathways/colorspace/ColorSpaceFragmentConverter.badiff`
 - `hotai/net/irisshaders/iris/pipeline/IrisRenderingPipeline.badiff`

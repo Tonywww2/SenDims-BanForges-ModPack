@@ -41,7 +41,7 @@
   // 
   // The offset from 0, 0 to generate the islands
   // Can be used to generate them in the middle of .mca files
-  "offset": 128,
+  "offset": 0,
   
   // Prevent scheduled ticks after generating the island
   "preventScheduledTicks": true,

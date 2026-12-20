@@ -65,13 +65,17 @@ def verify(archive, manifest):
         for folder in ("mods/", "config/", "kubejs/"):
             if not any(n.startswith(folder) for n in names):
                 raise ValueError(f"未找到服务端根目录 {folder}")
-        approved = cf_mods.read_json(Path(__file__).with_name("curseforge.json"))["approved_jars"]
-        jars = {"mods/" + m["file"]: m["sha256"] for m in manifest["included"] if m["mode"] == "bundled"}
+        policy = cf_mods.read_json(Path(__file__).with_name("curseforge.json"))
+        approved = policy["approved_jars"]
+        jars = {"mods/" + m["file"]: m for m in manifest["included"] if m["mode"] == "bundled"}
         if jars.keys() != {n for n in names if n.lower().endswith(".jar")}:
             raise ValueError("附件含未批准的 JAR 或缺少指定例外")
-        for path, checksum in jars.items():
-            if approved.get(path[5:]) != checksum or cf_mods.sha(z.read(path)) != checksum:
-                raise ValueError("内附模组不在精确白名单中 " + path)
+        for path, item in jars.items():
+            checksum = item["sha256"]
+            allowed = (approved.get(item["file"]) == checksum or
+                       (item.get("bundled_unmatched") and cf_mods.can_bundle_unmatched(item, policy)))
+            if not allowed or cf_mods.sha(z.read(path)) != checksum:
+                raise ValueError("内附模组未经允许或 SHA-256 不一致 " + path)
         expected = dict(cf_mods.generated(manifest))
         if {n for n in names if n.startswith("server-pack/") or n == "MANUAL-MODS.txt"} != expected.keys():
             raise ValueError("附件中的 packwiz 清单不完整或包含未知文件")

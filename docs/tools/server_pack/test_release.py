@@ -84,6 +84,37 @@ class ReleaseTests(unittest.TestCase):
                              b"enableShaders=false\r\nshaderPack=photon_v1.4_sdbf.zip\r\n")
             self.assertIn(b"Tricked Shaders", shader.read_bytes())
 
+    def test_only_tricked_r2_and_its_settings_are_exported(self):
+        settings = pack.read_json(pack.TOOL / "client.json")
+        old = "shaderpacks/Tricked Shaders_sdbf.zip"
+        r2 = "shaderpacks/Tricked Shaders_sdbf_r2.zip"
+        self.assertNotIn(old, settings["embedded_assets"])
+        self.assertIn(r2, settings["embedded_assets"])
+        rules = dict(exclude_dirs=[], exclude_names=[], exclude_paths=[s.casefold() for s in settings["exclude_paths"]])
+        for suffix in ("", ".txt"):
+            self.assertTrue(pack.filtered(old + suffix, rules, False))
+            self.assertFalse(pack.filtered(r2 + suffix, rules, False))
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            archive = root / Path(r2).name
+            with zipfile.ZipFile(archive, "w") as z:
+                z.writestr("shaders/shaders.properties", "test=true")
+            config = root / "r2.txt"
+            config.write_bytes(b"test=false")
+            props = root / "oculus.properties"
+            entries = [(r2, archive), (r2 + ".txt", config), ("config/oculus.properties", props)]
+            for shader in (Path(r2).name, Path(old).name):
+                configured = f"enableShaders=true\nshaderPack={shader}\n".encode()
+                props.write_bytes(configured)
+                with patch.object(client, "custom_files", return_value=entries):
+                    cfg = dict(settings, shader_refs={}, embedded_assets=[r2])
+                    files = dict(client.client_files(cfg, dict(exclude_paths=[])))
+                self.assertEqual(files["overrides/" + r2].read_bytes(), archive.read_bytes())
+                self.assertEqual(files["overrides/" + r2 + ".txt"].read_bytes(), config.read_bytes())
+                self.assertEqual(files["overrides/config/oculus.properties"],
+                                 b"enableShaders=true\nshaderPack=Tricked Shaders_sdbf_r2.zip\n")
+                self.assertEqual(props.read_bytes(), configured)
+
     def test_client_exception_beats_cached_reference(self):
         settings = pack.read_json(pack.TOOL / "client.json")
         filename = "lightspeed-1.20.1-2.0.16.jar"
@@ -141,6 +172,54 @@ class ReleaseTests(unittest.TestCase):
                                 False, True, shared=shared, client=for_client)
                 self.assertEqual(item["mode"], "pending")
             self.assertEqual(detect.call_count, 1)
+
+    def test_unpublished_sendims_bundles_without_caching_negative_result(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(cf_mods, "CACHE", Path(tmp)), \
+                patch.object(cf_mods, "LOCK", Path(tmp) / "cache.json"):
+            src = Path(tmp) / "locally-built.jar"
+            src.write_bytes(b"sendims release")
+            checksum = pack.digest(src)
+            profile = dict(approved_jars={}, pending_notes={}, bundle_if_unmatched=["slashblade_sendims"])
+
+            def resolve(shared, *, client_side=False, offline=False):
+                item = dict(file=src.name, ids=["slashblade_sendims"], origin="client")
+                info = dict(minecraft="1.20.1", forge="47.4.28", included=[item], shaders=[], curseforge={})
+                cf_mods.resolve([(src, item)], info, profile, offline, False, shared=shared, client=client_side)
+                return item, info
+
+            with patch.object(cf_mods, "detect", return_value={}) as detect:
+                shared = {}
+                cli, info = resolve(shared, client_side=True)
+                srv, _ = resolve(shared)
+                self.assertEqual(cli, srv)
+                self.assertEqual(cli["mode"], "bundled")
+                self.assertTrue(cli["bundled_unmatched"])
+                self.assertIn("CurseForge", cli["note"])
+                self.assertEqual(client.references(info), [])
+                self.assertEqual(info["curseforge"]["counts"]["pending"], 0)
+                detect.assert_called_once()
+                self.assertNotIn(checksum, json.loads(cf_mods.LOCK.read_text()))
+                cached_miss, _ = resolve({}, offline=True)
+                self.assertEqual(cached_miss["mode"], "bundled")
+
+            def validated(items, *_):
+                items[0]["mode"] = "auto"
+
+            with patch.object(cf_mods, "detect", return_value={
+                checksum: dict(projectID=1554981, fileID=10270009, name="SlashBlade SenDims")
+            }), patch.object(cf_mods, "validate_new", side_effect=validated):
+                uploaded, info = resolve({}, client_side=True)
+                self.assertEqual(uploaded["mode"], "auto")
+                self.assertNotIn("bundled_unmatched", uploaded)
+                self.assertEqual([m["fileID"] for m in client.references(info)], [10270009])
+            from_cache, _ = resolve({}, offline=True)
+            self.assertEqual(from_cache["mode"], "auto")
+
+    def test_unmatched_bundle_policy_is_limited_to_sendims_from_instance(self):
+        policy = dict(bundle_if_unmatched=["slashblade_sendims"])
+        for ids, origin in [(["another_mod"], "client"), (["slashblade_sendims"], "local"),
+                            (["slashblade_sendims", "another_mod"], "client")]:
+            self.assertFalse(cf_mods.can_bundle_unmatched(dict(ids=ids, origin=origin), policy))
 
     def test_client_and_server_cache_survive_alternating_builds(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(cf_mods, "CACHE", Path(tmp)), \

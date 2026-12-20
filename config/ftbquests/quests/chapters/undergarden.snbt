@@ -466,7 +466,7 @@
 				"C：致毒混合物"
 				"{\"text\":\"激活物品 : \",\"extra\":[{\"type\":\"translatable\",\"translate\":\"item.undergarden.utherium_crystal\",\"underlined\":true,\"hoverEvent\":{\"action\":\"show_item\",\"contents\":\"undergarden:utherium_crystal\"}}]} "
 				""
-				"[ \"提示：如果你不知道这是什么意思，请查看\", { \"text\": \"前置任务\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"034D47E905861E48\" } }, \"。\" ]"
+				"[ \"搭建方式见\", { \"text\": \"花园火石中的结构召唤仪式\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0B0F1D8BE89F8980\" } }, \"。\" ]"
 				""
 				"{\"text\":\"思索指南 · 武士 X 的三层仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder undergarden:utherium_crystal\"}}"
 			]

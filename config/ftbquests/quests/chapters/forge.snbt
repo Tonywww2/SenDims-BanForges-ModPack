@@ -43,6 +43,7 @@
 				""
 				"{\"text\":\"思索指南 · 把工作台改造成 Tetra 加工台\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tetra:basic_workbench\"}}"
 				"{\"text\":\"实操指南 · 改造拔刀剑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
+				"{\"text\":\"实操指南 · 改造模块化护甲\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tetra_armor\"}}"
 			]
 			icon: {
 				Count: 1
@@ -68,12 +69,19 @@
 			}
 			id: "514CF1593551F00F"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "5BD25B9D9251B727"
-				table_id: 7214542327696130213L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5BD25B9D9251B727"
+					table_id: 7214542327696130213L
+					type: "loot"
+				}
+				{
+					id: "4D8D2E167B4A447E"
+					type: "xp"
+					xp: 100
+				}
+			]
 			shape: "hexagon"
 			size: 2.0d
 			subtitle: "重要"
@@ -205,7 +213,10 @@
 				"&7具有一千杀敌数的妖刀可以解锁刀魂槽位"
 				"&7使用4个相同的SA宝珠可以合成刀魂"
 				""
+				"装配刀魂后，留意可打磨时的萃魂选项。不同方案可能消耗杀敌数或全部耀魂值。"
+				""
 				"{\"text\":\"实操指南 · 解锁与装配刀魂\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:blade_soul\"}}"
+				"{\"text\":\"实操指南 · 选择萃魂方式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:soul_extraction\"}}"
 			]
 			icon: "slashblade:proudsoul_trapezohedron"
 			id: "0624F14486476EA4"
@@ -290,82 +301,6 @@
 			}]
 			title: "模块化拔刀"
 			x: 3.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["514CF1593551F00F"]
-			description: [
-				"将护甲放入&b加工台&r中，可以使用更好的材料&e改造&r护甲。"
-				""
-				"护甲对你的抗伤能力十分重要。如果你发现怪物的伤害过高，除了强化&b深境证章的生命值加成&r以外，还需要使用更好的材料&e改造&r护甲。"
-				""
-				"{\"text\":\"实操指南 · 改造模块化护甲\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tetra_armor\"}}"
-			]
-			icon: {
-				Count: 1
-				ForgeCaps: {
-					"fluxoftetra:fe": {
-						energy: 0
-					}
-				}
-				id: "geotetraarmor:chest"
-				tag: {
-					Damage: 0
-					"FOT$energy": {
-						energy: 0
-					}
-					HideFlags: 1
-					"armor/chest/base/vanilla_material": "vanilla_chest_base/string"
-					"armor/chest/left/vanilla_material": "vanilla_chest_left/copper"
-					"armor/chest/right/vanilla_material": "vanilla_chest_right/ferrum"
-					"chest/base": "armor/chest/base/vanilla"
-					"chest/left": "armor/chest/left/vanilla"
-					"chest/right": "armor/chest/right/vanilla"
-					honing_progress: 447
-					id: "594ec1b9-cf03-48a1-b3b1-58c6be4f7bea"
-					repairCount: 2
-				}
-			}
-			id: "3EDB392D42EA5AF0"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "4D8D2E167B4A447E"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "diamond"
-			subtitle: "重要"
-			tasks: [{
-				id: "66D617778BC78EE0"
-				title: "我已知晓"
-				type: "checkmark"
-			}]
-			title: "模块化护甲"
-			x: 3.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["0624F14486476EA4"]
-			description: [
-				"拥有&d刀魂&r的拔刀剑在可打磨状态时，可以选择将将一部分耀魂值&b萃魂&r为破碎的耀魂。"
-				""
-				"也可以选择额外消耗杀敌数，&b萃魂&r一些拥有附魔的耀魂碎片。"
-				""
-				"你还可以额外使用破限材料，将全部的耀魂值&b萃魂&r为破碎的耀魂。"
-				""
-				"{\"text\":\"实操指南 · 选择萃魂方式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:soul_extraction\"}}"
-			]
-			icon: "slashblade:proudsoul_tiny"
-			id: "16251EC4303A2F66"
-			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
-			subtitle: "萃炼耀魂"
-			tasks: [{
-				id: "3E17335C8A4B0652"
-				type: "checkmark"
-			}]
-			title: "萃魂"
-			x: 9.0d
 			y: 0.0d
 		}
 		{

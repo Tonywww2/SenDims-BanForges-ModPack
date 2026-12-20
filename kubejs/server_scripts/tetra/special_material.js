@@ -22,6 +22,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("6e0000", "961c00") 
         .addTexture("shiny").addTexture("metal")
         .addItemMaterial('sdbf:chaos_anchor')
+        .addEffects("sdbf_enderference", 1)
         .setRequiredTool("hammer_dig", 1)
         .build();
 

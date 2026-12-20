@@ -1,5 +1,5 @@
 {
-	autofocus_id: "5DBFA0017A81D5B7"
+	autofocus_id: "1C7A16CB4CD91DA5"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "advancement"
@@ -12,10 +12,16 @@
 	quest_links: [ ]
 	quests: [
 		{
+			description: ["在满足一些特定条件后，可以获得一些特殊成就。"]
 			hide_dependent_lines: true
 			icon: "twilightforest:trophy_pedestal"
 			id: "1C7A16CB4CD91DA5"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5F6BABA9B4C07CDF"
+				item: "slashblade:proudsoul_tiny"
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [{
 				id: "732B2B3C53DD5572"

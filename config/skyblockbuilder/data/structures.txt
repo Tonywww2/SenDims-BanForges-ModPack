@@ -167,6 +167,7 @@ confluence:small_living_mahogany_tree
 confluence:spider_nest
 confluence:underground_cabins
 darkerdepths:catacombs
+darkerdepths:petrified_mineshaft
 darkerdepths:rope_mine_desert
 darkerdepths:rope_mine_forest
 deep_aether:brass_dungeon
