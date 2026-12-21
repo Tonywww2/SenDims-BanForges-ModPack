@@ -8,7 +8,7 @@
     "sdbf_relics": "等待主包一并移除模组及其世界生成依赖。"
   },
   "exclude_ids": {
-    "yes_steve_model": "CurseForge 发布版排除 YSM，同步移除配置和 HotAI 补丁。",
+    "yes_steve_model": "CurseForge 发布版排除 YSM，同步移除配置。",
     "sdbf_dlc3_tetra": "本次发布不启用 DLC3。"
   },
   "server_exclude_paths": ["config/embeddium-shaders.properties"],
@@ -16,7 +16,6 @@
     "config/yes_steve_model*.toml",
     "config/serverconfigs/yes_steve_model*.toml",
     "defaultconfigs/yes_steve_model*.toml",
-    "hotai/com/elfmcys/yesstevemodel",
     "SDBF_DLC/pack/SDBF-DLC3-Tetra*.zip",
     "config/ftbquests/quests/chapters/sdbf_dlc3_tetra.snbt",
     "kubejs/contentpacks/sdbf_dlc3_tetra",

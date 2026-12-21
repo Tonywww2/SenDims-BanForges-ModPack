@@ -11,41 +11,41 @@
  * @param {number[]} weights - 5波权重数组
  * @returns {number[]} 每波分配数量 [w1, w2, w3, w4, w5]
  */
-function _distReward(total, weights) {
+let _distReward = (total, weights) => {
     let tw = weights.reduce((a, b) => a + b, 0);
     let r = weights.map(w => Math.round(total * w / tw));
     let sum = r.reduce((a, b) => a + b, 0);
     r[4] += total - sum;
     return r;
-}
+};
 
 /**
  * 解析 perWave 配置：
  *   - 单值 → 返回 [v, v, v, v, v]
  *   - 数组 → 原样返回（长度应为5）
  */
-function _perWave(cfg) {
+let _perWave = (cfg) => {
     return Array.isArray(cfg) ? cfg : [cfg, cfg, cfg, cfg, cfg];
-}
+};
 
 /**
  * 向 wave 对象添加该波次的奖励（分配奖励 + 固定奖励）。
  * 数量为 0 的奖励自动跳过。
  */
-function _addWR(wave, dist, wi, pw) {
+let _addWR = (wave, dist, wi, pw) => {
     for (let [item, arr] of Object.entries(dist)) {
         if (arr[wi] > 0) wave.addReward(item, arr[wi]);
     }
     for (let [item, arr] of Object.entries(pw)) {
         if (arr[wi] > 0) wave.addReward(item, arr[wi]);
     }
-}
+};
 
 /** bossId 非空则 addApotheosisBoss(id)，否则 addApotheosisBoss() */
-function _addBoss(wave, bossId) {
+let _addBoss = (wave, bossId) => {
     if (bossId) wave.addApotheosisBoss(bossId);
     else wave.addApotheosisBoss();
-}
+};
 
 // ============================================================
 // createMythicGateway — 神话传送门
@@ -98,7 +98,7 @@ function _addBoss(wave, bossId) {
  *       completion: { "slashblade:proudsoul": 2, "tetra:geode": 2 },
  *   });
  */
-function createMythicGateway(id, color, o) {
+let createMythicGateway = (id, color, o) => {
     let W = [1, 1, 2, 2, 4]; // 神话传送门奖励权重，总和10
 
     // 解析 perWave 和 rewards 预计算
@@ -173,7 +173,7 @@ function createMythicGateway(id, color, o) {
     if (o.completion) for (let [k, v] of Object.entries(o.completion)) b.addReward(k, v);
     if (o.starChart) b.addLootTableReward("kubejs:rewards/star_chart_fragment", 1, "item.kubejs.star_chart_fragment");
     b.register();
-}
+};
 
 // ============================================================
 // createBossGateway — Boss传送门
@@ -216,7 +216,7 @@ function createMythicGateway(id, color, o) {
  *       completion: { "slashblade:proudsoul": 2, "tetra:geode": 3 },
  *   });
  */
-function createBossGateway(id, color, o) {
+let createBossGateway = (id, color, o) => {
     let W = [1, 2, 4, 4, 6]; // Boss传送门奖励权重，总和17
 
     let pw = {};
@@ -262,9 +262,9 @@ function createBossGateway(id, color, o) {
     if (o.completion) for (let [k, v] of Object.entries(o.completion)) b.addReward(k, v);
     if (o.starChart) b.addLootTableReward("kubejs:rewards/star_chart_fragment", 1, "item.kubejs.star_chart_fragment");
     b.register();
-}
+};
 
-function _s4Rewards(wave, perWave, jadeRewards, wi, waveCount) {
+let _s4Rewards = (wave, perWave, jadeRewards, wi, waveCount) => {
     if (perWave) {
         for (let [item, values] of Object.entries(perWave)) {
             let amount = Array.isArray(values) ? values[wi] : values;
@@ -274,9 +274,9 @@ function _s4Rewards(wave, perWave, jadeRewards, wi, waveCount) {
     if (jadeRewards && jadeRewards.length === waveCount && jadeRewards[wi]) {
         wave["addStackListReward(java.util.List)"]([jadeRewards[wi]]);
     }
-}
+};
 
-function _s4GatewayBase(id, color, size) {
+let _s4GatewayBase = (id, color, size) => {
     return Gateway.customBuilder("gateways:" + id)
         .size(size).color(color)
         .spawnRange(size === "small" ? 12 : 16)
@@ -285,11 +285,11 @@ function _s4GatewayBase(id, color, size) {
         .removeMobsOnFailure(true).failOnOutOfBounds(false)
         .spacing(16).followRangeBoost(32).defaultDropChance(0)
         .addAttribute("minecraft:generic.knockback_resistance", 0.6);
-}
+};
 
-function _addS4Entities(wave, entries) {
+let _addS4Entities = (wave, entries) => {
     for (let [entity, count] of entries) wave.addEntity(entity, count);
-}
+};
 
 /**
  * Five-wave S4 gateway: two normal waves followed by three mythic boss waves.
@@ -302,7 +302,7 @@ function _addS4Entities(wave, entries) {
  * @param {Internal.ItemStack[]} [o.jadeRewards] - Five-entry Blood Jade reward array.
  * @param {object} [o.completion] - Completion rewards.
  */
-function createS4SmallMythicGateway(id, color, o) {
+let createS4SmallMythicGateway = (id, color, o) => {
     if (o.normalWaves.length !== 2 || o.bossIds.length !== 3) {
         throw new Error("S4 small gateway requires 2 normal waves and 3 boss ids: " + id);
     }
@@ -335,7 +335,7 @@ function createS4SmallMythicGateway(id, color, o) {
 
     if (o.completion) for (let [item, count] of Object.entries(o.completion)) b.addReward(item, count);
     b.register();
-}
+};
 
 /**
  * Ten-wave S4 gateway: normal waves 1-4, 6 and 8; mythic boss waves 5, 7, 9 and 10.
@@ -349,7 +349,7 @@ function createS4SmallMythicGateway(id, color, o) {
  * @param {object} [o.completion] - Completion rewards.
  * @param {boolean} [o.starChart=false] - Completion rewards include one star chart fragment.
  */
-function createS4MediumMythicGateway(id, color, o) {
+let createS4MediumMythicGateway = (id, color, o) => {
     if (o.normalWaves.length !== 6 || o.bossIds.length !== 4) {
         throw new Error("S4 medium gateway requires 6 normal waves and 4 boss ids: " + id);
     }
@@ -388,4 +388,4 @@ function createS4MediumMythicGateway(id, color, o) {
     if (o.completion) for (let [item, count] of Object.entries(o.completion)) b.addReward(item, count);
     if (o.starChart) b.addLootTableReward("kubejs:rewards/star_chart_fragment", 1, "item.kubejs.star_chart_fragment");
     b.register();
-}
+};

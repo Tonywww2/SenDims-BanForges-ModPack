@@ -20,12 +20,12 @@ let SDBF = {
 
     // 拔刀剑 SA 的行动力消耗：固定值 + 行动力上限的比例（0.2 表示 20%）。没登记的 SA 按 200 + 20% 计算。
     setSaApCost: (saId, fixed, ratio) => {
-        SACostMap.put(String(saId), [Number(fixed), Number(ratio)]);
+        saPrices.set(String(saId), Number(fixed), Number(ratio));
     },
     // 返回 { fixed, ratio }；没登记时返回 null。
     getSaApCost: saId => {
-        let cost = SACostMap.get(String(saId));
-        return cost ? { fixed: Number(cost[0]), ratio: Number(cost[1]) } : null;
+        let cost = saPrices.price(String(saId));
+        return cost ? { fixed: Number(cost.fixed()), ratio: Number(cost.ratio()) } : null;
     },
 
     // 禁止右键使用某个物品（例如会破坏流程的刷怪蛋）。

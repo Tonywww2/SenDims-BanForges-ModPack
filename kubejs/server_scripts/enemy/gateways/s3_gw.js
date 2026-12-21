@@ -15,9 +15,9 @@ ServerEvents.highPriorityData(event => {
 			[["confluence:possessed_armor", 4], ["confluence:pixie", 6]]
 		],
 		bossIds: [
-			"sdbf:deep_realm_2/confluence_pixie",
+			"sdbf:deep_realm_2/confluence_luminous_slime",
 			"sdbf:deep_realm_2/confluence_possessed_armor",
-			"sdbf:deep_realm_2/confluence_granite_elemental",
+			"sdbf:deep_realm_2/confluence_armored_skeleton",
 			"sdbf:deep_realm_2/confluence_possessed_armor"
 		],
 		perWave: {

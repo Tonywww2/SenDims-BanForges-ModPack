@@ -43,7 +43,7 @@ ServerEvents.highPriorityData(event => {
             [['minecraft:endermite', 4], ['confluence:ghost', 4], ['minecraft:vindicator', 4]]
         ],
         bossIds: [
-            'minecraft:endermite', 'confluence:ghost', 'minecraft:evoker', 'confluence:wyvern'
+            'minecraft:endermite', 'confluence:bone_lee', 'minecraft:evoker', 'confluence:paladin'
         ].map(bossId),
         perWave: {
             'slashblade:proudsoul_ingot': [2, 2, 3, 3, 0, 0, 0, 0, 0, 0],

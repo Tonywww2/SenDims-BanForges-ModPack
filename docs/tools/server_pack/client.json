@@ -9,10 +9,12 @@
   "rejected_file_ids": [10157352],
   "exclude_ids": {
     "probejs": "开发环境工具。",
+    "hotai": "补丁已移入 SenDims，禁止重复加载。",
     "simplelogin": "发布版不使用 SimpleLogin。",
     "offlinepass": "仅服务端安装。"
   },
   "exclude_files": {
+    "hotai-*.jar": "补丁已移入 SenDims，禁止重复加载。",
     "SimpleLogin-*.jar": "发布版不使用 SimpleLogin。"
   },
   "required": ["options.txt"],

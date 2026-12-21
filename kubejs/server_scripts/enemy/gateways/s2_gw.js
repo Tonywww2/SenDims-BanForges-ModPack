@@ -6,7 +6,7 @@ ServerEvents.highPriorityData(event => {
             2: [["species:ghoul", 2]],
             3: [["species:ghoul", 3], ["minecraft:witch", 2]],
         },
-        bossIds: ["sdbf:deep_realm_1/confluence_giant_shelly", "sdbf:deep_realm_1/confluence_giant_shelly", "sdbf:deep_realm_1/confluence_tomb_crawler"],
+        bossIds: ["sdbf:deep_realm_1/confluence_giant_shelly", "sdbf:deep_realm_1/confluence_giant_shelly", "sdbf:deep_realm_1/confluence_rock_golem"],
         rewards: {
             "minecraft:iron_ingot": 20,    // 总量20，自动分配 → [2,2,4,4,8]
             "minecraft:gold_ingot": 20,

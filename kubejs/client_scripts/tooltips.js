@@ -15,10 +15,10 @@ let STAR_CHART_DIMENSION_KEYS = {
     'titan_moon:titan': 'dimension.kubejs.titan'
 };
 
-function getStarChartDimensionName(dimension) {
+let getStarChartDimensionName = (dimension) => {
     let translationKey = STAR_CHART_DIMENSION_KEYS[dimension];
     return translationKey ? Text.translatable(translationKey) : Text.of(dimension);
-}
+};
 
 
 ItemEvents.tooltip(event => {

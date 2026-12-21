@@ -53,11 +53,7 @@ let ritualPreviewStamp = {};
 let ritualLockKey = (level, pos) => `${RitualFx.dimOf(level)}|${pos.x},${pos.y},${pos.z}`;
 let ritualIsMainHand = hand => String(hand).toUpperCase() === 'MAIN_HAND';
 let ritualHolds = (player, itemId) => String(player.mainHandItem.getId()) === itemId;
-// 不要用 player.distanceToSqr(x, y, z)：KubeJS 把这个重载名解析成 distanceToSqr(Vec3)，三个数字的调用会直接报错。
-let ritualDistanceSqr = (player, x, y, z) => {
-    let dx = player.x - x, dy = player.y - y, dz = player.z - z;
-    return dx * dx + dy * dy + dz * dz;
-};
+let $RitualPattern = Java.loadClass('com.tonywww.slashblade_sendims.ritual.RitualPattern');
 
 /**
  * 仪式结构
@@ -87,94 +83,25 @@ let createBossStructure = (config) => {
     let isPortal = !!config.isPortal;
     let theme = RitualFx.theme(config.theme);
 
-    // 每个位置：[dx, dy, dz, Block, blockId]；空位：[dx, dy, dz]
-    let configuredPositions = [];
-    let emptyPositions = [];
-    for (let layerIndex = 0; layerIndex < patterns.length; layerIndex++) {
-        let pattern = patterns[layerIndex];
-        let yOffset = 1 - layerIndex;
-        for (let row = 0; row < pattern.length; row++) {
-            let rowPattern = pattern[row];
-            let zOffset = row - 1;
-            for (let col = 0; col < rowPattern.length; col++) {
-                let expectedChar = rowPattern.charAt(col);
-                if (expectedChar === ' ') {
-                    emptyPositions.push([col - 1, yOffset, zOffset]);
-                } else {
-                    let id = String(blockMapping[expectedChar]);
-                    configuredPositions.push([col - 1, yOffset, zOffset, Block.getBlock(id), id]);
-                }
-            }
-        }
-    }
-    let shellPositions = configuredPositions.filter(p => !(p[0] === 0 && p[1] === 0 && p[2] === 0));
-
-    // 返回 {ok, problems: [{pos, blockId, block, wrong}]}；wrong 表示该位置放了别的方块。
+    let shape = new $RitualPattern(JSON.stringify({ patterns: patterns, blocks: blockMapping }), weakMatch);
+    let configuredPositions = shape.cells();
+    let shellPositions = shape.shell();
     let inspect = (level, centerPos) => {
-        let problems = [];
-        for (let position of configuredPositions) {
-            let pos = centerPos.offset(position[0], position[1], position[2]);
-            let state = level.getBlockState(pos);
-            if (!state.getBlock().equals(position[3])) {
-                problems.push({ pos: pos, blockId: position[4], block: position[3], wrong: !state.isAir() });
-            }
-        }
-        if (!weakMatch) {
-            for (let position of emptyPositions) {
-                let pos = centerPos.offset(position[0], position[1], position[2]);
-                if (!level.getBlockState(pos).isAir()) {
-                    problems.push({ pos: pos, blockId: 'minecraft:barrier', block: null, wrong: true });
-                }
-            }
-        }
+        let problems = shape.inspect(level, centerPos);
         return { ok: problems.length === 0, problems: problems };
     };
-
-    let checkStructure = (level, centerPos) => inspect(level, centerPos).ok;
-
-    let destroyStructure = (level, centerPos) => {
-        for (let position of configuredPositions) {
-            level.destroyBlock(centerPos.offset(position[0], position[1], position[2]), false);
-        }
-    };
-
-    // 由外到内分 3 批崩解：角 → 边 → 中心列。
-    let crumble = (level, centerPos, batch) => {
-        for (let position of configuredPositions) {
-            let ring = Math.abs(position[0]) + Math.abs(position[2]);
-            if ((batch === 0 && ring === 2) || (batch === 1 && ring === 1) || (batch === 2 && ring === 0)) {
-                level.destroyBlock(centerPos.offset(position[0], position[1], position[2]), false);
-            }
-        }
-    };
-
-    let missingSummary = problems => {
-        let counts = {};
-        let order = [];
-        for (let problem of problems) {
-            if (counts[problem.blockId] === undefined) {
-                counts[problem.blockId] = 0;
-                order.push(problem);
-            }
-            counts[problem.blockId]++;
-        }
-        let list = Text.of('');
-        order.forEach((problem, index) => {
-            if (index > 0) list.append(Text.of('、'));
-            let name = problem.block ? problem.block.getName() : Text.translatable('info.kubejs.ritual.empty_slot');
-            list.append(name).append(Text.of(` ×${counts[problem.blockId]}`));
-        });
-        return Text.translatable('info.kubejs.ritual.missing', String(problems.length), list).yellow();
-    };
+    let checkStructure = (level, centerPos) => shape.matches(level, centerPos);
+    let destroyStructure = (level, centerPos) => shape.crumble(level, centerPos, -1);
+    let crumble = (level, centerPos, batch) => shape.crumble(level, centerPos, batch);
 
     let diagnose = (level, centerPos, player, report) => {
         for (let problem of report.problems) {
-            if (problem.block) RitualFx.ghost(level, player, problem.pos, problem.blockId);
-            if (problem.wrong) {
-                RitualFx.particle(level, 'minecraft:dust 1 0.15 0.15 1.2', problem.pos.x + 0.5, problem.pos.y + 0.5, problem.pos.z + 0.5, 0.3, 0.3, 0.3, 0, 8, player);
+            if (problem.cell().expected()) RitualFx.ghost(level, player, problem.location(), problem.cell().id());
+            if (problem.obstructed()) {
+                RitualFx.particle(level, 'minecraft:dust 1 0.15 0.15 1.2', problem.location().x + 0.5, problem.location().y + 0.5, problem.location().z + 0.5, 0.3, 0.3, 0.3, 0, 8, player);
             }
         }
-        RitualFx.actionbar(player, missingSummary(report.problems));
+        RitualFx.actionbar(player, shape.summary(report.problems));
         RitualFx.sound(level, 'minecraft:block.note_block.bass', centerPos.x + 0.5, centerPos.y + 0.5, centerPos.z + 0.5, 0.8, 0.5, player);
     };
 
@@ -182,7 +109,7 @@ let createBossStructure = (config) => {
         let report = inspect(level, centerPos);
         if (report.ok) {
             for (let position of configuredPositions) {
-                let pos = centerPos.offset(position[0], position[1], position[2]);
+                let pos = centerPos.offset(position.dx(), position.dy(), position.dz());
                 RitualFx.particle(level, 'minecraft:happy_villager', pos.x + 0.5, pos.y + 0.8, pos.z + 0.5, 0.25, 0.1, 0.25, 0, 2, player);
             }
             RitualFx.actionbar(player, Text.translatable('info.kubejs.ritual.complete').green());
@@ -190,15 +117,15 @@ let createBossStructure = (config) => {
             return;
         }
         for (let position of configuredPositions) {
-            let pos = centerPos.offset(position[0], position[1], position[2]);
-            RitualFx.ghost(level, player, pos, position[4]);
+            let pos = centerPos.offset(position.dx(), position.dy(), position.dz());
+            RitualFx.ghost(level, player, pos, position.id());
         }
         for (let problem of report.problems) {
-            if (problem.wrong) {
-                RitualFx.particle(level, 'minecraft:dust 1 0.15 0.15 1.2', problem.pos.x + 0.5, problem.pos.y + 0.5, problem.pos.z + 0.5, 0.3, 0.3, 0.3, 0, 8, player);
+            if (problem.obstructed()) {
+                RitualFx.particle(level, 'minecraft:dust 1 0.15 0.15 1.2', problem.location().x + 0.5, problem.location().y + 0.5, problem.location().z + 0.5, 0.3, 0.3, 0.3, 0, 8, player);
             }
         }
-        RitualFx.actionbar(player, missingSummary(report.problems));
+        RitualFx.actionbar(player, shape.summary(report.problems));
     };
 
     let fizzle = (level, centerPos, player, message) => {
@@ -226,8 +153,8 @@ let createBossStructure = (config) => {
             let streams = shaderLayer ? 2 : 4;
             for (let k = 0; k < streams && count > 0; k++) {
                 let p = shellPositions[(t / 2 * streams + k) % count];
-                RitualFx.fly(level, theme.converge, centerPos.x + p[0] + 0.5, centerPos.y + p[1] + 0.7, centerPos.z + p[2] + 0.5, cx, cy + 0.4, cz, null);
-                RitualFx.particle(level, RitualFx.dust(theme), centerPos.x + p[0] + 0.5, centerPos.y + p[1] + 1.05, centerPos.z + p[2] + 0.5, 0.15, 0.05, 0.15, 0, 1, null);
+                RitualFx.fly(level, theme.converge, centerPos.x + p.dx() + 0.5, centerPos.y + p.dy() + 0.7, centerPos.z + p.dz() + 0.5, cx, cy + 0.4, cz, null);
+                RitualFx.particle(level, RitualFx.dust(theme), centerPos.x + p.dx() + 0.5, centerPos.y + p.dy() + 1.05, centerPos.z + p.dz() + 0.5, 0.15, 0.05, 0.15, 0, 1, null);
             }
         }
         if (t >= 30 && t % 2 === 0 && !shaderLayer) {
@@ -330,11 +257,8 @@ let createBossStructure = (config) => {
             let heading = config.heading ? config.heading(level, centerPos, player) : null;
             shaderLayer = RitualFx.visual.charge(level, centerPos, isPortal ? 'portal' : 'summon', theme, chargeTicks, heading);
         }
-        let dimension = RitualFx.dimOf(level);
         let stillValid = () => {
-            if (player.hasDisconnected() || !player.isAlive()) return 'info.kubejs.ritual.interrupted';
-            if (RitualFx.dimOf(player.level) !== dimension) return 'info.kubejs.ritual.interrupted';
-            if (ritualDistanceSqr(player, centerPos.x + 0.5, centerPos.y + 0.5, centerPos.z + 0.5) > RITUAL_MAX_DISTANCE_SQR) return 'info.kubejs.ritual.interrupted';
+            if (!shape.inRange(player, level, centerPos, RITUAL_MAX_DISTANCE_SQR)) return 'info.kubejs.ritual.interrupted';
             if (!ritualHolds(player, activateItem)) return 'info.kubejs.ritual.item_left';
             if (config.precheck && config.precheck(level, centerPos, player)) return 'info.kubejs.ritual.item_left';
             if (!checkStructure(level, centerPos)) return 'info.kubejs.ritual.interrupted';

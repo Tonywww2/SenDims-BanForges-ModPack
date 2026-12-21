@@ -3,7 +3,6 @@
     "config",
     "defaultconfigs",
     "kubejs",
-    "hotai",
     "SDBF_DLC",
     "acceleratedRecoiling.json"
   ],
@@ -60,14 +59,7 @@
     "config/*-client.toml",
     "config/*-client.json",
     "config/*-client.jsonc",
-    "config/*-client.snbt",
-    "hotai/*/client/*",
-    "hotai/com/derenderpatcher",
-    "hotai/net/irisshaders",
-    "hotai/xaero",
-    "hotai/mezz/jei/library/plugins/vanilla",
-    "hotai/mezz/jei/library/recipes/RecipeTransferManager.*",
-    "hotai/net/tracen/umapyoi/compat/jei"
+    "config/*-client.snbt"
   ],
   "exclude_names": [
     "AGENTS.md",

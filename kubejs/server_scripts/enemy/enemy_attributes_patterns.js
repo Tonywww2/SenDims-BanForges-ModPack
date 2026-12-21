@@ -370,28 +370,6 @@ let dimensionStages = new Map([
 let stageOrder = ["0_1", "1_1", "1_2", "1_3", "1_4", "2_1", "2_2", "2_3", "3_1", "3_2", "3_3", "4_1", "4_2"];
 
 /**
- * 模板在 stage 上再偏移 offset 档的数值。整数档直接取该档；非整数档在相邻两档之间插值：
- * 攻击、生命按倍数，护甲、魔抗按差值。超出范围或缺档时退回最近的已有档。
- */
-let templateValuesAt = (template, stage, offset) => {
-    let values = template[stage];
-    if (!offset) return values;
-    let index = stageOrder.indexOf(stage);
-    if (index < 0) return values;
-    let position = index + offset;
-    let low = Math.floor(position + 1e-9);
-    let fraction = Math.max(0, position - low);
-    if (low < 0 || low >= stageOrder.length) return values;
-    let lower = template[stageOrder[low]];
-    if (!lower) return values;
-    let upper = low + 1 < stageOrder.length ? template[stageOrder[low + 1]] : null;
-    if (fraction < 1e-6 || !upper) return lower;
-    let ratio = (a, b) => a > 0 && b > 0 ? a * Math.pow(b / a, fraction) : a + (b - a) * fraction;
-    let linear = (a, b) => a + (b - a) * fraction;
-    return [ratio(lower[0], upper[0]), ratio(lower[1], upper[1]), linear(lower[2], upper[2]), linear(lower[3], upper[3])];
-};
-
-/**
  * 维度特殊规则：
  * stageID / normalDifficulty / activateDifficulty：玩家有该阶段时用 activateDifficulty，否则用 normalDifficulty（只有主世界用）。
  * confluenceHardmodeDifficulty：Confluence 进入困难模式后，该维度新生成的怪难度最低按这一档算（Confluence 接入 P4a）。

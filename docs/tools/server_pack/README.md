@@ -53,9 +53,9 @@
 
 双击 [Build-CurseForge-Server.cmd](../../../Build-CurseForge-Server.cmd)，或在根目录运行 `.\Build-Server.cmd --curseforge`。在 [curseforge 输出目录](../../releases/server/curseforge/) 中选择 `SDBF-ServerPack-*.zip`。同名的 Markdown、JSON 清单留作本地核对。
 
-1. 使用当前 Prism 实例的 Minecraft 和 Forge 版本。确认 Forge 安装器来自[官方发布页](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html)。构建时读取本机安装器的 SHA-256，将校验值和官方 Maven 下载地址写入两个启动脚本。
+1. 使用当前 Prism 实例的 Minecraft 和 Forge 版本。确认 Forge 安装器来自[官方发布页](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html)。构建时将安装器 SHA-256、官方 Maven 下载地址、运行库和服务端处理步骤数写入两端启动脚本共用的 `InstallMods.java`。
 2. 发布版沿用通用模组规则，额外应用 [curseforge.json](curseforge.json)。YSM 不进入附件，DLC3 Tetra 的内容和对应启用记录也会被过滤。新主包应与这些选择和服务端模组版本一致。构建过程不修改客户端。
-3. ZIP 包含服务端配置、启动脚本和 `server-pack/` 下的 packwiz 索引。安装时需要完整的 JDK 21、curl 和网络，Windows 还需 PowerShell，Linux 需 sha256sum 或 shasum。Windows 运行 `start.bat`，Linux 运行 `sh start.sh`。追加 `--mods-only` 只安装并校验模组，`--install-only` 还安装 Forge。启动或安装阶段均不需要服主填写 CurseForge API 密钥。
+3. ZIP 包含服务端配置、启动脚本和 `server-pack/` 下的 packwiz 索引。安装时需要完整的 JDK 21、curl 和网络。Windows 运行 `start.bat`，Linux 运行 `sh start.sh`。追加 `--mods-only` 只安装并校验模组，`--install-only` 还安装 Forge。启动或安装阶段均不需要服主填写 CurseForge API 密钥。
 4. 按[官方服务端打包教程](https://blog.curseforge.com/server-packs-tutorial/)在 Authors Console 的 Files 页打开匹配的主包版本，选择 **Upload Additional File** 并上传这份 ZIP。注意核对平台收录情况和模组分发条件，详见[审核规则](https://support.curseforge.com/support/solutions/articles/9000197279)。脚本不接触发布账号，也不会上传文件。
 
 ### 自动匹配及安装
@@ -63,10 +63,16 @@
 1. 从当前启用的文件和服务端额外模组计算 SHA-256。命中缓存就复用已验证的项目和文件 ID。其余文件复制到隔离目录，经 [packwiz curseforge detect](https://github.com/packwiz/packwiz/blob/main/curseforge/detect.go) 按指纹识别，再核对文件摘要。**请勿直接在实例中执行 detect，它会删除匹配的 JAR。** 构建机默认获取已锁定的 Windows x64 工具。若 GitHub 构建产物到期，可通过环境变量 `SDBF_PACKWIZ` 指定本机可信的 [packwiz](https://packwiz.infra.link/installation/) 可执行文件。
 2. 首次匹配时用 [packwiz-installer](https://packwiz.infra.link/tutorials/installing/packwiz-installer/) 试下载并校验，识别不允许自动分发的文件。首次构建会下载约一整套模组，下载的测试副本用完即清理。匹配结果缓存在 `.cache/server-pack/curseforge-lock.json`。常规构建只重查未匹配和内容变化的文件。发布前可用 `--refresh` 联网重新验证所有非内附文件。网络错误会中止验证。
 3. 除上文的 SenDims 回退外，仅允许 [curseforge.json](curseforge.json) 的 `approved_jars` 中文件名与 SHA-256 均匹配的例外原样进入 ZIP。更新例外版本需重新确认。其他无匹配文件列入同名报告，输出仅在 `curseforge/pending/`，文件名以 `PREVIEW-` 开头，退出码非零。等文件发布或主包中已移除对应内容后，重新联网打包。请勿上传预览包。
-4. 解压到空目录。安装脚本按锁定的项目和文件 ID 获取自动项，并对全部模组执行 SHA-256 校验。手动项见 `MANUAL-MODS.txt`，从对应官方文件页下载到 `mods/` 或设置 `SDBF_CLIENT_MODS` 指向配套客户端的 mods 目录。这个目录也可以在本地测试时补齐预览包中的待处理文件。脚本仅复制指定文件，校验失败或缺件将停止启动。已齐全的后续启动会跳过模组下载。迁移版本时请使用新的空目录，避免混入旧模组。
-5. `server-pack/mods.lock` 每行依次记录 SHA-256、安装方式、目标文件名、项目 ID、文件 ID 和手动下载地址，使用竖线分隔。`server-pack/pack.toml` 和索引只包含可自动安装的文件。服主的安装器版本与摘要固定在 `InstallMods.java`。请保留这些文件。
+4. 解压到空目录后运行启动脚本。`auto` 项由 packwiz 安装。`manual` 项按锁定的项目和文件 ID 通过 [Curse Maven](https://www.cursemaven.com/) 自动下载，SHA-256 匹配后才写入 `mods/`。若已设置 `SDBF_CLIENT_MODS`，脚本优先从配套客户端的 mods 目录复制校验一致的 `manual` 和 `pending` 项。下载失败时可按 `MANUAL-MODS.txt` 的链接手动补齐。预览包中未匹配的 `pending` 项只从本地补齐。缺件或校验失败将停止启动，已有文件不会被覆盖。迁移版本时请使用新的空目录，避免混入旧模组。
+5. `server-pack/mods.lock` 每行依次记录 SHA-256、安装方式、目标文件名、项目 ID、文件 ID 和备用文件页地址，使用竖线分隔。`server-pack/pack.toml` 和索引只包含 packwiz 负责的 `auto` 项。服主的安装器版本与摘要固定在 `InstallMods.java`。请保留这些文件。
 
 可先运行 `.\Build-CurseForge-Server.cmd --offline --plan` 离线预览。未缓存的文件会列为待处理。添加 `--test` 时需要已接受的 EULA 文件和本地同版本 Forge 运行库。测试会从本机源文件补齐临时目录中的模组，运行启动脚本的校验步骤并启动临时服。新机器首次下载可在空目录使用 `--install-only` 检查。
+
+## 启动进度
+
+启动脚本依次显示本地校验、模组下载、Forge 安装和 Minecraft 启动。校验进度按文件数计算。curl 显示单文件下载进度，packwiz 显示批次内的文件计数。Forge 的运行库检查包含命中缓存的项目和安装器重复检查的依赖。
+
+联网包与本地完整包都通过 `StartupProgress.java` 读取本次启动的 `logs/latest.log`。阶段编号表示当前工作，耗时从 Minecraft 启动时重新计时。长阶段每 10 秒提示一次。观察程序在服务器就绪、要求接受 EULA、启动失败或超时后退出。服务器直接占用控制台，可正常输入命令。
 
 ## 维护模组
 
@@ -82,7 +88,7 @@
 
 [files.json](files.json) 中的 `required` 和 `optional` 指定从当前整合包根目录读取的内容。需要新增根目录时只添加实际用于运行服务端的项目。`exclude_paths` 用正斜杠书写相对路径，通配符可以跨越目录层级。`exclude_dirs` 和 `exclude_names` 按单个目录名和文件名过滤。
 
-保留任务、配方、DLC、默认配置和适用的 HotAI 补丁。排除 Probe、备份、临时目录、客户端地图数据、OfflinePass 身份缓存及模型目录。YSM 目录名在 `config` 和 `configs` 下按整段匹配，保留 `cataclysm`。同一目标的 `.class` 与 `.badiff` 重复时构建失败。详见[服务端打包规范](../../development/SDBF-服务端打包规范.md)。
+保留任务、配方、DLC、默认配置和内置修复的 SenDims。排除 Probe、备份、临时目录、客户端地图数据、OfflinePass 身份缓存及模型目录。YSM 目录名在 `config` 和 `configs` 下按整段匹配，保留 `cataclysm`。客户端和服务端均排除 HotAI 加载器及补丁目录。详见[服务端打包规范](../../development/SDBF-服务端打包规范.md)。
 
 发布前检查自定义脚本和配置里的私有内容。过滤器不能识别任意字段中的密钥。不要把服务器运行时生成的配置整个反向复制进打包模板。
 

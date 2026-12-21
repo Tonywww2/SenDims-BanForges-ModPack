@@ -33,6 +33,8 @@ vec4 sdbf_packed_normal;
                   """    // Tricked groups lava with warm emitters and portals with violet emitters.
     if (material == 10001 || material == 10007 || material == 10022 || material == 10027) return;
     if (any(lessThanEqual(AtlasScale, vec2(0.0))) || abs(Tangent.w) < 0.5) return;""")
+    code = change(code, "if (material_mask >= 97u && material_mask <= 99u) return;",
+                  "if (material >= 10097 && material <= 10099) return;")
     return code
 
 
@@ -56,6 +58,12 @@ def build(source, photon, dest):
         blocks = get("block.properties")
         if re.search(r"(?m)^block\.\d+=.*%[\w.-]+:", blocks) or "block.10020=" not in blocks:
             raise ValueError("Use the Emberlens version with resolved block tags")
+        if re.search(r"(?m)^block\.1009[789]\b", blocks):
+            raise ValueError("SDBF light material ID collision")
+        patch("block.properties", "block.10027=", """block.10097=tofucraft:soymilk
+block.10098=twilightforest:firefly
+block.10099=twilightforest:twilight_portal
+block.10027=""")
         if "shaders/entity.properties" in files:
             raise ValueError("Merge the upstream entity IDs before rebuilding")
         put("entity.properties", "entity.10104=minecraft:player\nentity.10105=minecraft:lightning_bolt\n")
@@ -131,6 +139,25 @@ def build(source, photon, dest):
 
 
 def install_voxel_sources(patch):
+    # Do not derive emission hue from a moving animation frame or a different
+    # face's mip. The firefly itself is a block entity with no terrain mesh.
+    voxel = "global/voxelisation.glsl"
+    patch(voxel, "return Id != 10020;", "return Id != 10020 && Id != 10097 && Id != 10098;")
+    patch(voxel, "case 10027:", "case 10099: // Twilight portal\n        case 10027:")
+    # Unmeshed lights have vanilla light levels but no LPV seed. Retain the
+    # vanilla colour where no propagated energy is available. TorchPow below
+    # still controls falloff and keeps unlit surfaces dark.
+    patch(voxel, "Color = mix(VoxelData.rgb, Color, Fade);", """float peak = max(VoxelData.r, max(VoxelData.g, VoxelData.b));
+            VoxelData += Color * max(0.35 - peak, 0.0);
+            Color = mix(VoxelData.rgb, Color, Fade);""")
+    # Match Emberlens' floor-based cameraPositionFract, including negative
+    # coordinates. The integer uniforms do not lose cells at camera rebases.
+    patch("program/begin.csh", "void main() {", """uniform ivec3 cameraPositionInt;
+uniform ivec3 previousCameraPositionInt;
+
+void main() {""")
+    patch("program/begin.csh", "Pos - ivec3(previousCameraPosition) + ivec3(cameraPosition)",
+          "Pos + (cameraPositionInt - previousCameraPositionInt)")
     # Emberlens can skip every other shadow pass. Only the shadow pass seeds
     # emitters, while begin.csh still replaces the other light volume each frame.
     for suffix in ("a", "b"):

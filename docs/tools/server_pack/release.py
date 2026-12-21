@@ -80,7 +80,7 @@ def compare(cli, srv):
         shared += 1
     count = 0
     for path, checksum in srv["files"].items():
-        if path.startswith(("kubejs/", "hotai/", "defaultconfigs/", "SDBF_DLC/", "config/", "configs/")):
+        if path.startswith(("kubejs/", "defaultconfigs/", "SDBF_DLC/", "config/", "configs/")):
             require(cli["files"].get("overrides/" + path) == checksum, f"双端共有配置缺失或不同 {path}")
             count += 1
     print(f"双端校验通过，共有 {shared} 个模组和 {count} 个配置、脚本或补丁文件")

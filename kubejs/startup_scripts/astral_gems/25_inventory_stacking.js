@@ -11,30 +11,12 @@ let initializeAstralGemStacking = () => {
   let Priority = Java.loadClass('net.minecraftforge.eventbus.api.EventPriority');
   let Runtime = Java.loadClass('com.tonywww.deeprealm4th.astral.AstralRuntime');
 
+  let Transfer = Java.loadClass('com.tonywww.slashblade_sendims.kubejs.AstralStackTransfer');
   let finishAstralGemInteraction = (event, success) => {
-    let player = event.getPlayer();
     let config = A.processing.interaction;
-    let itemIds = Object.keys(handlers);
-    itemIds.push(A.badgeId, A.fillerId);
-    let cursor = event.getCarriedSlotAccess().get();
-    let target = event.getSlot().getItem();
-    if (!cursor.isEmpty()) itemIds.push(A.itemId(cursor));
-    if (!target.isEmpty()) itemIds.push(A.itemId(target));
-    let added = {};
-    itemIds.forEach(itemId => {
-      if (added[itemId]) return;
-      added[itemId] = true;
-      player.cooldowns.addCooldown(Item.of(itemId).getItem(), config.cooldownTicks);
-    });
-    if (!player.level.clientSide) {
-      try {
-        player.playNotifySound(success ? config.successSound : config.failureSound, player.soundSource,
-          config.volume, success ? config.successPitch : config.failurePitch);
-      } catch (error) {
-        // console.warn('[Astral gems] Interaction sound: ' + error);
-      }
-    }
-    // Our operation has finished; suppress the original inventory interaction.
+    Transfer.feedback(event, Object.keys(handlers).concat([A.badgeId, A.fillerId]), config.cooldownTicks,
+      success ? config.successSound : config.failureSound, config.volume,
+      success ? config.successPitch : config.failurePitch);
     return true;
   };
 
@@ -93,14 +75,12 @@ let initializeAstralGemStacking = () => {
       }
 
       // Reserve room before generating a unique item; a full inventory consumes nothing.
-      let inventory = player.getInventory();
-      let destination = !badge && gem.getCount() > 1 ? inventory.getFreeSlot() : -1;
-      if (!badge && gem.getCount() > 1 && destination < 0) return finishAstralGemInteraction(event, false);
-      if (!reversed && !badge && gem.getCount() === 1 && !slot.mayPlace(operation === 'filler' ? Item.of(A.fillerId) : gem)) return finishAstralGemInteraction(event, false);
-      if (extract && !slot.mayPlace(Item.of(A.read(cursor).payload.source_item))) return finishAstralGemInteraction(event, false);
+      let transfer = new Transfer(event, reversed, badge);
+      let preview = extract ? Item.of(A.read(cursor).payload.source_item) : operation === 'filler' ? Item.of(A.fillerId) : gem;
+      if (!transfer.canPlace(preview)) return finishAstralGemInteraction(event, false);
       if (client) return finishAstralGemInteraction(event, true);
 
-      let output;
+      let output, extracted = null;
       let result;
       if (operation === 'generate') {
         output = A.write(gem.copyWithCount(1), A.generateProcessed(A.itemId(gem), tier, Math.random, player.getLuck()));
@@ -112,32 +92,14 @@ let initializeAstralGemStacking = () => {
         output = result.stack();
       } else if (extract) {
         result = A.extractBadge(cursor);
-        if (!event.getCarriedSlotAccess().set(result.badge)) return finishAstralGemInteraction(event, false);
-        slot.set(result.gem);
+        output = result.badge;
+        extracted = result.gem;
       } else {
         result = GemPayloadTransfer.embed(gem, A.gemKey, cursor, A.badgeKey);
         if (!result.ok()) throw new Error(result.error());
-        if (!event.getCarriedSlotAccess().set(result.stack())) return finishAstralGemInteraction(event, false);
-        slot.set(gem.copyWithCount(gem.getCount() - 1));
+        output = result.stack();
       }
-      if (!badge) {
-        if (reversed) {
-          if (!event.getCarriedSlotAccess().set(destination >= 0 ? gem.copyWithCount(gem.getCount() - 1) : output)) return finishAstralGemInteraction(event, false);
-          if (destination >= 0) inventory.setItem(destination, output);
-          slot.set(agent.copyWithCount(agent.getCount() - 1));
-        } else {
-          if (gem.getCount() === 1 && !slot.mayPlace(output)) return finishAstralGemInteraction(event, false);
-          if (!event.getCarriedSlotAccess().set(cursor.copyWithCount(cursor.getCount() - 1))) return finishAstralGemInteraction(event, false);
-          if (destination >= 0) {
-            inventory.setItem(destination, output);
-            slot.set(gem.copyWithCount(gem.getCount() - 1));
-          } else {
-            slot.set(output);
-          }
-        }
-      }
-      slot.setChanged();
-      inventory.setChanged();
+      if (!transfer.commit(output, extracted)) return finishAstralGemInteraction(event, false);
       Runtime.invalidate(player);
       if (player.containerMenu) player.containerMenu.sendAllDataToRemote();
       return finishAstralGemInteraction(event, true);
@@ -154,7 +116,7 @@ let initializeAstralGemStacking = () => {
 
   let handleAstralGemStackedOnOther = event => {
     let cursor = event.getCarriedSlotAccess().get();
-    if (String(event.getClickAction().name()) !== 'SECONDARY' || cursor.isEmpty()) return false;
+    if (!Transfer.secondary(event)) return false;
     let callback = handlers[A.itemId(cursor)];
     let targetId = A.itemId(event.getSlot().getItem());
     let reverseCallback = A.agentTiers[targetId] || A.enhancementKinds[targetId] ? handlers[targetId] : null;

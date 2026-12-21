@@ -82,7 +82,7 @@ PlayerEvents.inventoryChanged(event => {
     if (target === 'the_bumblezone:essence_of_the_bees') {
         if (!achievementRealPlayer(event.player) || !achievementInitialize(event.player).getBoolean('queenPrize')) return;
         achievementRecord(event.player, 'signal', 'queen_essence');
-    } else if (achievementRouteGoals['item/' + target] || achievementObservedTargets['item/' + target]) {
+    } else if (achievementRules.tracks('item/' + target)) {
         achievementRecord(event.player, 'item', target);
     }
 });
@@ -95,13 +95,13 @@ NativeEvents.onEvent($AchievementCrafted, event => {
     let recipe = player.level.recipeManager.getRecipeFor($AchievementRecipeType.CRAFTING, event.inventory, player.level);
     if (!recipe.isPresent()) return;
     let id = String(recipe.get().id);
-    if (achievementObservedTargets['craft/' + id]) achievementRecord(player, 'craft', id);
+    if (achievementRules.tracks('craft/' + id)) achievementRecord(player, 'craft', id);
 });
 
 NativeEvents.onEvent($AchievementPriority.LOWEST, false, $AchievementLivingDamage, event => {
     let boss = event.entity;
     let key = 'boss/' + String(boss.type);
-    if (event.amount <= 0 || (!achievementRouteGoals[key] && !achievementObservedTargets[key])) return;
+    if (event.amount <= 0 || !achievementRules.tracks(key)) return;
     if (!achievementObserves('boss', String(boss.type), String(boss.level.dimension))) return;
     let player = event.source.getPlayer();
     if (!achievementRealPlayer(player) || achievementDimension(player) !== String(boss.level.dimension)) return;
@@ -153,7 +153,7 @@ NativeEvents.onEvent($AchievementModEvent, event => {
             achievementRecord(player, 'signal', signal);
         } else {
             let state = achievementPlayerState(event.server, event.playerId);
-            achievementAward(state, criteria => criteria.kind === 'signal' && criteria.target === signal, null);
+            achievementRules.offlineSignal(state, signal);
         }
     }
 });

@@ -133,7 +133,7 @@ def forge_files(mc, forge, offline):
         if path.suffix == ".jar":
             require(zipfile.is_zipfile(path), f"损坏的运行库 {path}")
         yield path.relative_to(rt).as_posix(), path
-    for name in ("run.bat", "run.sh", "user_jvm_args.txt"):
+    for name in ("run.bat", "run.sh", "user_jvm_args.txt", "StartupProgress.java"):
         data = (TOOL / name).read_text(encoding="utf-8").replace("@VERSION@", version)
         if name == "run.bat":
             data = data.replace("\n", "\r\n")
@@ -214,7 +214,6 @@ def version_bytes(release):
 
 def custom_files(settings, release=None):
     rules = {key: [s.casefold() for s in values] for key, values in settings.items()}
-    targets = set()
 
     def visit(path):
         rel = path.relative_to(ROOT).as_posix()
@@ -232,12 +231,6 @@ def custom_files(settings, release=None):
             for child in sorted(path.iterdir()):
                 yield from visit(child)
         else:
-            if rel.startswith("hotai/"):
-                if path.suffix not in (".class", ".badiff"):
-                    return
-                key = rel.rsplit(".", 1)[0].casefold()
-                require(key not in targets, f"HotAI 目标类重复 {key}")
-                targets.add(key)
             yield rel, path
 
     for name in settings["required"] + settings["optional"]:
@@ -319,10 +312,10 @@ def report(manifest):
         lines += ["", "## CurseForge Server Pack", "",
                   ("**预览包，仍有待处理项，请勿上传。**" if counts["pending"] else
                    "仅将同名 ZIP 作为对应客户端版本的 Additional File 上传。请核对主包的 Forge、模组版本及第三方分发许可。"),
-                  "自动下载 {auto} 个，需手动获取 {manual} 个，已批准内附 {bundled} 个，待处理 {pending} 个。".format(**counts),
+                  "packwiz 自动下载 {auto} 个，Curse Maven 自动下载 {manual} 个，已批准内附 {bundled} 个，待处理 {pending} 个。".format(**counts),
                   "已移除 YSM、DLC3 和预安装的游戏运行库。使用 start.bat 或 sh start.sh 安装并启动。",
                   "Forge 安装器 SHA-256 为 " + cf["installer_sha256"], ""]
-        for mode, title in (("pending", "未匹配，待处理"), ("manual", "CurseForge 限制自动下载"),
+        for mode, title in (("pending", "未匹配，待处理"), ("manual", "通过 Curse Maven 自动下载，失败时可从文件页补齐"),
                             ("bundled", "已批准内附"), ("auto", "按 CurseForge ID 自动下载")):
             lines += ["## " + title, ""]
             for item in manifest["included"]:

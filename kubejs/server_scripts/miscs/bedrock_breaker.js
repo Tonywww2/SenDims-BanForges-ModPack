@@ -6,21 +6,10 @@ bbAllowDims.put("twilightforest:twilight_forest", "minecraft:the_nether");
 // bbAllowDims.add("minecraft:the_nether", "ad_astra:moon");
 
 let moonToNetherKey = "sbdf.moon_to_nether";
-let BB_HITS = 3;
 let BB_HIT_COOLDOWN = 8;
 let BB_RESET_TICKS = 60;
-let BB_STAGES = [3, 6, 9];
-let bbProgress = {};
-
-// 挖掘裂纹按“破坏者 ID”区分；原版不会把裂纹发给同 ID 的实体，所以不能用玩家自己的实体 ID。
-let bbCrackId = pos => -1 - Math.abs((pos.x * 73856093) ^ (pos.y * 19349663) ^ (pos.z * 83492791)) % 1000000;
-let bbSetCrack = (level, pos, stage) => {
-    try {
-        level.destroyBlockProgress(bbCrackId(pos), pos, stage);
-    } catch (error) {
-        console.warn(`[bedrock_breaker] 裂纹显示失败：${error}`);
-    }
-};
+let $BedrockBreach = Java.loadClass('com.tonywww.slashblade_sendims.ritual.BedrockBreach');
+let bbBreach = new $BedrockBreach(BB_RESET_TICKS);
 
 let bbTravel = (player, fromDim) => {
     let targetDim = bbAllowDims.get(fromDim);
@@ -34,18 +23,8 @@ let bbTravel = (player, fromDim) => {
         return;
     }
     let targetLevel = player.server.getLevel(targetDim);
-    let x = player.x;
-    let y = player.y + 150;
-    let z = player.z;
-    player.server.runCommandSilent(`/execute in ${targetDim} run tp ${player.name.string} ${x} ${y} ${z}`);
-    for (let i = x - 2; i < x + 2; i++) {
-        for (let j = z - 2; j < z + 2; j++) {
-            for (let k = y - 2; k < y + 2; k++) {
-                targetLevel.removeBlock(new BlockPos(i, k, j), true);
-            }
-            targetLevel.setBlock(new BlockPos(i, y - 3, j), Blocks.OBSIDIAN.defaultBlockState(), 2);
-        }
-    }
+    if (!bbBreach.travel(player, targetLevel)) return;
+    let x = player.x, y = player.y, z = player.z;
     // 抵达下界：绯红孢子与灰烬卷起，平台四角冒出黑曜石碎屑
     let theme = RitualFx.theme('bedrock');
     player.server.scheduleInTicks(1, callback => {
@@ -62,7 +41,6 @@ let bbTravel = (player, fromDim) => {
 
 let bbHit = (level, pos, player, count) => {
     let cx = pos.x + 0.5, cy = pos.y + 1.0, cz = pos.z + 0.5;
-    bbSetCrack(level, pos, BB_STAGES[count - 1]);
     // 着色器层：基岩顶面的裂隙纹随敲击变长变亮，3 秒不敲随裂纹一起消退
     RitualFx.visual.charge(level, pos, 'breach', RitualFx.theme('bedrock'), BB_RESET_TICKS, count);
     RitualFx.particle(level, 'minecraft:block minecraft:bedrock', cx, cy, cz, 0.3, 0.1, 0.3, 0.15, 12 + count * 6, null);
@@ -82,7 +60,7 @@ let bbBreakThrough = (level, pos, player, fromDim, item) => {
     player.cooldowns.addCooldown(item, 50);
     // 基岩碎裂只是表现，方块本身保留
     server.scheduleInTicks(3, callback => {
-        bbSetCrack(level, pos, -1);
+        bbBreach.clearCrack(level, pos);
         RitualFx.particle(level, 'minecraft:block minecraft:bedrock', cx, cy - 0.4, cz, 0.35, 0.35, 0.35, 0.2, 60, null);
         RitualFx.column(level, 'minecraft:flame', cx, cy, cz, 3, 8);
         RitualFx.particle(level, 'minecraft:lava', cx, cy, cz, 0.4, 0.2, 0.4, 0, 12, null);
@@ -116,39 +94,18 @@ BlockEvents.rightClicked("minecraft:bedrock", event => {
         RitualFx.sound(level, 'minecraft:block.anvil.land', pos.x + 0.5, pos.y + 1.0, pos.z + 0.5, 0.3, 1.6, null);
         RitualFx.actionbar(player, Text.translatable('info.kubejs.bedrock_breaker.no_path').gray());
         player.cooldowns.addCooldown(item, BB_HIT_COOLDOWN);
-        event.cancel();
+        return event.cancel();
     }
 
-    let key = String(player.uuid);
-    let posKey = `${fromDim}|${pos.x},${pos.y},${pos.z}`;
-    let now = player.server.getTickCount();
-    let state = bbProgress[key];
-    if (!state || state.pos !== posKey || now - state.last > BB_RESET_TICKS) {
-        if (state && state.pos !== posKey && state.level) bbSetCrack(state.level, state.blockPos, -1);
-        state = { pos: posKey, count: 0, last: now, level: level, blockPos: pos };
-    }
-    state.count++;
-    state.last = now;
-    bbProgress[key] = state;
+    let count = bbBreach.strike(player, pos);
     player.swing();
-
-    if (state.count < BB_HITS) {
-        bbHit(level, pos, player, state.count);
+    bbHit(level, pos, player, count);
+    if (count < 3) {
         player.cooldowns.addCooldown(item, BB_HIT_COOLDOWN);
-        // 超时未继续敲击：裂纹消退
-        let hitAt = now;
-        player.server.scheduleInTicks(BB_RESET_TICKS + 1, callback => {
-            let current = bbProgress[key];
-            if (current && current.pos === posKey && current.last === hitAt) {
-                delete bbProgress[key];
-                bbSetCrack(level, pos, -1);
-            }
-        });
-        event.cancel();
+        let uuid = player.uuid;
+        player.server.scheduleInTicks(BB_RESET_TICKS + 1, callback => bbBreach.expire(uuid));
+    } else {
+        bbBreakThrough(level, pos, player, fromDim, item);
     }
-
-    delete bbProgress[key];
-    bbHit(level, pos, player, BB_HITS);
-    bbBreakThrough(level, pos, player, fromDim, item);
     event.cancel();
 });

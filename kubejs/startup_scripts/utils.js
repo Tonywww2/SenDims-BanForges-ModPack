@@ -14,6 +14,6 @@ if (Platform.isClientEnvironment()) {
 	$ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries');
 }
 
-const $ArmorItem = Java.loadClass("net.minecraft.world.item.ArmorItem");
-const $SwordItem = Java.loadClass("net.minecraft.world.item.SwordItem");
-const $AxeItem = Java.loadClass("net.minecraft.world.item.AxeItem");
+let $ArmorItem = Java.loadClass("net.minecraft.world.item.ArmorItem");
+let $SwordItem = Java.loadClass("net.minecraft.world.item.SwordItem");
+let $AxeItem = Java.loadClass("net.minecraft.world.item.AxeItem");

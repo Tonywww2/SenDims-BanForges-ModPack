@@ -462,6 +462,7 @@
 				"{\"text\":\"思索指南 · 前往深境一层\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder biomemakeover:cracked_bricks\"}}"
 				"{\"text\":\"实操指南 · 深境一层的分层探索\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_survey\"}}"
 				"{\"text\":\"实操指南 · 使用结构羽毛笔\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:structure_quill\"}}"
+				"{\"text\":\"思索指南 · 地图传送仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:map_teleport_powder\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "minecraft:deepslate"

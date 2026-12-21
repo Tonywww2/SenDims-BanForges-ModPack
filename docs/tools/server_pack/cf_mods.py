@@ -139,7 +139,7 @@ def validate_new(items, mc, forge):
             require(blocked, f"无法确认 CurseForge 文件下载情况，详见 {log}")
             for fid, url in blocked.items():
                 remaining.pop(fid).update(mode="manual", url=url)
-                print("需从 CurseForge 手动获取", url, flush=True)
+                print("packwiz 无法直接下载，服务端将尝试 Curse Maven", url, flush=True)
 
 
 def can_bundle_unmatched(item, profile):
@@ -230,7 +230,7 @@ def resolve(mods, manifest, profile, offline, refresh, *, shared=None, client=Fa
         print(f"客户端引用 {len(matched)} 个模组，内附 {counts['bundled']} 个，待处理 {counts['pending']} 个")
     else:
         manifest["curseforge"].update(packwiz_url=INSTALL_URL, packwiz_sha256=INSTALL_SHA)
-        print("自动下载 {auto}，官方页面手动获取 {manual}，内附 {bundled}，待处理 {pending}".format(**counts))
+        print("packwiz 自动下载 {auto}，Curse Maven 自动下载 {manual}，内附 {bundled}，待处理 {pending}".format(**counts))
 
 
 def generated(manifest):
@@ -240,8 +240,10 @@ def generated(manifest):
     rows = ["|".join(str(m.get(k, "")) for k in ("sha256", "mode", "file", "projectID", "fileID", "url"))
             for m in mods]
     yield META + "/mods.lock", ("\n".join(rows) + "\n").encode()
-    lines = ["Copy the following exact files into mods/ or set SDBF_CLIENT_MODS to the matching client mods folder.",
-             "将下列文件放入 mods/，或设置 SDBF_CLIENT_MODS 指向配套客户端的 mods 目录。", ""]
+    lines = ["Run start.bat or sh start.sh first. The installer tries Curse Maven for the files linked below.",
+             "If a download fails or an entry is PENDING, supply the exact JAR in mods/ or set SDBF_CLIENT_MODS.",
+             "请先运行 start.bat 或 sh start.sh。脚本会通过 Curse Maven 自动下载下方有链接的模组。",
+             "仅在下载失败或标记为 PENDING 时，才需将对应文件放入 mods/ 或设置 SDBF_CLIENT_MODS 指向配套客户端的 mods 目录。", ""]
     for m in mods:
         if m["mode"] in ("manual", "pending"):
             lines += [m["file"], m.get("url", "PENDING  " + m.get("note", "")), "SHA-256  " + m["sha256"], ""]

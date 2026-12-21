@@ -164,6 +164,37 @@ def program_toggles(properties):
     return '\n'.join(out)
 
 
+def stabilize_lighting(files):
+    def patch(path, old, new):
+        key = 'shaders/' + path
+        text = files[key].decode('utf-8')
+        if text.count(old) != 1:
+            raise ValueError('Review SDBF light patch in ' + path)
+        files[key] = text.replace(old, new).encode('utf-8')
+
+    # Keep the original appearance of soy milk and the horizontal portal.
+    # Giving them the vanilla water/portal IDs would also enable waves/parallax.
+    blocks = files['shaders/block.properties'].decode('utf-8')
+    if re.search(r'(?m)^block\.1009[789]\b', blocks):
+        raise ValueError('SDBF light material ID collision')
+    patch('block.properties', 'block.10062 = nether_portal', '''block.10062 = nether_portal
+block.10097 = tofucraft:soymilk
+block.10098 = twilightforest:firefly
+block.10099 = twilightforest:twilight_portal''')
+    patch('include/lighting/lpv/voxelization.glsl', 'void update_voxel_map(uint block_id) {',
+          '''void update_voxel_map(uint block_id) {
+    // Liquid faces must not become opaque blockers when their corner passes the grid test.
+    if (block_id == 97u || block_id == 98u) return;
+    // Stable violet emission for the thin Twilight portal, independent of its animated atlas tile.
+    if (block_id == 99u) block_id = 47u;''')
+    # The caller has already tone-mapped the center and the history. Only the
+    # eight raw neighbours still need the transform before variance clipping.
+    taa = 'program/c4_taa_exposure.fsh'
+    patch(taa, 'e = rgb_to_ycocg(reinhard(e));', 'e = rgb_to_ycocg(e);')
+    patch(taa, 'sqrt(moments[1] - moments[0] * moments[0])',
+          'sqrt(max(moments[1] - moments[0] * moments[0], vec3(0.0)))')
+
+
 def build(src_zip, dst_zip):
     files = {}
     with zipfile.ZipFile(src_zip) as z:
@@ -181,6 +212,7 @@ def build(src_zip, dst_zip):
                 data = files[rel] + b'\n\n' + data
             files[rel] = data
 
+    stabilize_lighting(files)
     for folder, (base, macros, _, _) in PROFILES.items():
         prefix = 'shaders/%s/' % base
         for name in [n for n in files if n.startswith(prefix)]:

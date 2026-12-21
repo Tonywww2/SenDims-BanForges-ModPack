@@ -22,9 +22,13 @@
   A.clientDayTime = null;
   A.clientClockTime = 0;
   let N = value => AstralNumber.fromDouble(value);
-  // Copy API lists before calling methods: Java's immutable list classes are not
-  // public and Rhino cannot reflectively invoke their size/get implementations.
-  A.list = list => { let copy = new ArrayList(list), out = []; for (let i = 0; i < copy.size(); i++)out.push(copy.get(i)); return out; };
+  let Board = Java.loadClass('com.tonywww.slashblade_sendims.kubejs.AstralBoard');
+  let entries = values => {
+    let result = [];
+    for (let value of values) result.push(value);
+    return result;
+  };
+  A.list = list => entries(Board.elements(list));
   A.payloadFromTag = tag => {
     let decoded = GemPayload.decode(tag);
     if (!decoded.ok()) return { error: String(decoded.error()) };
@@ -101,9 +105,6 @@
   };
   // Only this audited adapter reads these memo values. Never cache writers/results/env.
   let memo = (ctx, key, create, wholeRound) => {
-    let supported = false;
-    try { supported = typeof ctx.memoGet === 'function' && typeof ctx.roundMemoGet === 'function'; } catch (ignored) {}
-    if (!supported) return create();
     let value = wholeRound ? ctx.roundMemoGet(key) : ctx.memoGet(key);
     if (value !== null && value !== undefined) return value;
     value = create();
@@ -120,38 +121,35 @@
   };
   let environment = (ctx, metadataOnly) => {
     let shared = memo(ctx, 'sdbf:cells', () => {
+      let width = ctx.layout().width(), height = ctx.layout().height();
+      let board = new Board(width, height);
       let cells = A.list(ctx.cells()).map(c => {
         let rule = A.byIdentity[String(c.kindKey()) + '#' + String(c.variantKey())];
         let cell = {
           index: c.index(), x: c.x(), y: c.y(), inBounds: c.inBounds(), open: c.open(), occupied: c.occupied(),
           effective: c.effective(), rule: rule, view: c
         };
+        board.cell(cell.index, cell.open, cell.occupied, cell.effective, rule ? rule.item : null, !!rule && rule.role === 'producer');
         // reads touches metadata only. Decode a cell at most once when calculate needs it.
         lazy(cell, 'payload', () => rule ? A.payloadFromTag(c.instanceData()).payload : undefined);
         return cell;
       });
-      return { cells: cells, width: ctx.layout().width(), height: ctx.layout().height() };
+      return { cells: cells, board: board, width: width, height: height };
     }, false);
-    let cells = shared.cells, width = shared.width, height = shared.height;
-    let locate = (x, y) => x >= 0 && y >= 0 && x < width && y < height ? cells[y * width + x]
-      : { index: -1, x: x, y: y, inBounds: false, open: false, occupied: false, effective: false };
-    let x = ctx.x(), y = ctx.y(), directions = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+    let cells = shared.cells, board = shared.board;
+    let outside = { index: -1, inBounds: false, open: false, occupied: false, effective: false };
+    let resolve = indices => entries(indices).map(i => cells[i] || outside);
+    let x = ctx.x(), y = ctx.y();
     let result = { cells: cells, x: x, y: y, index: ctx.index() };
     if (!metadataOnly) lazy(result, 'state', () => pureState(ctx));
-    lazy(result, 'neighbors', () => directions.map(d => locate(x + d[0], y + d[1])));
-    lazy(result, 'diagonal', () => [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(d => locate(x + d[0], y + d[1])));
-    lazy(result, 'mirror', () => [locate(width - 1 - x, height - 1 - y)]);
-    lazy(result, 'squares', () => Math.max(width, height) >= 2 ? A.list(ctx.squaresContainingSelf(2)).map(list => A.list(list).map(c => locate(c.x(), c.y()))) : []);
-    lazy(result, 'gapTwo', () => directions.filter(d => { let c = locate(x + d[0], y + d[1]); return c.open && !c.occupied; }).map(d => locate(x + 2 * d[0], y + 2 * d[1])));
-    lazy(result, 'rays', () => directions.map(d => { let ray = []; for (let j = 1; ; j++) { let c = locate(x + j * d[0], y + j * d[1]); if (!c.inBounds || !c.open || !c.effective || !c.rule || c.rule.role !== 'producer') break; ray.push(c); } return ray; }));
-    result.cluster = (index, item) => {
-      let start = cells[index], seen = {}, queue = start ? [start] : [], out = [];
-      for (let head = 0; head < queue.length; head++) {
-        let c = queue[head]; if (seen[c.index] || !c.effective || !c.rule || c.rule.item !== item) continue; seen[c.index] = true; out.push(c);
-        directions.forEach(d => { let n = locate(c.x + d[0], c.y + d[1]); if (n.inBounds) queue.push(n); });
-      }
-      return out;
-    };
+    lazy(result, 'neighbors', () => resolve(board.neighbors(x, y)));
+    lazy(result, 'diagonal', () => resolve(board.diagonal(x, y)));
+    lazy(result, 'mirror', () => [cells[board.mirror(x, y)]]);
+    lazy(result, 'squares', () => Math.max(shared.width, shared.height) >= 2
+      ? A.list(ctx.squaresContainingSelf(2)).map(list => A.list(list).map(c => cells[c.y() * shared.width + c.x()])) : []);
+    lazy(result, 'gapTwo', () => resolve(board.gapTwo(x, y)));
+    lazy(result, 'rays', () => entries(board.rays(x, y)).map(resolve));
+    result.cluster = (index, item) => resolve(board.cluster(index, item));
     return result;
   };
   let sources = (r, env) => r.geometry === 'rays' ? env.rays.reduce((o, ray) => o.concat(ray), []) : r.geometry === 'squares' ? env.squares.reduce((o, s) => o.concat(s), []) : r.geometry === 'orthogonal' ? env.neighbors : env[r.geometry];
@@ -175,11 +173,7 @@
     let p = A.parameters(r);
     return A.evaluate(r, data, env, {}, A.intrinsic(r, data, state, p), N, p);
   };
-  let definitionBuilder = () => {
-    let builder = FillerDefinition.builder();
-    try { if (typeof builder.readOnlySnapshot === 'function') return builder.readOnlySnapshot(); } catch (ignored) {}
-    return builder;
-  };
+  let definitionBuilder = () => FillerDefinition.builder().readOnlySnapshot();
   AstralFillers.register(A.fillerId, definitionBuilder().activation(FillerActivation.STACKABLE)
     .node(ctx => {
       let parsed = A.read(ctx.filler()); if (!parsed.payload) return FillerNode.invalid(parsed.error);

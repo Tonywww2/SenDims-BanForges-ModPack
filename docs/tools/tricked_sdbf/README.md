@@ -28,11 +28,19 @@
 
 整合包的 Emberlens 默认每两帧绘制一次阴影。Tricked 只在阴影阶段写入光源，但每帧都会扩散一次光照。为避免隔帧失去光源，阴影阶段把直接光源标在现有体素纹理的透明度通道里。下一帧按相机位移保留一次光源颜色并清除标记。周围光照仍按原算法扩散，移除光源后正常衰减。该处理无需额外纹理，适用于每帧或每两帧更新阴影的设置。
 
+跨方块重投影使用 Emberlens 提供的整格相机位置，与小数坐标采用相同的取整规则。这样在坐标零点附近移动也能正确读取上一帧的光源。
+
+豆浆、暮色萤火虫和暮色传送门沿用 Photon SDBF 的三个专用编号，跳过自动法线。暮色传送门使用固定紫光，表面仍保留动画。对于萤火虫这类没有地形网格的光源，若传播光最强通道低于 0.35，则按差值补入原版方块光色。亮度仍由方块光等级和原有衰减决定。此补光也会影响其他传播光较弱且有方块光的区域。
+
 「地形与光照」里的「光照贴图闪烁」还会主动改变亮度，想保持恒定照明时请关闭该选项。
 
 ## 构建
 
-在整合包根目录执行 `python docs/tools/tricked_sdbf/build_tricked_sdbf.py`。脚本只需 Python 标准库，读取 `shaderpacks/Tricked Shaders.zip` 与 `shaderpacks/photon_v1.4_sdbf.zip`，在同目录输出独立的 `Tricked Shaders_sdbf.zip`。可通过 `--source`、`--photon`、`--output` 指定路径。脚本只构建光影包，保留各自的设置文件和客户端选择。
+先构建包含上述方块编号的 Photon SDBF，再在整合包根目录执行以下命令。脚本只需 Python 标准库。实例使用带 `_r2` 的文件名，工具目录保留不带 `_r2` 的构建副本。两者共用同一份内容。脚本保留设置文件和客户端选择。
+
+```powershell
+python docs/tools/tricked_sdbf/build_tricked_sdbf.py --source "docs/archive/tricked-20261215/Tricked Shaders.zip" --photon "shaderpacks/photon_v1.4_sdbf.zip" --output "shaderpacks/Tricked Shaders_sdbf_r2.zip"
+```
 
 - 本次 Tricked 输入 SHA-256 为 `46d43dec25148f90d23e1d1e4b59cc53a3d07f3ac8eee3b8d49397ddc23f0675`。使用已展开 10020、10021 方块标签的版本，适配 Emberlens 1.8.13。
 - 维度、语言选项和法线采样核心从整合包的 Photon SDBF 构建产物读取。Tricked 的适配代码在 `overlay/` 与构建脚本中。Photon 的许可见包内 `LICENSE-Photon.txt`。

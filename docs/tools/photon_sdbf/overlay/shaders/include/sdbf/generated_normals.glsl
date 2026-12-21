@@ -47,6 +47,8 @@ void sdbf_generate_normal(inout vec3 tangent_normal, vec4 albedo, vec2 coord, ma
 #endif
     if (material_mask == MATERIAL_WATER || material_mask == MATERIAL_LAVA
         || material_mask == MATERIAL_END_PORTAL || material_mask == MATERIAL_NETHER_PORTAL) return;
+    // Animated soy milk, firefly glow and the Twilight portal have no fixed height field.
+    if (material_mask >= 97u && material_mask <= 99u) return;
 
     // Widen the sampling interval at a distance and reduce the amplitude.
     const float resolution = float(GENERATED_NORMAL_RES);

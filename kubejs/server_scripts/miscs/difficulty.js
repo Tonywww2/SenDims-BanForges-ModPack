@@ -1,12 +1,11 @@
 // priority: 80
 
-let DIFFICULTY_SCHEMA_STAGE = 'sdbf_difficulty_schema_v5';
-let DIFFICULTY_STAGE_PREFIX = 'sdbf_difficulty_axis_';
+let $DifficultyRules = Java.loadClass('com.tonywww.slashblade_sendims.kubejs.DifficultyRules');
+let difficultyRules = new $DifficultyRules();
 let DIFFICULTY_SUB_STAGE_PREFIX = 'sdbf_difficulty_sub_';
 let DIFFICULTY_LOCK_STAGE = 'sdbf_difficulty_locked';
 let DIFFICULTY_UI_PATH = 'screens/difficulty.html';
 let DIFFICULTY_DATA_CHANNEL = 'sdbf_difficulty_data';
-let DIFFICULTY_PROBE_CHANNEL = 'sdbf_difficulty_probe';
 let DEFAULT_DIFFICULTY_ID = 'n_0';
 let DEFAULT_X_PAGE = 1;
 let DEFAULT_Y_PAGE = 0;
@@ -28,6 +27,7 @@ let axisById = {};
 let axisByLevel = {};
 axisDefinitions.forEach(axis => {
     axis.items = axis.items || [];
+    difficultyRules.axis(axis.id, axis.level, axis.multipliers.health, axis.multipliers.armor, axis.multipliers.damageTaken);
     axisById[axis.id] = axis;
     axisByLevel[axis.level] = axis;
 });
@@ -36,18 +36,11 @@ let subCategoryById = {};
 subCategories.forEach(category => subCategoryById[category.id] = category);
 
 let subModifierById = {};
-let attributeSubModifiers = [];
-let dropSubModifiers = [];
-let enemySubModifiers = [];
-let damageTakenSubModifiers = [];
 let indexSubModifier = modifier => {
+    let effect = modifier.effect;
+    difficultyRules.modifier(modifier.id, effect.type, String(effect.modifierKey || effect.stat || ''), Number(effect.bonus || 0), modifier.requiredLevel);
     subModifierById[modifier.id] = modifier;
-    if (modifier.effect.type == 'attribute') attributeSubModifiers.push(modifier);
-    if (modifier.effect.type == 'drop') dropSubModifiers.push(modifier);
-    if (modifier.effect.type == 'enemy') enemySubModifiers.push(modifier);
-    if (modifier.effect.type == 'damage_taken') damageTakenSubModifiers.push(modifier);
 };
-subModifierDefinitions.forEach(indexSubModifier);
 
 let buildSubRows = () => {
     let rows = [];
@@ -92,41 +85,13 @@ let rebuildSubRows = () => {
 rebuildSubRows();
 
 let compileModifierCatalogEntry = (key, definition) => {
-    definition.javaUuid = $UUID.fromString(definition.uuid);
-    definition.javaOperation = $AttributeModifierOperation.valueOf(String(definition.operation).toUpperCase());
-    definition.attributeInstance = $ForgeRegistries.ATTRIBUTES.getValue(ResourceLocation.parse(definition.attribute));
-    definition.instance = new $AttributeModifier(
-        definition.javaUuid,
-        `sdbf.difficulty.${key}`,
-        definition.amount,
-        definition.javaOperation
-    );
+    difficultyRules.attribute(key, definition.attribute, definition.uuid, definition.operation, definition.amount);
 };
-let compileModifierCatalog = () => {
-    Object.keys(modifierCatalog).forEach(key => compileModifierCatalogEntry(key, modifierCatalog[key]));
-};
+Object.keys(modifierCatalog).forEach(key => compileModifierCatalogEntry(key, modifierCatalog[key]));
+subModifierDefinitions.forEach(indexSubModifier);
 
-compileModifierCatalog();
-
-// ---- 扩展包追加子修正项（SDBF.difficulty.addSubModifier，见 api/api.js 与 SDBF_DLC/DLC_README.md）----
-// 扩展包脚本在本体之后加载，这时上面的索引、界面行和发给客户端的 JSON 都已生成，所以追加时逐项补上。
-// 字段与 difficulty_data.js 的 modifiers 相同；effect.type 另可写 'custom'（不带内置效果，由扩展包用 hasSubModifier 自行实现）。
-// 属性类可以直接写 effect: { type: 'attribute', attribute, operation, amount[, uuid] }，这里登记到 modifierCatalog；
-// 不写 uuid 时按 ID 生成固定的 UUID，重启后仍能移除旧的属性修饰符。
 let DIFFICULTY_SUB_MODIFIER_ID = /^[a-z0-9_]+$/;
 let DIFFICULTY_SUB_EFFECT_TYPES = ['item', 'attribute', 'drop', 'enemy', 'damage_taken', 'custom'];
-let difficultyStableUuid = text => {
-    let hex = '';
-    for (let seed = 1; seed <= 4; seed++) {
-        let hash = (2166136261 ^ seed) >>> 0;
-        for (let i = 0; i < text.length; i++) {
-            hash = (hash ^ text.charCodeAt(i)) >>> 0;
-            hash = (hash + (hash << 1) + (hash << 4) + (hash << 7) + (hash << 8) + (hash << 24)) >>> 0;
-        }
-        hex += ('00000000' + hash.toString(16)).slice(-8);
-    }
-    return `${hex.substring(0, 8)}-${hex.substring(8, 12)}-${hex.substring(12, 16)}-${hex.substring(16, 20)}-${hex.substring(20)}`;
-};
 let addDifficultySubModifier = definition => {
     let id = definition && definition.id != undefined ? String(definition.id) : '';
     if (!DIFFICULTY_SUB_MODIFIER_ID.test(id)) throw new Error(`[SDBF Difficulty] 子修正 ID 只能使用小写字母、数字和下划线：${id}`);
@@ -144,14 +109,13 @@ let addDifficultySubModifier = definition => {
         if (!effect.attribute || !isFinite(Number(effect.amount))) throw new Error(`[SDBF Difficulty] ${id}：属性类效果需要 attribute 和 amount`);
         let key = `sub_${id}`;
         let catalogEntry = {
-            uuid: String(effect.uuid || difficultyStableUuid(`sdbf.difficulty.sub.${id}`)),
+            uuid: String(effect.uuid || difficultyRules.stableUuid(`sdbf.difficulty.sub.${id}`)),
             attribute: String(effect.attribute),
             translationKey: String(effect.translationKey || ''),
             operation: String(effect.operation || 'addition'),
             amount: Number(effect.amount)
         };
         compileModifierCatalogEntry(key, catalogEntry);
-        if (!catalogEntry.attributeInstance) throw new Error(`[SDBF Difficulty] ${id}：找不到属性 ${effect.attribute}`);
         modifierCatalog[key] = catalogEntry;
         effect.modifierKey = key;
     }
@@ -176,99 +140,21 @@ let addDifficultySubModifier = definition => {
     return true;
 };
 
-let isRealPlayer = player => {
-    return player && !(player.isFake && player.isFake());
-};
+let isRealPlayer = player => !!player && $DifficultyRules.real(player);
 
 let getDifficultyById = id => {
     return axisById[String(id)] || axisById[DEFAULT_DIFFICULTY_ID];
 };
 
-let getDifficultyStage = id => `${DIFFICULTY_STAGE_PREFIX}${id}`;
-let getSubModifierStage = id => `${DIFFICULTY_SUB_STAGE_PREFIX}${id}`;
-
-let syncDifficultyStages = player => {
-    if (isRealPlayer(player) && player.stages && player.stages.sync) player.stages.sync();
-};
-
-let refreshDifficultyDisplayName = player => {
-    if (!isRealPlayer(player)) return;
-    if (player.refreshDisplayName) player.refreshDisplayName();
-    if (player.refreshTabListName) player.refreshTabListName();
-};
-
-let clearDifficultyStages = player => {
-    let stagesToRemove = [];
-    player.stages.getAll().forEach(stage => {
-        let stageId = String(stage);
-        if (stageId.indexOf('sdbf_difficulty_') == 0) stagesToRemove.push(stageId);
-    });
-    stagesToRemove.forEach(stage => player.stages.remove(stage));
-};
-
-let ensureDifficultySchema = player => {
-    if (player.stages.has(DIFFICULTY_SCHEMA_STAGE)) return;
-    clearDifficultyStages(player);
-    player.stages.add(DIFFICULTY_SCHEMA_STAGE);
-    player.stages.add(getDifficultyStage(DEFAULT_DIFFICULTY_ID));
-};
-
-let setPlayerDifficultyStage = (player, difficulty) => {
-    let stagesToRemove = [];
-    player.stages.getAll().forEach(stage => {
-        let stageId = String(stage);
-        if (stageId.indexOf(DIFFICULTY_STAGE_PREFIX) == 0) stagesToRemove.push(stageId);
-    });
-    stagesToRemove.forEach(stage => player.stages.remove(stage));
-    player.stages.add(getDifficultyStage(difficulty.id));
-    syncDifficultyStages(player);
-    refreshDifficultyDisplayName(player);
-};
-
-let getPlayerDifficulty = player => {
-    if (!isRealPlayer(player)) return axisById[DEFAULT_DIFFICULTY_ID];
-    ensureDifficultySchema(player);
-    let current = null;
-    player.stages.getAll().forEach(stage => {
-        let stageId = String(stage);
-        if (stageId.indexOf(DIFFICULTY_STAGE_PREFIX) != 0) return;
-        let difficultyId = stageId.substring(DIFFICULTY_STAGE_PREFIX.length);
-        if (axisById[difficultyId]) current = axisById[difficultyId];
-    });
-
-    if (!current) {
-        current = axisById[DEFAULT_DIFFICULTY_ID];
-        setPlayerDifficultyStage(player, current);
-    }
-    return current;
-};
-
-let getAxisState = (player, target, current) => {
-    if (!current) current = getPlayerDifficulty(player);
-    if (target.id == current.id) return 'selected';
-    if (player.stages.has(DIFFICULTY_LOCK_STAGE)) return 'locked';
-    if (current.level < 0) return target.level < current.level ? 'available' : 'locked';
-    if (current.level > 0) return target.level > current.level ? 'available' : 'locked';
-    return target.level == 0 ? 'selected' : 'available';
-};
-
-let isSubModifierSelected = (player, modifier) => {
-    return player.stages.has(getSubModifierStage(modifier.id));
-};
-
-let getSubModifierState = (player, modifier, current) => {
-    if (isSubModifierSelected(player, modifier)) return 'selected';
-    if (player.stages.has(DIFFICULTY_LOCK_STAGE)) return 'locked';
-
-    let currentLevel = current ? current.level : getPlayerDifficulty(player).level;
-    if (modifier.requiredLevel == 0) return 'available';
-    if (modifier.requiredLevel < 0) {
-        if (currentLevel > 0) return 'locked';
-        return currentLevel <= modifier.requiredLevel ? 'available' : 'unmet';
-    }
-    if (currentLevel < 0) return 'locked';
-    return currentLevel >= modifier.requiredLevel ? 'available' : 'unmet';
-};
+let getSubModifierStage = id => DIFFICULTY_SUB_STAGE_PREFIX + id;
+let syncDifficultyStages = player => player.stages.sync();
+let refreshDifficultyDisplayName = player => difficultyRules.refresh(player);
+let setPlayerDifficultyStage = (player, target) => difficultyRules.select(player, target.id);
+let getPlayerDifficulty = player => getDifficultyById(difficultyRules.currentId(player));
+let getAxisState = (player, target, current) =>
+    String(difficultyRules.axisState(player, target.level, (current || getPlayerDifficulty(player)).level));
+let getSubModifierState = (player, modifier, current) =>
+    String(difficultyRules.modifierState(player, modifier.id, modifier.requiredLevel, (current || getPlayerDifficulty(player)).level));
 
 let giveDifficultySupplies = (player, modifier) => {
     modifier.effect.supplies.forEach(supply => {
@@ -291,77 +177,9 @@ let applySubModifier = (player, modifier) => {
     if (modifier.effect.type == 'attribute') syncDifficultyModifiers(player);
 };
 
-let syncDifficultyModifiers = player => {
-    if (!isRealPlayer(player)) return;
-    Object.keys(modifierCatalog).forEach(key => {
-        let definition = modifierCatalog[key];
-        let instance = player.getAttribute(definition.attributeInstance);
-        if (!instance) return;
-        instance.removePermanentModifier(definition.javaUuid);
-    });
-
-    attributeSubModifiers.forEach(modifier => {
-        if (!isSubModifierSelected(player, modifier)) return;
-        let definition = modifierCatalog[modifier.effect.modifierKey];
-        let instance = player.getAttribute(definition.attributeInstance);
-        if (instance) instance.addPermanentModifier(definition.instance);
-    });
-};
-
-let getPlayerDropMultiplier = player => {
-    let multiplier = 1;
-    dropSubModifiers.forEach(modifier => {
-        if (isSubModifierSelected(player, modifier)) multiplier += modifier.effect.bonus;
-    });
-    return multiplier;
-};
-
-let getPlayerEnemyBonuses = player => {
-    let bonuses = { health: 0, armor: 0 };
-    enemySubModifiers.forEach(modifier => {
-        if (!isSubModifierSelected(player, modifier)) return;
-        let stat = modifier.effect.stat;
-        if (bonuses[stat] != undefined) bonuses[stat] += modifier.effect.bonus;
-    });
-    return bonuses;
-};
-
-let getPlayerDamageTakenMultiplier = player => {
-    if (!isRealPlayer(player)) return 1;
-    let multiplier = getPlayerDifficulty(player).multipliers.damageTaken;
-    damageTakenSubModifiers.forEach(modifier => {
-        if (isSubModifierSelected(player, modifier)) multiplier += modifier.effect.bonus;
-    });
-    return Math.max(0, multiplier);
-};
-
-let resetPlayerDifficulty = player => {
-    clearDifficultyStages(player);
-    player.stages.add(DIFFICULTY_SCHEMA_STAGE);
-    player.stages.add(getDifficultyStage(DEFAULT_DIFFICULTY_ID));
-    syncDifficultyModifiers(player);
-    syncDifficultyStages(player);
-    refreshDifficultyDisplayName(player);
-};
-
-let initializePlayerDifficulty = player => {
-    if (!isRealPlayer(player)) return;
-    ensureDifficultySchema(player);
-    getPlayerDifficulty(player);
-    syncDifficultyModifiers(player);
-};
-
-let copyDifficultyDataAfterRespawn = (oldPlayer, player) => {
-    if (!oldPlayer || !player) return;
-    ensureDifficultySchema(oldPlayer);
-    clearDifficultyStages(player);
-    oldPlayer.stages.getAll().forEach(stage => {
-        let stageId = String(stage);
-        if (stageId.indexOf('sdbf_difficulty_') == 0 && !player.stages.has(stageId)) {
-            player.stages.add(stageId);
-        }
-    });
-};
+let syncDifficultyModifiers = player => difficultyRules.syncModifiers(player);
+let resetPlayerDifficulty = player => difficultyRules.reset(player);
+let initializePlayerDifficulty = player => difficultyRules.initialize(player);
 
 let formatDifficultyAdjustment = multiplier => {
     let percentage = Math.round((multiplier - 1) * 100);
@@ -395,54 +213,18 @@ let getDifficultyNameColor = level => {
 global.getDifficultyById = getDifficultyById;
 global.getPlayerDifficulty = getPlayerDifficulty;
 global.syncDifficultyModifiers = syncDifficultyModifiers;
-global.getPlayerDropMultiplier = getPlayerDropMultiplier;
-global.getPlayerEnemyBonuses = getPlayerEnemyBonuses;
-global.getPlayerDamageTakenMultiplier = getPlayerDamageTakenMultiplier;
+global.getPlayerDropMultiplier = player => difficultyRules.drop(player);
+global.getPlayerDamageTakenMultiplier = player => difficultyRules.damage(player);
 global.isRealDifficultyPlayer = isRealPlayer;
-let forEachNearbyDifficultyPlayer = (entity, consumer) => {
-    entity.level.server.players.forEach(player => {
-        if (!isRealPlayer(player) || player.isCreative() || player.isSpectator()) return;
-        if (String(player.level.dimension) != String(entity.level.dimension)) return;
-        if (Math.abs(player.x - entity.x) > 64) return;
-        if (Math.abs(player.y - entity.y) > 64) return;
-        if (Math.abs(player.z - entity.z) > 64) return;
-        consumer(player);
-    });
-};
+let difficultyBonuses = state => ({ health: state.health(), armor: state.armor() });
+global.getPlayerEnemyBonuses = player => difficultyBonuses(difficultyRules.individual(player));
 global.getNearbyDifficultyContext = entity => {
-    let selected = axisById[DEFAULT_DIFFICULTY_ID];
-    let foundPlayer = false;
-    let highest = { health: 0, armor: 0 };
-    forEachNearbyDifficultyPlayer(entity, player => {
-        let difficulty = getPlayerDifficulty(player);
-        if (!foundPlayer || difficulty.level > selected.level) selected = difficulty;
-        let bonuses = getPlayerEnemyBonuses(player);
-        highest.health = Math.max(highest.health, bonuses.health);
-        highest.armor = Math.max(highest.armor, bonuses.armor);
-        foundPlayer = true;
-    });
-    return { difficulty: selected, bonuses: highest, foundPlayer: foundPlayer };
+    let state = difficultyRules.nearby(entity);
+    return { difficulty: getDifficultyById(state.axis().id()), bonuses: difficultyBonuses(state), foundPlayer: state.found() };
 };
-
 global.getHighestNearbyDifficulty = entity => global.getNearbyDifficultyContext(entity).difficulty;
 global.getHighestNearbyEnemyBonuses = entity => global.getNearbyDifficultyContext(entity).bonuses;
-
-global.getNearestDifficultyPlayer = (entity, range) => {
-    let selected = null;
-    let distanceSquared = range * range;
-    entity.level.server.players.forEach(player => {
-        if (!isRealPlayer(player) || player.isCreative() || player.isSpectator()) return;
-        if (String(player.level.dimension) != String(entity.level.dimension)) return;
-        let dx = player.x - entity.x;
-        let dy = player.y - entity.y;
-        let dz = player.z - entity.z;
-        let candidateDistance = dx * dx + dy * dy + dz * dz;
-        if (candidateDistance > distanceSquared) return;
-        selected = player;
-        distanceSquared = candidateDistance;
-    });
-    return selected;
-};
+global.getNearestDifficultyPlayer = (entity, range) => difficultyRules.nearest(entity, range);
 
 let makeSpaces = count => {
     let spaces = '';
@@ -503,25 +285,9 @@ let getDefaultXPage = player => {
 
 let openDifficultyScreen = player => {
     syncDifficultyStages(player);
-    let probePacket = new $CompoundTag();
-    probePacket.putString('probe', 'ok');
-    probePacket.putInt('expectedLength', difficultyDataJson.length);
-    player.sendData(DIFFICULTY_PROBE_CHANNEL, probePacket);
-    console.info(
-        `[SDBF Difficulty] Sent probe to ${player.username}: ` +
-        `class=${probePacket.getClass().getName()}, keys=${probePacket.getAllKeys()}, ` +
-        `probeType=${probePacket.getTagType('probe')}, ` +
-        `lengthType=${probePacket.getTagType('expectedLength')}`
-    );
     let configPacket = new $CompoundTag();
     configPacket.putString('json', difficultyDataJson);
     player.sendData(DIFFICULTY_DATA_CHANNEL, configPacket);
-    console.info(
-        `[SDBF Difficulty] Sent config to ${player.username}: ` +
-        `class=${configPacket.getClass().getName()}, keys=${configPacket.getAllKeys()}, ` +
-        `length=${String(configPacket.getString('json')).length}, ` +
-        `tagType=${configPacket.getTagType('json')}`
-    );
     player.server.scheduleInTicks(1, callback => {
         if (!isRealPlayer(player)) return;
         console.info(`[SDBF Difficulty] Opening AUI for ${player.username}`);
@@ -885,40 +651,12 @@ global.applyDifficultySelectionFromCmd = (c, Arguments) => {
         return 0;
     }
 
-    let rawSubIds = String($StringArgumentType.getString(c, 'subIds')).trim();
-    let requestedIds = rawSubIds == 'none' ? [] : rawSubIds.split(/[\s,]+/);
-    let requestedModifiers = [];
-    let seenIds = {};
-    for (let index = 0; index < requestedIds.length; index++) {
-        let subId = String(requestedIds[index]);
-        if (!subId || seenIds[subId]) continue;
-        let modifier = subModifierById[subId];
-        if (!modifier) {
-            c.source.sendFailure(Text.translatable('kubejs.difficulty.invalid_sub'));
-            return 0;
-        }
-        seenIds[subId] = true;
-        requestedModifiers.push(modifier);
-    }
-
-    let current = getPlayerDifficulty(player);
-    let axisState = getAxisState(player, target, current);
-    if (axisState != 'selected' && axisState != 'available') {
-        c.source.sendFailure(Text.translatable('kubejs.difficulty.cannot_increase'));
+    let result = difficultyRules.applySelection(player, target.id, $StringArgumentType.getString(c, 'subIds'));
+    if (result.failure()) {
+        c.source.sendFailure(Text.translatable(result.failure()));
         return 0;
     }
-
-    for (let index = 0; index < requestedModifiers.length; index++) {
-        let modifier = requestedModifiers[index];
-        let state = getSubModifierState(player, modifier, target);
-        if (state != 'selected' && state != 'available') {
-            c.source.sendFailure(Text.translatable('kubejs.difficulty.sub_unavailable'));
-            return 0;
-        }
-    }
-
-    if (axisState == 'available') {
-        setPlayerDifficultyStage(player, target);
+    if (result.axisChanged()) {
         target.items.forEach(stack => player.give(stack.copy()));
         player.server.players.forEach(receiver => {
             receiver.tell(Text.translatable(
@@ -929,16 +667,14 @@ global.applyDifficultySelectionFromCmd = (c, Arguments) => {
         });
     }
 
-    requestedModifiers.forEach(modifier => {
-        if (isSubModifierSelected(player, modifier)) return;
-        applySubModifier(player, modifier);
+    for (let id of result.added()) {
+        let modifier = subModifierById[String(id)];
+        if (modifier.effect.type == 'item') giveDifficultySupplies(player, modifier);
         player.tell(Text.translatable(
             'kubejs.difficulty.sub_selected',
             Text.of(modifier.name)
         ).color(Color.WHITE));
-    });
-    syncDifficultyModifiers(player);
-    syncDifficultyStages(player);
+    }
     return 1;
 };
 
@@ -947,14 +683,7 @@ PlayerEvents.loggedIn(event => {
     refreshDifficultyDisplayName(event.player);
 });
 
-PlayerEvents.respawned(event => {
-    let player = event.player;
-    if (!isRealPlayer(player)) return;
-    copyDifficultyDataAfterRespawn(event.oldPlayer, player);
-    initializePlayerDifficulty(player);
-    syncDifficultyStages(player);
-    refreshDifficultyDisplayName(player);
-});
+PlayerEvents.respawned(event => difficultyRules.respawn(event.oldPlayer, event.player));
 
 ItemEvents.rightClicked('kubejs:difficulty_selector', event => {
     let player = event.player;

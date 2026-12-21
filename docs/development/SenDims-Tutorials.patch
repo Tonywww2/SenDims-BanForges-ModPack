@@ -3243,10 +3243,10 @@ index 0000000000000000000000000000000000000000..703cb93913b931852185209d639a722f
 +}
 diff --git a/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoServer.java b/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoServer.java
 new file mode 100644
-index 0000000000000000000000000000000000000000..72c4aa459ab2d5f9718b791fad8af2b1cf8c7fa4
+index 0000000000000000000000000000000000000000..812168397fcf30e97eb7952000da2364ceec3a44
 --- /dev/null
 +++ b/src/main/java/com/tonywww/slashblade_sendims/tutorial/AutoServer.java
-@@ -0,0 +1,774 @@
+@@ -0,0 +1,782 @@
 +package com.tonywww.slashblade_sendims.tutorial;
 +
 +import com.tonywww.slashblade_sendims.SenDims;
@@ -3594,9 +3594,17 @@ index 0000000000000000000000000000000000000000..72c4aa459ab2d5f9718b791fad8af2b1
 +        status(p, s);
 +        if (eligible(p, s)) {
 +            unlock(p, ALL[QUEST_BOOK], true);
-+            // Apply newly introduced completion edges for returning players, without repeating unlocked guides.
-+            if (onLogin) for (int prerequisite : AFTER_DONE.keySet()) {
-+                if (completed(p, prerequisite)) triggerFollowUps(p, prerequisite);
++            if (onLogin) {
++                // A guide already unlocked in an older save may have gained a new Ponder scene.
++                for (Entry entry : ALL) {
++                    if (entry.related().length == 0 || !unlocked(p, entry.index())) continue;
++                    for (int related : entry.related()) {
++                        if (!unlocked(p, related)) unlock(p, ALL[related], true);
++                    }
++                }
++                for (int prerequisite : AFTER_DONE.keySet()) {
++                    if (completed(p, prerequisite)) triggerFollowUps(p, prerequisite);
++                }
 +            }
 +            if (!unlocked(p, TWILIGHT_MINOSHROOM) && advancementDone(p, ADV_MAZE)) {
 +                unlock(p, ALL[TWILIGHT_MINOSHROOM], true);
@@ -5482,10 +5490,10 @@ index efec5542d643c11931c477b01ee53508dccf9bbc..00000000000000000000000000000000
 -</html>
 diff --git a/src/main/resources/assets/sdbf_guide/auto.json b/src/main/resources/assets/sdbf_guide/auto.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..b4aa47fb969a88109e924f8598188a3b9bfb9000
+index 0000000000000000000000000000000000000000..c74e107893764b88b5c25db3ddfebdddf072f55b
 --- /dev/null
 +++ b/src/main/resources/assets/sdbf_guide/auto.json
-@@ -0,0 +1,3579 @@
+@@ -0,0 +1,3602 @@
 +[
 +  {
 +    "index": 0,
@@ -7349,21 +7357,23 @@ index 0000000000000000000000000000000000000000..b4aa47fb969a88109e924f8598188a3b
 +    "target": "sdbf:structure_quill",
 +    "ponder": false,
 +    "attached": false,
-+    "related": [],
++    "related": [
++      160
++    ],
 +    "items": [
 +      "slashblade_sendims:structure_quill"
 +    ],
 +    "zh": [
 +      "使用结构羽毛笔",
-+      "看说明确认目标结构并进入对应维度，手持 [结构羽毛笔] 对空按 [右键] 搜索，成功后会替换为标记 [地图]。"
++      "用 [结构羽毛笔] 定位结构，查看地图上的水平距离，选择直接传送、使用 [末影珍珠] 或搭建地图传送仪式。"
 +    ],
 +    "en": [
 +      "Using the Structure Quill",
-+      "Enter your target structure's dimension, hold the [Structure Quill], and [Right-Click] air to turn it into a marked [Map]."
++      "Locate a structure with a [Structure Quill]. Check the map distance to choose direct travel, an [Ender Pearl] or a map teleportation ritual."
 +    ],
 +    "group": 3,
 +    "order": 84,
-+    "steps": 4,
++    "steps": 7,
 +    "manual": false,
 +    "confirm": false
 +  },
@@ -9063,13 +9073,34 @@ index 0000000000000000000000000000000000000000..b4aa47fb969a88109e924f8598188a3b
 +    "steps": 5,
 +    "manual": true,
 +    "confirm": false
++  },
++  {
++    "index": 160,
++    "target": "kubejs:map_teleport_powder",
++    "ponder": true,
++    "attached": true,
++    "related": [],
++    "items": [],
++    "zh": [
++      "地图传送仪式",
++      "铺设 3×3 的 [石砖] 底座，用 [地图] 和 [地图传送粉] 激活中央的 [雕纹石砖]，前往远处的结构。"
++    ],
++    "en": [
++      "Map Teleportation Ritual",
++      "Build a 3×3 [Stone Bricks] base and activate the [Chiseled Stone Bricks] on top with a [Map] and [Map Teleport Powder]."
++    ],
++    "group": 3,
++    "order": 160,
++    "steps": 6,
++    "manual": true,
++    "confirm": false
 +  }
 +]
 diff --git a/src/main/resources/assets/sdbf_guide/lang/en_us.json b/src/main/resources/assets/sdbf_guide/lang/en_us.json
-index 6b1b71cfb113eaed3c6f5c88b198b41baafb591f..0f75d490d1445b5be69854f3d38764b7d40afa66 100644
+index 6b1b71cfb113eaed3c6f5c88b198b41baafb591f..ba4114c67c05008f67c8cd58a0cb48178856cdcb 100644
 --- a/src/main/resources/assets/sdbf_guide/lang/en_us.json
 +++ b/src/main/resources/assets/sdbf_guide/lang/en_us.json
-@@ -1,16 +1,347 @@
+@@ -1,16 +1,354 @@
  {
    "key.categories.sdbf_guide": "SDBF Guides",
 -  "key.sdbf_guide.skip": "Skip guide",
@@ -9425,13 +9456,20 @@ index 6b1b71cfb113eaed3c6f5c88b198b41baafb591f..0f75d490d1445b5be69854f3d38764b7
 +  "sdbf_guide.card.back": "Back",
 +  "sdbf_guide.card.next": "Next",
 +  "sdbf_guide.card.finish": "Finish",
-+  "sdbf_guide.card.close": "Exit guide"
++  "sdbf_guide.card.close": "Exit guide",
++  "sdbf_guide.ponder.map_teleport.header": "Map Teleportation Ritual",
++  "sdbf_guide.ponder.map_teleport.text_1": "Beyond 3,000 blocks, travel by ritual. Lay nine [Stone Bricks] in a solid 3×3 square.",
++  "sdbf_guide.ponder.map_teleport.text_2": "Place one [Chiseled Stone Bricks] block on top of the middle brick. Keep the brick underneath.",
++  "sdbf_guide.ponder.map_teleport.text_3": "In the target dimension, hold the [Map] made by the [Structure Quill] in your main hand. Ordinary maps have no destination.",
++  "sdbf_guide.ponder.map_teleport.text_4": "Hold [Map Teleport Powder] in your offhand. Craft it in any order with an Ender Pearl, a Proud Soul, Glowstone Dust and Redstone Dust.",
++  "sdbf_guide.ponder.map_teleport.text_5": "Stand upright and [Right-Click] the [Chiseled Stone Bricks] to start. Sneak-clicking only shows a preview.",
++  "sdbf_guide.ponder.map_teleport.text_6": "Stay within 6 blocks and keep both items in hand for about 2 seconds. A successful trip uses one powder. Reuse the map and altar."
  }
 diff --git a/src/main/resources/assets/sdbf_guide/lang/zh_cn.json b/src/main/resources/assets/sdbf_guide/lang/zh_cn.json
-index bc28f703a9d0dd66a180c789f65570eeed676f76..51ed3944e31dfec75fc8a4eb88a74c307da0d35a 100644
+index bc28f703a9d0dd66a180c789f65570eeed676f76..fa6126fd243c4c297c9b19368c365b0ba389ba9f 100644
 --- a/src/main/resources/assets/sdbf_guide/lang/zh_cn.json
 +++ b/src/main/resources/assets/sdbf_guide/lang/zh_cn.json
-@@ -1,33 +1,347 @@
+@@ -1,33 +1,354 @@
  {
 -  "key.categories.sdbf_guide": "SDBF 引导",
 -  "key.sdbf_guide.skip": "跳过引导",
@@ -9802,7 +9840,14 @@ index bc28f703a9d0dd66a180c789f65570eeed676f76..51ed3944e31dfec75fc8a4eb88a74c30
 +  "sdbf_guide.card.back": "上一步",
 +  "sdbf_guide.card.next": "下一步",
 +  "sdbf_guide.card.finish": "完成",
-+  "sdbf_guide.card.close": "退出指南"
++  "sdbf_guide.card.close": "退出指南",
++  "sdbf_guide.ponder.map_teleport.header": "地图传送仪式",
++  "sdbf_guide.ponder.map_teleport.text_1": "目标超过 3000 格时，需要用仪式传送。先用 9 块 [石砖] 铺满 3×3 的底座。",
++  "sdbf_guide.ponder.map_teleport.text_2": "在正中央的石砖上再放 1 块 [雕纹石砖]，下方的石砖要保留。",
++  "sdbf_guide.ponder.map_teleport.text_3": "进入地图所标记的维度，主手拿 [结构羽毛笔] 生成的 [地图]。普通地图没有传送目标。",
++  "sdbf_guide.ponder.map_teleport.text_4": "副手拿 [地图传送粉]。用末影珍珠、耀魂碎片、荧石粉和红石粉各 1 份无序合成。",
++  "sdbf_guide.ponder.map_teleport.text_5": "站直并 [右键] 顶部的 [雕纹石砖] 启动仪式。潜行右键只会预览。",
++  "sdbf_guide.ponder.map_teleport.text_6": "蓄能约 2 秒，保持双手物品不变，留在核心 6 格内。成功后消耗 1 份粉，地图和祭坛都能再用。"
  }
 diff --git a/src/main/resources/assets/sdbf_guide/ponder/ae_basics.nbt b/src/main/resources/assets/sdbf_guide/ponder/ae_basics.nbt
 new file mode 100644
@@ -10320,6 +10365,21 @@ nvpo~JpWEbLITTlP?Zv{#Vx7bv_5c4ich)hc=dO6M9vH*`p2w#e
 literal 0
 HcmV?d00001
 
+diff --git a/src/main/resources/assets/sdbf_guide/ponder/map_teleport.nbt b/src/main/resources/assets/sdbf_guide/ponder/map_teleport.nbt
+new file mode 100644
+index 0000000000000000000000000000000000000000..95800331e5b5707639036c810ed3f40ee90515be
+GIT binary patch
+literal 262
+zcmV+h0r~zPiwFP!00002|Bci!Ps1<}1>om97n&kgRtEkBGjm7Q$PI^Tk;GMeQ~v?~
+znx;~Vs7m#+IPpFCeUYN90L8;w^7L*~&1D20zZ=Aw_okSKz~ZzvxZkDT+-)^)EfLpg
+zFgy);v~EhD{#u7peA`wpqv6_o9<-Y&cVG29fBv0!+gz=;kM>Wn!QG}Whr7A<rGf5B
+zJ>kxmVo^Q09Urb|0+A6SqeLd&$OOV12y-CJfiMTcEQDDIvk+z>%tDxzFe_nJ!mNZ@
+z33DXOkuXQX90_wIzvpn_3IAk-$morX5M4ra3DKoQml9n{zL#8_BZth=M$ew@`0oRL
+M0CJ+xgs=qw0M;RVtpET3
+
+literal 0
+HcmV?d00001
+
 diff --git a/src/main/resources/assets/sdbf_guide/ponder/meteorite.nbt b/src/main/resources/assets/sdbf_guide/ponder/meteorite.nbt
 new file mode 100644
 index 0000000000000000000000000000000000000000..2986aeb5293ee4ed46dc7e66c83e38319f11ad7e
@@ -10641,10 +10701,10 @@ HcmV?d00001
 
 diff --git a/src/main/resources/assets/sdbf_guide/scenes.json b/src/main/resources/assets/sdbf_guide/scenes.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..da3dcc14755c9d96e9ee33be31dcfc1323085cbc
+index 0000000000000000000000000000000000000000..82ed94c18fc93ff3a8fbd05994b8f5533d69d70c
 --- /dev/null
 +++ b/src/main/resources/assets/sdbf_guide/scenes.json
-@@ -0,0 +1,4476 @@
+@@ -0,0 +1,4574 @@
 +[
 +  {
 +    "id": "bonsai",
@@ -15117,6 +15177,104 @@ index 0000000000000000000000000000000000000000..da3dcc14755c9d96e9ee33be31dcfc13
 +        "ticks": 100,
 +        "success": true,
 +        "icon": "riichi_mahjong_forge:mahjong_red_dragon_soul"
++      }
++    ]
++  },
++  {
++    "id": "map_teleport",
++    "item": "kubejs:map_teleport_powder",
++    "title": "Map Teleportation Ritual",
++    "size": 5,
++    "scale": 1.0,
++    "shots": [
++      {
++        "at": [
++          2,
++          1,
++          2
++        ],
++        "text": "Beyond 3,000 blocks, travel by ritual. Lay nine [Stone Bricks] in a solid 3×3 square.",
++        "show": [
++          [
++            1,
++            1,
++            1,
++            3,
++            1,
++            3
++          ]
++        ],
++        "click": "",
++        "ticks": 110,
++        "icon": "minecraft:stone_bricks"
++      },
++      {
++        "at": [
++          2,
++          2,
++          2
++        ],
++        "text": "Place one [Chiseled Stone Bricks] block on top of the middle brick. Keep the brick underneath.",
++        "show": [
++          [
++            2,
++            2,
++            2
++          ]
++        ],
++        "click": "right",
++        "ticks": 100,
++        "turn": 45,
++        "icon": "minecraft:chiseled_stone_bricks"
++      },
++      {
++        "at": [
++          2,
++          2,
++          2
++        ],
++        "text": "In the target dimension, hold the [Map] made by the [Structure Quill] in your main hand. Ordinary maps have no destination.",
++        "show": [],
++        "click": "",
++        "ticks": 115,
++        "icon": "minecraft:filled_map"
++      },
++      {
++        "at": [
++          2,
++          2,
++          2
++        ],
++        "text": "Hold [Map Teleport Powder] in your offhand. Craft it in any order with an Ender Pearl, a Proud Soul, Glowstone Dust and Redstone Dust.",
++        "show": [],
++        "click": "",
++        "ticks": 135,
++        "icon": "kubejs:map_teleport_powder"
++      },
++      {
++        "at": [
++          2,
++          2,
++          2
++        ],
++        "text": "Stand upright and [Right-Click] the [Chiseled Stone Bricks] to start. Sneak-clicking only shows a preview.",
++        "show": [],
++        "click": "right",
++        "ticks": 105,
++        "turn": -45,
++        "icon": "minecraft:filled_map"
++      },
++      {
++        "at": [
++          2,
++          2,
++          2
++        ],
++        "text": "Stay within 6 blocks and keep both items in hand for about 2 seconds. A successful trip uses one powder. Reuse the map and altar.",
++        "show": [],
++        "click": "",
++        "ticks": 135,
++        "success": true
 +      }
 +    ]
 +  }
@@ -57609,10 +57767,10 @@ HcmV?d00001
 
 diff --git a/src/main/resources/assets/sdbf_guide/unlock_hints.json b/src/main/resources/assets/sdbf_guide/unlock_hints.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..11d318b6f37cbb35b4dad833eaae1a3c0da62f23
+index 0000000000000000000000000000000000000000..b1cf59df4edf9665d1940a3ad516f505111507c3
 --- /dev/null
 +++ b/src/main/resources/assets/sdbf_guide/unlock_hints.json
-@@ -0,0 +1,642 @@
+@@ -0,0 +1,646 @@
 +{
 +  "sdbf:quest_book": [
 +    "进入世界，等待加载完成。",
@@ -58253,6 +58411,10 @@ index 0000000000000000000000000000000000000000..11d318b6f37cbb35b4dad833eaae1a3c
 +  "sdbf:jei_nearby": [
 +    "完成「搜索附近容器」，或在指南手册中读完该指南。",
 +    "Finish Searching Nearby Containers in practice or read it to the end in the handbook."
++  ],
++  "kubejs:map_teleport_powder": [
++    "获得任意结构羽毛笔，随「使用结构羽毛笔」一同解锁。",
++    "Obtain any Structure Quill to unlock this alongside Using the Structure Quill."
 +  ]
 +}
 diff --git a/src/main/resources/assets/slashblade_sendims/lang/en_us.json b/src/main/resources/assets/slashblade_sendims/lang/en_us.json
@@ -65283,10 +65445,10 @@ index 0000000000000000000000000000000000000000..e78a19ddf7159a4b801d15d72feff919
 +}
 diff --git a/src/main/resources/data/sdbf/sdbf_guides/structure_quill.json b/src/main/resources/data/sdbf/sdbf_guides/structure_quill.json
 new file mode 100644
-index 0000000000000000000000000000000000000000..4b5858a0f7d63566f5b4345f7edb4e5f5383b643
+index 0000000000000000000000000000000000000000..497945a9e0c40d291165d5852845e65a5e5d7b06
 --- /dev/null
 +++ b/src/main/resources/data/sdbf/sdbf_guides/structure_quill.json
-@@ -0,0 +1,80 @@
+@@ -0,0 +1,129 @@
 +{
 +  "title": {
 +    "zh_cn": "使用结构羽毛笔",
@@ -65308,8 +65470,8 @@ index 0000000000000000000000000000000000000000..4b5858a0f7d63566f5b4345f7edb4e5f
 +    {
 +      "id": "search",
 +      "text": {
-+        "zh_cn": "对空按 [{bind:key.use}] 开始搜索，等待结果期间请把羽毛笔留在身上。",
-+        "en_us": "Press [{bind:key.use}] in the air to search and keep the quill in hand until it finishes."
++        "zh_cn": "对空按 [{bind:key.use}] 搜索，等待时把羽毛笔留在身上。若未找到，核对维度和目标结构，换个位置重试。",
++        "en_us": "Press [{bind:key.use}] in the air to search. Keep the quill with you. If the search fails, check the dimension and target, then move and retry."
 +      },
 +      "prompt": {
 +        "zh_cn": "已核对可按 [→] 继续。",
@@ -65333,12 +65495,12 @@ index 0000000000000000000000000000000000000000..4b5858a0f7d63566f5b4345f7edb4e5f
 +    {
 +      "id": "map",
 +      "text": {
-+        "zh_cn": "搜索成功后，原槽位会替换成 [地图]，拿在手上即可查看目标标记。",
-+        "en_us": "When found, a [Map] replaces the quill in that slot—hold it to view the target marker."
++        "zh_cn": "搜索成功后，原槽位会换成 [地图]。查看它的物品提示，确认目标和水平距离。青色高亮的是当前传送方式。",
++        "en_us": "The quill turns into a [Map] in the same slot. Its tooltip shows the target and horizontal distance. The current travel option is highlighted in aqua."
 +      },
 +      "prompt": {
-+        "zh_cn": "已核对可按 [→] 继续。",
-+        "en_us": "Once checked, press [→] to continue."
++        "zh_cn": "主手拿起这张地图，或按 [→] 查看三档传送。",
++        "en_us": "Hold this map in your main hand or press [→] to review the three ranges."
 +      },
 +      "done": {
 +        "type": "any",
@@ -65355,14 +65517,63 @@ index 0000000000000000000000000000000000000000..4b5858a0f7d63566f5b4345f7edb4e5f
 +      }
 +    },
 +    {
-+      "id": "finish",
++      "id": "direct",
 +      "text": {
-+        "zh_cn": "若未搜到，先核对当前维度与结构名称，再移动一段距离重试。",
-+        "en_us": "If nothing turns up, verify your dimension and target structure, move elsewhere, and try again."
++        "zh_cn": "[200 格以内]（含 200 格），在目标所在维度，主手拿着这张 [地图]，对空按 [{bind:key.use}] 就能直接传送。",
++        "en_us": "[Up to 200 blocks], hold the quill [Map] in your main hand in the target dimension. Press [{bind:key.use}] in the air to teleport for free."
++      },
++      "prompt": {
++        "zh_cn": "只需阅读，无须实际传送。按 [→] 继续。",
++        "en_us": "You can read on without teleporting. Press [→] to continue."
 +      },
 +      "done": {
-+        "type": "timer",
-+        "seconds": 6
++        "type": "key",
++        "key": "key.keyboard.right"
++      }
++    },
++    {
++      "id": "pearl",
++      "text": {
++        "zh_cn": "[超过 200 格，至多 3000 格]，主手仍拿 [地图]，副手拿 [末影珍珠]，对空按 [{bind:key.use}]。生存模式下成功传送会消耗 1 颗。",
++        "en_us": "[Over 200 and up to 3,000 blocks], keep the [Map] in your main hand and an [Ender Pearl] in your offhand. Press [{bind:key.use}] in the air. A successful trip uses one pearl in Survival."
++      },
++      "prompt": {
++        "zh_cn": "按 [→] 继续。",
++        "en_us": "Press [→] to continue."
++      },
++      "done": {
++        "type": "key",
++        "key": "key.keyboard.right"
++      }
++    },
++    {
++      "id": "ritual",
++      "text": {
++        "zh_cn": "[超过 3000 格]，需要地图传送仪式。用 9 块 [石砖] 铺满 3×3，正中上方放 1 块 [雕纹石砖]。主手拿 [地图]，副手拿 [地图传送粉]，对雕纹石砖按 [{bind:key.use}]。",
++        "en_us": "[Beyond 3,000 blocks], build a 3×3 [Stone Bricks] base and place [Chiseled Stone Bricks] on top of the center. Hold the [Map] in your main hand and [Map Teleport Powder] in your offhand. Press [{bind:key.use}] on the top block."
++      },
++      "prompt": {
++        "zh_cn": "按 [{bind:sdbf_tutorials.auto.open}] 查看「地图传送仪式」思索，或按 [→] 继续。",
++        "en_us": "Press [{bind:sdbf_tutorials.auto.open}] to ponder the ritual or [→] to continue."
++      },
++      "done": {
++        "type": "key",
++        "key": "key.keyboard.right"
++      }
++    },
++    {
++      "id": "arrival",
++      "text": {
++        "zh_cn": "三档传送都只能在目标维度内使用。到达时通常保持出发高度，脚下可能悬空。出发前请准备好防摔手段。",
++        "en_us": "All three methods require the target dimension. You usually arrive at your starting height, which can leave you in midair. Prepare for a fall before traveling."
++      },
++      "prompt": {
++        "zh_cn": "按 [→] 结束。",
++        "en_us": "Press [→] to finish."
++      },
++      "done": {
++        "type": "key",
++        "key": "key.keyboard.right"
 +      }
 +    }
 +  ]
@@ -74098,10 +74309,10 @@ index 0000000000000000000000000000000000000000..664e9086e7165dfe735b541f5d8261a5
 +}
 diff --git a/tools/tutorials/routes.py b/tools/tutorials/routes.py
 new file mode 100644
-index 0000000000000000000000000000000000000000..699705e2df9fa7b746b41200580b9047c9ead50d
+index 0000000000000000000000000000000000000000..52e981e56243757c6378f92957067284e2e10935
 --- /dev/null
 +++ b/tools/tutorials/routes.py
-@@ -0,0 +1,403 @@
+@@ -0,0 +1,427 @@
 +"""Dimension, progression and late-game Ponder scenes for SDBF."""
 +
 +
@@ -74504,6 +74715,30 @@ index 0000000000000000000000000000000000000000..699705e2df9fa7b746b41200580b9047
 +    shot(table,"接着在祭坛旁用 [麻将桌] 或 [役种发电机] 完成和牌。","Win a hand nearby using a [Mahjong Table] or [Yaku Generator].",table,gen)
 +    shot(gen,"[一级役种发电机] 搭配一组对子可计 1 番，祭坛会产出 [红中]。","A pair in a [Tier 1 Yaku Generator] scores 1 han and yields a [Red Dragon] tile.",icon=mah+"tile_dragon_red")
 +    shot(altar,"补回 [白板] 再试一次：达到 2 番或更高时，就能产出 [红中之魂]。","Replace the [White Dragon] tile and try again—2 han or higher yields a [Mahjong Red Dragon Soul].",icon=mah+"mahjong_red_dragon_soul",success=True)
++    finish()
++
++    start("map_teleport","kubejs:map_teleport_powder","地图传送仪式","Map Teleportation Ritual")
++    base = (1,1,1,3,1,3)
++    box(base,"stone_bricks")
++    put(u,"chiseled_stone_bricks")
++    shot(c,"目标超过 3000 格时，需要用仪式传送。先用 9 块 [石砖] 铺满 3×3 的底座。",
++         "Beyond 3,000 blocks, travel by ritual. Lay nine [Stone Bricks] in a solid 3×3 square.",
++         base,icon="stone_bricks",ticks=110)
++    shot(u,"在正中央的石砖上再放 1 块 [雕纹石砖]，下方的石砖要保留。",
++         "Place one [Chiseled Stone Bricks] block on top of the middle brick. Keep the brick underneath.",
++         u,icon="chiseled_stone_bricks",click="right",turn=45)
++    shot(u,"进入地图所标记的维度，主手拿 [结构羽毛笔] 生成的 [地图]。普通地图没有传送目标。",
++         "In the target dimension, hold the [Map] made by the [Structure Quill] in your main hand. Ordinary maps have no destination.",
++         icon="filled_map",ticks=115)
++    shot(u,"副手拿 [地图传送粉]。用末影珍珠、耀魂碎片、荧石粉和红石粉各 1 份无序合成。",
++         "Hold [Map Teleport Powder] in your offhand. Craft it in any order with an Ender Pearl, a Proud Soul, Glowstone Dust and Redstone Dust.",
++         icon="kubejs:map_teleport_powder",ticks=135)
++    shot(u,"站直并 [右键] 顶部的 [雕纹石砖] 启动仪式。潜行右键只会预览。",
++         "Stand upright and [Right-Click] the [Chiseled Stone Bricks] to start. Sneak-clicking only shows a preview.",
++         icon="filled_map",click="right",turn=-45,ticks=105)
++    shot(u,"蓄能约 2 秒，保持双手物品不变，留在核心 6 格内。成功后消耗 1 份粉，地图和祭坛都能再用。",
++         "Stay within 6 blocks and keep both items in hand for about 2 seconds. A successful trip uses one powder. Reuse the map and altar.",
++         success=True,ticks=135)
 +    finish()
 diff --git a/tools/tutorials/scenes.py b/tools/tutorials/scenes.py
 new file mode 100644

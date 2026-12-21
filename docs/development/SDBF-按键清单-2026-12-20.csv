@@ -1,0 +1,418 @@
+﻿编号,建议,待确认组,模组,游戏分类,功能,当前键位,是否注册,操作 ID,配置键值,原始默认键代码,同键编号（可能不同场景）,判断依据
+1,有用,,Minecraft,游戏内容,攻击/摧毁,左键,是,key.attack,key.mouse.left,key.mouse.left,"130, 136, 264",原版基础操作与快捷栏，保留正常游戏和辅助功能。
+2,有用,,Minecraft,游戏内容,使用物品/放置方块,右键,是,key.use,key.mouse.right,key.mouse.right,"132, 144, 162, 265",原版基础操作与快捷栏，保留正常游戏和辅助功能。
+3,有用,,Minecraft,移动,向前移动,W,是,key.forward,key.keyboard.w,key.keyboard.w,121,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+4,有用,,Minecraft,移动,向左移动,A,是,key.left,key.keyboard.a,key.keyboard.a,153,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+5,有用,,Minecraft,移动,向后移动,S,是,key.back,key.keyboard.s,key.keyboard.s,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+6,有用,,Minecraft,移动,向右移动,D,是,key.right,key.keyboard.d,key.keyboard.d,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+7,有用,,Minecraft,移动,跳跃,空格,是,key.jump,key.keyboard.space,key.keyboard.space,"43, 194, 284, 323",原版基础操作与快捷栏，保留正常游戏和辅助功能。
+8,有用,,Minecraft,移动,潜行,左Shift,是,key.sneak,key.keyboard.left.shift,key.keyboard.left.shift,"156, 195, 347",原版基础操作与快捷栏，保留正常游戏和辅助功能。
+9,有用,,Minecraft,移动,疾跑,左Ctrl,是,key.sprint,key.keyboard.left.control,key.keyboard.left.control,"196, 263, 271, 304",原版基础操作与快捷栏，保留正常游戏和辅助功能。
+10,有用,,Minecraft,物品栏,丢弃所选物品,Q,是,key.drop,key.keyboard.q,key.keyboard.q,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+11,有用,,Minecraft,物品栏,开启/关闭物品栏,E,是,key.inventory,key.keyboard.e,key.keyboard.e,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+12,有用,,Minecraft,多人游戏,打开聊天栏,T,是,key.chat,key.keyboard.t,key.keyboard.t,116,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+13,有用,,Minecraft,多人游戏,显示玩家列表,Tab,是,key.playerlist,key.keyboard.tab,key.keyboard.tab,"35, 272",原版基础操作与快捷栏，保留正常游戏和辅助功能。
+14,有用,,Minecraft,游戏内容,选取方块,中键,是,key.pickItem,key.mouse.middle,key.mouse.middle,150,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+15,有用,,Minecraft,多人游戏,输入命令,/,是,key.command,key.keyboard.slash,key.keyboard.slash,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+16,有用,,Minecraft,多人游戏,社交屏幕,未绑定,是,key.socialInteractions,key.keyboard.unknown,key.keyboard.p,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+17,有用,,Minecraft,杂项,截图,F2,是,key.screenshot,key.keyboard.f2,key.keyboard.f2,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+18,有用,,Minecraft,杂项,切换视角,F5,是,key.togglePerspective,key.keyboard.f5,key.keyboard.f5,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+19,未绑定,,Minecraft,杂项,切换电影视角,小键盘 7,是,key.smoothCamera,key.keyboard.keypad.7,key.keyboard.unknown,168,电影镜头、旁观与创造工具栏留给需要的玩家自行设置。
+20,有用,,Minecraft,杂项,切换全屏显示,F11,是,key.fullscreen,key.keyboard.f11,key.keyboard.f11,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+21,未绑定,,Minecraft,杂项,高亮玩家,未绑定,是,key.spectatorOutlines,key.keyboard.unknown,key.keyboard.unknown,,电影镜头、旁观与创造工具栏留给需要的玩家自行设置。
+22,有用,,Minecraft,物品栏,与副手交换物品,F,是,key.swapOffhand,key.keyboard.f,key.keyboard.f,,原版副手和创造模式工具栏，避免破坏原版快捷键。
+23,未绑定,,Minecraft,创造模式,保存快捷栏,C,是,key.saveToolbarActivator,key.keyboard.c,key.keyboard.c,"38, 57, 101, 110, 120, 256",电影镜头、旁观与创造工具栏留给需要的玩家自行设置。
+24,未绑定,,Minecraft,创造模式,加载快捷栏,X,是,key.loadToolbarActivator,key.keyboard.x,key.keyboard.x,"41, 109",电影镜头、旁观与创造工具栏留给需要的玩家自行设置。
+25,有用,,Minecraft,杂项,进度,L,是,key.advancements,key.keyboard.l,key.keyboard.l,187,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+26,有用,,Minecraft,物品栏,快捷栏1,1,是,key.hotbar.1,key.keyboard.1,key.keyboard.1,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+27,有用,,Minecraft,物品栏,快捷栏2,2,是,key.hotbar.2,key.keyboard.2,key.keyboard.2,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+28,有用,,Minecraft,物品栏,快捷栏3,3,是,key.hotbar.3,key.keyboard.3,key.keyboard.3,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+29,有用,,Minecraft,物品栏,快捷栏4,4,是,key.hotbar.4,key.keyboard.4,key.keyboard.4,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+30,有用,,Minecraft,物品栏,快捷栏5,5,是,key.hotbar.5,key.keyboard.5,key.keyboard.5,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+31,有用,,Minecraft,物品栏,快捷栏6,6,是,key.hotbar.6,key.keyboard.6,key.keyboard.6,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+32,有用,,Minecraft,物品栏,快捷栏7,7,是,key.hotbar.7,key.keyboard.7,key.keyboard.7,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+33,有用,,Minecraft,物品栏,快捷栏8,8,是,key.hotbar.8,key.keyboard.8,key.keyboard.8,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+34,有用,,Minecraft,物品栏,快捷栏9,9,是,key.hotbar.9,key.keyboard.9,key.keyboard.9,,原版基础操作与快捷栏，保留正常游戏和辅助功能。
+35,有用,,集成终端,集成终端,切换到下一个终端标签,Tab,是,key.integratedterminals.terminal.tab.next,key.keyboard.tab,key.keyboard.tab,"13, 272",终端操作、便携终端和合成网格。
+36,有用,,集成终端,集成终端,切换到前一个终端标签,SHIFT + Tab,是,key.integratedterminals.terminal.tab.previous,key.keyboard.tab:SHIFT,key.keyboard.tab,,终端操作、便携终端和合成网格。
+37,有用,,集成终端,集成终端,清除合成到物品栏中,SHIFT + C,是,key.integratedterminals.terminal.craftinggrid.clearplayer,key.keyboard.c:SHIFT,key.keyboard.c,"267, 333",终端操作、便携终端和合成网格。
+38,有用,,集成终端,集成终端,清除合成网格到存储中,C,是,key.integratedterminals.terminal.craftinggrid.clearstorage,key.keyboard.c,key.keyboard.c,"23, 57, 101, 110, 120, 256",终端操作、便携终端和合成网格。
+39,有用,,集成终端,集成终端,均分合成网格,B,是,key.integratedterminals.terminal.craftinggrid.balance,key.keyboard.b,key.keyboard.b,"100, 198, 257",终端操作、便携终端和合成网格。
+40,有用,,集成终端,集成终端,打开第一个移动式存储终端,未绑定,是,key.integratedterminals.terminal.portable.open,key.keyboard.unknown,key.keyboard.c,,终端操作、便携终端和合成网格。
+41,有用,,Rehooked,钩爪：重生,发射钩爪,X,是,key.rehooked.fire_hook_key,key.keyboard.x,key.keyboard.c,"24, 109",独立钩爪系统，与已移除的汇流钩爪分开。
+42,有用,,Rehooked,钩爪：重生,收回钩爪,SHIFT + X,是,key.rehooked.retract_hook_key,key.keyboard.x:SHIFT,key.keyboard.c,,独立钩爪系统，与已移除的汇流钩爪分开。
+43,有用,,Rehooked,钩爪：重生,收回所有钩爪,空格,是,key.rehooked.remove_all_hooks_key,key.keyboard.space,key.keyboard.space,"7, 194, 284, 323",独立钩爪系统，与已移除的汇流钩爪分开。
+44,有用,,Neat,杂项,开关生命条,未绑定,是,neat.keybind.toggle,key.keyboard.unknown,key.keyboard.unknown,,开关实体血条。
+45,未绑定,,ModernFix,现代化修复,打开配置屏幕,未绑定,是,key.modernfix.config,key.keyboard.unknown,key.keyboard.unknown,,有菜单入口，允许常改配置的玩家另设快捷键。
+46,有用,,Shrink,缩放,切换是否缩放,G,是,key.shrink.shrink,key.keyboard.g,key.keyboard.g,"115, 278, 330",体型缩放操作。
+47,有用,,神化,神化,更改径向挖掘模式,CTRL + O,是,key.apotheosis.toggle_radial_mining,key.keyboard.o:CONTROL,key.keyboard.o,148,控制径向挖掘。
+48,无用,,神化,神化,世界阶层错误通知,CTRL + T,是,key.apotheosis.world_tiers_arent_real,key.keyboard.t:CONTROL,key.keyboard.t,,1.20.1 只会提示此功能需要更新版本。
+49,有用,,拔刀剑,拔刀剑,特殊移动,鼠标按键5,是,key.slashblade.special_move,key.mouse.5,key.keyboard.v,,核心战斗操作。
+50,有用,,拔刀剑,拔刀剑,召唤幻影剑,鼠标按键4,是,key.slashblade.summon_blade,key.mouse.4,key.mouse.middle,"275, 352",核心战斗操作。
+51,有用,,Exposure,拾光定影,打开相机控制模式,未绑定,是,key.exposure.camera_controls,key.keyboard.unknown,key.keyboard.unknown,,相机功能。
+52,有用,,GGTU,GGTU,超分辨率（Shift）,未绑定,是,key.resolutionscaler.upscale,key.keyboard.unknown,key.keyboard.u,,包内可选的超分辨率和帧生成。
+53,有用,,GGTU,GGTU,帧生成（Shift）,未绑定,是,key.resolutionscaler.frameGen,key.keyboard.unknown,key.keyboard.g,,包内可选的超分辨率和帧生成。
+54,无用,,Structure Gel,建筑工具,撤销,CTRL + Z,是,info.structure_gel.building_tool.undo,key.keyboard.z:CONTROL,key.keyboard.z,,用于建造编辑器、布局调试或界面开发。
+55,无用,,Structure Gel,建筑工具,重做,CTRL + Y,是,info.structure_gel.building_tool.redo,key.keyboard.y:CONTROL,key.keyboard.y,,用于建造编辑器、布局调试或界面开发。
+56,无用,,Structure Gel,建筑工具,打开建筑工具 GUI,小键盘 5,是,key.structure_gel.open_building_tool_gui,key.keyboard.keypad.5,key.keyboard.r,,用于建造编辑器、布局调试或界面开发。
+57,有用,,植物魔法,Botania,多媒体请求,C,是,key.botania_corporea_request,key.keyboard.c,key.keyboard.c,"23, 38, 101, 110, 120, 256",多媒体网络请求。
+58,有用,,Iris / Oculus,Emberlens,重新加载光影包,未绑定,是,iris.keybind.reload,key.keyboard.unknown,key.keyboard.r,,光影开关、重载与选择。
+59,有用,,Iris / Oculus,Emberlens,启用/禁用光影,K,是,iris.keybind.toggleShaders,key.keyboard.k,key.keyboard.k,,光影开关、重载与选择。
+60,有用,,Iris / Oculus,Emberlens,光影包选择界面,O,是,iris.keybind.shaderPackSelection,key.keyboard.o,key.keyboard.o,74,光影开关、重载与选择。
+61,无用,,JEI Copy Recipe JSON,JEI（开发者工具）,复制配方 JSON 到剪切板,小键盘 8,是,jcrj.copy.recipe.json,key.keyboard.keypad.8,key.keyboard.unknown,,用于导出配方、查看内部 ID 或编辑替换，不属于日常查配方。
+62,未绑定,,JEI Copy Recipe JSON,JEI（开发者工具）,复制物品 ID 到剪切板,小键盘 9,是,jcrj.copy.item.id,key.keyboard.keypad.9,key.keyboard.unknown,,物品或配方 ID 可用于交流和反馈问题，按需绑定。
+63,无用,,JEI Copy Recipe JSON,JEI（开发者工具）,[KJS] 查询物品信息,未绑定,是,jcrj.show.item.info,key.keyboard.unknown,key.keyboard.unknown,,用于导出配方、查看内部 ID 或编辑替换，不属于日常查配方。
+64,有用,,Powerful Dummy,强力假人,清除伤害数据,未绑定,是,key.powerful_dummy.cleardps,key.keyboard.unknown,key.keyboard.grave.accent,,清空假人伤害记录。
+65,有用,,伤害统计,伤害统计,打开伤害统计,H,是,key.damagestats.open_gui,key.keyboard.h,key.keyboard.h,"184, 190, 273, 288",战斗统计与浮层。
+66,有用,,伤害统计,伤害统计,开关常显浮层,J,是,key.damagestats.toggle_overlay,key.keyboard.j,key.keyboard.j,"185, 326",战斗统计与浮层。
+67,无用,,立直麻将,立直麻将（调试）,切换 Cute 布局编辑器,F8,是,key.riichi_mahjong_forge.cute_editor,key.keyboard.f8,key.keyboard.f8,,用于建造编辑器、布局调试或界面开发。
+68,有用,,越肩视角,Shoulder Surfing,调整摄像机左移,左方向键,是,key.shouldersurfing.adjust_camera_left,key.keyboard.left,key.keyboard.left,306,视角切换、微调和自由观察。
+69,有用,,越肩视角,Shoulder Surfing,调整摄像机右移,右方向键,是,key.shouldersurfing.adjust_camera_right,key.keyboard.right,key.keyboard.right,305,视角切换、微调和自由观察。
+70,有用,,越肩视角,Shoulder Surfing,调整摄像机向内,上方向键,是,key.shouldersurfing.adjust_camera_in,key.keyboard.up,key.keyboard.up,"113, 124, 163, 202, 262, 277",视角切换、微调和自由观察。
+71,有用,,越肩视角,Shoulder Surfing,调整摄像机向外,下方向键,是,key.shouldersurfing.adjust_camera_out,key.keyboard.down,key.keyboard.down,"114, 125, 140",视角切换、微调和自由观察。
+72,有用,,越肩视角,Shoulder Surfing,调整摄像机上移,Page Up,是,key.shouldersurfing.adjust_camera_up,key.keyboard.page.up,key.keyboard.page.up,"158, 280",视角切换、微调和自由观察。
+73,有用,,越肩视角,Shoulder Surfing,调整摄像机下移,Page Down,是,key.shouldersurfing.adjust_camera_down,key.keyboard.page.down,key.keyboard.page.down,151,视角切换、微调和自由观察。
+74,有用,,越肩视角,Shoulder Surfing,交换肩膀,O,是,key.shouldersurfing.swap_shoulder,key.keyboard.o,key.keyboard.u,60,视角切换、微调和自由观察。
+75,未绑定,,越肩视角,Shoulder Surfing,切换第一人称,未绑定,是,key.shouldersurfing.toggle_first_person,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+76,未绑定,,越肩视角,Shoulder Surfing,切换第三人称（前）,未绑定,是,key.shouldersurfing.toggle_third_person_front,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+77,未绑定,,越肩视角,Shoulder Surfing,切换第三人称（后）,未绑定,是,key.shouldersurfing.toggle_third_person_back,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+78,有用,,越肩视角,Shoulder Surfing,自由视角,左Alt,是,key.shouldersurfing.free_look,key.keyboard.left.alt,key.keyboard.left.alt,"268, 287",视角切换、微调和自由观察。
+79,未绑定,,越肩视角,Shoulder Surfing,切换摄像机耦合,未绑定,是,key.shouldersurfing.toggle_camera_coupling,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+80,未绑定,,越肩视角,Shoulder Surfing,切换 X 轴偏移预设,未绑定,是,key.shouldersurfing.toggle_x_offset_presets,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+81,未绑定,,越肩视角,Shoulder Surfing,切换 Y 轴偏移预设,未绑定,是,key.shouldersurfing.toggle_y_offset_presets,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+82,未绑定,,越肩视角,Shoulder Surfing,切换 Z 轴偏移预设,未绑定,是,key.shouldersurfing.toggle_z_offset_presets,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+83,未绑定,,越肩视角,Shoulder Surfing,进入第一人称,未绑定,是,key.shouldersurfing.enter_first_person,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+84,未绑定,,越肩视角,Shoulder Surfing,进入第三人称（正面）,未绑定,是,key.shouldersurfing.enter_third_person_front,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+85,未绑定,,越肩视角,Shoulder Surfing,进入第三人称（背面）,未绑定,是,key.shouldersurfing.enter_third_person_back,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+86,未绑定,,越肩视角,Shoulder Surfing,进入肩后视角,未绑定,是,key.shouldersurfing.enter_shoulder_surfing,key.keyboard.unknown,key.keyboard.unknown,,保留精确视角切换和偏移预设供需要的玩家自设。
+87,有用,,SenDims 指南,SDBF 自动指南,指南 · 查看实操中的关联思索,Home,是,sdbf_tutorials.auto.open,key.keyboard.home,key.keyboard.home,,自动教学、延后、跳过与手册。
+88,有用,,SenDims 指南,SDBF 自动指南,指南 · 稍后学习,End,是,sdbf_tutorials.auto.later,key.keyboard.end,key.keyboard.end,,自动教学、延后、跳过与手册。
+89,有用,,SenDims 指南,SDBF 指南,跳过当前指南,Delete,是,key.sdbf_guide.skip,key.keyboard.delete,key.keyboard.delete,,自动教学、延后、跳过与手册。
+90,有用,,SenDims 指南,SDBF 指南,查看上一个指南,Insert,是,key.sdbf_guide.previous,key.keyboard.insert,key.keyboard.insert,,自动教学、延后、跳过与手册。
+91,有用,,SenDims 指南,SDBF 指南,查看新指南或打开指南手册,I,是,key.sdbf_guide.handbook,key.keyboard.i,key.keyboard.i,,自动教学、延后、跳过与手册。
+92,有用,,时装盔甲,物品栏,打开装饰盔甲栏,未绑定,是,cos.key.opencosarmorinventory,key.keyboard.unknown,key.keyboard.unknown,,时装栏。
+93,有用,,Ad Astra,Ad Astra,转换航天服飞行,V,是,key.ad_astra.toggle_suit_flight,key.keyboard.v,key.keyboard.v,"112, 119, 197, 260, 285",太空装备和无线电。
+94,有用,,Ad Astra,Ad Astra,打开收音机,未绑定,是,key.ad_astra.open_radio,key.keyboard.unknown,key.keyboard.r,,太空装备和无线电。
+95,有用,,精妙核心,精妙模组,整理容器/背包,未绑定,是,key.sophisticatedcore.sort,key.keyboard.unknown,key.mouse.middle,,容器排序和批量转移。
+96,有用,,精妙核心,精妙模组,转移到存储,[,是,key.sophisticatedcore.transfer_to_storage,key.keyboard.left.bracket,key.keyboard.left.bracket,123,容器排序和批量转移。
+97,有用,,精妙核心,精妙模组,转移到背包,未绑定,是,key.sophisticatedcore.transfer_to_inventory,key.keyboard.unknown,key.keyboard.right.bracket,,容器排序和批量转移。
+98,未绑定,,Placebo,Placebo,切换Patreon足迹,未绑定,是,placebo.toggleTrails,key.keyboard.unknown,key.keyboard.keypad.9,,支持者可以自行绑定外观或动作。
+99,未绑定,,Placebo,Placebo,切换Patreon翅膀,未绑定,是,placebo.toggleWings,key.keyboard.unknown,key.keyboard.keypad.8,,支持者可以自行绑定外观或动作。
+100,有用,,精妙背包,精妙背包,打开背包,B,是,key.sophisticatedbackpacks.open_backpack,key.keyboard.b,key.keyboard.b,"39, 198, 257",背包交互、工具和升级。
+101,有用,,精妙背包,精妙背包,运行物品交互升级（如取货/卸货升级）,C,是,key.sophisticatedbackpacks.inventory_interaction,key.keyboard.c,key.keyboard.c,"23, 38, 57, 110, 120, 256",背包交互、工具和升级。
+102,有用,,精妙背包,精妙背包,基于所指方块/实体替换工具,未绑定,是,key.sophisticatedbackpacks.tool_swap,key.keyboard.unknown,key.keyboard.unknown,,背包交互、工具和升级。
+103,未绑定,,精妙背包,精妙背包,打开/关闭第五个插槽中的升级卡,未绑定,是,key.sophisticatedbackpacks.toggle_upgrade_5,key.keyboard.unknown,key.keyboard.unknown,,背包高位升级槽可按个人习惯设置。
+104,未绑定,,精妙背包,精妙背包,打开/关闭第四个插槽中的升级卡,未绑定,是,key.sophisticatedbackpacks.toggle_upgrade_4,key.keyboard.unknown,key.keyboard.unknown,,背包高位升级槽可按个人习惯设置。
+105,未绑定,,精妙背包,精妙背包,打开/关闭第三个插槽中的升级卡,未绑定,是,key.sophisticatedbackpacks.toggle_upgrade_3,key.keyboard.unknown,key.keyboard.unknown,,背包高位升级槽可按个人习惯设置。
+106,有用,,精妙背包,精妙背包,打开/关闭第二个插槽中的升级卡,ALT + X,是,key.sophisticatedbackpacks.toggle_upgrade_2,key.keyboard.x:ALT,key.keyboard.x,,背包交互、工具和升级。
+107,有用,,精妙背包,精妙背包,打开/关闭第一个插槽中的升级卡,ALT + Z,是,key.sophisticatedbackpacks.toggle_upgrade_1,key.keyboard.z:ALT,key.keyboard.z,,背包交互、工具和升级。
+108,待确认,A,Energy Blade,拔刀剑,充能切换,SHIFT + V,是,key.energyblade.charge_switch,key.keyboard.v:SHIFT,key.keyboard.v,,这项可能是部分能量刀的充能开关，未确认本包的实用刀型。
+109,待确认,B,灾变,灾变,灾变能力,X,是,key.cataclysm.ability,key.keyboard.x,key.keyboard.x,"24, 41",装备技能，需确认目前开放的灾变装备。
+110,待确认,B,灾变,灾变,灾变头盔能力,C,是,key.cataclysm.helmet_ability,key.keyboard.c,key.keyboard.c,"23, 38, 57, 101, 120, 256",装备技能，需确认目前开放的灾变装备。
+111,待确认,B,灾变,灾变,灾变胸甲能力,Y,是,key.cataclysm.chestplate_ability,key.keyboard.y,key.keyboard.y,"118, 191, 232, 311",装备技能，需确认目前开放的灾变装备。
+112,待确认,B,灾变,灾变,灾变靴子能力,V,是,key.cataclysm.boots_ability,key.keyboard.v,key.keyboard.v,"93, 119, 197, 260, 285",装备技能，需确认目前开放的灾变装备。
+113,待确认,C,Species,Species,簧颈兽伸长,上方向键,是,key.extend,key.keyboard.up,key.keyboard.up,"70, 124, 163, 202, 262, 277",簧颈兽或伪装动作，需确认对应内容在流程中是否开放。
+114,待确认,C,Species,Species,簧颈兽缩短,下方向键,是,key.retract,key.keyboard.down,key.keyboard.down,"71, 125, 140",簧颈兽或伪装动作，需确认对应内容在流程中是否开放。
+115,待确认,C,Species,Species,伪装特殊动作,G,是,key.species.disguise_action,key.keyboard.g,key.keyboard.g,"46, 278, 330",簧颈兽或伪装动作，需确认对应内容在流程中是否开放。
+116,有用,,Trade Refresh,交易刷新按键,刷新交易,T,是,key.traderefresh.refresh,key.keyboard.t,key.keyboard.t,12,刷新村民交易。
+117,未绑定,,Chloride,Chloride,缩放,未绑定,是,chloride.zoom,key.keyboard.unknown,key.keyboard.c,,保留可选缩放方式，当前 C 键交给 Modern UI。
+118,有用,,Ender IO,EnderIO,更改探针模式,Y,是,keybinding.enderio.probe_mode,key.keyboard.y,key.keyboard.y,"111, 191, 232, 311",探针模式。
+119,有用,,Easy Villagers,简易村民,拾起村民,V,是,key.easy_villagers.pick_up,key.keyboard.v,key.keyboard.v,"93, 112, 197, 260, 285",村民交互和交易。
+120,有用,,Easy Villagers,简易村民,刷新交易,C,是,key.easy_villagers.cycle_trades,key.keyboard.c,key.keyboard.c,"23, 38, 57, 101, 110, 256",村民交互和交易。
+121,有用,,Ponder,Ponder,思索,W,是,key.ponder.ponder,key.keyboard.w,key.keyboard.w,3,打开场景教程。
+122,有用,,Curios,饰品,打开/关闭饰品栏,未绑定,是,key.curios.open.desc,key.keyboard.unknown,key.keyboard.g,,饰品栏。
+123,有用,,马娘,Umapyoi,使用技能,[,是,key.umapyoi.use_skill,key.keyboard.left.bracket,key.keyboard.left.bracket,96,马娘之魂技能选择、释放和配置。
+124,有用,,马娘,Umapyoi,选择前一项技能,上方向键,是,key.umapyoi.select_former_skill,key.keyboard.up,key.keyboard.up,"70, 113, 163, 202, 262, 277",马娘之魂技能选择、释放和配置。
+125,有用,,马娘,Umapyoi,选择后一项技能,下方向键,是,key.umapyoi.select_latter_skill,key.keyboard.down,key.keyboard.down,"71, 114, 140",马娘之魂技能选择、释放和配置。
+126,有用,,马娘,Umapyoi,配置 HUD,F10,是,key.umapyoi.configure,key.keyboard.f10,key.keyboard.f10,,马娘之魂技能选择、释放和配置。
+127,未绑定,,FramedBlocks,框架方块,更新culling cache,F9,是,framedblocks.key.update_cull,key.keyboard.f9,key.keyboard.f9,,当框架方块出现渲染异常时，可自行绑定刷新键。
+128,未绑定,,FramedBlocks,框架方块,清空剔除缓存,未绑定,是,framedblocks.key.wipe_cache,key.keyboard.unknown,key.keyboard.unknown,,当框架方块出现渲染异常时，可自行绑定刷新键。
+129,有用,,JEI,JEI（鼠标悬停）,分享物品到聊天栏,未绑定,是,key.jei.shareToChat,key.keyboard.unknown,key.keyboard.unknown,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+130,有用,,JEI,JEI（鼠标悬停）,显示配方,左键,是,key.jei.showRecipe2,key.mouse.left,key.mouse.left,"1, 136, 264",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+131,未绑定,,JEI,JEI（编辑模式）,隐藏原料（通配符）,CTRL + 右键,是,key.jei.toggleWildcardHideIngredient,key.mouse.right:CONTROL,key.mouse.right,133,自定义 JEI 隐藏列表时可用，避免和配方操作抢键。
+132,有用,,JEI,JEI（鼠标悬停）,显示用途,右键,是,key.jei.showUses2,key.mouse.right,key.mouse.right,"2, 144, 162, 265",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+133,有用,,JEI,JEI（将鼠标悬停在配置按钮上）,切换未搜索时隐藏原料,CTRL + 右键,是,key.jei.toggleHideIngredientsWhenNotSearching,key.mouse.right:CONTROL,key.mouse.right,131,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+134,未绑定,,JEI,JEI（编辑模式）,隐藏原料,CTRL + 左键,是,key.jei.toggleHideIngredient,key.mouse.left:CONTROL,key.mouse.left,"137, 138",自定义 JEI 隐藏列表时可用，避免和配方操作抢键。
+135,有用,,JEI,JEI（配方）,下一条配方,未绑定,是,key.jei.recipeForward,key.keyboard.unknown,key.keyboard.unknown,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+136,无用,,JEI,JEI（作弊模式）,作弊获得1个物品,左键,是,key.jei.cheatOneItem,key.mouse.left,key.mouse.left,"1, 130, 264",JEI 作弊取物或编辑条目。保留日常合成、收藏、查询和界面操作。
+137,无用,,JEI,JEI（将鼠标悬停在配置按钮上）,切换作弊模式按钮,CTRL + 左键,是,key.jei.toggleCheatModeConfigButton,key.mouse.left:CONTROL,key.mouse.left,"134, 138",JEI 作弊取物或编辑条目。保留日常合成、收藏、查询和界面操作。
+138,有用,,JEI,JEI（鼠标悬停）,合成书签配方 (最大数量),CTRL + 左键,是,key.jei.maxTransferRecipeBookmark,key.mouse.left:CONTROL,key.mouse.left,"134, 137",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+139,有用,,JEI,JEI（叠加层）,选中搜索框,CTRL + F,是,key.jei.focusSearch,key.keyboard.f:CONTROL,key.keyboard.f,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+140,有用,,JEI,JEI（搜索过滤器）,下一搜索,下方向键,是,key.jei.nextSearch,key.keyboard.down,key.keyboard.down,"71, 114, 125",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+141,无用,,JEI,JEI（作弊模式）,作弊取一个物品到背包,ALT + 右键,是,key.jei.cheatOneItemToInventory,key.mouse.right:ALT,key.mouse.right,,JEI 作弊取物或编辑条目。保留日常合成、收藏、查询和界面操作。
+142,有用,,JEI,JEI（鼠标悬停）,显示用途,U,是,key.jei.showUses,key.keyboard.u,key.keyboard.u,"189, 237",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+143,无用,,JEI,JEI（作弊模式）,作弊获得1组物品,SHIFT + 左键,是,key.jei.cheatItemStack,key.mouse.left:SHIFT,key.mouse.left,"152, 154",JEI 作弊取物或编辑条目。保留日常合成、收藏、查询和界面操作。
+144,无用,,JEI,JEI（作弊模式）,作弊获得1个物品,右键,是,key.jei.cheatOneItem2,key.mouse.right,key.mouse.right,"2, 132, 162, 265",JEI 作弊取物或编辑条目。保留日常合成、收藏、查询和界面操作。
+145,有用,,JEI,JEI（鼠标悬停）,显示配方,R,是,key.jei.showRecipe,key.keyboard.r,key.keyboard.r,"266, 269, 270",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+146,有用,,JEI,JEI（叠加层）,显示/隐藏加入书签的原料,未绑定,是,key.jei.toggleBookmarkOverlay,key.keyboard.unknown,key.keyboard.unknown,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+147,有用,,JEI,JEI（配方）,关闭配方界面,Esc,是,key.jei.closeRecipeGui,key.keyboard.escape,key.keyboard.escape,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+148,有用,,JEI,JEI（叠加层）,显示/隐藏JEI叠加层,CTRL + O,是,key.jei.toggleOverlay,key.keyboard.o:CONTROL,key.keyboard.o,47,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+149,无用,,JEI,JEI（作弊模式）,作弊取一组物品到背包,ALT + 左键,是,key.jei.cheatItemStackToInventory,key.mouse.left:ALT,key.mouse.left,,JEI 作弊取物或编辑条目。保留日常合成、收藏、查询和界面操作。
+150,无用,,JEI,JEI（作弊模式）,作弊获得1组物品,中键,是,key.jei.cheatItemStack2,key.mouse.middle,key.mouse.middle,14,JEI 作弊取物或编辑条目。保留日常合成、收藏、查询和界面操作。
+151,有用,,JEI,JEI（配方）,下一配方页,Page Down,是,key.jei.nextRecipePage,key.keyboard.page.down,key.keyboard.page.down,73,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+152,有用,,JEI,JEI（鼠标悬停）,快速移动幽灵物品,SHIFT + 左键,是,key.jei.quickMove,key.mouse.left:SHIFT,key.mouse.left,"143, 154",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+153,有用,,JEI,JEI（鼠标悬停）,添加/移除书签,A,是,key.jei.bookmark,key.keyboard.a,key.keyboard.a,4,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+154,有用,,JEI,JEI（鼠标悬停）,合成书签配方 (一次),SHIFT + 左键,是,key.jei.transferRecipeBookmark,key.mouse.left:SHIFT,key.mouse.left,"143, 152",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+155,有用,,JEI,JEI（配方）,上一配方,Backspace,是,key.jei.recipeBack,key.keyboard.backspace,key.keyboard.backspace,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+156,有用,,JEI,JEI（配方）,暂停配方原料循环,左Shift,是,key.jei.pauseRecipeCycling,key.keyboard.left.shift,key.keyboard.left.shift,"8, 195, 347",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+157,有用,,JEI,JEI（配方）,下一配方类别,SHIFT + Page Down,是,key.jei.nextCategory,key.keyboard.page.down:SHIFT,key.keyboard.page.down,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+158,有用,,JEI,JEI（配方）,上一配方页,Page Up,是,key.jei.previousRecipePage,key.keyboard.page.up,key.keyboard.page.up,"72, 280",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+159,有用,,JEI,JEI（配方）,合成配方（配方界面）,未绑定,是,key.jei.transferRecipeGui,key.keyboard.unknown,key.keyboard.unknown,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+160,有用,,JEI,JEI（配方）,合成配方（最大数量，配方界面）,未绑定,是,key.jei.maxTransferRecipeGui,key.keyboard.unknown,key.keyboard.unknown,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+161,有用,,JEI,JEI（叠加层）,上一页,未绑定,是,key.jei.previousPage,key.keyboard.unknown,key.keyboard.unknown,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+162,有用,,JEI,JEI（搜索过滤器）,清除搜索过滤器,右键,是,key.jei.clearSearchBar,key.mouse.right,key.mouse.right,"2, 132, 144, 265",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+163,有用,,JEI,JEI（搜索过滤器）,上一搜索,上方向键,是,key.jei.previousSearch,key.keyboard.up,key.keyboard.up,"70, 113, 124, 202, 262, 277",配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+164,未绑定,,JEI,JEI（编辑模式）,切换隐藏原料模式,未绑定,是,key.jei.toggleEditMode,key.keyboard.unknown,key.keyboard.unknown,,自定义 JEI 隐藏列表时可用，避免和配方操作抢键。
+165,有用,,JEI,JEI（叠加层）,下一页,未绑定,是,key.jei.nextPage,key.keyboard.unknown,key.keyboard.unknown,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+166,有用,,JEI,JEI（配方）,上一配方类别,SHIFT + Page Up,是,key.jei.previousCategory,key.keyboard.page.up:SHIFT,key.keyboard.page.up,,配方、用途、搜索、收藏及界面内操作，鼠标键可因上下文复用。
+167,无用,,JEI,JEI（作弊模式）,切换作弊模式,未绑定,是,key.jei.toggleCheatMode,key.keyboard.unknown,key.keyboard.unknown,,JEI 作弊取物或编辑条目。保留日常合成、收藏、查询和界面操作。
+168,未绑定,,JEI,JEI（开发者工具）,复制配方ID到剪贴板,小键盘 7,是,key.jei.copy.recipe.id,key.keyboard.keypad.7,key.keyboard.unknown,19,物品或配方 ID 可用于交流和反馈问题，按需绑定。
+169,有用,,YSM,是，史蒂夫模型,打开玩家模型界面,ALT + Y,是,key.yes_steve_model.player_model.desc,key.keyboard.y:ALT,key.keyboard.y,,模型与动画操作，适用于安装 YSM 的客户端。
+170,有用,,YSM,是，史蒂夫模型,打开轮盘动画,Z,是,key.yes_steve_model.animation_roulette.desc,key.keyboard.z,key.keyboard.z,"182, 238",模型与动画操作，适用于安装 YSM 的客户端。
+171,有用,,YSM,是，史蒂夫模型,锁定轮盘,ALT + L,是,key.yes_steve_model.lock_roulette.desc,key.keyboard.l:ALT,key.keyboard.l,,模型与动画操作，适用于安装 YSM 的客户端。
+172,无用,,YSM,是，史蒂夫模型,打开动画调试,ALT + B,是,key.yes_steve_model.debug_animation.desc,key.keyboard.b:ALT,key.keyboard.b,259,用于建造编辑器、布局调试或界面开发。
+173,未绑定,,YSM,是，史蒂夫模型,打开额外玩家渲染配置,ALT + P,是,key.yes_steve_model.open_extra_player_render.desc,key.keyboard.p:ALT,key.keyboard.p,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+174,未绑定,,YSM,是，史蒂夫模型,播放额外动画 0,未绑定,是,key.yes_steve_model.extra_animation.0.desc,key.keyboard.unknown,key.keyboard.unknown,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+175,未绑定,,YSM,是，史蒂夫模型,播放额外动画 1,未绑定,是,key.yes_steve_model.extra_animation.1.desc,key.keyboard.unknown,key.keyboard.unknown,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+176,未绑定,,YSM,是，史蒂夫模型,播放额外动画 2,未绑定,是,key.yes_steve_model.extra_animation.2.desc,key.keyboard.unknown,key.keyboard.unknown,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+177,未绑定,,YSM,是，史蒂夫模型,播放额外动画 3,未绑定,是,key.yes_steve_model.extra_animation.3.desc,key.keyboard.unknown,key.keyboard.unknown,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+178,未绑定,,YSM,是，史蒂夫模型,播放额外动画 4,未绑定,是,key.yes_steve_model.extra_animation.4.desc,key.keyboard.unknown,key.keyboard.unknown,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+179,未绑定,,YSM,是，史蒂夫模型,播放额外动画 5,未绑定,是,key.yes_steve_model.extra_animation.5.desc,key.keyboard.unknown,key.keyboard.unknown,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+180,未绑定,,YSM,是，史蒂夫模型,播放额外动画 6,未绑定,是,key.yes_steve_model.extra_animation.6.desc,key.keyboard.unknown,key.keyboard.unknown,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+181,未绑定,,YSM,是，史蒂夫模型,播放额外动画 7,未绑定,是,key.yes_steve_model.extra_animation.7.desc,key.keyboard.unknown,key.keyboard.unknown,,模型额外设置与动画直达键适合经常自定义模型的玩家。
+182,待确认,D,LegendRelicLib,传世遗产,特殊切换,Z,是,key.legendreliclib.typemaker,key.keyboard.z,key.keyboard.z,"170, 238",特殊键没有具体功能说明，是否有在用的遗物或技能依赖？
+183,待确认,D,LegendRelicLib,传世遗产,特殊按键1,N,是,key.legendreliclib.specialkey1,key.keyboard.n,key.keyboard.n,,特殊键没有具体功能说明，是否有在用的遗物或技能依赖？
+184,待确认,D,LegendRelicLib,传世遗产,特殊按键2,H,是,key.legendreliclib.specialkey2,key.keyboard.h,key.keyboard.h,"65, 190, 273, 288",特殊键没有具体功能说明，是否有在用的遗物或技能依赖？
+185,待确认,D,LegendRelicLib,传世遗产,特殊按键3,J,是,key.legendreliclib.specialkey3,key.keyboard.j,key.keyboard.j,"66, 326",特殊键没有具体功能说明，是否有在用的遗物或技能依赖？
+186,待确认,D,LegendRelicLib,传世遗产,特殊按键4,未绑定,是,key.legendreliclib.specialkey4,key.keyboard.unknown,key.keyboard.k,,特殊键没有具体功能说明，是否有在用的遗物或技能依赖？
+187,待确认,D,LegendRelicLib,传世遗产,特殊按键5,L,是,key.legendreliclib.specialkey5,key.keyboard.l,key.keyboard.l,25,特殊键没有具体功能说明，是否有在用的遗物或技能依赖？
+188,无用,,One Enough Item,OneEnoughItem,打开替换界面,未绑定,是,key.oneenoughitem.open_editor,key.keyboard.unknown,key.keyboard.r,,用于导出配方、查看内部 ID 或编辑替换，不属于日常查配方。
+189,有用,,气动工艺,气动工艺,气动装甲通用选项,U,是,pneumaticcraft.armor.options,key.keyboard.u,key.keyboard.u,"142, 237",气动套装、无人机与喷射靴。
+190,有用,,气动工艺,气动工艺,气动头盔入侵,H,是,pneumaticcraft.helmet.hack,key.keyboard.h,key.keyboard.h,"65, 184, 273, 288",气动套装、无人机与喷射靴。
+191,有用,,气动工艺,气动工艺,气动头盔无人机调试,Y,是,pneumaticcraft.helmet.debugging.drone,key.keyboard.y,key.keyboard.y,"111, 118, 232, 311",气动套装、无人机与喷射靴。
+192,有用,,气动工艺,气动工艺,气动靴子飞踢,CTRL + X,是,pneumaticcraft.boots.kick,key.keyboard.x:CONTROL,key.keyboard.x,,气动套装、无人机与喷射靴。
+193,有用,,气动工艺,气动工艺,气动胸甲发射,CTRL + C,是,pneumaticcraft.chestplate.launcher,key.keyboard.c:CONTROL,key.keyboard.c,,气动套装、无人机与喷射靴。
+194,有用,,气动工艺,气动工艺,气动喷气靴推进,空格,是,pneumaticcraft.boots.jet_boots,key.keyboard.space,key.keyboard.space,"7, 43, 284, 323",气动套装、无人机与喷射靴。
+195,有用,,DataTip,DataTip,显示详细提示,左Shift,是,key.datatip.show_tip,key.keyboard.left.shift,key.keyboard.left.shift,"8, 156, 347",查看和滚动长提示。
+196,有用,,DataTip,DataTip,滚动 Tooltip 内容,左Ctrl,是,key.datatip.scroll_tooltip,key.keyboard.left.control,key.keyboard.left.control,"9, 263, 271, 304",查看和滚动长提示。
+197,有用,,CoFH,CoFH,循环至上一个模式,V,是,key.cofh.mode_change_increment,key.keyboard.v,key.keyboard.v,"93, 112, 119, 260, 285",物品与装备模式切换。
+198,有用,,CoFH,CoFH,循环至下一个模式,B,是,key.cofh.mode_change_decrement,key.keyboard.b,key.keyboard.b,"39, 100, 257",物品与装备模式切换。
+199,无用,,Sketch Render,未注册,渲染设置,未绑定,否,sketch_render.key.config,key.keyboard.unknown,,,模组文件为 .jar.disabled，配置仍留在 options.txt。当前未注册，后续只需处理残留配置。
+200,无用,,Sketch Render,未注册,渲染调试,未绑定,否,sketch_render.key.debug,key.keyboard.unknown,,,模组文件为 .jar.disabled，配置仍留在 options.txt。当前未注册，后续只需处理残留配置。
+201,无用,,Sketch Render,未注册,切换剔除,G,否,sketch_render.key.cull,key.keyboard.g,,,模组文件为 .jar.disabled，配置仍留在 options.txt。当前未注册，后续只需处理残留配置。
+202,有用,,汇流魔法库,汇流来世按键设置,反转重力,上方向键,是,key.confluence_magic_lib.flip_gravitation,key.keyboard.up,key.keyboard.up,"70, 113, 124, 163, 262, 277",与重力效果或饰品交互。
+203,无用,,EntityJS,杂项,EntityJS 生物骑乘跳跃,F7,是,key.mount_jump,key.keyboard.f7,key.keyboard.f7,,当前脚本未发现需要独立跳跃键的 EntityJS 坐骑。
+204,有用,,集成动力,动态联合,在逻辑编程器中精准搜索,ALT + F,是,key.integrateddynamics.logic_programmer_focus_search,key.keyboard.f:ALT,key.keyboard.f,,逻辑编程器搜索与重命名。
+205,有用,,集成动力,动态联合,在逻辑编程器中重命名变量,未绑定,是,key.integrateddynamics.logic_programmer_open_rename,key.keyboard.unknown,key.keyboard.r,,逻辑编程器搜索与重命名。
+206,未绑定,,XaeroPlus,XaeroPlus,转向此处（世界地图）,未绑定,是,xaeroplus.keybind.world_map_rotate_here,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+207,未绑定,,XaeroPlus,XaeroPlus,切换路径点到下界,未绑定,是,xaeroplus.keybind.switch_waypoints_to_nether,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+208,未绑定,,XaeroPlus,XaeroPlus,切换路径点到末地,未绑定,是,xaeroplus.keybind.switch_waypoints_to_end,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+209,未绑定,,XaeroPlus,XaeroPlus,液体新区块高亮,未绑定,是,xaeroplus.setting.new_chunks_highlighting,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+210,无用,,XaeroPlus,XaeroPlus,通过 Baritone 寻路至目标位置（世界地图）,未绑定,是,xaeroplus.keybind.world_map_baritone_path_here,key.keyboard.unknown,key.keyboard.unknown,,Baritone 路径功能，本包未安装 Baritone。
+211,未绑定,,XaeroPlus,XaeroPlus,岩浆柱,未绑定,是,xaeroplus.setting.lava_columns,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+212,无用,,XaeroPlus,XaeroPlus,设置 Baritone 路径点（世界地图）,未绑定,是,xaeroplus.keybind.world_map_baritone_goal_here,key.keyboard.unknown,key.keyboard.unknown,,Baritone 路径功能，本包未安装 Baritone。
+213,无用,,XaeroPlus,XaeroPlus,2b2t 旧生物群系,未绑定,是,xaeroplus.setting.old_biomes_enabled,key.keyboard.unknown,key.keyboard.unknown,,2b2t 旧群系专用标记，当前整合包世界不使用。
+214,未绑定,,XaeroPlus,XaeroPlus,出生点区块,未绑定,是,xaeroplus.setting.spawn_chunks,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+215,未绑定,,XaeroPlus,XaeroPlus,玩家出生点区块,未绑定,是,xaeroplus.setting.player_spawn_chunks,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+216,未绑定,,XaeroPlus,XaeroPlus,高亮传送门,未绑定,是,xaeroplus.setting.portals,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+217,未绑定,,XaeroPlus,XaeroPlus,切换到末地,未绑定,是,xaeroplus.keybind.switch_to_end,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+218,无用,,XaeroPlus,XaeroPlus,通过 Baritone 使用鞘翅寻路至目标位置（世界地图）,未绑定,是,xaeroplus.keybind.world_map_baritone_elytra_here,key.keyboard.unknown,key.keyboard.unknown,,Baritone 路径功能，本包未安装 Baritone。
+219,未绑定,,XaeroPlus,XaeroPlus,旧区块高亮,未绑定,是,xaeroplus.setting.old_chunks_highlighting,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+220,未绑定,,XaeroPlus,XaeroPlus,调色板新区块高亮,未绑定,是,xaeroplus.setting.palette_new_chunks_highlighting,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+221,未绑定,,XaeroPlus,XaeroPlus,区域网格,未绑定,是,xaeroplus.setting.region_grid,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+222,未绑定,,XaeroPlus,XaeroPlus,切换到主世界,未绑定,是,xaeroplus.keybind.switch_to_overworld,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+223,未绑定,,XaeroPlus,XaeroPlus,显示渲染距离,未绑定,是,xaeroplus.setting.show_render_distance,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+224,未绑定,,XaeroPlus,XaeroPlus,切换到下界,未绑定,是,xaeroplus.keybind.switch_to_nether,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+225,无用,,XaeroPlus,XaeroPlus,WorldTools 高亮,未绑定,是,xaeroplus.setting.world_tools,key.keyboard.unknown,key.keyboard.unknown,,XaeroPlus 分析图层、固定维度直达或绘图，日常保留世界地图和常用路径点。
+226,未绑定,,XaeroPlus,XaeroPlus,地图画网格,未绑定,是,xaeroplus.setting.map_art_grid,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+227,未绑定,,XaeroPlus,XaeroPlus,开始绘制,未绑定,是,xaeroplus.gui.world_map.start_drawing,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+228,未绑定,,XaeroPlus,XaeroPlus,切换路径点到主世界,未绑定,是,xaeroplus.keybind.switch_waypoints_to_overworld,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+229,未绑定,,XaeroPlus,XaeroPlus,信标,未绑定,是,xaeroplus.setting.beacons_overlay,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+230,无用,,XaeroPlus,XaeroPlus,2b2t 高速公路,未绑定,是,xaeroplus.setting.2b2t_highways_enabled,key.keyboard.unknown,key.keyboard.unknown,,2b2t 高速路专用图层，不适用于本包世界。
+231,未绑定,,XaeroPlus,XaeroPlus,传送门跳过检测,未绑定,是,xaeroplus.setting.portal_skip_detection,key.keyboard.unknown,key.keyboard.unknown,,地图玩家可能使用的维度跳转、绘图和分析图层。
+232,有用,,Xaero 小地图,Xaero's Minimap,小地图设置,Y,是,gui.xaero_minimap_settings,key.keyboard.y,key.keyboard.y,"111, 118, 191, 311",小地图、路径点、雷达与覆盖图。
+233,未绑定,,Xaero 小地图,Xaero's Minimap,小地图服务器设置,未绑定,是,gui.xaero_minimap_server_profiles,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+234,有用,,Xaero 小地图,Xaero's Minimap,放大小地图,未绑定,是,gui.xaero_zoom_in,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+235,有用,,Xaero 小地图,Xaero's Minimap,缩小小地图,未绑定,是,gui.xaero_zoom_out,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+236,有用,,Xaero 小地图,Xaero's Minimap,新建路径点,未绑定,是,gui.xaero_new_waypoint,key.keyboard.unknown,key.keyboard.b,,小地图、路径点、雷达与覆盖图。
+237,有用,,Xaero 小地图,Xaero's Minimap,打开路径点界面,U,是,gui.xaero_waypoints_key,key.keyboard.u,key.keyboard.u,"142, 189",小地图、路径点、雷达与覆盖图。
+238,有用,,Xaero 小地图,Xaero's Minimap,扩大小地图,Z,是,gui.xaero_enlarge_map,key.keyboard.z,key.keyboard.z,"170, 182",小地图、路径点、雷达与覆盖图。
+239,有用,,Xaero 小地图,Xaero's Minimap,切换小地图,未绑定,是,gui.xaero_toggle_map,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+240,有用,,Xaero 小地图,Xaero's Minimap,切换世界内路径点,未绑定,是,gui.xaero_toggle_waypoints,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+241,有用,,Xaero 小地图,Xaero's Minimap,切换小地图路径点,未绑定,是,gui.xaero_toggle_map_waypoints,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+242,有用,,Xaero 小地图,Xaero's Minimap,切换史莱姆区块,未绑定,是,gui.xaero_toggle_slime,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+243,有用,,Xaero 小地图,Xaero's Minimap,切换区块网格,未绑定,是,gui.xaero_toggle_grid,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+244,有用,,Xaero 小地图,Xaero's Minimap,快速路径点,'+,是,gui.xaero_instant_waypoint,key.keyboard.keypad.add,key.keyboard.keypad.add,,小地图、路径点、雷达与覆盖图。
+245,未绑定,,Xaero 小地图,Xaero's Minimap,切换路径点分组,未绑定,是,gui.xaero_switch_waypoint_set,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+246,未绑定,,Xaero 小地图,Xaero's Minimap,切换所有路径点分组的渲染,未绑定,是,gui.xaero_display_all_sets,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+247,有用,,Xaero 小地图,Xaero's Minimap,切换光照叠加层,未绑定,是,gui.xaero_toggle_light_overlay,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+248,有用,,Xaero 小地图,Xaero's Minimap,切换实体雷达,未绑定,是,gui.xaero_toggle_entity_radar,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+249,未绑定,,Xaero 小地图,Xaero's Minimap,反转雷达渲染顺序,未绑定,是,gui.xaero_reverse_entity_radar,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+250,有用,,Xaero 小地图,Xaero's Minimap,切换手动洞穴模式,未绑定,是,gui.xaero_toggle_manual_cave_mode,key.keyboard.unknown,key.keyboard.unknown,,小地图、路径点、雷达与覆盖图。
+251,未绑定,,Xaero 小地图,Xaero's Minimap,“玩家列表”第二键位,未绑定,是,gui.xaero_alternative_list_players,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+252,未绑定,,Xaero 小地图,Xaero's Minimap,切换追踪玩家（小地图）,未绑定,是,gui.xaero_toggle_tracked_players_on_map,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+253,未绑定,,Xaero 小地图,Xaero's Minimap,切换追踪玩家（世界中）,未绑定,是,gui.xaero_toggle_tracked_players_in_world,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+254,未绑定,,Xaero 小地图,Xaero's Minimap,切换区块领地,未绑定,是,gui.xaero_toggle_pac_chunk_claims,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+255,有用,,Modern UI,Modern UI,打开操作中心,CTRL + K,是,key.modernui.openCenter,key.keyboard.k:CONTROL,key.keyboard.k,,打开界面设置中心。
+256,有用,,Modern UI,Modern UI,缩放,C,是,key.modernui.zoom,key.keyboard.c,key.keyboard.c,"23, 38, 57, 101, 110, 120",保留当前已绑定 C 的视角缩放。
+257,有用,,Tetra,Tetra,快速存取,B,是,tetra.toolbelt.binding.access,key.keyboard.b,key.keyboard.b,"39, 100, 198",工具腰带操作。
+258,有用,,Tetra,Tetra,重装,SHIFT + B,是,tetra.toolbelt.binding.restock,key.keyboard.b:SHIFT,key.keyboard.b,,工具腰带操作。
+259,有用,,Tetra,Tetra,打开,ALT + B,是,tetra.toolbelt.binding.open,key.keyboard.b:ALT,key.keyboard.b,172,工具腰带操作。
+260,有用,,Tetra,Tetra,使用副功能,V,是,tetra.toolbelt.binding.secondary_use,key.keyboard.v,key.keyboard.v,"93, 112, 119, 197, 285",工具腰带操作。
+261,有用,,泰拉饰品,汇流来世按键设置,检测矿物,右Ctrl,是,key.terra_curio.metal_detector,key.keyboard.right.control,key.keyboard.right.control,,装备对应饰品后操作。
+262,有用,,泰拉饰品,汇流来世按键设置,上梯凳,上方向键,是,key.terra_curio.step_stool,key.keyboard.up,key.keyboard.up,"70, 113, 124, 163, 202, 277",装备对应饰品后操作。
+263,有用,,泰拉饰品,汇流来世按键设置,克苏鲁冲刺,左Ctrl,是,key.terra_curio.cthulhu_sprinting,key.keyboard.left.control,key.keyboard.left.control,"9, 196, 271, 304",装备对应饰品后操作。
+264,无用,,汇流,汇流来世按键设置,射击,左键,是,key.confluence.shoot,key.mouse.left,key.mouse.left,"1, 130, 136",汇流枪械及弹药已列入本包移除清单。
+265,无用,,汇流,汇流来世按键设置,瞄准,右键,是,key.confluence.aim,key.mouse.right,key.mouse.right,"2, 132, 144, 162",汇流枪械及弹药已列入本包移除清单。
+266,无用,,汇流,汇流来世按键设置,检视,R,是,key.confluence.inspect,key.keyboard.r,key.keyboard.r,"145, 269, 270",汇流枪械及弹药已列入本包移除清单。
+267,待确认,E,汇流,汇流来世按键设置,魂师技能总览,SHIFT + C,是,key.confluence.soulcerer.overview,key.keyboard.c:SHIFT,key.keyboard.c,"37, 333",汇流魂师技能是否仍对正常流程开放？
+268,待确认,E,汇流,汇流来世按键设置,切换灵魂技能,左Alt,是,key.confluence.soulcerer.skill_switching,key.keyboard.left.alt,key.keyboard.left.alt,"78, 287",汇流魂师技能是否仍对正常流程开放？
+269,无用,,汇流,汇流来世按键设置,使用钩爪,R,是,key.confluence.hook,key.keyboard.r,key.keyboard.r,"145, 266, 270",汇流钩爪已移除，Rehooked 钩爪仍保留。
+270,有用,,汇流,汇流来世按键设置,切换坐骑,R,是,key.confluence.mount,key.keyboard.r,key.keyboard.r,"145, 266, 269",坐骑、视觉效果、药水或额外栏位。
+271,有用,,汇流,汇流来世按键设置,坐骑下降,左Ctrl,是,key.confluence.mount_descend,key.keyboard.left.control,key.keyboard.left.control,"9, 196, 263, 304",坐骑、视觉效果、药水或额外栏位。
+272,有用,,汇流,汇流来世按键设置,视觉药水细节观测,Tab,是,key.confluence.specular_detail,key.keyboard.tab,key.keyboard.tab,"13, 35",坐骑、视觉效果、药水或额外栏位。
+273,有用,,汇流,汇流来世按键设置,快捷喝药（生命）,H,是,key.confluence.healing,key.keyboard.h,key.keyboard.h,"65, 184, 190, 288",坐骑、视觉效果、药水或额外栏位。
+274,有用,,汇流,汇流来世按键设置,快捷使用增益物品,未绑定,是,key.confluence.quick_buff,key.keyboard.unknown,key.keyboard.unknown,,坐骑、视觉效果、药水或额外栏位。
+275,无用,,汇流,汇流来世按键设置,快捷喝药（魔力）,鼠标按键4,是,key.confluence.mana,key.mouse.4,key.mouse.4,"50, 352",魔力药水与魔力水晶已从主包移除。
+276,有用,,汇流,汇流来世按键设置,快捷打开额外栏,未绑定,是,key.confluence.extra_inventory,key.keyboard.unknown,key.keyboard.unknown,,坐骑、视觉效果、药水或额外栏位。
+277,待确认,F,汇流,汇流来世按键设置,激活套装奖励,上方向键,是,key.confluence.activate_set_bonus,key.keyboard.up,key.keyboard.up,"70, 113, 124, 163, 202, 262",汇流常规盔甲已移除，其他可获得套装是否仍会响应？
+278,有用,,Bosses Rise,Bosses' Rise 动画跳过,跳过 Boss 过场动画,G,是,key.bosses_rise_intro_skipper.skip_cinematic,key.keyboard.g,key.keyboard.g,"46, 115, 330",跳过 Boss 过场。
+279,有用,,ApricityUI,晴雪UI,呼出鼠标,未绑定,是,key.apricityui.release_mouse,key.keyboard.unknown,key.keyboard.left.alt,,界面鼠标交互。
+280,无用,,ApricityUI,晴雪UI,重载,Page Up,是,key.apricityui.reload,key.keyboard.page.up,key.keyboard.unknown,"72, 158",用于建造编辑器、布局调试或界面开发。
+281,无用,,ApricityUI,晴雪UI,开关开发者工具,未绑定,是,key.apricityui.dev_tools,key.keyboard.unknown,key.keyboard.unknown,,用于建造编辑器、布局调试或界面开发。
+282,无用,,ApricityUI,晴雪UI,开关资源管理器,未绑定,是,key.apricityui.resource_manager,key.keyboard.unknown,key.keyboard.unknown,,用于建造编辑器、布局调试或界面开发。
+283,有用,,天境,天境,打开/关闭饰品栏,未绑定,是,key.aether.open_accessories.desc,key.keyboard.unknown,key.keyboard.i,,天境装备和饰品。
+284,有用,,天境,天境,激活重力晶跳,空格,是,key.aether.gravitite_jump_ability.desc,key.keyboard.space,key.keyboard.space,"7, 43, 194, 323",天境装备和饰品。
+285,有用,,天境,天境,切换隐身,V,是,key.aether.invisibility_toggle.desc,key.keyboard.v,key.keyboard.v,"93, 112, 119, 197, 260",天境装备和饰品。
+286,有用,,Deep Aether,天境,激活云母冲刺,未绑定,是,key.deep_aether.stratus_dash_ability.desc,key.keyboard.unknown,key.keyboard.r,,天境扩展装备技能。
+287,有用,,Deep Aether,天境,激活滑块猛击,左Alt,是,key.deep_aether.slider_eye_ability,key.keyboard.left.alt,key.keyboard.left.alt,"78, 268",天境扩展装备技能。
+288,有用,,Aether Redux,天境：新生代,发射火球,H,是,key.aether_redux.shoot_fireball.desc,key.keyboard.h,key.keyboard.h,"65, 184, 190, 273",天境扩展能力。
+289,有用,,Xaero 世界地图,Xaero's World Map,打开世界地图,M,是,gui.xaero_open_map,key.keyboard.m,key.keyboard.m,,大地图查看、配置与维度切换。
+290,有用,,Xaero 世界地图,Xaero's World Map,打开设置,],是,gui.xaero_open_settings,key.keyboard.right.bracket,key.keyboard.right.bracket,,大地图查看、配置与维度切换。
+291,未绑定,,Xaero 世界地图,Xaero's World Map,打开服务器设置,未绑定,是,gui.xaero_world_map_server_settings,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+292,未绑定,,Xaero 世界地图,Xaero's World Map,放大（可选）,未绑定,是,gui.xaero_map_zoom_in,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+293,未绑定,,Xaero 世界地图,Xaero's World Map,缩小（可选）,未绑定,是,gui.xaero_map_zoom_out,key.keyboard.unknown,key.keyboard.unknown,,小地图和世界地图的细节控制，保留给需要的玩家。
+294,未绑定,,Xaero 世界地图,Xaero's World Map,快速手动确认,右Shift,是,gui.xaero_quick_confirm,key.keyboard.right.shift,key.keyboard.right.shift,,小地图和世界地图的细节控制，保留给需要的玩家。
+295,有用,,Xaero 世界地图,Xaero's World Map,切换维度,未绑定,是,gui.xaero_toggle_dimension,key.keyboard.unknown,key.keyboard.unknown,,大地图查看、配置与维度切换。
+296,有用,,Item Zoom,Item Zoom,切换开关,SHIFT + Z,是,key.itemzoom.toggle,key.keyboard.z:SHIFT,key.keyboard.z,,放大查看界面内物品，和视角缩放分开。
+297,有用,,Item Zoom,Item Zoom,保持启用,未绑定,是,key.itemzoom.hold,key.keyboard.unknown,key.keyboard.unknown,,放大查看界面内物品，和视角缩放分开。
+298,有用,,Item Zoom,Item Zoom,放大,未绑定,是,key.itemzoom.zoom.in,key.keyboard.unknown,key.keyboard.unknown,,放大查看界面内物品，和视角缩放分开。
+299,有用,,Item Zoom,Item Zoom,缩小,未绑定,是,key.itemzoom.zoom.out,key.keyboard.unknown,key.keyboard.unknown,,放大查看界面内物品，和视角缩放分开。
+300,无用,,Crash Utilities,崩溃工具,打开崩溃工具屏幕,CTRL + U,是,crashutils.openscreen,key.keyboard.u:CONTROL,key.keyboard.u,,刷新渲染缓存、诊断崩溃或性能分析，主要用于排错。
+301,无用,,Crash Utilities,崩溃工具,复制容器类,未绑定,是,crashutils.copycontainer,key.keyboard.unknown,key.keyboard.unknown,,刷新渲染缓存、诊断崩溃或性能分析，主要用于排错。
+302,无用,,Crash Utilities,崩溃工具,显示槽位索引工具提示,未绑定,是,crashutils.slottooltips,key.keyboard.unknown,key.keyboard.unknown,,刷新渲染缓存、诊断崩溃或性能分析，主要用于排错。
+303,有用,,Extra Holo Page,ExtraHoloPage,打开全息球gui,未绑定,是,ehp.open_holo_gui,key.keyboard.unknown,key.keyboard.h,,Tetra 材料与全息球页面。
+304,有用,,Extra Holo Page,ExtraHoloPage,显示材料属性tooltip,左Ctrl,是,ehp.show_material_tooltip,key.keyboard.left.control,key.keyboard.left.control,"9, 196, 263, 271",Tetra 材料与全息球页面。
+305,有用,,Extra Holo Page,ExtraHoloPage,翻到下一页元素,右方向键,是,ehp.next_elements_page,key.keyboard.right,key.keyboard.right,69,Tetra 材料与全息球页面。
+306,有用,,Extra Holo Page,ExtraHoloPage,翻到上一页元素,左方向键,是,ehp.previous_elements_page,key.keyboard.left,key.keyboard.left,68,Tetra 材料与全息球页面。
+307,有用,,Artifacts,奇异饰品,激活氦气火烈鸟,未绑定,是,artifacts.key.helium_flamingo.activate,key.keyboard.unknown,key.keyboard.unknown,,饰品能力和开关。
+308,有用,,Artifacts,奇异饰品,开启夜视仪,未绑定,是,artifacts.key.night_vision_goggles.toggle,key.keyboard.unknown,key.keyboard.unknown,,饰品能力和开关。
+309,有用,,Artifacts,奇异饰品,开启强力磁铁,未绑定,是,artifacts.key.universal_attractor.toggle,key.keyboard.unknown,key.keyboard.unknown,,饰品能力和开关。
+310,有用,,FTB 连锁采集,FTB Ultimine,连锁采集,`,是,key.ftbultimine,key.keyboard.grave.accent,key.keyboard.grave.accent,,连锁采集。
+311,有用,,FindMe,Find Me,在附近的储存空间里搜寻物品,Y,是,key.findme.search,key.keyboard.y,key.keyboard.y,"111, 118, 191, 232",附近容器搜索与提取。
+312,有用,,FindMe,Find Me,从附近容器中提取 1 个物品,小键盘 0,是,key.findme.pull_one,key.keyboard.keypad.0,key.keyboard.keypad.0,341,附近容器搜索与提取。
+313,有用,,FindMe,Find Me,从附近容器中提取 1 组物品,小键盘 1,是,key.findme.pull_stack,key.keyboard.keypad.1,key.keyboard.keypad.1,342,附近容器搜索与提取。
+314,有用,,FTB Teams,FTB队伍,打开队伍GUI,未绑定,是,key.ftbteams.open_gui,key.keyboard.unknown,key.keyboard.unknown,,组队管理。
+315,未绑定,,FTB Chunks,FTB 区块,打开FTB区块地图,未绑定,是,key.ftbchunks.map,key.keyboard.unknown,key.keyboard.m,,默认使用 Xaero 地图，FTB 地图和路径点操作仍允许自设。
+316,未绑定,,FTB Chunks,FTB 区块,切换小地图,未绑定,是,key.ftbchunks.toggle_minimap,key.keyboard.unknown,key.keyboard.unknown,,默认使用 Xaero 地图，FTB 地图和路径点操作仍允许自设。
+317,有用,,FTB Chunks,FTB 区块,打开领地管理,未绑定,是,key.ftbchunks.claim_manager,key.keyboard.unknown,key.keyboard.unknown,,认领区块与强加载管理。
+318,未绑定,,FTB Chunks,FTB 区块,FTB区块放大,'=,是,key.ftbchunks.minimap.zoomIn,key.keyboard.equal,key.keyboard.equal,,默认使用 Xaero 地图，FTB 地图和路径点操作仍允许自设。
+319,未绑定,,FTB Chunks,FTB 区块,FTB区块缩小,'-,是,key.ftbchunks.minimap.zoomOut,key.keyboard.minus,key.keyboard.minus,,默认使用 Xaero 地图，FTB 地图和路径点操作仍允许自设。
+320,未绑定,,FTB Chunks,FTB 区块,快速添加路径点,未绑定,是,key.ftbchunks.add_waypoint,key.keyboard.unknown,key.keyboard.unknown,,默认使用 Xaero 地图，FTB 地图和路径点操作仍允许自设。
+321,未绑定,,FTB Chunks,FTB 区块,路径点管理,未绑定,是,key.ftbchunks.waypoint_manager,key.keyboard.unknown,key.keyboard.unknown,,默认使用 Xaero 地图，FTB 地图和路径点操作仍允许自设。
+322,有用,,FTB 任务,FTB任务,打开任务,未绑定,是,key.ftbquests.quests,key.keyboard.unknown,key.keyboard.unknown,,打开任务界面。
+323,有用,,黄蜂领域,蜜蜂领域,巨蜂向上飞,空格,是,key.the_bumblezone.beehemoth_up,key.keyboard.space,key.keyboard.space,"7, 43, 194, 284",巨蜂坐骑升降。
+324,有用,,黄蜂领域,蜜蜂领域,巨蜂向下飞,Caps Lock,是,key.the_bumblezone.beehemoth_down,key.keyboard.caps.lock,key.keyboard.caps.lock,,巨蜂坐骑升降。
+325,无用,,In Control!,In Control,调试生物生成,未绑定,是,key.incontrol.debug_mob,key.keyboard.unknown,key.keyboard.i,,刷怪调试，仅供开发排错。
+326,有用,,UIQuest,UIQuest,打开任务UI/关闭HUD弹窗,J,是,key.uiquest.open,key.keyboard.j,key.keyboard.j,"66, 185",任务提示和 HUD 专属操作。
+327,有用,,UIQuest,UIQuest,HUD任务操作,未绑定,是,key.uiquest.quest_actions,key.keyboard.unknown,key.keyboard.k,,任务提示和 HUD 专属操作。
+328,未绑定,,Configured,Configured,打开模组列表,未绑定,是,key.configured.open_mod_list,key.keyboard.unknown,key.keyboard.unknown,,有菜单入口，允许常改配置的玩家另设快捷键。
+329,有用,,McJtyLib,McJtyLib,打开手册,F1,是,key.openManual,key.keyboard.f1,key.keyboard.f1,,打开模组手册。
+330,有用,,GuideME,GuideME,打开物品指南,G,是,key.guideme.guide,key.keyboard.g,key.keyboard.g,"46, 115, 278",打开物品指南。
+331,有用,,龙之研究,Draconic Evolution,放置物品,P,是,key.draconicevolution.place_item,key.keyboard.p,key.keyboard.p,,装备、模块、飞行与传送器。
+332,有用,,龙之研究,Draconic Evolution,工具配置,小键盘 3,是,key.draconicevolution.tool_config,key.keyboard.keypad.3,key.keyboard.c,344,装备、模块、飞行与传送器。
+333,有用,,龙之研究,Draconic Evolution,工具模块,SHIFT + C,是,key.draconicevolution.tool_modules,key.keyboard.c:SHIFT,key.keyboard.c,"37, 267",装备、模块、飞行与传送器。
+334,有用,,龙之研究,Draconic Evolution,开关飞行,未绑定,是,key.draconicevolution.toggle_flight,key.keyboard.unknown,key.keyboard.unknown,,装备、模块、飞行与传送器。
+335,有用,,龙之研究,Draconic Evolution,开关物品传送符咒,未绑定,是,key.draconicevolution.toggle_magnet,key.keyboard.unknown,key.keyboard.unknown,,装备、模块、飞行与传送器。
+336,有用,,龙之研究,Draconic Evolution,高级传送符咒：传送,未绑定,是,key.draconicevolution.dislocator_teleport,key.keyboard.unknown,key.keyboard.unknown,,装备、模块、飞行与传送器。
+337,有用,,龙之研究,Draconic Evolution,高级传送符咒：闪现,未绑定,是,key.draconicevolution.dislocator_blink,key.keyboard.unknown,key.keyboard.unknown,,装备、模块、飞行与传送器。
+338,有用,,龙之研究,Draconic Evolution,打开高级传送符咒GUI,未绑定,是,key.draconicevolution.dislocator_gui,key.keyboard.unknown,key.keyboard.unknown,,装备、模块、飞行与传送器。
+339,有用,,龙之研究,Draconic Evolution,高级传送符咒：选择上一个,未绑定,是,key.draconicevolution.dislocator_up,key.keyboard.unknown,key.keyboard.unknown,,装备、模块、飞行与传送器。
+340,有用,,龙之研究,Draconic Evolution,高级传送符咒：选择下一个,未绑定,是,key.draconicevolution.dislocator_down,key.keyboard.unknown,key.keyboard.unknown,,装备、模块、飞行与传送器。
+341,有用,,Jade,Jade,打开配置,小键盘 0,是,key.jade.config,key.keyboard.keypad.0,key.keyboard.keypad.0,312,查看目标、配方、液体、详情与朗读。
+342,有用,,Jade,Jade,显示叠加层,小键盘 1,是,key.jade.show_overlay,key.keyboard.keypad.1,key.keyboard.keypad.1,313,查看目标、配方、液体、详情与朗读。
+343,有用,,Jade,Jade,切换流体,小键盘 2,是,key.jade.toggle_liquid,key.keyboard.keypad.2,key.keyboard.keypad.2,,查看目标、配方、液体、详情与朗读。
+344,有用,,Jade,Jade,显示配方,小键盘 3,是,key.jade.show_recipes,key.keyboard.keypad.3,key.keyboard.keypad.3,332,查看目标、配方、液体、详情与朗读。
+345,有用,,Jade,Jade,显示用途,小键盘 4,是,key.jade.show_uses,key.keyboard.keypad.4,key.keyboard.keypad.4,,查看目标、配方、液体、详情与朗读。
+346,有用,,Jade,Jade,语音复述,未绑定,是,key.jade.narrate,key.keyboard.unknown,key.keyboard.keypad.5,,查看目标、配方、液体、详情与朗读。
+347,有用,,Jade,Jade,显示细节,左Shift,是,key.jade.show_details,key.keyboard.left.shift,key.keyboard.left.shift,"8, 156, 195",查看目标、配方、液体、详情与朗读。
+348,有用,,AE2,应用能源2,打开便携物品元件,未绑定,是,key.ae2.portable_item_cell,key.keyboard.unknown,key.keyboard.unknown,,便携存储元件与无线终端。
+349,有用,,AE2,应用能源2,打开便携流体元件,未绑定,是,key.ae2.portable_fluid_cell,key.keyboard.unknown,key.keyboard.unknown,,便携存储元件与无线终端。
+350,有用,,AE2,应用能源2,打开无线终端,未绑定,是,key.ae2.wireless_terminal,key.keyboard.unknown,key.keyboard.unknown,,便携存储元件与无线终端。
+351,有用,,Quark,夸克丨杂项,自动行走,未绑定,是,quark.keybind.autorun,key.keyboard.unknown,key.keyboard.unknown,,移动、相机、背包整理、建造和朗读。
+352,有用,,Quark,夸克丨杂项,返回,鼠标按键4,是,quark.keybind.back,key.mouse.4,key.mouse.4,"50, 275",移动、相机、背包整理、建造和朗读。
+353,有用,,Quark,夸克丨杂项,相机模式,F12,是,quark.keybind.camera_mode,key.keyboard.f12,key.keyboard.f12,,移动、相机、背包整理、建造和朗读。
+354,有用,,Quark,夸克丨物品栏,存入物品,未绑定,是,quark.keybind.transfer_insert,key.keyboard.unknown,key.keyboard.unknown,,移动、相机、背包整理、建造和朗读。
+355,有用,,Quark,夸克丨物品栏,取出物品,未绑定,是,quark.keybind.transfer_extract,key.keyboard.unknown,key.keyboard.unknown,,移动、相机、背包整理、建造和朗读。
+356,有用,,Quark,夸克丨物品栏,Shift锁定,未绑定,是,quark.keybind.shift_lock,key.keyboard.unknown,key.keyboard.unknown,,移动、相机、背包整理、建造和朗读。
+357,未绑定,,Quark,夸克丨动作表情,否,未绑定,是,quark.emote.no,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+358,未绑定,,Quark,夸克丨动作表情,是,未绑定,是,quark.emote.yes,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+359,未绑定,,Quark,夸克丨动作表情,挥手,未绑定,是,quark.emote.wave,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+360,未绑定,,Quark,夸克丨动作表情,敬礼,未绑定,是,quark.emote.salute,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+361,未绑定,,Quark,夸克丨动作表情,欢呼,未绑定,是,quark.emote.cheer,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+362,未绑定,,Quark,夸克丨动作表情,鼓掌,未绑定,是,quark.emote.clap,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+363,未绑定,,Quark,夸克丨动作表情,思考,未绑定,是,quark.emote.think,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+364,未绑定,,Quark,夸克丨动作表情,向前指,未绑定,是,quark.emote.point,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+365,未绑定,,Quark,夸克丨动作表情,耸肩,未绑定,是,quark.emote.shrug,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+366,未绑定,,Quark,夸克丨动作表情,甩头,未绑定,是,quark.emote.headbang,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+367,未绑定,,Quark,夸克丨动作表情,哭泣,未绑定,是,quark.emote.weep,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+368,未绑定,,Quark,夸克丨动作表情,捂脸,未绑定,是,quark.emote.facepalm,key.keyboard.unknown,key.keyboard.unknown,,按需为喜欢的表情分配快捷键。
+369,未绑定,,Quark,夸克丨动作表情,跳舞（Patreon）,未绑定,是,quark.keybind.patreon_emote.dance,key.keyboard.unknown,key.keyboard.unknown,,支持者可以自行绑定外观或动作。
+370,未绑定,,Quark,夸克丨动作表情,T型姿势（Patreon）,未绑定,是,quark.keybind.patreon_emote.tpose,key.keyboard.unknown,key.keyboard.unknown,,支持者可以自行绑定外观或动作。
+371,未绑定,,Quark,夸克丨动作表情,嘻哈超人手势（Patreon）,未绑定,是,quark.keybind.patreon_emote.dab,key.keyboard.unknown,key.keyboard.unknown,,支持者可以自行绑定外观或动作。
+372,未绑定,,Quark,夸克丨动作表情,冲天姿势（Patreon）,未绑定,是,quark.keybind.patreon_emote.jet,key.keyboard.unknown,key.keyboard.unknown,,支持者可以自行绑定外观或动作。
+373,未绑定,,Quark,夸克丨动作表情,驱魔人姿势（Patreon）,未绑定,是,quark.keybind.patreon_emote.exorcist,key.keyboard.unknown,key.keyboard.unknown,,支持者可以自行绑定外观或动作。
+374,未绑定,,Quark,夸克丨动作表情,模仿僵尸（Patreon）,未绑定,是,quark.keybind.patreon_emote.zombie,key.keyboard.unknown,key.keyboard.unknown,,支持者可以自行绑定外观或动作。
+375,无用,,Quark,夸克丨杂项,快捷栏交换,未绑定,是,quark.keybind.change_hotbar,key.keyboard.unknown,key.keyboard.z,,quark-common.toml 中 Hotbar Changer 已关闭。
+376,有用,,Quark,夸克丨物品栏,整理玩家物品栏,未绑定,是,quark.keybind.sort_player,key.keyboard.unknown,key.keyboard.unknown,,移动、相机、背包整理、建造和朗读。
+377,有用,,Quark,夸克丨物品栏,整理容器物品栏,未绑定,是,quark.keybind.sort_container,key.keyboard.unknown,key.keyboard.unknown,,移动、相机、背包整理、建造和朗读。
+378,有用,,Quark,夸克丨杂项,旋转锁定,未绑定,是,quark.keybind.lock_rotation,key.keyboard.unknown,key.keyboard.k,,移动、相机、背包整理、建造和朗读。
+379,有用,,Quark,夸克丨杂项,复述朗读,未绑定,是,quark.keybind.narrator_readout,key.keyboard.unknown,key.keyboard.unknown,,移动、相机、背包整理、建造和朗读。
+380,有用,,Quark,夸克丨杂项,复述完整朗读,未绑定,是,quark.keybind.narrator_full_readout,key.keyboard.unknown,key.keyboard.unknown,,移动、相机、背包整理、建造和朗读。
+381,无用,,Quark,夸克丨杂项,变种选择器,未绑定,是,quark.keybind.variant_selector,key.keyboard.unknown,key.keyboard.r,,quark-common.toml 中 Variant Selector 已关闭。
+382,无用,,SkyGUIs,Sky GUIs,打开主屏幕,未绑定,是,skyguis.key.all_teams_screen,key.keyboard.unknown,key.keyboard.l,,全队管理界面主要用于管理或排错，玩家队伍入口保留 FTB Teams。
+383,未绑定,,Observable,Observable,显示性能分析器屏幕,小键盘 6,是,key.observable.profile,key.keyboard.keypad.6,key.keyboard.unknown,,保留性能分析器入口，排查卡顿时再设快捷键。
+384,未绑定,,气动工艺,气动工艺：装甲升级控制,太空防火,未绑定,是,pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.space_fire_proof,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+385,未绑定,,气动工艺,气动工艺：装甲升级控制,摔落保护,未绑定,是,pneumaticcraft.armor.upgrade.fall_protection,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+386,未绑定,,气动工艺,气动工艺：装甲升级控制,太空呼吸,未绑定,是,pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.space_breathing,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+387,有用,,气动工艺,气动工艺：装甲升级控制,悬浮,未绑定,是,pneumaticcraft.armor.upgrade.jet_boots.module.hover,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+388,未绑定,,气动工艺,气动工艺：装甲升级控制,空调,未绑定,是,pneumaticcraft.armor.upgrade.air_conditioning,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+389,有用,,气动工艺,气动工艺：装甲升级控制,践踏,未绑定,是,pneumaticcraft.armor.upgrade.stomp,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+390,未绑定,,气动工艺,气动工艺：装甲升级控制,酸雨防护,未绑定,是,pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.acid_rain_proof,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+391,有用,,气动工艺,气动工艺：装甲升级控制,飞行稳定,未绑定,是,pneumaticcraft.armor.upgrade.jet_boots.module.flight_stabilizers,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+392,未绑定,,气动工艺,气动工艺：装甲升级控制,方块追踪器,未绑定,是,pneumaticcraft.armor.upgrade.block_tracker,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+393,未绑定,,气动工艺,气动工艺：装甲升级控制,跳跃提升,未绑定,是,pneumaticcraft.armor.upgrade.jump_boost,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+394,未绑定,,气动工艺,气动工艺：装甲升级控制,自动充气,未绑定,是,pneumaticcraft.armor.upgrade.charging,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+395,未绑定,,气动工艺,气动工艺：装甲升级控制,坐标追踪,未绑定,是,pneumaticcraft.armor.upgrade.coordinate_tracker,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+396,未绑定,,气动工艺,气动工艺：装甲升级控制,步行辅助,未绑定,是,pneumaticcraft.armor.upgrade.step_assist,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+397,未绑定,,气动工艺,气动工艺：装甲升级控制,实体追踪器,未绑定,是,pneumaticcraft.armor.upgrade.entity_tracker,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+398,未绑定,,气动工艺,气动工艺：装甲升级控制,疾跑速度,未绑定,是,pneumaticcraft.armor.upgrade.run_speed,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+399,未绑定,,气动工艺,气动工艺：方块追踪模块控制,刷怪笼,未绑定,是,pneumaticcraft.armor.upgrade.block_tracker.module.spawner,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+400,有用,,气动工艺,气动工艺：装甲升级控制,末影面罩,未绑定,是,pneumaticcraft.armor.upgrade.ender_visor,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+401,未绑定,,气动工艺,气动工艺：装甲升级控制,夜视,未绑定,是,pneumaticcraft.armor.upgrade.night_vision,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+402,未绑定,,气动工艺,气动工艺：装甲升级控制,触及范围提升,未绑定,是,pneumaticcraft.armor.upgrade.reach_distance,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+403,有用,,气动工艺,气动工艺：装甲升级控制,磁铁,未绑定,是,pneumaticcraft.armor.upgrade.magnet,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+404,有用,,气动工艺,气动工艺：装甲升级控制,喷气靴,未绑定,是,pneumaticcraft.armor.upgrade.jet_boots,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+405,未绑定,,气动工艺,气动工艺：方块追踪模块控制,FE能量方块,未绑定,是,pneumaticcraft.armor.upgrade.block_tracker.module.energy,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+406,未绑定,,气动工艺,气动工艺：方块追踪模块控制,流体储罐,未绑定,是,pneumaticcraft.armor.upgrade.block_tracker.module.fluids,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+407,未绑定,,气动工艺,气动工艺：方块追踪模块控制,物品容器,未绑定,是,pneumaticcraft.armor.upgrade.block_tracker.module.inventories,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+408,未绑定,,气动工艺,气动工艺：装甲升级控制,核心组件,未绑定,是,pneumaticcraft.armor.upgrade.core_components,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+409,有用,,气动工艺,气动工艺：装甲升级控制,物品查找,未绑定,是,pneumaticcraft.armor.upgrade.search,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+410,有用,,气动工艺,气动工艺：装甲升级控制,鞘翅,未绑定,是,pneumaticcraft.armor.upgrade.elytra,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+411,未绑定,,气动工艺,气动工艺：装甲升级控制,重力标准化,未绑定,是,pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.gravity_normalizing,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+412,未绑定,,气动工艺,气动工艺：方块追踪模块控制,杂项方块,未绑定,是,pneumaticcraft.armor.upgrade.block_tracker.module.misc,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+413,有用,,气动工艺,气动工艺：装甲升级控制,智能悬浮,未绑定,是,pneumaticcraft.armor.upgrade.jet_boots.module.smart_hover,key.keyboard.unknown,key.keyboard.unknown,,喷气靴飞行、移动、视野与物品搜索等需要在游玩时快速切换。
+414,未绑定,,气动工艺,气动工艺：方块追踪模块控制,可被侵入的方块,未绑定,是,pneumaticcraft.armor.upgrade.block_tracker.module.hackables,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+415,未绑定,,气动工艺,气动工艺：装甲升级控制,水肺,未绑定,是,pneumaticcraft.armor.upgrade.scuba,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+416,未绑定,,气动工艺,气动工艺：方块追踪模块控制,末地传送门框架,未绑定,是,pneumaticcraft.armor.upgrade.block_tracker.module.end_portal,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。
+417,未绑定,,气动工艺,气动工艺：装甲升级控制,建筑模式,未绑定,是,pneumaticcraft.armor.upgrade.jet_boots.module.builder_mode,key.keyboard.unknown,key.keyboard.unknown,,气动装甲的单项升级开关，供专精玩家自定义。

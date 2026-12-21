@@ -21,6 +21,8 @@ python build_photon_sdbf.py <原版 photon_v1.4.zip> <输出 photon_v1.4_sdbf.zi
 
 只用 Python 标准库。原版包的 sha256 为 `da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd`。
 
+要复现本次整合包产物，使用归档的构建输入 `docs/archive/photon-rotation-20261219/base-input.zip`，其 SHA-256 为 `d50088201e6cbe9250b937a1d8597dd568e27f8ef4cba21474b47f5d4dff45bd`。它已包含上一轮的部分适配。请勿直接把已发布的成品作为构建输入。
+
 ## 性能与材质预设
 
 实例启用[性能预设](presets/performance.txt)。云时域放大倍率 3，保留动态模糊、泛光、自动法线和人物光照修正。使用含专用法线、高光或高度贴图的资源包时，可在光影设置的「材质」页打开法线贴图、高光贴图和视差映射，或使用[完整材质预设](presets/full-materials.txt)。[改动前的配置](presets/previous.txt) 同时保留原先的云倍率 2。退出游戏后，可将选定的预设复制到 `shaderpacks/photon_v1.4_sdbf.zip.txt`。重新构建 ZIP 不会覆盖该文件。
@@ -123,6 +125,12 @@ python build_photon_sdbf.py <原版 photon_v1.4.zip> <输出 photon_v1.4_sdbf.zi
 - 模组天体：模组在 `DimensionSpecialEffects.renderSky` 里画的贴图天体（Iris 下渲染阶段为 `CUSTOM_SKY`）原样输出，与 Photon 自己的太阳、月亮重合的部分让位；模组按原版太阳轨道画的太阳（不带 Photon 的 sunPathRotation 倾角，和 Photon 的太阳不在一处）同样让位，不会出现两个太阳。真空档位里太阳附近的模组太阳贴图渐隐；Ad Astra 用光晕颜色作为顶点色画的背光在更大范围内去掉（真空里没有光晕），行星本体不受影响；原版末地天空盒不输出。`gbuffers_skytextured` 的混合改为相加，行星和它的光晕不会互相覆盖；原版只往这里写黑色或互不重叠的日月，结果不变。
 - 太空档位里模组画的行星、卫星被同一个太阳照亮，亮度跟着阳光按日距变化（1 AU 处为 4 倍贴图亮度，土星附近约 1.3 倍）。
 - 模组在 `AFTER_SKY` 事件里关掉深度测试画的天穹（土卫六）在光影下会变成盖住整个画面的半透明层，浓霾和尘埃档位把这类绘制丢掉，天空交给 Photon。土星环的天空（含土星）由 SenDims 在 `DimensionSpecialEffects.renderSky` 里画，属于上面的模组天体，不受影响；旧版 SenDims 仍在 `AFTER_SKY` 里画，这时土星会被丢掉。
+
+## 暮色光源与模组流体
+
+方块编号 10097、10098、10099 分别留给豆浆、暮色萤火虫和暮色传送门。它们跳过自动法线，豆浆和萤火虫跳过实体方块遮光写入。传送门仅在光照传播时使用固定的紫光，保留水平表面和原有动画。普通水和下界传送门仍使用各自原有的材质。
+
+常规 TAA 在裁剪历史颜色前只对中心像素做一次亮度映射，和周围八个像素处在同一颜色空间。方差开方前会去掉浮点误差导致的负值。
 
 ## 验证
 

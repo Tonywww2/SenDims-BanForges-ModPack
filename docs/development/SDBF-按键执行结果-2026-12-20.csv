@@ -1,0 +1,418 @@
+﻿编号,模组,功能,原建议,最终处理,决定来源,原键位,应用后键位,自定义入口,操作 ID,实测当前键码,实测修饰键,实测默认键码,实测默认修饰键,按键分组,菜单显示名称
+1,Minecraft,攻击/摧毁,保留,保留,沿用建议,左键,左键,保留,key.attack,key.mouse.left,key.mouse.left,NONE,NONE,01 · 基础,[Minecraft] 攻击/摧毁
+2,Minecraft,使用物品/放置方块,保留,保留,沿用建议,右键,右键,保留,key.use,key.mouse.right,key.mouse.right,NONE,NONE,01 · 基础,[Minecraft] 使用物品/放置方块
+3,Minecraft,向前移动,保留,保留,沿用建议,W,W,保留,key.forward,key.keyboard.w,key.keyboard.w,NONE,NONE,01 · 基础,[Minecraft] 向前移动
+4,Minecraft,向左移动,保留,保留,沿用建议,A,A,保留,key.left,key.keyboard.a,key.keyboard.a,NONE,NONE,01 · 基础,[Minecraft] 向左移动
+5,Minecraft,向后移动,保留,保留,沿用建议,S,S,保留,key.back,key.keyboard.s,key.keyboard.s,NONE,NONE,01 · 基础,[Minecraft] 向后移动
+6,Minecraft,向右移动,保留,保留,沿用建议,D,D,保留,key.right,key.keyboard.d,key.keyboard.d,NONE,NONE,01 · 基础,[Minecraft] 向右移动
+7,Minecraft,跳跃,保留,保留,沿用建议,空格,空格,保留,key.jump,key.keyboard.space,key.keyboard.space,NONE,NONE,01 · 基础,[Minecraft] 跳跃
+8,Minecraft,潜行,保留,保留,沿用建议,左Shift,左Shift,保留,key.sneak,key.keyboard.left.shift,key.keyboard.left.shift,NONE,NONE,01 · 基础,[Minecraft] 潜行
+9,Minecraft,疾跑,保留,保留,沿用建议,左Ctrl,左Ctrl,保留,key.sprint,key.keyboard.left.control,key.keyboard.left.control,NONE,NONE,01 · 基础,[Minecraft] 疾跑
+10,Minecraft,丢弃所选物品,保留,保留,沿用建议,Q,Q,保留,key.drop,key.keyboard.q,key.keyboard.q,NONE,NONE,01 · 基础,[Minecraft] 丢弃所选物品
+11,Minecraft,开启/关闭物品栏,保留,保留,沿用建议,E,E,保留,key.inventory,key.keyboard.e,key.keyboard.e,NONE,NONE,01 · 基础,[Minecraft] 开启/关闭物品栏
+12,Minecraft,打开聊天栏,保留,保留,沿用建议,T,T,保留,key.chat,key.keyboard.t,key.keyboard.t,NONE,NONE,01 · 基础,[Minecraft] 打开聊天栏
+13,Minecraft,显示玩家列表,保留,保留,沿用建议,Tab,Tab,保留,key.playerlist,key.keyboard.tab,key.keyboard.tab,NONE,NONE,01 · 基础,[Minecraft] 显示玩家列表
+14,Minecraft,选取方块,保留,保留,沿用建议,中键,中键,保留,key.pickItem,key.mouse.middle,key.mouse.middle,NONE,NONE,01 · 基础,[Minecraft] 选取方块
+15,Minecraft,输入命令,保留,保留,沿用建议,/,/,保留,key.command,key.keyboard.slash,key.keyboard.slash,NONE,NONE,01 · 基础,[Minecraft] 输入命令
+16,Minecraft,社交屏幕,保留,未绑定,指定编号,未绑定,未绑定,保留,key.socialInteractions,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,01 · 基础,[Minecraft] 社交屏幕
+17,Minecraft,截图,保留,保留,沿用建议,F2,F2,保留,key.screenshot,key.keyboard.f2,key.keyboard.f2,NONE,NONE,01 · 基础,[Minecraft] 截图
+18,Minecraft,切换视角,保留,保留,沿用建议,F5,F5,保留,key.togglePerspective,key.keyboard.f5,key.keyboard.f5,NONE,NONE,01 · 基础,[Minecraft] 切换视角
+19,Minecraft,切换电影视角,未绑定,未绑定,沿用建议,小键盘 7,未绑定,保留,key.smoothCamera,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,01 · 基础,[Minecraft] 切换电影视角
+20,Minecraft,切换全屏显示,保留,保留,沿用建议,F11,F11,保留,key.fullscreen,key.keyboard.f11,key.keyboard.f11,NONE,NONE,01 · 基础,[Minecraft] 切换全屏显示
+21,Minecraft,高亮玩家,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.spectatorOutlines,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,01 · 基础,[Minecraft] 高亮玩家
+22,Minecraft,与副手交换物品,保留,保留,沿用建议,F,F,保留,key.swapOffhand,key.keyboard.f,key.keyboard.f,NONE,NONE,01 · 基础,[Minecraft] 与副手交换物品
+23,Minecraft,保存快捷栏,未绑定,未绑定,沿用建议,C,未绑定,保留,key.saveToolbarActivator,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,01 · 基础,[Minecraft] 保存快捷栏
+24,Minecraft,加载快捷栏,未绑定,未绑定,沿用建议,X,未绑定,保留,key.loadToolbarActivator,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,01 · 基础,[Minecraft] 加载快捷栏
+25,Minecraft,进度,保留,未绑定,指定编号,L,未绑定,保留,key.advancements,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[Minecraft] 进度
+26,Minecraft,快捷栏1,保留,保留,沿用建议,1,1,保留,key.hotbar.1,key.keyboard.1,key.keyboard.1,NONE,NONE,01 · 基础,[Minecraft] 快捷栏1
+27,Minecraft,快捷栏2,保留,保留,沿用建议,2,2,保留,key.hotbar.2,key.keyboard.2,key.keyboard.2,NONE,NONE,01 · 基础,[Minecraft] 快捷栏2
+28,Minecraft,快捷栏3,保留,保留,沿用建议,3,3,保留,key.hotbar.3,key.keyboard.3,key.keyboard.3,NONE,NONE,01 · 基础,[Minecraft] 快捷栏3
+29,Minecraft,快捷栏4,保留,保留,沿用建议,4,4,保留,key.hotbar.4,key.keyboard.4,key.keyboard.4,NONE,NONE,01 · 基础,[Minecraft] 快捷栏4
+30,Minecraft,快捷栏5,保留,保留,沿用建议,5,5,保留,key.hotbar.5,key.keyboard.5,key.keyboard.5,NONE,NONE,01 · 基础,[Minecraft] 快捷栏5
+31,Minecraft,快捷栏6,保留,保留,沿用建议,6,6,保留,key.hotbar.6,key.keyboard.6,key.keyboard.6,NONE,NONE,01 · 基础,[Minecraft] 快捷栏6
+32,Minecraft,快捷栏7,保留,保留,沿用建议,7,7,保留,key.hotbar.7,key.keyboard.7,key.keyboard.7,NONE,NONE,01 · 基础,[Minecraft] 快捷栏7
+33,Minecraft,快捷栏8,保留,保留,沿用建议,8,8,保留,key.hotbar.8,key.keyboard.8,key.keyboard.8,NONE,NONE,01 · 基础,[Minecraft] 快捷栏8
+34,Minecraft,快捷栏9,保留,保留,沿用建议,9,9,保留,key.hotbar.9,key.keyboard.9,key.keyboard.9,NONE,NONE,01 · 基础,[Minecraft] 快捷栏9
+35,集成终端,切换到下一个终端标签,保留,未绑定,指定编号,Tab,未绑定,保留,key.integratedterminals.terminal.tab.next,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[集成终端] 切换到下一个终端标签
+36,集成终端,切换到前一个终端标签,保留,未绑定,指定编号,SHIFT + Tab,未绑定,保留,key.integratedterminals.terminal.tab.previous,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[集成终端] 切换到前一个终端标签
+37,集成终端,清除合成到物品栏中,保留,未绑定,指定编号,SHIFT + C,未绑定,保留,key.integratedterminals.terminal.craftinggrid.clearplayer,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[集成终端] 清除合成到物品栏中
+38,集成终端,清除合成网格到存储中,保留,未绑定,指定编号,C,未绑定,保留,key.integratedterminals.terminal.craftinggrid.clearstorage,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[集成终端] 清除合成网格到存储中
+39,集成终端,均分合成网格,保留,未绑定,指定编号,B,未绑定,保留,key.integratedterminals.terminal.craftinggrid.balance,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[集成终端] 均分合成网格
+40,集成终端,打开第一个移动式存储终端,保留,未绑定,指定编号,未绑定,未绑定,保留,key.integratedterminals.terminal.portable.open,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[集成终端] 打开第一个移动式存储终端
+41,Rehooked,发射钩爪,保留,保留,沿用建议,X,X,保留,key.rehooked.fire_hook_key,key.keyboard.x,key.keyboard.c,NONE,NONE,04 · 特殊战斗,[Rehooked] 发射钩爪
+42,Rehooked,收回钩爪,保留,保留,沿用建议,SHIFT + X,SHIFT + X,保留,key.rehooked.retract_hook_key,key.keyboard.x,key.keyboard.c,SHIFT,SHIFT,04 · 特殊战斗,[Rehooked] 收回钩爪
+43,Rehooked,收回所有钩爪,保留,保留,沿用建议,空格,空格,保留,key.rehooked.remove_all_hooks_key,key.keyboard.space,key.keyboard.space,NONE,NONE,04 · 特殊战斗,[Rehooked] 收回所有钩爪
+44,Neat,开关生命条,保留,移除,指定编号,未绑定,已移除,移除,neat.keybind.toggle,,,,,,
+45,ModernFix,打开配置屏幕,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.modernfix.config,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,09 · 调试,[ModernFix] 打开配置屏幕
+46,Shrink,切换是否缩放,保留,未绑定,指定编号,G,未绑定,保留,key.shrink.shrink,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[Shrink] 切换是否缩放
+47,神化,更改径向挖掘模式,保留,未绑定,指定编号,CTRL + O,未绑定,保留,key.apotheosis.toggle_radial_mining,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,10 · 其他,[神化] 更改径向挖掘模式
+48,神化,世界阶层错误通知,移除,移除,沿用建议,CTRL + T,已移除,移除,key.apotheosis.world_tiers_arent_real,,,,,,
+49,拔刀剑,特殊移动,保留,保留,沿用建议,鼠标按键5,鼠标按键5,保留,key.slashblade.special_move,key.mouse.5,key.keyboard.v,NONE,NONE,02 · 武器,[拔刀剑] 特殊行动
+50,拔刀剑,召唤幻影剑,保留,保留,沿用建议,鼠标按键4,鼠标按键4,保留,key.slashblade.summon_blade,key.mouse.4,key.mouse.middle,NONE,NONE,02 · 武器,[拔刀剑] 召唤幻影剑
+51,Exposure,打开相机控制模式,保留,保留,沿用建议,未绑定,未绑定,保留,key.exposure.camera_controls,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Exposure] 打开相机控制模式
+52,GGTU,超分辨率（Shift）,保留,移除,指定编号,未绑定,已移除,移除,key.resolutionscaler.upscale,,,,,,
+53,GGTU,帧生成（Shift）,保留,移除,指定编号,未绑定,已移除,移除,key.resolutionscaler.frameGen,,,,,,
+54,Structure Gel,撤销,移除,移除,沿用建议,CTRL + Z,已移除,移除,info.structure_gel.building_tool.undo,,,,,,
+55,Structure Gel,重做,移除,移除,沿用建议,CTRL + Y,已移除,移除,info.structure_gel.building_tool.redo,,,,,,
+56,Structure Gel,打开建筑工具 GUI,移除,移除,沿用建议,小键盘 5,已移除,移除,key.structure_gel.open_building_tool_gui,,,,,,
+57,植物魔法,多媒体请求,保留,未绑定,指定编号,C,未绑定,保留,key.botania_corporea_request,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,10 · 其他,[植物魔法] 多媒体请求
+58,Iris / Oculus,重新加载光影包,保留,保留,沿用建议,未绑定,未绑定,保留,iris.keybind.reload,key.keyboard.unknown,key.keyboard.r,NONE,NONE,09 · 调试,[Oculus] 重新加载光影包
+59,Iris / Oculus,启用/禁用光影,保留,保留,沿用建议,K,K,保留,iris.keybind.toggleShaders,key.keyboard.k,key.keyboard.k,NONE,NONE,08 · 视角与动作,[Oculus] 启用/禁用光影
+60,Iris / Oculus,光影包选择界面,保留,移除,指定编号,O,已移除,移除,iris.keybind.shaderPackSelection,,,,,,
+61,JEI Copy Recipe JSON,复制配方 JSON 到剪切板,移除,保留,指定编号,小键盘 8,小键盘 8,保留,jcrj.copy.recipe.json,key.keyboard.keypad.8,key.keyboard.unknown,NONE,NONE,09 · 调试,[JEI Copy] 复制配方 JSON 到剪切板
+62,JEI Copy Recipe JSON,复制物品 ID 到剪切板,未绑定,保留,指定编号,小键盘 9,小键盘 9,保留,jcrj.copy.item.id,key.keyboard.keypad.9,key.keyboard.unknown,NONE,NONE,09 · 调试,[JEI Copy] 复制物品 ID 到剪切板
+63,JEI Copy Recipe JSON,[KJS] 查询物品信息,移除,未绑定,指定编号,未绑定,未绑定,保留,jcrj.show.item.info,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,09 · 调试,[JEI Copy] 查询物品信息（KJS）
+64,Powerful Dummy,清除伤害数据,保留,未绑定,指定编号,未绑定,未绑定,保留,key.powerful_dummy.cleardps,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,09 · 调试,[Powerful Dummy] 清除伤害数据
+65,伤害统计,打开伤害统计,保留,保留,沿用建议,H,H,保留,key.damagestats.open_gui,key.keyboard.h,key.keyboard.h,NONE,NONE,05 · 信息,[伤害统计] 打开伤害统计
+66,伤害统计,开关常显浮层,保留,未绑定,指定编号,J,未绑定,保留,key.damagestats.toggle_overlay,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[伤害统计] 开关常显浮层
+67,立直麻将,切换 Cute 布局编辑器,移除,移除,沿用建议,F8,已移除,移除,key.riichi_mahjong_forge.cute_editor,,,,,,
+68,越肩视角,调整摄像机左移,保留,未绑定,指定编号,左方向键,未绑定,保留,key.shouldersurfing.adjust_camera_left,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 调整摄像机左移
+69,越肩视角,调整摄像机右移,保留,未绑定,指定编号,右方向键,未绑定,保留,key.shouldersurfing.adjust_camera_right,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 调整摄像机右移
+70,越肩视角,调整摄像机向内,保留,未绑定,指定编号,上方向键,未绑定,保留,key.shouldersurfing.adjust_camera_in,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 调整摄像机向内
+71,越肩视角,调整摄像机向外,保留,未绑定,指定编号,下方向键,未绑定,保留,key.shouldersurfing.adjust_camera_out,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 调整摄像机向外
+72,越肩视角,调整摄像机上移,保留,未绑定,指定编号,Page Up,未绑定,保留,key.shouldersurfing.adjust_camera_up,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 调整摄像机上移
+73,越肩视角,调整摄像机下移,保留,未绑定,指定编号,Page Down,未绑定,保留,key.shouldersurfing.adjust_camera_down,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 调整摄像机下移
+74,越肩视角,交换肩膀,保留,未绑定,指定编号,O,未绑定,保留,key.shouldersurfing.swap_shoulder,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 交换肩膀
+75,越肩视角,切换第一人称,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.toggle_first_person,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 切换第一人称
+76,越肩视角,切换第三人称（前）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.toggle_third_person_front,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 切换第三人称（前）
+77,越肩视角,切换第三人称（后）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.toggle_third_person_back,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 切换第三人称（后）
+78,越肩视角,自由视角,保留,未绑定,指定编号,左Alt,未绑定,保留,key.shouldersurfing.free_look,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 自由视角
+79,越肩视角,切换摄像机耦合,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.toggle_camera_coupling,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 切换摄像机耦合
+80,越肩视角,切换 X 轴偏移预设,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.toggle_x_offset_presets,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 切换 X 轴偏移预设
+81,越肩视角,切换 Y 轴偏移预设,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.toggle_y_offset_presets,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 切换 Y 轴偏移预设
+82,越肩视角,切换 Z 轴偏移预设,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.toggle_z_offset_presets,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 切换 Z 轴偏移预设
+83,越肩视角,进入第一人称,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.enter_first_person,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 进入第一人称
+84,越肩视角,进入第三人称（正面）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.enter_third_person_front,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 进入第三人称（正面）
+85,越肩视角,进入第三人称（背面）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.enter_third_person_back,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 进入第三人称（背面）
+86,越肩视角,进入肩后视角,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.shouldersurfing.enter_shoulder_surfing,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[越肩视角] 进入肩后视角
+87,SenDims 指南,指南 · 查看实操中的关联思索,保留,保留,沿用建议,Home,Home,保留,sdbf_tutorials.auto.open,key.keyboard.home,key.keyboard.home,NONE,NONE,05 · 信息,[SenDims 指南] 指南 · 查看实操中的关联思索
+88,SenDims 指南,指南 · 稍后学习,保留,保留,沿用建议,End,End,保留,sdbf_tutorials.auto.later,key.keyboard.end,key.keyboard.end,NONE,NONE,05 · 信息,[SenDims 指南] 指南 · 稍后学习
+89,SenDims 指南,跳过当前指南,保留,保留,沿用建议,Delete,Delete,保留,key.sdbf_guide.skip,key.keyboard.delete,key.keyboard.delete,NONE,NONE,05 · 信息,[SenDims 指南] 跳过当前指南
+90,SenDims 指南,查看上一个指南,保留,保留,沿用建议,Insert,Insert,保留,key.sdbf_guide.previous,key.keyboard.insert,key.keyboard.insert,NONE,NONE,05 · 信息,[SenDims 指南] 查看上一个指南
+91,SenDims 指南,查看新指南或打开指南手册,保留,保留,沿用建议,I,I,保留,key.sdbf_guide.handbook,key.keyboard.i,key.keyboard.i,NONE,NONE,05 · 信息,[SenDims 指南] 查看新指南或打开指南手册
+92,时装盔甲,打开装饰盔甲栏,保留,移除,指定编号,未绑定,已移除,移除,cos.key.opencosarmorinventory,,,,,,
+93,Ad Astra,转换航天服飞行,保留,未绑定,指定编号,V,未绑定,保留,key.ad_astra.toggle_suit_flight,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[Ad Astra] 转换航天服飞行
+94,Ad Astra,打开收音机,保留,未绑定,指定编号,未绑定,未绑定,保留,key.ad_astra.open_radio,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,10 · 其他,[Ad Astra] 打开收音机
+95,精妙核心,整理容器/背包,保留,未绑定,指定编号,未绑定,未绑定,保留,key.sophisticatedcore.sort,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙核心] 整理容器/背包
+96,精妙核心,转移到存储,保留,未绑定,指定编号,[,未绑定,保留,key.sophisticatedcore.transfer_to_storage,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙核心] 转移到存储
+97,精妙核心,转移到背包,保留,未绑定,指定编号,未绑定,未绑定,保留,key.sophisticatedcore.transfer_to_inventory,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙核心] 转移到背包
+98,Placebo,切换Patreon足迹,未绑定,移除,指定编号,未绑定,已移除,移除,placebo.toggleTrails,,,,,,
+99,Placebo,切换Patreon翅膀,未绑定,移除,指定编号,未绑定,已移除,移除,placebo.toggleWings,,,,,,
+100,精妙背包,打开背包,保留,保留,沿用建议,B,B,保留,key.sophisticatedbackpacks.open_backpack,key.keyboard.b,key.keyboard.b,NONE,NONE,06 · 背包与存储,[精妙背包] 打开背包
+101,精妙背包,运行物品交互升级（如取货/卸货升级）,保留,未绑定,指定编号,C,未绑定,保留,key.sophisticatedbackpacks.inventory_interaction,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙背包] 运行物品交互升级（如取货/卸货升级）
+102,精妙背包,基于所指方块/实体替换工具,保留,未绑定,指定编号,未绑定,未绑定,保留,key.sophisticatedbackpacks.tool_swap,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙背包] 基于所指方块/实体替换工具
+103,精妙背包,打开/关闭第五个插槽中的升级卡,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.sophisticatedbackpacks.toggle_upgrade_5,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙背包] 打开/关闭第五个插槽中的升级卡
+104,精妙背包,打开/关闭第四个插槽中的升级卡,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.sophisticatedbackpacks.toggle_upgrade_4,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙背包] 打开/关闭第四个插槽中的升级卡
+105,精妙背包,打开/关闭第三个插槽中的升级卡,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.sophisticatedbackpacks.toggle_upgrade_3,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙背包] 打开/关闭第三个插槽中的升级卡
+106,精妙背包,打开/关闭第二个插槽中的升级卡,保留,未绑定,指定编号,ALT + X,未绑定,保留,key.sophisticatedbackpacks.toggle_upgrade_2,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙背包] 打开/关闭第二个插槽中的升级卡
+107,精妙背包,打开/关闭第一个插槽中的升级卡,保留,未绑定,指定编号,ALT + Z,未绑定,保留,key.sophisticatedbackpacks.toggle_upgrade_1,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[精妙背包] 打开/关闭第一个插槽中的升级卡
+108,Energy Blade,充能切换,待定,保留,指定编号,SHIFT + V,SHIFT + V,保留,key.energyblade.charge_switch,key.keyboard.v,key.keyboard.v,SHIFT,SHIFT,02 · 武器,[能量刀] 切换充能模式
+109,灾变,灾变能力,待定,未绑定,指定编号,X,未绑定,保留,key.cataclysm.ability,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[灾变] 灾变能力
+110,灾变,灾变头盔能力,待定,未绑定,指定编号,C,未绑定,保留,key.cataclysm.helmet_ability,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[灾变] 灾变头盔能力
+111,灾变,灾变胸甲能力,待定,未绑定,指定编号,Y,未绑定,保留,key.cataclysm.chestplate_ability,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[灾变] 灾变胸甲能力
+112,灾变,灾变靴子能力,待定,未绑定,指定编号,V,未绑定,保留,key.cataclysm.boots_ability,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[灾变] 灾变靴子能力
+113,Species,簧颈兽伸长,待定,未绑定,指定编号,上方向键,未绑定,保留,key.extend,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[Species] 簧颈兽伸长
+114,Species,簧颈兽缩短,待定,未绑定,指定编号,下方向键,未绑定,保留,key.retract,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[Species] 簧颈兽缩短
+115,Species,伪装特殊动作,待定,未绑定,指定编号,G,未绑定,保留,key.species.disguise_action,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[Species] 伪装特殊动作
+116,Trade Refresh,刷新交易,保留,保留,沿用建议,T,T,保留,key.traderefresh.refresh,key.keyboard.t,key.keyboard.t,NONE,NONE,10 · 其他,[Trade Refresh] 刷新交易
+117,Chloride,缩放,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,chloride.zoom,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Chloride] 缩放
+118,Ender IO,更改探针模式,保留,未绑定,指定编号,Y,未绑定,保留,keybinding.enderio.probe_mode,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,10 · 其他,[Ender IO] 更改探针模式
+119,Easy Villagers,拾起村民,保留,未绑定,指定编号,V,未绑定,保留,key.easy_villagers.pick_up,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,10 · 其他,[Easy Villagers] 拾起村民
+120,Easy Villagers,刷新交易,保留,移除,指定编号,C,已移除,移除,key.easy_villagers.cycle_trades,,,,,,
+121,Ponder,思索,保留,保留,沿用建议,W,W,保留,key.ponder.ponder,key.keyboard.w,key.keyboard.w,NONE,NONE,05 · 信息,[Ponder] 思索
+122,Curios,打开/关闭饰品栏,保留,未绑定,指定编号,未绑定,未绑定,保留,key.curios.open.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[饰品栏] 打开/关闭饰品栏
+123,马娘,使用技能,保留,保留,沿用建议,[,[,保留,key.umapyoi.use_skill,key.keyboard.left.bracket,key.keyboard.left.bracket,NONE,NONE,04 · 特殊战斗,[马娘] 使用技能
+124,马娘,选择前一项技能,保留,保留,沿用建议,上方向键,上方向键,保留,key.umapyoi.select_former_skill,key.keyboard.up,key.keyboard.up,NONE,NONE,04 · 特殊战斗,[马娘] 选择前一项技能
+125,马娘,选择后一项技能,保留,保留,沿用建议,下方向键,下方向键,保留,key.umapyoi.select_latter_skill,key.keyboard.down,key.keyboard.down,NONE,NONE,04 · 特殊战斗,[马娘] 选择后一项技能
+126,马娘,配置 HUD,保留,保留,沿用建议,F10,F10,保留,key.umapyoi.configure,key.keyboard.f10,key.keyboard.f10,NONE,NONE,05 · 信息,[马娘] 配置 HUD
+127,FramedBlocks,更新culling cache,未绑定,未绑定,沿用建议,F9,未绑定,保留,framedblocks.key.update_cull,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,09 · 调试,[FramedBlocks] 更新剔除缓存
+128,FramedBlocks,清空剔除缓存,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,framedblocks.key.wipe_cache,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,09 · 调试,[FramedBlocks] 清空剔除缓存
+129,JEI,分享物品到聊天栏,保留,保留,沿用建议,未绑定,未绑定,保留,key.jei.shareToChat,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 分享物品到聊天栏
+130,JEI,显示配方,保留,保留,沿用建议,左键,左键,保留,key.jei.showRecipe2,key.mouse.left,key.mouse.left,NONE,NONE,05 · 信息,[JEI] 显示配方（副键）
+131,JEI,隐藏原料（通配符）,未绑定,未绑定,沿用建议,CTRL + 右键,未绑定,保留,key.jei.toggleWildcardHideIngredient,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 隐藏原料（通配符）
+132,JEI,显示用途,保留,保留,沿用建议,右键,右键,保留,key.jei.showUses2,key.mouse.right,key.mouse.right,NONE,NONE,05 · 信息,[JEI] 显示用途（副键）
+133,JEI,切换未搜索时隐藏原料,保留,移除,指定编号,CTRL + 右键,已移除,移除,key.jei.toggleHideIngredientsWhenNotSearching,,,,,,
+134,JEI,隐藏原料,未绑定,未绑定,沿用建议,CTRL + 左键,未绑定,保留,key.jei.toggleHideIngredient,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 隐藏原料
+135,JEI,下一条配方,保留,未绑定,指定编号,未绑定,未绑定,保留,key.jei.recipeForward,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 下一条配方
+136,JEI,作弊获得1个物品,移除,保留,指定编号,左键,左键,保留,key.jei.cheatOneItem,key.mouse.left,key.mouse.left,NONE,NONE,05 · 信息,[JEI] 作弊获得1个物品
+137,JEI,切换作弊模式按钮,移除,保留,指定编号,CTRL + 左键,CTRL + 左键,保留,key.jei.toggleCheatModeConfigButton,key.mouse.left,key.mouse.left,CONTROL,CONTROL,05 · 信息,[JEI] 切换作弊模式
+138,JEI,合成书签配方 (最大数量),保留,保留,沿用建议,CTRL + 左键,CTRL + 左键,保留,key.jei.maxTransferRecipeBookmark,key.mouse.left,key.mouse.left,CONTROL,CONTROL,05 · 信息,[JEI] 合成书签配方 (最大数量)
+139,JEI,选中搜索框,保留,保留,沿用建议,CTRL + F,CTRL + F,保留,key.jei.focusSearch,key.keyboard.f,key.keyboard.f,CONTROL,CONTROL,05 · 信息,[JEI] 选中搜索框
+140,JEI,下一搜索,保留,保留,沿用建议,下方向键,下方向键,保留,key.jei.nextSearch,key.keyboard.down,key.keyboard.down,NONE,NONE,05 · 信息,[JEI] 下一搜索
+141,JEI,作弊取一个物品到背包,移除,未绑定,指定编号,ALT + 右键,未绑定,保留,key.jei.cheatOneItemToInventory,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 作弊获得1个物品到背包
+142,JEI,显示用途,保留,保留,沿用建议,U,U,保留,key.jei.showUses,key.keyboard.u,key.keyboard.u,NONE,NONE,05 · 信息,[JEI] 显示用途
+143,JEI,作弊获得1组物品,移除,保留,指定编号,SHIFT + 左键,SHIFT + 左键,保留,key.jei.cheatItemStack,key.mouse.left,key.mouse.left,SHIFT,SHIFT,05 · 信息,[JEI] 作弊获得1组物品
+144,JEI,作弊获得1个物品,移除,保留,指定编号,右键,右键,保留,key.jei.cheatOneItem2,key.mouse.right,key.mouse.right,NONE,NONE,05 · 信息,[JEI] 作弊获得1个物品（副键）
+145,JEI,显示配方,保留,保留,沿用建议,R,R,保留,key.jei.showRecipe,key.keyboard.r,key.keyboard.r,NONE,NONE,05 · 信息,[JEI] 显示配方
+146,JEI,显示/隐藏加入书签的原料,保留,未绑定,指定编号,未绑定,未绑定,保留,key.jei.toggleBookmarkOverlay,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 显示/隐藏加入书签的原料
+147,JEI,关闭配方界面,保留,保留,沿用建议,Esc,Esc,保留,key.jei.closeRecipeGui,key.keyboard.escape,key.keyboard.escape,NONE,NONE,05 · 信息,[JEI] 关闭配方界面
+148,JEI,显示/隐藏JEI叠加层,保留,保留,沿用建议,CTRL + O,CTRL + O,保留,key.jei.toggleOverlay,key.keyboard.o,key.keyboard.o,CONTROL,CONTROL,05 · 信息,[JEI] 显示/隐藏JEI叠加层
+149,JEI,作弊取一组物品到背包,移除,移除,沿用建议,ALT + 左键,已移除,移除,key.jei.cheatItemStackToInventory,,,,,,
+150,JEI,作弊获得1组物品,移除,移除,沿用建议,中键,已移除,移除,key.jei.cheatItemStack2,,,,,,
+151,JEI,下一配方页,保留,保留,沿用建议,Page Down,Page Down,保留,key.jei.nextRecipePage,key.keyboard.page.down,key.keyboard.page.down,NONE,NONE,05 · 信息,[JEI] 下一配方页
+152,JEI,快速移动幽灵物品,保留,保留,沿用建议,SHIFT + 左键,SHIFT + 左键,保留,key.jei.quickMove,key.mouse.left,key.mouse.left,SHIFT,SHIFT,05 · 信息,[JEI] 快速移动幽灵物品
+153,JEI,添加/移除书签,保留,保留,沿用建议,A,A,保留,key.jei.bookmark,key.keyboard.a,key.keyboard.a,NONE,NONE,05 · 信息,[JEI] 添加/移除书签
+154,JEI,合成书签配方 (一次),保留,保留,沿用建议,SHIFT + 左键,SHIFT + 左键,保留,key.jei.transferRecipeBookmark,key.mouse.left,key.mouse.left,SHIFT,SHIFT,05 · 信息,[JEI] 合成书签配方 (一次)
+155,JEI,上一配方,保留,保留,沿用建议,Backspace,Backspace,保留,key.jei.recipeBack,key.keyboard.backspace,key.keyboard.backspace,NONE,NONE,05 · 信息,[JEI] 上一配方
+156,JEI,暂停配方原料循环,保留,保留,沿用建议,左Shift,左Shift,保留,key.jei.pauseRecipeCycling,key.keyboard.left.shift,key.keyboard.left.shift,NONE,NONE,05 · 信息,[JEI] 暂停配方原料循环
+157,JEI,下一配方类别,保留,保留,沿用建议,SHIFT + Page Down,SHIFT + Page Down,保留,key.jei.nextCategory,key.keyboard.page.down,key.keyboard.page.down,SHIFT,SHIFT,05 · 信息,[JEI] 下一配方类别
+158,JEI,上一配方页,保留,保留,沿用建议,Page Up,Page Up,保留,key.jei.previousRecipePage,key.keyboard.page.up,key.keyboard.page.up,NONE,NONE,05 · 信息,[JEI] 上一配方页
+159,JEI,合成配方（配方界面）,保留,保留,沿用建议,未绑定,未绑定,保留,key.jei.transferRecipeGui,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 合成配方（配方界面）
+160,JEI,合成配方（最大数量，配方界面）,保留,保留,沿用建议,未绑定,未绑定,保留,key.jei.maxTransferRecipeGui,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 合成配方（最大数量，配方界面）
+161,JEI,上一页,保留,保留,沿用建议,未绑定,未绑定,保留,key.jei.previousPage,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 上一页
+162,JEI,清除搜索过滤器,保留,保留,沿用建议,右键,右键,保留,key.jei.clearSearchBar,key.mouse.right,key.mouse.right,NONE,NONE,05 · 信息,[JEI] 清除搜索过滤器
+163,JEI,上一搜索,保留,保留,沿用建议,上方向键,上方向键,保留,key.jei.previousSearch,key.keyboard.up,key.keyboard.up,NONE,NONE,05 · 信息,[JEI] 上一搜索
+164,JEI,切换隐藏原料模式,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.jei.toggleEditMode,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 切换隐藏原料模式
+165,JEI,下一页,保留,保留,沿用建议,未绑定,未绑定,保留,key.jei.nextPage,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[JEI] 下一页
+166,JEI,上一配方类别,保留,保留,沿用建议,SHIFT + Page Up,SHIFT + Page Up,保留,key.jei.previousCategory,key.keyboard.page.up,key.keyboard.page.up,SHIFT,SHIFT,05 · 信息,[JEI] 上一配方类别
+167,JEI,切换作弊模式,移除,移除,沿用建议,未绑定,已移除,移除,key.jei.toggleCheatMode,,,,,,
+168,JEI,复制配方ID到剪贴板,未绑定,未绑定,沿用建议,小键盘 7,未绑定,保留,key.jei.copy.recipe.id,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,09 · 调试,[JEI] 复制配方ID到剪贴板
+169,YSM,打开玩家模型界面,保留,保留,沿用建议,ALT + Y,ALT + Y,保留,key.yes_steve_model.player_model.desc,key.keyboard.y,key.keyboard.y,ALT,ALT,08 · 视角与动作,[YSM] 打开玩家模型界面
+170,YSM,打开轮盘动画,保留,保留,沿用建议,Z,Z,保留,key.yes_steve_model.animation_roulette.desc,key.keyboard.z,key.keyboard.z,NONE,NONE,08 · 视角与动作,[YSM] 打开轮盘动画
+171,YSM,锁定轮盘,保留,未绑定,指定编号,ALT + L,未绑定,保留,key.yes_steve_model.lock_roulette.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 锁定轮盘
+172,YSM,打开动画调试,移除,移除,沿用建议,ALT + B,已移除,移除,key.yes_steve_model.debug_animation.desc,,,,,,
+173,YSM,打开额外玩家渲染配置,未绑定,未绑定,沿用建议,ALT + P,未绑定,保留,key.yes_steve_model.open_extra_player_render.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 打开额外玩家渲染配置
+174,YSM,播放额外动画 0,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.yes_steve_model.extra_animation.0.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 播放额外动画 0
+175,YSM,播放额外动画 1,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.yes_steve_model.extra_animation.1.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 播放额外动画 1
+176,YSM,播放额外动画 2,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.yes_steve_model.extra_animation.2.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 播放额外动画 2
+177,YSM,播放额外动画 3,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.yes_steve_model.extra_animation.3.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 播放额外动画 3
+178,YSM,播放额外动画 4,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.yes_steve_model.extra_animation.4.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 播放额外动画 4
+179,YSM,播放额外动画 5,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.yes_steve_model.extra_animation.5.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 播放额外动画 5
+180,YSM,播放额外动画 6,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.yes_steve_model.extra_animation.6.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 播放额外动画 6
+181,YSM,播放额外动画 7,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,key.yes_steve_model.extra_animation.7.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[YSM] 播放额外动画 7
+182,LegendRelicLib,特殊切换,待定,移除,指定编号,Z,已移除,移除,key.legendreliclib.typemaker,,,,,,
+183,LegendRelicLib,特殊按键1,待定,移除,指定编号,N,已移除,移除,key.legendreliclib.specialkey1,,,,,,
+184,LegendRelicLib,特殊按键2,待定,移除,指定编号,H,已移除,移除,key.legendreliclib.specialkey2,,,,,,
+185,LegendRelicLib,特殊按键3,待定,移除,指定编号,J,已移除,移除,key.legendreliclib.specialkey3,,,,,,
+186,LegendRelicLib,特殊按键4,待定,移除,指定编号,未绑定,已移除,移除,key.legendreliclib.specialkey4,,,,,,
+187,LegendRelicLib,特殊按键5,待定,移除,指定编号,L,已移除,移除,key.legendreliclib.specialkey5,,,,,,
+188,One Enough Item,打开替换界面,移除,移除,沿用建议,未绑定,已移除,移除,key.oneenoughitem.open_editor,,,,,,
+189,气动工艺,气动装甲通用选项,保留,保留,沿用建议,U,U,保留,pneumaticcraft.armor.options,key.keyboard.u,key.keyboard.u,NONE,NONE,03 · 防具,[气动工艺] 气动装甲通用选项
+190,气动工艺,气动头盔入侵,保留,未绑定,指定编号,H,未绑定,保留,pneumaticcraft.helmet.hack,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[气动工艺] 气动头盔入侵
+191,气动工艺,气动头盔无人机调试,保留,未绑定,指定编号,Y,未绑定,保留,pneumaticcraft.helmet.debugging.drone,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[气动工艺] 气动头盔无人机调试
+192,气动工艺,气动靴子飞踢,保留,未绑定,指定编号,CTRL + X,未绑定,保留,pneumaticcraft.boots.kick,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[气动工艺] 气动靴子飞踢
+193,气动工艺,气动胸甲发射,保留,未绑定,指定编号,CTRL + C,未绑定,保留,pneumaticcraft.chestplate.launcher,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[气动工艺] 气动胸甲发射
+194,气动工艺,气动喷气靴推进,保留,未绑定,指定编号,空格,未绑定,保留,pneumaticcraft.boots.jet_boots,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[气动工艺] 气动喷气靴推进
+195,DataTip,显示详细提示,保留,保留,沿用建议,左Shift,左Shift,保留,key.datatip.show_tip,key.keyboard.left.shift,key.keyboard.left.shift,NONE,NONE,05 · 信息,[DataTip] 显示详细提示
+196,DataTip,滚动 Tooltip 内容,保留,保留,沿用建议,左Ctrl,左Ctrl,保留,key.datatip.scroll_tooltip,key.keyboard.left.control,key.keyboard.left.control,NONE,NONE,05 · 信息,[DataTip] 滚动 Tooltip 内容
+197,CoFH,循环至上一个模式,保留,未绑定,指定编号,V,未绑定,保留,key.cofh.mode_change_increment,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[CoFH] 循环至上一个模式
+198,CoFH,循环至下一个模式,保留,未绑定,指定编号,B,未绑定,保留,key.cofh.mode_change_decrement,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[CoFH] 循环至下一个模式
+199,Sketch Render,渲染设置,移除,未绑定,指定编号,未绑定,未绑定,保留,sketch_render.key.config,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,09 · 调试,[Sketch Render] 配置菜单
+200,Sketch Render,渲染调试,移除,移除,沿用建议,未绑定,已移除,移除,sketch_render.key.debug,,,,,,
+201,Sketch Render,切换剔除,移除,移除,沿用建议,G,已移除,移除,sketch_render.key.cull,,,,,,
+202,汇流魔法库,反转重力,保留,保留,沿用建议,上方向键,上方向键,保留,key.confluence_magic_lib.flip_gravitation,key.keyboard.up,key.keyboard.up,NONE,NONE,04 · 特殊战斗,[汇流魔法库] 反转重力
+203,EntityJS,EntityJS 生物骑乘跳跃,移除,移除,沿用建议,F7,已移除,移除,key.mount_jump,,,,,,
+204,集成动力,在逻辑编程器中精准搜索,保留,保留,沿用建议,ALT + F,ALT + F,保留,key.integrateddynamics.logic_programmer_focus_search,key.keyboard.f,key.keyboard.f,ALT,ALT,10 · 其他,[集成动力] 在逻辑编程器中精准搜索
+205,集成动力,在逻辑编程器中重命名变量,保留,保留,沿用建议,未绑定,未绑定,保留,key.integrateddynamics.logic_programmer_open_rename,key.keyboard.unknown,key.keyboard.r,NONE,ALT,10 · 其他,[集成动力] 在逻辑编程器中重命名变量
+206,XaeroPlus,转向此处（世界地图）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.keybind.world_map_rotate_here,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 转向此处（世界地图）
+207,XaeroPlus,切换路径点到下界,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.keybind.switch_waypoints_to_nether,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 切换路径点到下界
+208,XaeroPlus,切换路径点到末地,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.keybind.switch_waypoints_to_end,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 切换路径点到末地
+209,XaeroPlus,液体新区块高亮,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.new_chunks_highlighting,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 液体 NewChunks
+210,XaeroPlus,通过 Baritone 寻路至目标位置（世界地图）,移除,移除,沿用建议,未绑定,已移除,移除,xaeroplus.keybind.world_map_baritone_path_here,,,,,,
+211,XaeroPlus,岩浆柱,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.lava_columns,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 岩浆柱
+212,XaeroPlus,设置 Baritone 路径点（世界地图）,移除,移除,沿用建议,未绑定,已移除,移除,xaeroplus.keybind.world_map_baritone_goal_here,,,,,,
+213,XaeroPlus,2b2t 旧生物群系,移除,移除,沿用建议,未绑定,已移除,移除,xaeroplus.setting.old_biomes_enabled,,,,,,
+214,XaeroPlus,出生点区块,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.spawn_chunks,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 出生点区块
+215,XaeroPlus,玩家出生点区块,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.player_spawn_chunks,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 玩家出生点区块
+216,XaeroPlus,高亮传送门,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.portals,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 高亮传送门
+217,XaeroPlus,切换到末地,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.keybind.switch_to_end,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 切换到末地
+218,XaeroPlus,通过 Baritone 使用鞘翅寻路至目标位置（世界地图）,移除,移除,沿用建议,未绑定,已移除,移除,xaeroplus.keybind.world_map_baritone_elytra_here,,,,,,
+219,XaeroPlus,旧区块高亮,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.old_chunks_highlighting,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] OldChunks 高亮
+220,XaeroPlus,调色板新区块高亮,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.palette_new_chunks_highlighting,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] NewChunks 调色板
+221,XaeroPlus,区域网格,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.region_grid,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 区域网格
+222,XaeroPlus,切换到主世界,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.keybind.switch_to_overworld,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 切换到主世界
+223,XaeroPlus,显示渲染距离,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.show_render_distance,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 显示渲染距离
+224,XaeroPlus,切换到下界,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.keybind.switch_to_nether,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 切换到下界
+225,XaeroPlus,WorldTools 高亮,移除,移除,沿用建议,未绑定,已移除,移除,xaeroplus.setting.world_tools,,,,,,
+226,XaeroPlus,地图画网格,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.map_art_grid,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 地图画网格
+227,XaeroPlus,开始绘制,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.gui.world_map.start_drawing,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 开始绘制
+228,XaeroPlus,切换路径点到主世界,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.keybind.switch_waypoints_to_overworld,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 切换路径点到主世界
+229,XaeroPlus,信标,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.beacons_overlay,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 信标
+230,XaeroPlus,2b2t 高速公路,移除,移除,沿用建议,未绑定,已移除,移除,xaeroplus.setting.2b2t_highways_enabled,,,,,,
+231,XaeroPlus,传送门跳过检测,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,xaeroplus.setting.portal_skip_detection,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[XaeroPlus] 传送门跳过检测
+232,Xaero 小地图,小地图设置,保留,未绑定,指定编号,Y,未绑定,保留,gui.xaero_minimap_settings,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 小地图设置
+233,Xaero 小地图,小地图服务器设置,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_minimap_server_profiles,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 小地图服务器设置
+234,Xaero 小地图,放大小地图,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_zoom_in,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 放大小地图
+235,Xaero 小地图,缩小小地图,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_zoom_out,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 缩小小地图
+236,Xaero 小地图,新建路径点,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_new_waypoint,key.keyboard.unknown,key.keyboard.b,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 新建路径点
+237,Xaero 小地图,打开路径点界面,保留,保留,沿用建议,U,U,保留,gui.xaero_waypoints_key,key.keyboard.u,key.keyboard.u,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 打开路径点界面
+238,Xaero 小地图,扩大小地图,保留,保留,沿用建议,Z,Z,保留,gui.xaero_enlarge_map,key.keyboard.z,key.keyboard.z,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 扩大小地图
+239,Xaero 小地图,切换小地图,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_map,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换小地图
+240,Xaero 小地图,切换世界内路径点,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_waypoints,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换世界内路径点
+241,Xaero 小地图,切换小地图路径点,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_map_waypoints,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换小地图路径点
+242,Xaero 小地图,切换史莱姆区块,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_slime,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换史莱姆区块
+243,Xaero 小地图,切换区块网格,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_grid,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换区块网格
+244,Xaero 小地图,快速路径点,保留,未绑定,指定编号,+,未绑定,保留,gui.xaero_instant_waypoint,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 快速路径点
+245,Xaero 小地图,切换路径点分组,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_switch_waypoint_set,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换路径点分组
+246,Xaero 小地图,切换所有路径点分组的渲染,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_display_all_sets,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换所有路径点分组的渲染
+247,Xaero 小地图,切换光照叠加层,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_light_overlay,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换光照叠加层
+248,Xaero 小地图,切换实体雷达,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_entity_radar,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换实体雷达
+249,Xaero 小地图,反转雷达渲染顺序,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_reverse_entity_radar,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 反转雷达渲染顺序
+250,Xaero 小地图,切换手动洞穴模式,保留,保留,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_manual_cave_mode,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换手动洞穴模式
+251,Xaero 小地图,“玩家列表”第二键位,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_alternative_list_players,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] “玩家列表”第二键位
+252,Xaero 小地图,切换追踪玩家（小地图）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_tracked_players_on_map,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换追踪玩家（小地图）
+253,Xaero 小地图,切换追踪玩家（世界中）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_tracked_players_in_world,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换追踪玩家（世界中）
+254,Xaero 小地图,切换区块领地,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_toggle_pac_chunk_claims,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 小地图] 切换区块领地
+255,Modern UI,打开操作中心,保留,未绑定,指定编号,CTRL + K,未绑定,保留,key.modernui.openCenter,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,10 · 其他,[Modern UI] 打开操作中心
+256,Modern UI,缩放,保留,保留,沿用建议,C,C,保留,key.modernui.zoom,key.keyboard.c,key.keyboard.c,NONE,NONE,08 · 视角与动作,[Modern UI] 缩放
+257,Tetra,快速存取,保留,保留,沿用建议,B,B,保留,tetra.toolbelt.binding.access,key.keyboard.b,key.keyboard.b,NONE,NONE,06 · 背包与存储,[Tetra] 快速存取
+258,Tetra,重装,保留,保留,沿用建议,SHIFT + B,SHIFT + B,保留,tetra.toolbelt.binding.restock,key.keyboard.b,key.keyboard.b,SHIFT,SHIFT,06 · 背包与存储,[Tetra] 重装
+259,Tetra,打开,保留,保留,沿用建议,ALT + B,ALT + B,保留,tetra.toolbelt.binding.open,key.keyboard.b,key.keyboard.b,ALT,ALT,06 · 背包与存储,[Tetra] 打开
+260,Tetra,使用副功能,保留,保留,沿用建议,V,V,保留,tetra.toolbelt.binding.secondary_use,key.keyboard.v,key.keyboard.v,NONE,NONE,06 · 背包与存储,[Tetra] 使用副功能
+261,泰拉饰品,检测矿物,保留,保留,沿用建议,右Ctrl,右Ctrl,保留,key.terra_curio.metal_detector,key.keyboard.right.control,key.keyboard.right.control,NONE,NONE,04 · 特殊战斗,[泰拉饰品] 检测矿物
+262,泰拉饰品,上梯凳,保留,保留,沿用建议,上方向键,上方向键,保留,key.terra_curio.step_stool,key.keyboard.up,key.keyboard.up,NONE,NONE,04 · 特殊战斗,[泰拉饰品] 上梯凳
+263,泰拉饰品,克苏鲁冲刺,保留,保留,沿用建议,左Ctrl,左Ctrl,保留,key.terra_curio.cthulhu_sprinting,key.keyboard.left.control,key.keyboard.left.control,NONE,NONE,04 · 特殊战斗,[泰拉饰品] 克苏鲁冲刺
+264,汇流,射击,移除,移除,沿用建议,左键,已移除,移除,key.confluence.shoot,,,,,,
+265,汇流,瞄准,移除,移除,沿用建议,右键,已移除,移除,key.confluence.aim,,,,,,
+266,汇流,检视,移除,移除,沿用建议,R,已移除,移除,key.confluence.inspect,,,,,,
+267,汇流,魂师技能总览,待定,移除,指定编号,SHIFT + C,已移除,移除,key.confluence.soulcerer.overview,,,,,,
+268,汇流,切换灵魂技能,待定,移除,指定编号,左Alt,已移除,移除,key.confluence.soulcerer.skill_switching,,,,,,
+269,汇流,使用钩爪,移除,移除,沿用建议,R,已移除,移除,key.confluence.hook,,,,,,
+270,汇流,切换坐骑,保留,保留,沿用建议,R,R,保留,key.confluence.mount,key.keyboard.r,key.keyboard.r,NONE,NONE,04 · 特殊战斗,[汇流] 切换坐骑
+271,汇流,坐骑下降,保留,保留,沿用建议,左Ctrl,左Ctrl,保留,key.confluence.mount_descend,key.keyboard.left.control,key.keyboard.left.control,NONE,NONE,04 · 特殊战斗,[汇流] 坐骑下降
+272,汇流,视觉药水细节观测,保留,保留,沿用建议,Tab,Tab,保留,key.confluence.specular_detail,key.keyboard.tab,key.keyboard.tab,NONE,NONE,04 · 特殊战斗,[汇流] 视觉药水细节观测
+273,汇流,快捷喝药（生命）,保留,保留,沿用建议,H,H,保留,key.confluence.healing,key.keyboard.h,key.keyboard.h,NONE,NONE,04 · 特殊战斗,[汇流] 快捷喝药（生命）
+274,汇流,快捷使用增益物品,保留,保留,沿用建议,未绑定,未绑定,保留,key.confluence.quick_buff,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[汇流] 快捷使用增益物品
+275,汇流,快捷喝药（魔力）,移除,移除,沿用建议,鼠标按键4,已移除,移除,key.confluence.mana,,,,,,
+276,汇流,快捷打开额外栏,保留,保留,沿用建议,未绑定,未绑定,保留,key.confluence.extra_inventory,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[汇流] 快捷打开额外栏
+277,汇流,激活套装奖励,待定,未绑定,指定编号,上方向键,未绑定,保留,key.confluence.activate_set_bonus,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[汇流] 激活套装奖励
+278,Bosses Rise,跳过 Boss 过场动画,保留,保留,沿用建议,G,G,保留,key.bosses_rise_intro_skipper.skip_cinematic,key.keyboard.g,key.keyboard.g,NONE,NONE,10 · 其他,[Bosses Rise] 跳过 Boss 过场动画
+279,ApricityUI,呼出鼠标,保留,保留,沿用建议,未绑定,未绑定,保留,key.apricityui.release_mouse,key.keyboard.unknown,key.keyboard.left.alt,NONE,NONE,10 · 其他,[ApricityUI] 呼出鼠标
+280,ApricityUI,重载,移除,移除,沿用建议,Page Up,已移除,移除,key.apricityui.reload,,,,,,
+281,ApricityUI,开关开发者工具,移除,移除,沿用建议,未绑定,已移除,移除,key.apricityui.dev_tools,,,,,,
+282,ApricityUI,开关资源管理器,移除,移除,沿用建议,未绑定,已移除,移除,key.apricityui.resource_manager,,,,,,
+283,天境,打开/关闭饰品栏,保留,移除,指定编号,未绑定,已移除,移除,key.aether.open_accessories.desc,,,,,,
+284,天境,激活重力晶跳,保留,未绑定,指定编号,空格,未绑定,保留,key.aether.gravitite_jump_ability.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[天境] 激活重力晶跳
+285,天境,切换隐身,保留,未绑定,指定编号,V,未绑定,保留,key.aether.invisibility_toggle.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[天境] 切换隐身
+286,Deep Aether,激活云母冲刺,保留,未绑定,指定编号,未绑定,未绑定,保留,key.deep_aether.stratus_dash_ability.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[Deep Aether] 激活云母冲刺
+287,Deep Aether,激活滑块猛击,保留,未绑定,指定编号,左Alt,未绑定,保留,key.deep_aether.slider_eye_ability,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[Deep Aether] 激活滑块猛击
+288,Aether Redux,发射火球,保留,未绑定,指定编号,H,未绑定,保留,key.aether_redux.shoot_fireball.desc,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[Aether Redux] 发射火球
+289,Xaero 世界地图,打开世界地图,保留,保留,沿用建议,M,M,保留,gui.xaero_open_map,key.keyboard.m,key.keyboard.m,NONE,NONE,07 · 地图与领地,[Xaero 世界地图] 打开世界地图
+290,Xaero 世界地图,打开设置,保留,未绑定,指定编号,],未绑定,保留,gui.xaero_open_settings,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 世界地图] 打开设置
+291,Xaero 世界地图,打开服务器设置,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_world_map_server_settings,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 世界地图] 打开服务器设置
+292,Xaero 世界地图,放大（可选）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_map_zoom_in,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 世界地图] 放大（可选）
+293,Xaero 世界地图,缩小（可选）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,gui.xaero_map_zoom_out,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 世界地图] 缩小（可选）
+294,Xaero 世界地图,快速手动确认,未绑定,未绑定,沿用建议,右Shift,未绑定,保留,gui.xaero_quick_confirm,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 世界地图] 快速手动确认
+295,Xaero 世界地图,切换维度,保留,未绑定,指定编号,未绑定,未绑定,保留,gui.xaero_toggle_dimension,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[Xaero 世界地图] 切换维度
+296,Item Zoom,切换开关,保留,保留,沿用建议,SHIFT + Z,SHIFT + Z,保留,key.itemzoom.toggle,key.keyboard.z,key.keyboard.z,SHIFT,SHIFT,05 · 信息,[Item Zoom] 切换开关
+297,Item Zoom,保持启用,保留,保留,沿用建议,未绑定,未绑定,保留,key.itemzoom.hold,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[Item Zoom] 保持启用
+298,Item Zoom,放大,保留,保留,沿用建议,未绑定,未绑定,保留,key.itemzoom.zoom.in,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[Item Zoom] 放大
+299,Item Zoom,缩小,保留,保留,沿用建议,未绑定,未绑定,保留,key.itemzoom.zoom.out,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[Item Zoom] 缩小
+300,Crash Utilities,打开崩溃工具屏幕,移除,移除,沿用建议,CTRL + U,已移除,移除,crashutils.openscreen,,,,,,
+301,Crash Utilities,复制容器类,移除,移除,沿用建议,未绑定,已移除,移除,crashutils.copycontainer,,,,,,
+302,Crash Utilities,显示槽位索引工具提示,移除,移除,沿用建议,未绑定,已移除,移除,crashutils.slottooltips,,,,,,
+303,Extra Holo Page,打开全息球gui,保留,保留,沿用建议,未绑定,未绑定,保留,ehp.open_holo_gui,key.keyboard.unknown,key.keyboard.h,NONE,NONE,05 · 信息,[Extra Holo Page] 打开全息球gui
+304,Extra Holo Page,显示材料属性tooltip,保留,保留,沿用建议,左Ctrl,左Ctrl,保留,ehp.show_material_tooltip,key.keyboard.left.control,key.keyboard.left.control,NONE,NONE,05 · 信息,[Extra Holo Page] 显示材料属性tooltip
+305,Extra Holo Page,翻到下一页元素,保留,保留,沿用建议,右方向键,右方向键,保留,ehp.next_elements_page,key.keyboard.right,key.keyboard.right,NONE,NONE,05 · 信息,[Extra Holo Page] 翻到下一页元素
+306,Extra Holo Page,翻到上一页元素,保留,保留,沿用建议,左方向键,左方向键,保留,ehp.previous_elements_page,key.keyboard.left,key.keyboard.left,NONE,NONE,05 · 信息,[Extra Holo Page] 翻到上一页元素
+307,Artifacts,激活氦气火烈鸟,保留,保留,沿用建议,未绑定,未绑定,保留,artifacts.key.helium_flamingo.activate,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[遗物] 激活氦气火烈鸟
+308,Artifacts,开启夜视仪,保留,保留,沿用建议,未绑定,未绑定,保留,artifacts.key.night_vision_goggles.toggle,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[遗物] 开启夜视仪
+309,Artifacts,开启强力磁铁,保留,保留,沿用建议,未绑定,未绑定,保留,artifacts.key.universal_attractor.toggle,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[遗物] 开启强力磁铁
+310,FTB 连锁采集,连锁采集,保留,保留,沿用建议,`,`,保留,key.ftbultimine,key.keyboard.grave.accent,key.keyboard.grave.accent,NONE,NONE,10 · 其他,[FTB Ultimine] 连锁采集
+311,FindMe,在附近的储存空间里搜寻物品,保留,保留,沿用建议,Y,Y,保留,key.findme.search,key.keyboard.y,key.keyboard.y,NONE,NONE,06 · 背包与存储,[FindMe] 在附近的储存空间里搜寻物品
+312,FindMe,从附近容器中提取 1 个物品,保留,未绑定,指定编号,小键盘 0,未绑定,保留,key.findme.pull_one,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[FindMe] 从附近容器中提取 1 个物品
+313,FindMe,从附近容器中提取 1 组物品,保留,未绑定,指定编号,小键盘 1,未绑定,保留,key.findme.pull_stack,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[FindMe] 从附近容器中提取 1 组物品
+314,FTB Teams,打开队伍GUI,保留,保留,沿用建议,未绑定,未绑定,保留,key.ftbteams.open_gui,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[FTB 队伍] 打开队伍GUI
+315,FTB Chunks,打开FTB区块地图,未绑定,移除,指定编号,未绑定,已移除,移除,key.ftbchunks.map,,,,,,
+316,FTB Chunks,切换小地图,未绑定,移除,指定编号,未绑定,已移除,移除,key.ftbchunks.toggle_minimap,,,,,,
+317,FTB Chunks,打开领地管理,保留,保留,沿用建议,未绑定,未绑定,保留,key.ftbchunks.claim_manager,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,07 · 地图与领地,[FTB 领地] 打开领地管理
+318,FTB Chunks,FTB区块放大,未绑定,移除,指定编号,=,已移除,移除,key.ftbchunks.minimap.zoomIn,,,,,,
+319,FTB Chunks,FTB区块缩小,未绑定,移除,指定编号,-,已移除,移除,key.ftbchunks.minimap.zoomOut,,,,,,
+320,FTB Chunks,快速添加路径点,未绑定,移除,指定编号,未绑定,已移除,移除,key.ftbchunks.add_waypoint,,,,,,
+321,FTB Chunks,路径点管理,未绑定,移除,指定编号,未绑定,已移除,移除,key.ftbchunks.waypoint_manager,,,,,,
+322,FTB 任务,打开任务,保留,保留,沿用建议,未绑定,未绑定,保留,key.ftbquests.quests,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[FTB 任务] 打开任务
+323,黄蜂领域,巨蜂向上飞,保留,保留,沿用建议,空格,空格,保留,key.the_bumblezone.beehemoth_up,key.keyboard.space,key.keyboard.space,NONE,NONE,04 · 特殊战斗,[黄蜂领域] 巨蜂向上飞
+324,黄蜂领域,巨蜂向下飞,保留,保留,沿用建议,Caps Lock,Caps Lock,保留,key.the_bumblezone.beehemoth_down,key.keyboard.caps.lock,key.keyboard.caps.lock,NONE,NONE,04 · 特殊战斗,[黄蜂领域] 巨蜂向下飞
+325,In Control!,调试生物生成,移除,移除,沿用建议,未绑定,已移除,移除,key.incontrol.debug_mob,,,,,,
+326,UIQuest,打开任务UI/关闭HUD弹窗,保留,未绑定,指定编号,J,未绑定,保留,key.uiquest.open,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[UIQuest] 打开任务UI/关闭HUD弹窗
+327,UIQuest,HUD任务操作,保留,保留,沿用建议,未绑定,未绑定,保留,key.uiquest.quest_actions,key.keyboard.unknown,key.keyboard.k,NONE,NONE,05 · 信息,[UIQuest] HUD任务操作
+328,Configured,打开模组列表,未绑定,移除,指定编号,未绑定,已移除,移除,key.configured.open_mod_list,,,,,,
+329,McJtyLib,打开手册,保留,移除,指定编号,F1,已移除,移除,key.openManual,,,,,,
+330,GuideME,打开物品指南,保留,保留,沿用建议,G,G,保留,key.guideme.guide,key.keyboard.g,key.keyboard.g,NONE,NONE,05 · 信息,[GuideME] 打开物品指南
+331,龙之研究,放置物品,保留,保留,沿用建议,P,P,保留,key.draconicevolution.place_item,key.keyboard.p,key.keyboard.p,NONE,NONE,10 · 其他,[龙之研究] 放置物品
+332,龙之研究,工具配置,保留,未绑定,指定编号,小键盘 3,未绑定,保留,key.draconicevolution.tool_config,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[龙之研究] 工具配置
+333,龙之研究,工具模块,保留,保留,沿用建议,SHIFT + C,SHIFT + C,保留,key.draconicevolution.tool_modules,key.keyboard.c,key.keyboard.c,SHIFT,SHIFT,04 · 特殊战斗,[龙之研究] 工具模块
+334,龙之研究,开关飞行,保留,保留,沿用建议,未绑定,未绑定,保留,key.draconicevolution.toggle_flight,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[龙之研究] 开关飞行
+335,龙之研究,开关物品传送符咒,保留,保留,沿用建议,未绑定,未绑定,保留,key.draconicevolution.toggle_magnet,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[龙之研究] 开关物品传送符咒
+336,龙之研究,高级传送符咒：传送,保留,保留,沿用建议,未绑定,未绑定,保留,key.draconicevolution.dislocator_teleport,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[龙之研究] 高级传送符咒：传送
+337,龙之研究,高级传送符咒：闪现,保留,保留,沿用建议,未绑定,未绑定,保留,key.draconicevolution.dislocator_blink,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[龙之研究] 高级传送符咒：闪现
+338,龙之研究,打开高级传送符咒GUI,保留,保留,沿用建议,未绑定,未绑定,保留,key.draconicevolution.dislocator_gui,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[龙之研究] 打开高级传送符咒GUI
+339,龙之研究,高级传送符咒：选择上一个,保留,保留,沿用建议,未绑定,未绑定,保留,key.draconicevolution.dislocator_up,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[龙之研究] 高级传送符咒：选择上一个
+340,龙之研究,高级传送符咒：选择下一个,保留,保留,沿用建议,未绑定,未绑定,保留,key.draconicevolution.dislocator_down,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,04 · 特殊战斗,[龙之研究] 高级传送符咒：选择下一个
+341,Jade,打开配置,保留,保留,沿用建议,小键盘 0,小键盘 0,保留,key.jade.config,key.keyboard.keypad.0,key.keyboard.keypad.0,NONE,NONE,05 · 信息,[Jade] 打开配置
+342,Jade,显示叠加层,保留,未绑定,指定编号,小键盘 1,未绑定,保留,key.jade.show_overlay,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[Jade] 显示叠加层
+343,Jade,切换流体,保留,未绑定,指定编号,小键盘 2,未绑定,保留,key.jade.toggle_liquid,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[Jade] 切换流体
+344,Jade,显示配方,保留,保留,沿用建议,小键盘 3,小键盘 3,保留,key.jade.show_recipes,key.keyboard.keypad.3,key.keyboard.keypad.3,NONE,NONE,05 · 信息,[Jade] 显示配方
+345,Jade,显示用途,保留,保留,沿用建议,小键盘 4,小键盘 4,保留,key.jade.show_uses,key.keyboard.keypad.4,key.keyboard.keypad.4,NONE,NONE,05 · 信息,[Jade] 显示用途
+346,Jade,语音复述,保留,未绑定,指定编号,未绑定,未绑定,保留,key.jade.narrate,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,05 · 信息,[Jade] 语音复述
+347,Jade,显示细节,保留,保留,沿用建议,左Shift,左Shift,保留,key.jade.show_details,key.keyboard.left.shift,key.keyboard.left.shift,NONE,NONE,05 · 信息,[Jade] 显示细节
+348,AE2,打开便携物品元件,保留,保留,沿用建议,未绑定,未绑定,保留,key.ae2.portable_item_cell,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[AE2] 打开便携物品元件
+349,AE2,打开便携流体元件,保留,保留,沿用建议,未绑定,未绑定,保留,key.ae2.portable_fluid_cell,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[AE2] 打开便携流体元件
+350,AE2,打开无线终端,保留,保留,沿用建议,未绑定,未绑定,保留,key.ae2.wireless_terminal,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[AE2] 打开无线终端
+351,Quark,自动行走,保留,保留,沿用建议,未绑定,未绑定,保留,quark.keybind.autorun,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,01 · 基础,[Quark] 自动行走
+352,Quark,返回,保留,保留,沿用建议,鼠标按键4,鼠标按键4,保留,quark.keybind.back,key.mouse.4,key.mouse.4,NONE,NONE,10 · 其他,[Quark] 返回
+353,Quark,相机模式,保留,保留,沿用建议,F12,F12,保留,quark.keybind.camera_mode,key.keyboard.f12,key.keyboard.f12,NONE,NONE,08 · 视角与动作,[Quark] 相机模式
+354,Quark,存入物品,保留,保留,沿用建议,未绑定,未绑定,保留,quark.keybind.transfer_insert,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[Quark] 存入物品
+355,Quark,取出物品,保留,保留,沿用建议,未绑定,未绑定,保留,quark.keybind.transfer_extract,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[Quark] 取出物品
+356,Quark,Shift锁定,保留,保留,沿用建议,未绑定,未绑定,保留,quark.keybind.shift_lock,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[Quark] Shift锁定
+357,Quark,否,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.no,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 否
+358,Quark,是,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.yes,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 是
+359,Quark,挥手,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.wave,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 挥手
+360,Quark,敬礼,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.salute,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 敬礼
+361,Quark,欢呼,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.cheer,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 欢呼
+362,Quark,鼓掌,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.clap,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 鼓掌
+363,Quark,思考,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.think,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 思考
+364,Quark,向前指,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.point,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 向前指
+365,Quark,耸肩,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.shrug,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 耸肩
+366,Quark,甩头,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.headbang,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 甩头
+367,Quark,哭泣,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.weep,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 哭泣
+368,Quark,捂脸,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.emote.facepalm,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 捂脸
+369,Quark,跳舞（Patreon）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.keybind.patreon_emote.dance,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 跳舞（Patreon）
+370,Quark,T型姿势（Patreon）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.keybind.patreon_emote.tpose,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] T型姿势（Patreon）
+371,Quark,嘻哈超人手势（Patreon）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.keybind.patreon_emote.dab,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 嘻哈超人手势（Patreon）
+372,Quark,冲天姿势（Patreon）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.keybind.patreon_emote.jet,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 冲天姿势（Patreon）
+373,Quark,驱魔人姿势（Patreon）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.keybind.patreon_emote.exorcist,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 驱魔人姿势（Patreon）
+374,Quark,模仿僵尸（Patreon）,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,quark.keybind.patreon_emote.zombie,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,08 · 视角与动作,[Quark] 模仿僵尸（Patreon）
+375,Quark,快捷栏交换,移除,移除,沿用建议,未绑定,已移除,移除,quark.keybind.change_hotbar,,,,,,
+376,Quark,整理玩家物品栏,保留,保留,沿用建议,未绑定,未绑定,保留,quark.keybind.sort_player,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[Quark] 整理玩家物品栏
+377,Quark,整理容器物品栏,保留,保留,沿用建议,未绑定,未绑定,保留,quark.keybind.sort_container,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,06 · 背包与存储,[Quark] 整理容器物品栏
+378,Quark,旋转锁定,保留,未绑定,指定编号,未绑定,未绑定,保留,quark.keybind.lock_rotation,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,10 · 其他,[Quark] 旋转锁定
+379,Quark,复述朗读,保留,移除,指定编号,未绑定,已移除,移除,quark.keybind.narrator_readout,,,,,,
+380,Quark,复述完整朗读,保留,移除,指定编号,未绑定,已移除,移除,quark.keybind.narrator_full_readout,,,,,,
+381,Quark,变种选择器,移除,移除,沿用建议,未绑定,已移除,移除,quark.keybind.variant_selector,,,,,,
+382,SkyGUIs,打开主屏幕,移除,移除,沿用建议,未绑定,已移除,移除,skyguis.key.all_teams_screen,,,,,,
+383,Observable,显示性能分析器屏幕,未绑定,未绑定,沿用建议,小键盘 6,未绑定,保留,key.observable.profile,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,09 · 调试,[Observable] 显示性能分析器屏幕
+384,气动工艺,太空防火,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.space_fire_proof,,,,,,
+385,气动工艺,摔落保护,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.fall_protection,,,,,,
+386,气动工艺,太空呼吸,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.space_breathing,,,,,,
+387,气动工艺,悬浮,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.jet_boots.module.hover,,,,,,
+388,气动工艺,空调,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.air_conditioning,,,,,,
+389,气动工艺,践踏,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.stomp,,,,,,
+390,气动工艺,酸雨防护,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.acid_rain_proof,,,,,,
+391,气动工艺,飞行稳定,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.jet_boots.module.flight_stabilizers,,,,,,
+392,气动工艺,方块追踪器,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.block_tracker,,,,,,
+393,气动工艺,跳跃提升,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.jump_boost,,,,,,
+394,气动工艺,自动充气,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.charging,,,,,,
+395,气动工艺,坐标追踪,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.coordinate_tracker,,,,,,
+396,气动工艺,步行辅助,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.step_assist,,,,,,
+397,气动工艺,实体追踪器,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.entity_tracker,,,,,,
+398,气动工艺,疾跑速度,未绑定,未绑定,沿用建议,未绑定,未绑定,保留,pneumaticcraft.armor.upgrade.run_speed,key.keyboard.unknown,key.keyboard.unknown,NONE,NONE,03 · 防具,[气动工艺] 疾跑速度
+399,气动工艺,刷怪笼,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.block_tracker.module.spawner,,,,,,
+400,气动工艺,末影面罩,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.ender_visor,,,,,,
+401,气动工艺,夜视,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.night_vision,,,,,,
+402,气动工艺,触及范围提升,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.reach_distance,,,,,,
+403,气动工艺,磁铁,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.magnet,,,,,,
+404,气动工艺,喷气靴,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.jet_boots,,,,,,
+405,气动工艺,FE能量方块,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.block_tracker.module.energy,,,,,,
+406,气动工艺,流体储罐,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.block_tracker.module.fluids,,,,,,
+407,气动工艺,物品容器,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.block_tracker.module.inventories,,,,,,
+408,气动工艺,核心组件,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.core_components,,,,,,
+409,气动工艺,物品查找,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.search,,,,,,
+410,气动工艺,鞘翅,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.elytra,,,,,,
+411,气动工艺,重力标准化,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.gravity_normalizing,,,,,,
+412,气动工艺,杂项方块,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.block_tracker.module.misc,,,,,,
+413,气动工艺,智能悬浮,保留,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.jet_boots.module.smart_hover,,,,,,
+414,气动工艺,可被侵入的方块,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.block_tracker.module.hackables,,,,,,
+415,气动工艺,水肺,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.scuba,,,,,,
+416,气动工艺,末地传送门框架,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.block_tracker.module.end_portal,,,,,,
+417,气动工艺,建筑模式,未绑定,移除,指定编号,未绑定,已移除,移除,pneumaticcraft.armor.upgrade.jet_boots.module.builder_mode,,,,,,

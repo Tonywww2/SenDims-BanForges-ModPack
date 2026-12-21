@@ -32,6 +32,9 @@ def prepare(entries, manifest, libs, cache, tool, mods, profile, offline, refres
         installer_profile = json.loads(jar.read("install_profile.json"))
         if installer_profile.get("version") != f"{mc}-forge-{forge}":
             raise ValueError(f"Forge 安装器版本错误 {installer}")
+        # Forge checks both lists in order, including repeated coordinates.
+        libraries = len(installer_profile["libraries"]) + len(json.loads(jar.read("version.json"))["libraries"])
+        processors = sum("server" in p.get("sides", ["server"]) for p in installer_profile["processors"])
     sha = hashlib.sha256(installer.read_bytes()).hexdigest()
     url = f"https://maven.minecraftforge.net/net/minecraftforge/forge/{version}/{name}"
     manifest["curseforge"] = dict(installer_sha256=sha, installer_url=url)
@@ -40,12 +43,13 @@ def prepare(entries, manifest, libs, cache, tool, mods, profile, offline, refres
     lock_sha = cf_mods.sha(dict(result)["server-pack/mods.lock"])
     result.extend(("mods/" + p.name, p) for p, info in mods if info["mode"] == "bundled")
     result.extend(clean_overrides(entries))
-    for filename in ("start.bat", "start.sh", "README-Server.txt", "user_jvm_args.txt", "InstallMods.java"):
+    for filename in ("start.bat", "start.sh", "README-Server.txt", "user_jvm_args.txt", "InstallMods.java", "StartupProgress.java"):
         data = (tool / filename).read_text(encoding="utf-8")
         data = data.replace("@VERSION@", version).replace("@SHA256@", sha).replace("@URL@", url)
         data = data.replace("@PW_URL@", cf_mods.INSTALL_URL).replace("@PW_SHA@", cf_mods.INSTALL_SHA)
         data = data.replace("@PW_MAIN@", cf_mods.INSTALL_MAIN)
         data = data.replace("@LOCK_SHA@", lock_sha)
+        data = data.replace("@LIBRARIES@", str(libraries)).replace("@PROCESSORS@", str(processors))
         data = data.replace("@STATUS@", "PREVIEW / 待处理，勿发布" if manifest["curseforge"]["counts"]["pending"] else "Server Pack")
         if filename == "README-Server.txt" and manifest.get("release"):
             data = "SDBF " + manifest["release"] + "\n" + data
@@ -59,7 +63,7 @@ def verify(archive, manifest):
     with zipfile.ZipFile(archive) as z:
         names = set(z.namelist())
         required = {"start.bat", "start.sh", "user_jvm_args.txt", "server.properties",
-                    "README-Server.txt", "config/dlc_manager/order.dc"}
+                    "README-Server.txt", "InstallMods.java", "StartupProgress.java", "config/dlc_manager/order.dc"}
         if missing := required - names:
             raise ValueError(f"附件缺少 {missing}")
         for folder in ("mods/", "config/", "kubejs/"):
@@ -85,7 +89,7 @@ def verify(archive, manifest):
         for n in names:
             key = n.casefold()
             if (key.startswith(("libraries/", "overrides/", "world/", "saves/", "backups/", "logs/",
-                                "config/offlinepass/", "kubejs/probe/", "hotai/com/elfmcys/yesstevemodel/"))
+                                "config/offlinepass/", "kubejs/probe/", "hotai/"))
                     or key in ("manifest.json", "ops.json", "whitelist.json", "usercache.json", "eula.txt")
                     or re.search(r"(/|^)(yes_steve_model|yesstevemodel|ysm)([/._-]|$)|dlc3[-_]", key)
                     or not Path(n).parts or ".." in Path(n).parts or "\\" in n or ":" in n or n.startswith("/")):
@@ -96,11 +100,10 @@ def verify(archive, manifest):
             raise ValueError("请勿在发布版设置固定 IP 或 RCON 密码")
         for script in ("start.sh", "start.bat"):
             data = z.read(script)
-            if not all(manifest["curseforge"][field].encode() in data for field in ("installer_sha256", "installer_url")):
-                raise ValueError(f"启动脚本未锁定 Forge 安装器 {script}")
-            if b"InstallMods.java" not in data:
-                raise ValueError(f"未调用模组安装器 {script}")
-        pins = (cf_mods.INSTALL_URL, cf_mods.INSTALL_SHA, cf_mods.INSTALL_MAIN, cf_mods.sha(z.read("server-pack/mods.lock")))
+            if b"InstallMods.java" not in data or b"StartupProgress.java" not in data:
+                raise ValueError(f"未调用服务端安装器或启动进度提示 {script}")
+        pins = (cf_mods.INSTALL_URL, cf_mods.INSTALL_SHA, cf_mods.INSTALL_MAIN, cf_mods.sha(z.read("server-pack/mods.lock")),
+                manifest["curseforge"]["installer_url"], manifest["curseforge"]["installer_sha256"])
         if not all(s.encode() in z.read("InstallMods.java") for s in pins):
-            raise ValueError("未锁定 packwiz 安装器或模组清单")
+            raise ValueError("未锁定 Forge、packwiz 安装器或模组清单")
     print("CurseForge Server Pack 目录和发布规则检查通过", flush=True)

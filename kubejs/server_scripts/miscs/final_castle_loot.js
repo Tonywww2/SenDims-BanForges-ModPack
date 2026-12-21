@@ -30,7 +30,7 @@ LootJS.modifiers(event => {
     event.addLootTableModifier(FINAL_CASTLE_DEATH_TABLES)
         .anyStructure(['twilightforest:final_castle'], false)
         .killedByPlayer()
-        // 普通城堡怪：城堡残响 35%（抢夺每级 +5%），随机颜色碎片 5%
+        // 普通城堡怪：城堡残响 35%（抢夺每级 +5%），随机颜色碎片 9%
         .pool(p => {
             p.entityPredicate(entity => !finalCastleIsLeader(entity));
             p.randomChanceWithLooting(0.35, 0.05);
@@ -38,7 +38,7 @@ LootJS.modifiers(event => {
         })
         .pool(p => {
             p.entityPredicate(entity => !finalCastleIsLeader(entity));
-            p.randomChance(0.05);
+            p.randomChance(0.09);
             p.addWeightedLoot(FINAL_CASTLE_SHARDS);
         })
         // Leader（神化首领、钥匙守卫）：城堡残响 3～5
@@ -46,10 +46,10 @@ LootJS.modifiers(event => {
             p.entityPredicate(entity => finalCastleIsLeader(entity));
             p.addLoot(LootEntry.of('kubejs:castle_echo').limitCount([3, 5]));
         })
-        // 神化首领 50% 掉随机颜色碎片；钥匙守卫不掉碎片（钥匙箱已给），改给 1 个耀魂
+        // 神化首领 90% 掉随机颜色碎片；钥匙守卫不掉碎片（钥匙箱已给），改给 1 个耀魂
         .pool(p => {
             p.entityPredicate(entity => finalCastleIsLeader(entity) && !finalCastleIsGuard(entity));
-            p.randomChance(0.5);
+            p.randomChance(0.90);
             p.addWeightedLoot(FINAL_CASTLE_SHARDS);
         })
         .pool(p => {

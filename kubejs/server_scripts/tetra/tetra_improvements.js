@@ -3,48 +3,49 @@ let someArgs = {
     texturePath: "slashbladetetra:textures/gui/texture.png"
 }
 
-let ImprovementBuilder = function (scrollKey) {
-    this.key = scrollKey;
-    this.attributes = null;
-    this.effects = null;
-    this.improvementName = scrollKey;
-    this.isHone = false;
-    this.textureX = 16;
-    this.textureY = 0;
-    this.textureLocation = someArgs.texturePath;
-    this.antiImprovement = [];
-    this.requiredTools = null;
-    this.experienceCost = null;
-    this.material = null;
-    this.group = null;
-    this.build = (event) => {
-        this.buildImprovement(event);
-        this.buildSchematics(event);
+let improvement = scrollKey => {
+    let builder = {};
+    builder.key = scrollKey;
+    builder.attributes = null;
+    builder.effects = null;
+    builder.improvementName = scrollKey;
+    builder.isHone = false;
+    builder.textureX = 16;
+    builder.textureY = 0;
+    builder.textureLocation = someArgs.texturePath;
+    builder.antiImprovement = [];
+    builder.requiredTools = null;
+    builder.experienceCost = null;
+    builder.material = null;
+    builder.group = null;
+    builder.build = (event) => {
+        builder.buildImprovement(event);
+        builder.buildSchematics(event);
     }
-    this.buildImprovement = (event) => {
+    builder.buildImprovement = (event) => {
         let result = {
-            "key": this.improvementName,
+            "key": builder.improvementName,
             "level": 0
         }
-        if (this.group != null) {
-            result.group = this.group;
+        if (builder.group != null) {
+            result.group = builder.group;
         }
-        if (this.effects != null) {
-            result.effects = this.effects;
+        if (builder.effects != null) {
+            result.effects = builder.effects;
         }
-        if (this.attributes != null) {
-            result.attributes = this.attributes;
+        if (builder.attributes != null) {
+            result.attributes = builder.attributes;
         }
-        event.addJson(`tetra:improvements/${someArgs.path}/${this.key.replace(":", "_")}.json`, [result])
+        event.addJson(`tetra:improvements/${someArgs.path}/${builder.key.replace(":", "_")}.json`, [result])
     }
-    this.buildSchematics = (event) => {
+    builder.buildSchematics = (event) => {
         let requirements = []
         requirements.push({
             "type": "tetra:locked",
-            "key": this.key
+            "key": builder.key
         });
-        this.antiImprovement.push(this.improvementName);
-        this.antiImprovement.forEach((improvement) => {
+        builder.antiImprovement.push(builder.improvementName);
+        builder.antiImprovement.forEach((improvement) => {
             requirements.push(
                 {
                     "type": "tetra:not",
@@ -59,13 +60,13 @@ let ImprovementBuilder = function (scrollKey) {
             "slots": [
                 someArgs.path
             ],
-            "hone": this.isHone,
+            "hone": builder.isHone,
             "rarity": "hone",
             "displayType": "major",
             "glyph": {
-                "textureX": this.textureX,
-                "textureY": this.textureY,
-                "textureLocation": this.textureLocation
+                "textureX": builder.textureX,
+                "textureY": builder.textureY,
+                "textureLocation": builder.textureLocation
             },
             "requirement": {
                 "type": "tetra:and",
@@ -74,108 +75,109 @@ let ImprovementBuilder = function (scrollKey) {
         }
         let outcome = {};
         outcome.improvements = {}
-        outcome.improvements[this.improvementName] = 0;
-        if (this.material != null) {
-            outcome.material = this.material;
+        outcome.improvements[builder.improvementName] = 0;
+        if (builder.material != null) {
+            outcome.material = builder.material;
             result.materialSlotCount = 1;
         }
-        if (this.requiredTools != null) {
-            outcome.requiredTools = this.requiredTools;
+        if (builder.requiredTools != null) {
+            outcome.requiredTools = builder.requiredTools;
         }
-        if (this.experienceCost != null) {
-            outcome.experienceCost = this.experienceCost;
+        if (builder.experienceCost != null) {
+            outcome.experienceCost = builder.experienceCost;
         }
         result.outcomes = [outcome]
         // Client.tell(outcome)
-        event.addJson(`tetra:schematics/${someArgs.path}/${this.key.replace(":", "_")}.json`, result)
+        event.addJson(`tetra:schematics/${someArgs.path}/${builder.key.replace(":", "_")}.json`, result)
     }
-    this.addAttribute = (attributeName, prefix, value) => {
-        if (this.attributes == null) {
-            this.attributes = {};
+    builder.addAttribute = (attributeName, prefix, value) => {
+        if (builder.attributes == null) {
+            builder.attributes = {};
         }
         attributeName = prefix + attributeName;
-        this.attributes[attributeName] = value;
-        return this;
+        builder.attributes[attributeName] = value;
+        return builder;
     }
-    this.addAntiImprovement = (antiImprovement) => {
-        if (this.antiImprovement == null) {
-            this.antiImprovement = [];
+    builder.addAntiImprovement = (antiImprovement) => {
+        if (builder.antiImprovement == null) {
+            builder.antiImprovement = [];
         }
-        this.antiImprovement.push(antiImprovement);
-        return this;
+        builder.antiImprovement.push(antiImprovement);
+        return builder;
     }
-    this.addGroup = (group) => {
-        this.group = group;
-        return this;
+    builder.addGroup = (group) => {
+        builder.group = group;
+        return builder;
     }
-    this.setHone = () => {
-        this.isHone = true;
-        return this;
+    builder.setHone = () => {
+        builder.isHone = true;
+        return builder;
     }
-    this.setGlyph = (location, x, y) => {
-        this.textureLocation = location;
-        this.textureX = x;
-        this.textureY = y;
-        return this;
+    builder.setGlyph = (location, x, y) => {
+        builder.textureLocation = location;
+        builder.textureX = x;
+        builder.textureY = y;
+        return builder;
     }
-    this.addRequireTool = (tool, level, efficiency) => {
-        if (this.requiredTools != null) {
-            this.requiredTools = {};
-        }
-        if (efficiency != null) {
-            this.requiredTools[tool] = [level, efficiency];
-        } else {
-            this.requiredTools[tool] = level;
-        }
-        return this;
-    }
-    this.addEffect = (effect, level, efficiency) => {
-        if (this.effects == null) {
-            this.effects = {};
+    builder.addRequireTool = (tool, level, efficiency) => {
+        if (builder.requiredTools != null) {
+            builder.requiredTools = {};
         }
         if (efficiency != null) {
-            this.effects[effect] = [level, efficiency];
+            builder.requiredTools[tool] = [level, efficiency];
         } else {
-            this.effects[effect] = level;
+            builder.requiredTools[tool] = level;
         }
-        return this;
+        return builder;
     }
-    this.setImprovementName = (improvementName) => {
-        this.improvementName = improvementName;
-        return this;
+    builder.addEffect = (effect, level, efficiency) => {
+        if (builder.effects == null) {
+            builder.effects = {};
+        }
+        if (efficiency != null) {
+            builder.effects[effect] = [level, efficiency];
+        } else {
+            builder.effects[effect] = level;
+        }
+        return builder;
     }
-    this.setExperienceCost = (experienceCost) => {
-        this.experienceCost = experienceCost;
-        return this;
+    builder.setImprovementName = (improvementName) => {
+        builder.improvementName = improvementName;
+        return builder;
     }
-    this.setMaterial = (item, count) => {
-        this.material = {
+    builder.setExperienceCost = (experienceCost) => {
+        builder.experienceCost = experienceCost;
+        return builder;
+    }
+    builder.setMaterial = (item, count) => {
+        builder.material = {
             "items": [item],
             "count": count
         }
-        return this;
+        return builder;
     }
-    this.setMaterialList = (items, count) => {
-        this.material = {
+    builder.setMaterialList = (items, count) => {
+        builder.material = {
             "items": items,
             "count": count
         }
-        return this;
+        return builder;
     }
-    this.setMaterialTag = (tag, count) => {
+    builder.setMaterialTag = (tag, count) => {
         if (tag.startsWith("#")) {
             tag = tag.substring(1);
         }
-        this.material = {
+        builder.material = {
             "tag": tag,
             "count": count
         }
-        return this;
+        return builder;
     }
-}
+    return builder;
+};
 
 ServerEvents.highPriorityData(event => {
-    new ImprovementBuilder("tetra:warforge/axe")
+    improvement("tetra:warforge/axe")
         .addGroup("slashblade_warforge")
         .addAttribute("minecraft:generic.max_health", "**", -0.2)
         .addAttribute("minecraft:generic.attack_damage", "**", 0.25)
@@ -184,7 +186,7 @@ ServerEvents.highPriorityData(event => {
         .setExperienceCost(20)
         .build(event)
 
-    new ImprovementBuilder("tetra:warforge/hammer")
+    improvement("tetra:warforge/hammer")
         .addGroup("slashblade_warforge")
         .addAttribute("minecraft:generic.attack_damage", "**", -0.1)
         .addAttribute("attributeslib:crit_chance", "", 0.1)
@@ -192,7 +194,7 @@ ServerEvents.highPriorityData(event => {
         .setExperienceCost(10)
         .build(event)
 
-    new ImprovementBuilder("tetra:warforge/pickaxe")
+    improvement("tetra:warforge/pickaxe")
         .addGroup("slashblade_warforge")
         .addAttribute("minecraft:generic.knockback_resistance", "", 0.05)
         .addAttribute("minecraft:generic.armor", "**", 0.1)
@@ -201,7 +203,7 @@ ServerEvents.highPriorityData(event => {
         .setExperienceCost(10)
         .build(event)
 
-    new ImprovementBuilder("tetra:warforge/butt")
+    improvement("tetra:warforge/butt")
         .addGroup("slashblade_warforge")
         .addAttribute("minecraft:generic.knockback_resistance", "", 0.25)
         .addAttribute("attributeslib:crit_damage", "", 0.05)
@@ -210,7 +212,7 @@ ServerEvents.highPriorityData(event => {
         .setExperienceCost(10)
         .build(event)
 
-    new ImprovementBuilder("tetra:warforge/claw")
+    improvement("tetra:warforge/claw")
         .addGroup("slashblade_warforge")
         .addAttribute("attributeslib:fire_damage", "**", 0.2)
         .addAttribute("attributeslib:cold_damage", "**", 0.2)
@@ -218,7 +220,7 @@ ServerEvents.highPriorityData(event => {
         .setExperienceCost(20)
         .build(event)
 
-    new ImprovementBuilder("tetra:warforge/hoe")
+    improvement("tetra:warforge/hoe")
         .addGroup("slashblade_warforge")
         .addAttribute("attributeslib:cold_damage", "**", 1.0)
         .addAttribute("minecraft:generic.attack_damage", "**", -0.75)
@@ -226,7 +228,7 @@ ServerEvents.highPriorityData(event => {
         .setExperienceCost(20)
         .build(event)
 
-    new ImprovementBuilder("tetra:warforge/sickle")
+    improvement("tetra:warforge/sickle")
         .addGroup("slashblade_warforge")
         .addAttribute("attributeslib:fire_damage", "**", 1.0)
         .addAttribute("minecraft:generic.attack_damage", "**", -0.75)
@@ -234,7 +236,7 @@ ServerEvents.highPriorityData(event => {
         .setExperienceCost(20)
         .build(event)
 
-    new ImprovementBuilder("tetra:sword/sturdy_guard")
+    improvement("tetra:sword/sturdy_guard")
         .addGroup("slashblade_warforge")
         .addAttribute("slashblade_sendims:knockback_dealt", "**", -0.8)
         .addAttribute("slashblade_sendims:magic_resistance", "", 5)
@@ -242,14 +244,14 @@ ServerEvents.highPriorityData(event => {
         .setExperienceCost(20)
         .build(event)
 
-    new ImprovementBuilder("tetra:sword/howling")
+    improvement("tetra:sword/howling")
         .addGroup("slashblade_warforge")
         .addAttribute("attributeslib:armor_shred", "", 0.05)
         .setMaterial('slashblade:proudsoul_tiny', 16)
         .setExperienceCost(20)
         .build(event)
 
-    new ImprovementBuilder("tetra:sword/throwing_knife")
+    improvement("tetra:sword/throwing_knife")
         .addGroup("slashblade_warforge")
         .addAttribute("confluence_magic_lib:generic.magic_damage", "", 0.1)
         .addAttribute("minecraft:generic.attack_damage", "**", -0.05)

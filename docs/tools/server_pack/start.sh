@@ -3,25 +3,15 @@ set -eu
 cd "$(dirname "$0")"
 JAVA_BIN="${SDBF_JAVA:-${JAVA_HOME:+$JAVA_HOME/bin/}java}"
 DIR="libraries/net/minecraftforge/forge/@VERSION@"
-verify_file() {
-    if command -v sha256sum >/dev/null 2>&1; then
-        printf '%s  %s\n' "$1" "$2" | sha256sum -c - >/dev/null
-    else
-        printf '%s  %s\n' "$1" "$2" | shasum -a 256 -c - >/dev/null
-    fi
-}
-"$JAVA_BIN" -Dfile.encoding=UTF-8 InstallMods.java
+SETUP=unix
+[ "${1:-}" != "--mods-only" ] || SETUP=--mods-only
+echo "[SDBF 1/4] Checking the mod list and local files..."
+"$JAVA_BIN" -Dfile.encoding=UTF-8 InstallMods.java "$SETUP"
 [ "${1:-}" != "--mods-only" ] || exit 0
-INSTALLER="forge-@VERSION@-installer.jar"
-if [ ! -f "$DIR/unix_args.txt" ] || [ ! -f "$DIR/forge-@VERSION@-server.jar" ] || [ ! -f "$DIR/forge-@VERSION@-universal.jar" ]; then
-    echo "Installing Forge @VERSION@ with Java 21. Internet access is required."
-    if [ ! -f "$INSTALLER" ]; then
-        curl -fL --retry 3 --proto '=https' --proto-redir '=https' -o "$INSTALLER.part" '@URL@'
-        mv "$INSTALLER.part" "$INSTALLER"
-    fi
-    verify_file '@SHA256@' "$INSTALLER"
-    "$JAVA_BIN" -jar "$INSTALLER" --installServer .
-    test -f "$DIR/forge-@VERSION@-server.jar"
+if [ "${1:-}" = "--install-only" ]; then
+    echo "[SDBF] Installation complete. Server not started."
+    exit 0
 fi
-if [ "${1:-}" = "--install-only" ]; then exit 0; fi
+echo "[SDBF 4/4] Starting Minecraft. Wait for the server's Done message."
+"$JAVA_BIN" -Xmx64m -XX:+UseSerialGC -XX:TieredStopAtLevel=1 StartupProgress.java &
 exec "$JAVA_BIN" @user_jvm_args.txt "@$DIR/unix_args.txt" nogui "$@"
