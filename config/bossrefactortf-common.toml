@@ -119,7 +119,7 @@
 		damage_reduction_enabled = true
 		#Fraction of incoming damage prevented. 0.5 is 50% reduction.
 		#Range: 0.0 ~ 1.0
-		damage_reduction = 0.5
+		damage_reduction = 0.15
 		#Make the final Knight Phantom charge repeatedly after one windup.
 		multi_charge_enabled = true
 		#Number of consecutive charges used by the final Knight Phantom.
