@@ -228,7 +228,8 @@ ServerEvents.recipes(event => {
         "B": "slashblade:proudsoul_ingot",
         "E": m3scOrForsakenBronze,
         "D": SlashBladeIngredient.of(
-            SlashBladeRequestDefinition.newInstance().name("energyblade:hf_blade") // 前置：观世正宗
+            Item.of("energyblade:forge_energy_blade").item,
+            SlashBladeRequestDefinition.newInstance().name("energyblade:hf_blade")
                 .killCount(4000)         // 杀敌数 / Kill count
                 .proudSoul(15000)        // 荣耀魂 / ProudSoul
                 .refineCount(25)         // 锻造数 / Refine count

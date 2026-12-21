@@ -663,7 +663,7 @@ ServerEvents.recipes(event => {
             'type': 'last_smith:research',
             'blade': {
                 'type': 'slashblade:blade',
-                'item': 'slashblade:slashblade',
+                'item': 'energyblade:forge_energy_blade',
                 'request': {
                     'name': 'last_smith:bunshi',
                     'kill': 20000,

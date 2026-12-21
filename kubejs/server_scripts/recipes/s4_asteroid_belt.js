@@ -152,16 +152,18 @@ ServerEvents.recipes(event => {
                 .build()
         ),
         "E": SlashBladeIngredient.of(
+            Item.of("energyblade:forge_energy_blade").item,
             SlashBladeRequestDefinition.newInstance()
-                .name("slashblade:ssa_roze") // 前置刀剑：神威·无
+                .name("slashblade:ssa_roze")
                 .killCount(5000)                     // 要求：500 击杀
                 .proudSoul(50000)                    // 要求：5000 耀魂
                 .refineCount(50)                    // 要求：20 锻造
                 .build()
         ),
         "F": SlashBladeIngredient.of(
+            Item.of("energyblade:forge_energy_blade").item,
             SlashBladeRequestDefinition.newInstance()
-                .name("slashblade:dissociator") // 前置刀剑：神威·无
+                .name("slashblade:dissociator")
                 .killCount(7500)                     // 要求：500 击杀
                 .proudSoul(50000)                    // 要求：5000 耀魂
                 .refineCount(50)                    // 要求：20 锻造
@@ -271,6 +273,7 @@ ServerEvents.recipes(event => {
         "B": Ingredient.of(['nuclearcraft:active_enderium_heat_sink', 'elder_bosses:gate_fragment']),
         "C": Ingredient.of(['nuclearcraft:active_redstone_heat_sink', 'elder_bosses:great_rune_arc']),
         "D": SlashBladeIngredient.of(
+            Item.of("energyblade:forge_energy_blade").item,
             SlashBladeRequestDefinition.newInstance()
                 .name("slashblade_addon:hf_murasama")
                 .killCount(7500)

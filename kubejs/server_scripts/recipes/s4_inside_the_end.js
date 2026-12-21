@@ -215,6 +215,7 @@ ServerEvents.recipes(event => {
                 .build()
         ),
         "Z": SlashBladeIngredient.of(
+            Item.of("energyblade:forge_energy_blade").item,
             SlashBladeRequestDefinition.newInstance()
                 .name("slashblade:red_blade_raye")
                 .killCount(17500)                     // 要求：500 击杀 (Kill Count)

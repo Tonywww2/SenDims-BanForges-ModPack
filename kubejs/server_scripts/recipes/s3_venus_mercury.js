@@ -81,6 +81,7 @@ ServerEvents.recipes(event => {
         "C": ['ad_astra:venus_sand', "the_bumblezone:crystalline_flower"],
         "E": "minecraft:redstone_block",
         "D": SlashBladeIngredient.of(
+            Item.of("energyblade:forge_energy_blade").item,
             SlashBladeRequestDefinition.newInstance()
                 .name("slashblade_addon:wanderer_hf")
                 .killCount(1500)                  // 要求：1500 击杀 (Kill Count)
