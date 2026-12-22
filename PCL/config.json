@@ -1,3 +1,14 @@
 {
-  "InstanceMigratedJava": true
+  "InstanceMigratedJava": true,
+  "MinecraftInstallManifest": {
+    "SchemaVersion": 1,
+    "Components": {
+      "MinecraftVersion": "1.20.1",
+      "ModLoaderVersions": {
+        "Forge": "47.4.0"
+      }
+    },
+    "LastModifiedUtc": "2026-12-22T02:19:37.4172745Z",
+    "ManagedFiles": []
+  }
 }

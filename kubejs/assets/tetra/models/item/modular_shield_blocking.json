@@ -1,3 +1,25 @@
 {
-  "parent": "tetra:item/modular_shield"
+  "parent": "tetra:item/modular_shield",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [20, 120, 0],
+      "translation": [0.5, 0.0, 1.5],
+      "scale": [0.72, 0.72, 0.72]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [20, 120, 0],
+      "translation": [0.5, 0.0, 1.5],
+      "scale": [0.72, 0.72, 0.72]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -24, 14],
+      "translation": [-0.5, 1.2, 0.5],
+      "scale": [0.48, 0.48, 0.48]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, -24, 14],
+      "translation": [-0.5, 1.2, 0.5],
+      "scale": [0.48, 0.48, 0.48]
+    }
+  }
 }
