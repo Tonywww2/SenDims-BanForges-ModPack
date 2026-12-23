@@ -58,6 +58,10 @@
       "required": false
     },
     {
+      "id": "elder_bosses:mounted_trial",
+      "required": false
+    },
+    {
       "id": "confluence:the_destroyer",
       "required": false
     },

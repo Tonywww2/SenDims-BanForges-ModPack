@@ -4,6 +4,9 @@
 	enabled = true
 	#Start the Slash Art animation at once instead of waiting for the server.
 	predictSlashArts = true
+	#Show slashes and play their sounds together with the blade instead of one round trip later.
+	#Damage still comes from the server. A change counts from the next time you join.
+	predictSlashes = true
 
 [server]
 	#Use the key times clients report. Off: clients only get the improved click handling.

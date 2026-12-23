@@ -9,13 +9,13 @@ improvementOverviewRequirements = true
 enchantmentImprovements = true
 #Collapse holosphere material categories with more than eight entries behind an expand control.
 #Disable to always render every entry in a category.
-materialGroupFolding = true
+materialGroupFolding = false
 #Only one collapsed material category may be expanded at a time.
 #Disable to expand multiple categories simultaneously.
 materialSingleExpansion = true
 #Show tendency, axes and intrinsic counts in material item tooltips.
 #Disable to only show the material category and the holosphere shortcut hint.
-materialTooltipDetails = true
+materialTooltipDetails = false
 #Show the search field and material-axis sort buttons in the holosphere material browser.
 materialBrowserSearch = true
 #Show crafting materials, tool levels and experience cost when hovering schematics in the workbench list.

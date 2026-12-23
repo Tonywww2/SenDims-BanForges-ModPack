@@ -1,0 +1,43 @@
+# HPSlib 共享界面外观配置 / HPSlib shared UI appearance configuration
+# 修改保存后约 0.5 秒自动生效，无需重启游戏 / Changes apply automatically within ~0.5s without restarting
+#
+# 资源包作者可直接覆盖以下内置半透明九宫格贴图以适配深色或主题材质包：
+# Resource pack authors can directly override these built-in translucent nine-slice textures:
+#   assets/hpslib/textures/gui/panel_background.png (16x16, 2px border)
+#   assets/hpslib/textures/gui/slot_frame.png (18x18)
+#   assets/hpslib/textures/gui/scrollbar_track.png (14x14, 2px border)
+#   assets/hpslib/textures/gui/scrollbar_thumb.png (12x14, 2px border)
+
+# 面板背景模式：texture（可替换贴图，默认半透明自适应）、transparent（完全透明）、color（自定义 ARGB 颜色）
+# Panel background mode: texture (resource-pack replaceable, translucent by default), transparent, or color
+panel_background_mode=texture
+
+# 面板背景贴图：填资源包路径（namespace:path）或放在 config/hpslib/textures/ 下的本地 PNG 文件名
+# Panel background texture: resource location (namespace:path) or PNG filename inside config/hpslib/textures/
+panel_background_texture=hpslib:textures/gui/panel_background.png
+
+# color 模式下的面板填充与边框颜色（ARGB 十六进制，支持 #AARRGGBB 或 #RRGGBB）
+# Panel fill and border colors for color mode (ARGB hex: #AARRGGBB or #RRGGBB)
+panel_background_color=#1A000000
+panel_border_top_left_color=#4C000000
+panel_border_bottom_right_color=#44FFFFFF
+
+# 滚动条样式模式：auto（JEI 下优先使用 JEI 原生材质，无 JEI 时用可替换贴图）、texture（强制用贴图）、color（自定义颜色）
+# Scrollbar mode: auto (JEI native texture first, fallback to replaceable texture), texture, or color
+scrollbar_mode=auto
+
+# 滚动条轨道与滑块贴图（texture 模式或纯 EMI 无 JEI 回退时使用）
+# Scrollbar track & thumb textures (used in texture mode or EMI fallback without JEI)
+scrollbar_track_texture=hpslib:textures/gui/scrollbar_track.png
+scrollbar_thumb_texture=hpslib:textures/gui/scrollbar_thumb.png
+
+# color 模式下的滚动条轨道、滑块与滑块描边颜色（ARGB 十六进制）
+# Scrollbar colors for color mode (ARGB hex)
+scrollbar_track_color=#48000000
+scrollbar_thumb_color=#A0C0C0C0
+scrollbar_thumb_border_color=#88FFFFFF
+
+# 标题与分组小标题文字颜色（留空使用各模组默认色；深色材质包配合透明背景时可设为例如 #FFE5E5E5 / #FFBBBBBB）
+# Header and section text colors (leave empty for mod default; e.g. #FFE5E5E5 / #FFBBBBBB for dark packs)
+header_text_color=
+section_text_color=

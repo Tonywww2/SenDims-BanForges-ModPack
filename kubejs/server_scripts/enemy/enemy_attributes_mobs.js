@@ -545,6 +545,7 @@ let mobTypes = new Map([
     // ===== 深境四层。deeprealm_4th:fourth_layer，4_2 =====
     ["elder_bosses:promised_consort", bossType4],
     ["elder_bosses:promised_consort_clone", bossType4],
+    ["elder_bosses:mounted_trial", bossType3],
 
     // ===== 召唤出来的首领和怪：按召唤处的维度档 =====
     ["minecraft:wither", bossType2],

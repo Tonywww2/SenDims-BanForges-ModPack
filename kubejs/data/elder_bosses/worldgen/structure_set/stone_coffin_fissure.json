@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "elder_bosses:stone_coffin_fissure",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 16,
+    "salt": 261223001,
+    "exclusion_zone": {
+      "other_set": "elder_bosses:promised_consort_arena",
+      "chunk_count": 12
+    }
+  }
+}
