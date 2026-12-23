@@ -1,0 +1,26 @@
+
+[client]
+	#Take over SlashBlade input. Off: SlashBlade works as if this mod was not installed.
+	enabled = true
+	#Start the Slash Art animation at once instead of waiting for the server.
+	predictSlashArts = true
+
+[server]
+	#Use the key times clients report. Off: clients only get the improved click handling.
+	enabled = true
+	#true: combo windows and charge times are real time, also while the server is slow.
+	#false: they slow down together with the server's TPS, like in SlashBlade.
+	useRealTime = true
+	#A click that comes this much too early is played as soon as the combo accepts it. 0 switches it off.
+	#Range: 0 ~ 500
+	inputBufferMs = 0
+	#How long a running action waits for a silent client before the server moves it on by itself.
+	#Range: 100 ~ 5000
+	patienceMs = 1500
+	#How far reported key times may run ahead of real time (network jitter allowance, speed hack limit).
+	#Range: 200 ~ 5000
+	timeCreditMs = 2000
+	#Shortest hold, in 50 ms ticks, that can release a Slash Art. SlashBlade's own value is 3.
+	#Range: 3 ~ 20
+	minSlashArtHoldTicks = 3
+

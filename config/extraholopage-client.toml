@@ -54,7 +54,7 @@ showMaterialDataHolo = true
 	#按material的key隐藏tooltip
 	hideMaterialKeys = []
 	#是否启用添加特殊材料Tooltip-修改此配置需重启生效
-	enableSpecialMaterialTooltip = true
+	enableSpecialMaterialTooltip = false
 	#是否常驻显示材料属性tooltip
 	enableAllowsShowTooltip = false
 

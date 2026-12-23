@@ -117,3 +117,5 @@ config/jei_bookmark_group.json
 /confluence/achievements
 SDBF_DLC/pack/SDBF-DLC3-Tetra.zip
 SDBF_DLC/pack/SDBF-DLC3-Tetra.zip
+config/dlc_manager/order.dc
+config/dlc_manager/servers.dc

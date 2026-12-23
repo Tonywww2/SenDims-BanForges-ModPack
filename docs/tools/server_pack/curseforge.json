@@ -3,7 +3,7 @@
     "cc-tweaked-1.20.1-forge-1.116.2.jar": "3eff8465261958c834b386152b6a76f4910be6bfa9e7dee9a7adc42120127a56",
     "tfthreadsafetyaddon-0.1.3-1.20.1-all.jar": "883db62b6a1d33bf75357d7818e438d4dced94f528cab8033cc61e16935e98a8"
   },
-  "bundle_if_unmatched": ["slashblade_sendims"],
+  "bundle_if_unmatched": ["slashblade_sendims", "slashblade_reclient"],
   "pending_notes": {
     "sdbf_relics": "等待主包一并移除模组及其世界生成依赖。"
   },

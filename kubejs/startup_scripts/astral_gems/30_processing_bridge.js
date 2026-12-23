@@ -6,11 +6,11 @@ let astralGemApplyProcessing = (event, reversed) => {
 let astralGemApplyEnhancement = (event, reversed) => {
   return global.sdbfAstral.stackInteraction(event, 'enhance', reversed);
 };
-let astralGemMakeFiller = event => {
-  return global.sdbfAstral.stackInteraction(event, 'filler');
+let astralGemMakeFiller = (event, reversed) => {
+  return global.sdbfAstral.stackInteraction(event, 'filler', reversed);
 };
-let astralGemUseBadge = event => {
-  return global.sdbfAstral.stackInteraction(event, 'badge');
+let astralGemUseBadge = (event, reversed) => {
+  return global.sdbfAstral.stackInteraction(event, 'badge', reversed);
 };
 
 StartupEvents.registry('item', event => {

@@ -34,6 +34,7 @@
     "jei_copy_recipe_json": "明确声明 clientSideOnly=true，开发用配方 JSON 复制。",
     "jei_enchants": "仅包含 JEI 附魔展示插件、配方展示和配置。",
     "jei_gateways": "JEI 分类和 ClientEvents，无服务端协议或内容注册。",
+    "jei_tofucraft": "仅补充豆腐工艺的 JEI 配方视图与显示修复。",
     "jeitetra": "JEI 界面、词条与客户端语言重载监听，无独立服务端同步。",
     "justenoughthreads": "JEI 界面启动与索引优化。",
     "keybindjs": "入口只在 Dist.CLIENT 注册按键处理器。",
@@ -56,6 +57,7 @@
     "sjc": "空入口，仅 JEI 拖放界面集成，复用 Scannable 自身协议。",
     "sketch_render": "客户端渲染与 Iris 管线访问。",
     "sounds": "明确声明 clientSideOnly=true，音效。",
+    "tetra_insight": "Tetra 界面说明与筛选，仅客户端 Mixin。",
     "travelerstitles": "客户端生物群系及维度标题显示。",
     "uiquest": "内置说明明确为客户端任务界面附属。",
     "undergarden_no_hearts_render": "仅针对 UndergardenClient 的心形界面渲染。",
@@ -69,7 +71,6 @@
     "oculus-flywheel-compat-Forge-*.jar": "客户端光影及 Flywheel 光影兼容。",
     "hotai-*.jar": "补丁已移入 SenDims，禁止重复加载。",
     "SimpleLogin-*.jar": "发布版不使用 SimpleLogin。",
-    "slashblade_reclient-*.jar": "客户端拔刀剑输入状态 Mixin。",
     "sodiumdynamiclights-*.jar": "客户端动态光源渲染。"
   },
   "extra_mods": [

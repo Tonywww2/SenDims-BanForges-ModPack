@@ -16,6 +16,7 @@ public final class InstallUpdate {
     private static class Change {
         String name, before, after;
         Path dest, source, backup;
+        byte[] merged;
         Change(String name, Path source) throws Exception {
             this.name=name; this.source=source;
             dest=safe(root,name);
@@ -55,26 +56,94 @@ public final class InstallUpdate {
         return new String(Files.readAllBytes(path),StandardCharsets.UTF_8);
     }
 
+    // Keep local ExtraHoloPage layout, colors and other tooltip settings intact.
+    static byte[] disableSpecialTooltip(String text) {
+        String key = "enableSpecialMaterialTooltip";
+        String eol = text.contains("\r\n") ? "\r\n" : "\n";
+        java.util.regex.Matcher option = java.util.regex.Pattern.compile(
+                "(?m)^([\\t ]*" + key + "[\\t ]*=[\\t ]*)(true|false)\\b").matcher(text);
+        if (option.find()) {
+            text = text.substring(0, option.start(2)) + "false" + text.substring(option.end(2));
+        } else {
+            java.util.regex.Matcher section = java.util.regex.Pattern.compile(
+                    "(?m)^[\\t ]*\\[Tooltip\\][\\t ]*(?:#.*)?$").matcher(text);
+            String line = eol + "\t" + key + " = false";
+            if (section.find()) text = text.substring(0, section.end()) + line + text.substring(section.end());
+            else text += eol + "[Tooltip]" + line + eol;
+        }
+        return text.getBytes(StandardCharsets.UTF_8);
+    }
+
+    // Keep local boss settings; only replace the old default Last Knight damage reduction.
+    static byte[] lowerLastKnight(String text) {
+        java.util.regex.Matcher option = java.util.regex.Pattern.compile(
+                "(?ms)^[\\t ]*\\[knight_phantom\\.last_knight\\](?:(?!^[\\t ]*\\[).)*?" +
+                "^[\\t ]*damage_reduction[\\t ]*=[\\t ]*(0\\.5)\\b").matcher(text);
+        if (option.find()) text = text.substring(0, option.start(1)) + "0.15" + text.substring(option.end(1));
+        return text.getBytes(StandardCharsets.UTF_8);
+    }
+
+    // Keep local SenDims visuals and other settings; only extend the structure quill list.
+    static byte[] extendQuills(String text, String packed) throws IOException {
+        java.util.regex.Pattern option = java.util.regex.Pattern.compile(
+                "(?m)^([\\t ]*creativeTabStructures[\\t ]*=[\\t ]*)\\[([^\\]]*)\\]");
+        java.util.regex.Matcher source = option.matcher(packed), local = option.matcher(text);
+        require(source.find(), "Missing structure quill list");
+        boolean found = local.find();
+        Set<String> ids = new LinkedHashSet<>();
+        for (String list : Arrays.asList(source.group(2), found ? local.group(2) : "")) {
+            java.util.regex.Matcher id = java.util.regex.Pattern.compile("[\"']([^\"']+)[\"']").matcher(list);
+            while (id.find()) ids.add(id.group(1));
+        }
+        String value = "[\"" + String.join("\", \"", ids) + "\"]";
+        if (found) {
+            text = text.substring(0, local.end(1)) + value + text.substring(local.end());
+        } else {
+            String eol = text.contains("\r\n") ? "\r\n" : "\n";
+            String line = eol + "\tcreativeTabStructures = " + value;
+            java.util.regex.Matcher section = java.util.regex.Pattern.compile(
+                    "(?m)^[\\t ]*\\[structureQuill\\][\\t ]*(?:#.*)?$").matcher(text);
+            if (section.find()) text = text.substring(0, section.end()) + line + text.substring(section.end());
+            else text += eol + "[structureQuill]" + line + eol;
+        }
+        return text.getBytes(StandardCharsets.UTF_8);
+    }
+
     static void addFile(String[] row) throws Exception {
-        require(row.length == 5 && row[0].equals("file"), "Invalid update plan");
+        require(row.length == 5 && (row[0].equals("file") || row[0].equals("retire")), "Invalid update plan");
         String side=row[1], name=row[2];
         require(Arrays.asList("client","server","both","managed").contains(side),"Unknown file side: "+side);
         if ((server && side.equals("client")) || (!server && side.equals("server")) ||
                 (!managed && side.equals("managed"))) return;
-        Change c=new Change(name,safe(pkg,"files/"+name));
-        require(!c.after.equals("-") && row[3].equals(c.after),"Missing or damaged file: "+name);
+        boolean retire=row[0].equals("retire");
+        Change c=new Change(name,retire ? null : safe(pkg,"files/"+name));
+        require(row[3].equals(c.after) && retire==c.after.equals("-"),"Missing or damaged file: "+name);
         if (c.before.equals(c.after)) return;
-        if (name.startsWith("mods/") || side.equals("managed")) {
-            require(Arrays.asList(row[4].split(",")).contains(c.before),
+        if (!retire && !c.before.equals("-")) {
+            if (name.equals("config/extraholopage-client.toml")) c.merged=disableSpecialTooltip(text(c.dest));
+            if (name.equals("config/bossrefactortf-common.toml")) c.merged=lowerLastKnight(text(c.dest));
+            if (name.equals("config/slashblade_sendims.toml")) c.merged=extendQuills(text(c.dest),text(c.source));
+            if (c.merged!=null) {
+                c.after=digest(c.merged);
+                if (c.before.equals(c.after)) return;
+            }
+        }
+        if (retire || name.startsWith("mods/") || side.equals("managed")) {
+            boolean added=!retire && row[4].isEmpty() && c.before.equals("-");
+            require(added || Arrays.asList(row[4].split(",")).contains(c.before),
                     "Expected 12-20 final update. Check missing or modified file: "+name);
         }
         changes.add(c);
     }
     static void copy(Path src, Path dest, String expected) throws Exception {
+        copy(src,dest,expected,null);
+    }
+    static void copy(Path src, Path dest, String expected, byte[] merged) throws Exception {
         Files.createDirectories(dest.getParent());
         Path temp=Files.createTempFile(dest.getParent(),".sdbf-update-",".tmp");
         try {
-            Files.copy(src,temp,StandardCopyOption.REPLACE_EXISTING);
+            if (merged==null) Files.copy(src,temp,StandardCopyOption.REPLACE_EXISTING);
+            else Files.write(temp,merged);
             require(hash(temp).equals(expected),"Copy failed: "+dest);
             try { Files.move(temp,dest,StandardCopyOption.ATOMIC_MOVE,StandardCopyOption.REPLACE_EXISTING); }
             catch (AtomicMoveNotSupportedException e) { Files.move(temp,dest,StandardCopyOption.REPLACE_EXISTING); }
@@ -98,7 +167,8 @@ public final class InstallUpdate {
         try {
             for(Change c:changes) {
                 require(hash(safe(root,c.name)).equals(c.before),"Changed during install: "+c.name);
-                copy(c.source,c.dest,c.after);
+                if (c.after.equals("-")) Files.delete(c.dest);
+                else copy(c.source,c.dest,c.after,c.merged);
                 done.add(c);
                 require(hash(c.dest).equals(c.after),"Write verification failed: "+c.name);
             }

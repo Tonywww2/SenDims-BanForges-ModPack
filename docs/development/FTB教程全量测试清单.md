@@ -175,9 +175,9 @@
 | <a id="b3-11"></a>B3-11 | 实操指南 / 实操 | 实操指南 · 行动力与恢复 | 解锁后打开「行动力与恢复」 · 4 步 | 战斗技巧 › 拔刀剑 › 行动力 · /sdbfguide open sdbf:blade_stamina |
 | <a id="b3-12"></a>B3-12 | 实操指南 / 实操 | 实操指南 · 识别首领与招架 | 解锁后打开「识别首领与招架」 · 5 步 | 战斗技巧 › 拔刀剑 › 行动力 · /sdbfguide open sdbf:blade_leader |
 | <a id="b3-14"></a>B3-14 | 实操指南 / 实操 | 实操指南 · 剑技练习入门 | 解锁后打开「剑技练习入门」 · 3 步 | 战斗技巧 › 拔刀剑 › 村好剑 · /sdbfguide open sdbf:blade_moves |
-| <a id="b3-15"></a>B3-15 | 实操指南 / 实操 | 实操指南 · 地面连击 A | 解锁后打开「地面连击 A」 · 4 步 | 战斗技巧 › 拔刀剑 › 村好剑 · /sdbfguide open sdbf:blade_combo_a |
-| <a id="b3-16"></a>B3-16 | 实操指南 / 实操 | 实操指南 · 地面连击 B | 解锁后打开「地面连击 B」 · 4 步 | 战斗技巧 › 拔刀剑 › 村好剑 · /sdbfguide open sdbf:blade_combo_b |
-| <a id="b3-17"></a>B3-17 | 实操指南 / 实操 | 实操指南 · 地面连击 C | 解锁后打开「地面连击 C」 · 3 步 | 战斗技巧 › 拔刀剑 › 村好剑 · /sdbfguide open sdbf:blade_combo_c |
+| <a id="b3-15"></a>B3-15 | 实操指南 / 实操 | 实操指南 · 地面连击 A | 解锁后打开「地面连击 A」 · 2 步 | 战斗技巧 › 拔刀剑 › 村好剑 · /sdbfguide open sdbf:blade_combo_a |
+| <a id="b3-16"></a>B3-16 | 实操指南 / 实操 | 实操指南 · 地面连击 B | 解锁后打开「地面连击 B」 · 2 步 | 战斗技巧 › 拔刀剑 › 村好剑 · /sdbfguide open sdbf:blade_combo_b |
+| <a id="b3-17"></a>B3-17 | 实操指南 / 实操 | 实操指南 · 地面连击 C | 解锁后打开「地面连击 C」 · 2 步 | 战斗技巧 › 拔刀剑 › 村好剑 · /sdbfguide open sdbf:blade_combo_c |
 | <a id="b3-18"></a>B3-18 | 实操指南 / 实操 | 实操指南 · 特殊行动 | 解锁后打开「特殊行动」 · 3 步 | 战斗技巧 › 拔刀剑 › 无铭刀「木偶」 · /sdbfguide open sdbf:blade_phantom |
 | <a id="b3-19"></a>B3-19 | 实操指南 / 实操 | 实操指南 · SA 主动与 SE 被动 | 解锁后打开「SA 主动与 SE 被动」 · 4 步 | 战斗技巧 › 拔刀剑 › 破碎的耀魂 · /sdbfguide open sdbf:blade_arts |
 | <a id="b3-20"></a>B3-20 | 实操指南 / 实操 | 实操指南 · 从木偶开始研究 | 解锁后打开「从木偶开始研究」 · 4 步 | 战斗技巧 › 拔刀剑 › 无铭刀「木偶」 · /sdbfguide open sdbf:blade_research |

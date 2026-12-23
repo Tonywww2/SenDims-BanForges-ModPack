@@ -1,0 +1,23 @@
+#Replace Tetra's improvement page with a compact overview that opens details on demand.
+#Disable to restore the native improvement list.
+improvementOverview = true
+#Right-clicking a selected entry in the improvement overview removes it without opening details.
+improvementRightClickDeselect = true
+#Add material, tool and experience requirements to the improvement overview tooltip.
+improvementOverviewRequirements = true
+#List book enchantments inside the improvement overview.
+enchantmentImprovements = true
+#Collapse holosphere material categories with more than eight entries behind an expand control.
+#Disable to always render every entry in a category.
+materialGroupFolding = true
+#Only one collapsed material category may be expanded at a time.
+#Disable to expand multiple categories simultaneously.
+materialSingleExpansion = true
+#Show tendency, axes and intrinsic counts in material item tooltips.
+#Disable to only show the material category and the holosphere shortcut hint.
+materialTooltipDetails = true
+#Show the search field and material-axis sort buttons in the holosphere material browser.
+materialBrowserSearch = true
+#Show crafting materials, tool levels and experience cost when hovering schematics in the workbench list.
+workbenchSchematicDetails = true
+

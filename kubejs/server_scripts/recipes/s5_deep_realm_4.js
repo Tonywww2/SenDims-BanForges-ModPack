@@ -1,4 +1,6 @@
 ServerEvents.recipes(event => {
+    sqRecipe(event, "elder_bosses:promised_consort_arena", 'deeprealm_4th:star_slurry', 0, "s5");
+
     // 四条陆地股各两档基础门；星浆材料确保配方在深四阶段解锁。
     let deep4GatewayRecipe = (branch, tier, outer, inner) => {
         let id = `sdbf_dr4_${branch}_${tier}`;

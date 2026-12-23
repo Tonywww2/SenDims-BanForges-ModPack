@@ -277,7 +277,32 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5CF439D1069AFCE1"]
+			dependencies: ["5BDE6A80B0A1AB53"]
+			description: ["星浆+空地图可以制作竞技场的结构羽毛笔。"]
+			hide_dependency_lines: true
+			id: "25299C69CECB465C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1BFD7929CFD54833"
+				item: {
+					Count: 1
+					id: "slashblade_sendims:structure_quill"
+					tag: {
+						skipKnown: 1b
+						targetStructure: "elder_bosses:promised_consort_arena"
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"5CF439D1069AFCE1"
+				"25299C69CECB465C"
+			]
+			dependency_requirement: "one_completed"
 			icon: "elder_bosses:root_relief_stone"
 			id: "1E6A0DB3AB499680"
 			quest_enhance_disable_scroll_paging: false
