@@ -1,7 +1,7 @@
 {
 	autofocus_id: "514CF1593551F00F"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "forge"
 	group: "0937198EE94F2B97"
 	icon: {
@@ -27,9 +27,65 @@
 		}
 	}
 	id: "63B2149CE42058E3"
+	images: [{
+		height: 31.0d
+		image: "sdbf:textures/gui/quest/forge/map.png"
+		quest_enhance_exclude_from_box_selection: true
+		rotation: 0.0d
+		width: 42.0d
+		x: 13.4d
+		y: 5.1d
+	}]
 	order_index: 3
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:250bbf645d5c8c67"
+			reveal_on_hover: 1b
+			source: "q:256caaf6c2bed6ff"
+		}
+		{
+			dependency: "q:514cf1593551f00f"
+			reveal_on_hover: 1b
+			source: "q:250bbf645d5c8c67"
+		}
+		{
+			dependency: "q:514cf1593551f00f"
+			reveal_on_hover: 1b
+			source: "q:51e136b4e1c27308"
+		}
+		{
+			dependency: "q:51e136b4e1c27308"
+			reveal_on_hover: 1b
+			source: "q:624f14486476ea4"
+		}
+		{
+			dependency: "q:514cf1593551f00f"
+			reveal_on_hover: 0b
+			source: "q:6bb0c2eb2a5b5a1"
+		}
+		{
+			dependency: "q:514cf1593551f00f"
+			reveal_on_hover: 0b
+			source: "q:3194b048417d6c31"
+		}
+		{
+			dependency: "q:514cf1593551f00f"
+			reveal_on_hover: 1b
+			source: "q:3105255ba64cd95b"
+		}
+		{
+			dependency: "q:514cf1593551f00f"
+			reveal_on_hover: 0b
+			source: "q:505862f62be854ac"
+		}
+		{
+			dependency: "q:514cf1593551f00f"
+			reveal_on_hover: 0b
+			source: "q:719ed73018a54964"
+		}
+	]
 	quest_links: [ ]
 	quests: [
 		{
@@ -45,6 +101,7 @@
 				"{\"text\":\"实操指南 · 改造拔刀剑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
 				"{\"text\":\"实操指南 · 改造模块化护甲\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tetra_armor\"}}"
 			]
+			hide_dependent_lines: true
 			icon: {
 				Count: 1
 				ForgeCaps: {
@@ -82,8 +139,8 @@
 					xp: 100
 				}
 			]
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "重要"
 			tasks: [{
 				id: "6ABC912339657639"
@@ -112,7 +169,7 @@
 				type: "item"
 			}]
 			title: "锻造"
-			x: 0.0d
+			x: 13.0d
 			y: 0.0d
 		}
 		{
@@ -123,9 +180,11 @@
 				"于是迁往了&e月球"
 				"可最终..."
 			]
+			hide_dependent_lines: true
 			icon: "tetra:seeping_bedrock"
 			id: "250BBF645D5C8C67"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
 			subtitle: "&7前往月球探索锻造遗迹"
 			tasks: [{
 				id: "40E6DBC70F1F71A4"
@@ -133,8 +192,8 @@
 				type: "checkmark"
 			}]
 			title: "关于遗迹"
-			x: 0.0d
-			y: 3.0d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["514CF1593551F00F"]
@@ -154,6 +213,7 @@
 			}
 			id: "719ED73018A54964"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
 			subtitle: "优秀的机制"
 			tasks: [{
 				id: "0F41199E99B66D78"
@@ -161,8 +221,8 @@
 				type: "checkmark"
 			}]
 			title: "附魔调整"
-			x: -3.0d
-			y: 3.0d
+			x: 26.0d
+			y: 13.4d
 		}
 		{
 			dependencies: ["514CF1593551F00F"]
@@ -194,6 +254,7 @@
 			}
 			id: "505862F62BE854AC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "妙妙小工具"
 			tasks: [{
 				id: "32B337F78D0FDC37"
@@ -201,8 +262,8 @@
 				type: "checkmark"
 			}]
 			title: "腰带"
-			x: -3.0d
-			y: -3.0d
+			x: 19.5d
+			y: 13.4d
 		}
 		{
 			dependencies: ["51E136B4E1C27308"]
@@ -221,7 +282,8 @@
 			icon: "slashblade:proudsoul_trapezohedron"
 			id: "0624F14486476EA4"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "以艺铸魂"
 			tasks: [{
 				id: "0B4F248489DFC21E"
@@ -229,7 +291,7 @@
 				type: "checkmark"
 			}]
 			title: "刀魂"
-			x: 6.0d
+			x: 26.4d
 			y: 0.0d
 		}
 		{
@@ -242,6 +304,7 @@
 				""
 				"{\"text\":\"实操指南 · 改造拔刀剑\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open slashblade_sendims:tetra_blade\"}}"
 			]
+			hide_dependent_lines: true
 			id: "51E136B4E1C27308"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -250,7 +313,8 @@
 				table_id: 2163174655912441002L
 				type: "choice"
 			}]
-			shape: "diamond"
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "更多的抛瓦"
 			tasks: [{
 				id: "1A1C5F75B06F1DC5"
@@ -300,7 +364,7 @@
 				type: "item"
 			}]
 			title: "模块化拔刀"
-			x: 3.0d
+			x: 20.4d
 			y: 0.0d
 		}
 		{
@@ -312,6 +376,7 @@
 			]
 			id: "3194B048417D6C31"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "5E60D3481208B3B9"
 				item: {
@@ -324,8 +389,8 @@
 				type: "item"
 			}]
 			title: "模块化盾牌"
-			x: -3.0d
-			y: 0.0d
+			x: 6.5d
+			y: 13.4d
 		}
 		{
 			dependencies: ["514CF1593551F00F"]
@@ -338,7 +403,7 @@
 			]
 			id: "3105255BA64CD95B"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_info2"
 			size: 1.5d
 			tasks: [{
 				id: "6A6137F0651686EE"
@@ -346,8 +411,8 @@
 				type: "item"
 			}]
 			title: "高质量锻造"
-			x: 0.0d
-			y: -3.0d
+			x: 13.0d
+			y: 13.4d
 		}
 		{
 			dependencies: [
@@ -381,7 +446,8 @@
 				table_id: 2163174655912441002L
 				type: "choice"
 			}]
-			shape: "diamond"
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "重要"
 			tasks: [{
 				id: "52B239E2ED627A97"
@@ -409,14 +475,15 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 0.0d
+			y: 13.4d
 		}
 		{
 			dependencies: ["250BBF645D5C8C67"]
 			description: ["为什么不试试神奇的经验修补"]
 			id: "256CAAF6C2BED6FF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "578DD7F8ABA5590E"
 				item: {
@@ -430,7 +497,7 @@
 			}]
 			title: "我的电池没电了怎么办"
 			x: 0.0d
-			y: 6.0d
+			y: 0.0d
 		}
 	]
 	title: "锻造"

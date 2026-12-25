@@ -1,207 +1,637 @@
 {
 	autofocus_id: "62C0631125654B3D"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "begin"
 	group: "6900D4BA6E5FB142"
 	icon: "minecraft:flowering_azalea"
 	id: "4A8CA01794599D76"
+	images: [
+		{
+			height: 35.6667d
+			image: "sdbf:textures/gui/quest/begin/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 46.0833d
+			x: 10.25d
+			y: 7.7d
+		}
+		{
+			dependency: "750B557031EFBBEE"
+			height: 3.9167d
+			image: "sdbf:textures/gui/quest/road/5x47_43d8.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.4167d
+			x: 26.75d
+			y: 12.8643d
+		}
+		{
+			dependency: "62C0631125654B3D"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 2.5357d
+			y: 0.0071d
+		}
+		{
+			dependency: "36DD50AE28ECF216"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 7.5357d
+			y: 0.0071d
+		}
+		{
+			dependency: "0C7B137A72152B01"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 12.5357d
+			y: 0.0071d
+		}
+		{
+			dependency: "5748351A76910019"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 17.5357d
+			y: 0.0071d
+		}
+		{
+			dependency: "630C033031F00877"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 22.5357d
+			y: 0.0071d
+		}
+		{
+			dependency: "02003846DA642A0D"
+			height: 8.5833d
+			image: "sdbf:textures/gui/quest/road/38x103_6ba6.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.1667d
+			x: 26.3571d
+			y: 3.5071d
+		}
+		{
+			dependency: "5A6129A375A1B07E"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 22.5357d
+			y: 7.0071d
+		}
+		{
+			dependency: "13B6F6AC7608F794"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 17.5357d
+			y: 7.0071d
+		}
+		{
+			dependency: "0B0F1D8BE89F8980"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 12.5357d
+			y: 7.0071d
+		}
+		{
+			dependency: "032BDE012A2E0222"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 7.5357d
+			y: 7.0071d
+		}
+		{
+			dependency: "1CABE32AC23C7BDE"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 2.5357d
+			y: 7.0071d
+		}
+		{
+			dependency: "6140B0BCEB7F9D64"
+			height: 9.1667d
+			image: "sdbf:textures/gui/quest/road/38x110_3045.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.1667d
+			x: -1.2857d
+			y: 10.7571d
+		}
+		{
+			dependency: "765A0F0A66F45570"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 2.5357d
+			y: 14.5071d
+		}
+		{
+			dependency: "52726CE2A2740BF7"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/78x5_7837.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.5d
+			x: 7.7857d
+			y: 14.5071d
+		}
+		{
+			dependency: "5BB642BD0BE40541"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/96x5_6f47.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.0d
+			x: 13.9286d
+			y: 14.5071d
+		}
+		{
+			dependency: "3C1CB82ADF4FBBC1"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/67x5_1772.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.5833d
+			x: 19.6786d
+			y: 14.5071d
+		}
+	]
 	order_index: 0
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:36dd50ae28ecf216"
+			reveal_on_hover: 0b
+			source: "q:c7b137a72152b01"
+		}
+		{
+			dependency: "q:c7b137a72152b01"
+			reveal_on_hover: 0b
+			source: "q:5748351a76910019"
+		}
+		{
+			dependency: "q:5748351a76910019"
+			reveal_on_hover: 0b
+			source: "q:630c033031f00877"
+		}
+		{
+			dependency: "q:630c033031f00877"
+			reveal_on_hover: 0b
+			source: "q:2003846da642a0d"
+		}
+		{
+			dependency: "q:2003846da642a0d"
+			reveal_on_hover: 0b
+			source: "q:5a6129a375a1b07e"
+		}
+		{
+			dependency: "q:5a6129a375a1b07e"
+			reveal_on_hover: 0b
+			source: "q:13b6f6ac7608f794"
+		}
+		{
+			dependency: "q:13b6f6ac7608f794"
+			reveal_on_hover: 0b
+			source: "q:b0f1d8be89f8980"
+		}
+		{
+			dependency: "q:b0f1d8be89f8980"
+			reveal_on_hover: 0b
+			source: "q:32bde012a2e0222"
+		}
+		{
+			dependency: "q:32bde012a2e0222"
+			reveal_on_hover: 0b
+			source: "q:1cabe32ac23c7bde"
+		}
+		{
+			dependency: "q:b0f1d8be89f8980"
+			reveal_on_hover: 0b
+			source: "l:167e4c5aebef9ad4"
+		}
+		{
+			dependency: "q:b0f1d8be89f8980"
+			reveal_on_hover: 0b
+			source: "l:37f9308a7b690de9"
+		}
+		{
+			dependency: "l:37f9308a7b690de9"
+			reveal_on_hover: 0b
+			source: "q:52726ce2a2740bf7"
+		}
+		{
+			dependency: "q:52726ce2a2740bf7"
+			reveal_on_hover: 0b
+			source: "l:64467ffd7950dbc7"
+		}
+		{
+			dependency: "q:5748351a76910019"
+			reveal_on_hover: 1b
+			source: "q:6e71d8f3a69c33a"
+		}
+		{
+			dependency: "q:630c033031f00877"
+			reveal_on_hover: 1b
+			source: "q:3070257ed61256f5"
+		}
+		{
+			dependency: "q:2003846da642a0d"
+			reveal_on_hover: 1b
+			source: "q:4563be3e3110a2c9"
+		}
+		{
+			dependency: "q:4563be3e3110a2c9"
+			reveal_on_hover: 1b
+			source: "q:5142dcd34afa1cc0"
+		}
+		{
+			dependency: "q:b0f1d8be89f8980"
+			reveal_on_hover: 1b
+			source: "l:7b526208d694fbfa"
+		}
+		{
+			dependency: "q:52726ce2a2740bf7"
+			reveal_on_hover: 1b
+			source: "q:3fbee593f7db4278"
+		}
+		{
+			dependency: "q:52726ce2a2740bf7"
+			reveal_on_hover: 1b
+			source: "q:2bf3d5c780608f8d"
+		}
+		{
+			dependency: "l:4f16c21d034e197b"
+			reveal_on_hover: 1b
+			source: "l:2eb080c162ab459a"
+		}
+		{
+			dependency: "l:2a3209d264a20cd3"
+			reveal_on_hover: 1b
+			source: "l:586559df6afdafeb"
+		}
+		{
+			dependency: "l:5525800a67be1ec7"
+			reveal_on_hover: 0b
+			source: "l:1d43057b8dcad655"
+		}
+		{
+			dependency: "q:5748351a76910019"
+			reveal_on_hover: 1b
+			source: "l:7379fe5c64fc6241"
+		}
+		{
+			dependency: "l:7379fe5c64fc6241"
+			reveal_on_hover: 1b
+			source: "l:40d3ba256430af4b"
+		}
+		{
+			dependency: "l:40d3ba256430af4b"
+			reveal_on_hover: 1b
+			source: "l:1c92b13ce2e3415c"
+		}
+		{
+			dependency: "q:5748351a76910019"
+			reveal_on_hover: 1b
+			source: "l:56c9a6736855924d"
+		}
+		{
+			dependency: "l:c4ccbae17d0696d"
+			reveal_on_hover: 1b
+			source: "l:56c9a6736855924d"
+		}
+		{
+			dependency: "q:5748351a76910019"
+			reveal_on_hover: 1b
+			source: "l:c4ccbae17d0696d"
+		}
+		{
+			dependency: "l:c4ccbae17d0696d"
+			reveal_on_hover: 1b
+			source: "l:52c5a4364da3150f"
+		}
+		{
+			dependency: "q:5748351a76910019"
+			reveal_on_hover: 1b
+			source: "l:72a801c267a1d0ef"
+		}
+		{
+			dependency: "l:63777c0d8711bc79"
+			reveal_on_hover: 1b
+			source: "l:15cbfcfda2b50623"
+		}
+		{
+			dependency: "l:7ff36a86ed19774a"
+			reveal_on_hover: 1b
+			source: "l:13acd7c3669a79e2"
+		}
+		{
+			dependency: "l:7ff36a86ed19774a"
+			reveal_on_hover: 1b
+			source: "l:43bbb5c0a06b33cf"
+		}
+		{
+			dependency: "q:4bd7697d6d72d38e"
+			reveal_on_hover: 1b
+			source: "q:34eddb7717d6bf29"
+		}
+		{
+			dependency: "q:4bd7697d6d72d38e"
+			reveal_on_hover: 1b
+			source: "q:4754c9363f5d76fc"
+		}
+		{
+			dependency: "q:5748351a76910019"
+			reveal_on_hover: 1b
+			source: "q:10556fc86f67f1ad"
+		}
+		{
+			dependency: "q:73531fb69122489f"
+			reveal_on_hover: 1b
+			source: "q:6e4d6662243ed7f6"
+		}
+		{
+			dependency: "q:6e4d6662243ed7f6"
+			reveal_on_hover: 1b
+			source: "q:3324a922c738f3e"
+		}
+		{
+			dependency: "q:6e4d6662243ed7f6"
+			reveal_on_hover: 1b
+			source: "q:6a7dade65bb55882"
+		}
+		{
+			dependency: "q:6e4d6662243ed7f6"
+			reveal_on_hover: 1b
+			source: "q:5ea8445369f95c85"
+		}
+		{
+			dependency: "l:d09f404aef7b769"
+			reveal_on_hover: 1b
+			source: "l:383b751440ad9984"
+		}
+		{
+			dependency: "l:383b751440ad9984"
+			reveal_on_hover: 1b
+			source: "l:304b55fb32102eca"
+		}
+	]
 	quest_links: [
 		{
 			id: "7379FE5C64FC6241"
 			linked_quest: "6FD736B74327F2AF"
-			x: 10.0d
-			y: -4.0d
+			shape: "sdbf_blade"
+			x: -7.0d
+			y: 0.9d
 		}
 		{
 			id: "40D3BA256430AF4B"
 			linked_quest: "4A57E4499E188BD7"
-			x: 12.0d
-			y: -4.0d
+			shape: "sdbf_blade"
+			x: -5.5d
+			y: 0.9d
 		}
 		{
 			id: "37F9308A7B690DE9"
 			linked_quest: "765A0F0A66F45570"
-			x: 26.0d
-			y: 0.0d
+			shape: "sdbf_main"
+			size: 1.5d
+			x: 0.0d
+			y: 14.5d
 		}
 		{
 			id: "7B526208D694FBFA"
 			linked_quest: "4C56CFEEBC74DE9A"
-			shape: "diamond"
-			x: 16.0d
-			y: -2.0d
+			shape: "sdbf_side"
+			x: 15.0d
+			y: 9.0d
 		}
 		{
 			id: "64467FFD7950DBC7"
 			linked_quest: "5BB642BD0BE40541"
-			shape: "hexagon"
-			size: 1.5d
-			x: 32.0d
-			y: 0.0d
+			shape: "sdbf_gate"
+			size: 2.0d
+			x: 10.5d
+			y: 14.5d
 		}
 		{
 			id: "167E4C5AEBEF9AD4"
 			linked_quest: "6140B0BCEB7F9D64"
-			shape: "hexagon"
-			size: 1.5d
-			x: 24.0d
-			y: 0.0d
+			shape: "sdbf_gate"
+			size: 2.0d
+			x: 0.0d
+			y: 7.0d
 		}
 		{
 			id: "0C4CCBAE17D0696D"
 			linked_quest: "514CF1593551F00F"
-			shape: "diamond"
-			x: 6.0d
-			y: -6.0d
+			shape: "sdbf_side"
+			x: -5.5d
+			y: 3.9d
 		}
 		{
 			id: "52C5A4364DA3150F"
 			linked_quest: "51E136B4E1C27308"
-			shape: "diamond"
-			x: 12.0d
-			y: -6.0d
+			shape: "sdbf_blade"
+			x: -4.0d
+			y: 3.9d
 		}
 		{
 			id: "38961D4CD9B5434F"
 			linked_quest: "540057998A3DBAFD"
-			x: 14.0d
-			y: -8.0d
+			shape: "sdbf_blade"
+			x: -5.5d
+			y: 2.4d
 		}
 		{
 			id: "6FE41F8F07813E22"
 			linked_quest: "371880BF8A2A75FC"
-			x: 14.0d
-			y: -6.0d
+			shape: "sdbf_blade"
+			x: -7.0d
+			y: 2.4d
 		}
 		{
 			id: "1C92B13CE2E3415C"
 			linked_quest: "1379B8D98C84F257"
-			x: 14.0d
-			y: -4.0d
+			shape: "sdbf_blade"
+			x: -4.0d
+			y: 0.9d
 		}
 		{
 			id: "4F16C21D034E197B"
 			linked_quest: "6AE2EFEC0F3BE4BE"
-			x: 34.0d
-			y: 0.0d
+			shape: "sdbf_req"
+			x: 17.3d
+			y: 11.2d
 		}
 		{
 			id: "2EB080C162AB459A"
 			linked_quest: "3C1CB82ADF4FBBC1"
-			shape: "hexagon"
-			size: 1.5d
-			x: 38.0d
-			y: 0.0d
+			shape: "sdbf_gate"
+			size: 2.0d
+			x: 17.3d
+			y: 14.5d
 		}
 		{
 			id: "2A3209D264A20CD3"
 			linked_quest: "0364B88DD91B2181"
-			x: 34.0d
-			y: -2.0d
+			shape: "sdbf_req"
+			x: 22.0d
+			y: 11.2d
 		}
 		{
 			id: "586559DF6AFDAFEB"
 			linked_quest: "0F8DC1AEBBC762C1"
-			shape: "hexagon"
-			size: 1.5d
-			x: 38.0d
-			y: -2.0d
+			shape: "sdbf_gate"
+			size: 2.0d
+			x: 22.0d
+			y: 14.5d
 		}
 		{
 			id: "5525800A67BE1EC7"
 			linked_quest: "750B557031EFBBEE"
-			x: 34.0d
-			y: -4.0d
+			shape: "sdbf_treq"
+			x: 26.7d
+			y: 11.2d
 		}
 		{
 			id: "1D43057B8DCAD655"
 			linked_quest: "5D5BA71C5348297D"
-			shape: "hexagon"
-			size: 1.5d
-			x: 38.0d
-			y: -4.0d
+			shape: "sdbf_tgate"
+			size: 2.0d
+			x: 26.7d
+			y: 14.5d
 		}
 		{
 			id: "72A801C267A1D0EF"
 			linked_quest: "26B66FFB1E5C691C"
-			x: 6.0d
-			y: 2.0d
+			shape: "sdbf_side"
+			x: -7.0d
+			y: 6.7d
 		}
 		{
 			id: "63777C0D8711BC79"
 			linked_quest: "7EE0F0E7324E3356"
-			x: 8.0d
-			y: 4.0d
+			shape: "sdbf_side"
+			x: -7.0d
+			y: 8.2d
 		}
 		{
 			id: "15CBFCFDA2B50623"
 			linked_quest: "29BDBE467B479C35"
-			shape: "diamond"
-			x: 10.0d
-			y: 4.0d
+			shape: "sdbf_side"
+			x: -5.5d
+			y: 8.2d
 		}
 		{
 			id: "0D09F404AEF7B769"
 			linked_quest: "0A6BF4C8A75EF242"
-			x: 32.0d
-			y: 2.0d
+			shape: "sdbf_side"
+			x: 13.6d
+			y: 19.9d
 		}
 		{
 			id: "383B751440AD9984"
 			linked_quest: "4A6CCBA361F14167"
-			shape: "diamond"
-			size: 1.5d
-			x: 34.0d
-			y: 2.0d
+			shape: "sdbf_side"
+			x: 15.1d
+			y: 19.9d
 		}
 		{
 			id: "304B55FB32102ECA"
 			linked_quest: "3A897B2A72ABC032"
-			shape: "diamond"
-			x: 36.0d
-			y: 2.0d
+			shape: "sdbf_side"
+			x: 16.6d
+			y: 19.9d
 		}
 		{
 			id: "56C9A6736855924D"
 			linked_quest: "06BB0C2EB2A5B5A1"
-			shape: "diamond"
-			x: 6.0d
-			y: -4.0d
+			shape: "sdbf_side"
+			x: -7.0d
+			y: 3.9d
 		}
 		{
 			id: "6A16CC135A02DB48"
 			linked_quest: "2AB981A4A033541D"
-			x: -2.0d
-			y: -2.0d
+			shape: "sdbf_info"
+			x: -4.0d
+			y: -3.4d
 		}
 		{
 			id: "7FF36A86ED19774A"
 			linked_quest: "19926BF0592FDD52"
-			x: 8.0d
-			y: 6.0d
+			shape: "sdbf_side"
+			x: -5.5d
+			y: 9.7d
 		}
 		{
 			id: "13ACD7C3669A79E2"
 			linked_quest: "65DE58C03568F5D7"
-			shape: "diamond"
-			x: 10.0d
-			y: 6.0d
+			shape: "sdbf_side"
+			x: -7.0d
+			y: 9.7d
 		}
 		{
 			id: "43BBB5C0A06B33CF"
 			linked_quest: "0E2694C5E6E1B504"
-			shape: "diamond"
-			x: 12.0d
-			y: 6.0d
+			shape: "sdbf_side"
+			x: -4.0d
+			y: 9.7d
 		}
 	]
 	quests: [
 		{
 			dependencies: ["0C7B137A72152B01"]
+			hide_dependent_lines: true
 			id: "5748351A76910019"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -217,12 +647,14 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "12D3150C72E4E216"
 				item: "minecraft:crafting_table"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -234,6 +666,7 @@
 				""
 				"{\"text\":\"实操指南 · 开局采集与补种\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:island_harvest\"}}"
 			]
+			hide_dependent_lines: true
 			icon: {
 				Count: 1
 				id: "minecraft:wooden_pickaxe"
@@ -263,6 +696,8 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "41693CC2217DDFF4"
 				item: {
@@ -275,11 +710,12 @@
 				type: "item"
 			}]
 			title: "采集资源"
-			x: 8.0d
+			x: 20.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["630C033031F00877"]
+			hide_dependent_lines: true
 			icon: "minecraft:furnace"
 			id: "02003846DA642A0D"
 			quest_enhance_disable_scroll_paging: false
@@ -289,17 +725,20 @@
 				item: "minecraft:bread"
 				type: "item"
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "267A381BC07330A6"
 				item: "minecraft:furnace"
 				type: "item"
 			}]
-			x: 10.0d
+			x: 25.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["02003846DA642A0D"]
 			description: ["提示：手持锋利的燧石片右键"]
+			hide_dependent_lines: true
 			id: "5A6129A375A1B07E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -314,17 +753,20 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "4C384E9DE553D818"
 				item: "dustandash:sharpen_flint"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: 25.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["5A6129A375A1B07E"]
 			description: ["提示：手持锋利的燧石片右键"]
+			hide_dependent_lines: true
 			id: "13B6F6AC7608F794"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -332,13 +774,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "3F68576B8CE2A39A"
 				item: "dustandash:bloody_flint"
 				type: "item"
 			}]
-			x: 14.0d
-			y: 0.0d
+			x: 20.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["765A0F0A66F45570"]
@@ -364,6 +808,7 @@
 				"{\"text\":\"实操指南 · 深境证章的两种用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_basics\"}}"
 				"{\"text\":\"实操指南 · 填充与突破深境证章\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:certificate_upgrade\"}}"
 			]
+			hide_dependent_lines: true
 			id: "52726CE2A2740BF7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -390,7 +835,8 @@
 					type: "choice"
 				}
 			]
-			shape: "diamond"
+			shape: "sdbf_main"
+			size: 1.5d
 			subtitle: "重要|深境"
 			tasks: [{
 				id: "2A02FB0F98EFCFAB"
@@ -401,8 +847,8 @@
 				}
 				type: "item"
 			}]
-			x: 28.0d
-			y: 0.0d
+			x: 5.0d
+			y: 14.5d
 		}
 		{
 			dependencies: ["13B6F6AC7608F794"]
@@ -419,6 +865,7 @@
 				"{\"text\":\"思索指南 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
 				"{\"text\":\"思索指南 · 使用返回仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:crying_obsidian\"}}"
 			]
+			hide_dependent_lines: true
 			icon: "kubejs:garden_lighter"
 			id: "0B0F1D8BE89F8980"
 			quest_enhance_disable_scroll_paging: false
@@ -496,20 +943,21 @@
 					type: "choice"
 				}
 			]
-			shape: "diamond"
-			size: 1.0d
+			shape: "sdbf_main"
+			size: 1.5d
 			subtitle: "相交的碎片"
 			tasks: [{
 				id: "4ABE72912DE0F08B"
 				item: "kubejs:garden_lighter"
 				type: "item"
 			}]
-			x: 16.0d
-			y: 0.0d
+			x: 15.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "73531FB69122489F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -518,17 +966,19 @@
 				table_id: 7214542327696130213L
 				type: "loot"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "19D50CF451B4F924"
 				item: "minecraft:iron_ingot"
 				type: "item"
 			}]
-			x: 32.0d
-			y: 4.0d
+			x: 2.6d
+			y: 19.9d
 		}
 		{
 			dependencies: ["02003846DA642A0D"]
 			description: ["多准备一些红砖，后续会用到的"]
+			hide_dependent_lines: true
 			icon: "minecraft:brick"
 			id: "4563BE3E3110A2C9"
 			quest_enhance_disable_scroll_paging: false
@@ -538,6 +988,7 @@
 				item: "minecraft:clay_ball"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				count: 8L
 				id: "2886EA7D968B09D5"
@@ -545,7 +996,7 @@
 				type: "item"
 			}]
 			title: "更长远的准备"
-			x: 12.0d
+			x: 25.0d
 			y: 2.0d
 		}
 		{
@@ -561,6 +1012,7 @@
 			icon: "confluence:guide_spawn_egg"
 			id: "10556FC86F67F1AD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "泰拉入门"
 			tasks: [{
 				id: "0E5343EEAE48E251"
@@ -570,8 +1022,8 @@
 				type: "observation"
 			}]
 			title: "向导"
-			x: 6.0d
-			y: 4.0d
+			x: -7.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["4563BE3E3110A2C9"]
@@ -601,14 +1053,14 @@
 					type: "item"
 				}
 			]
-			shape: "diamond"
+			shape: "sdbf_side"
 			subtitle: "植树节"
 			tasks: [{
 				id: "4E54D8AAB7CEB049"
 				item: "bonsaitrees3:bonsaipot"
 				type: "item"
 			}]
-			x: 14.0d
+			x: 23.0d
 			y: 2.0d
 		}
 		{
@@ -623,6 +1075,7 @@
 				"{\"text\":\"思索指南 · 收纳村民与选择职业\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:villager\"}}"
 				"{\"text\":\"实操指南 · 收纳村民\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:villager_pickup\"}}"
 			]
+			hide_dependent_lines: true
 			icon: {
 				Count: 1
 				id: "slashblade_sendims:structure_quill"
@@ -639,7 +1092,7 @@
 				item: "minecraft:sand"
 				type: "item"
 			}]
-			size: 1.0d
+			shape: "sdbf_side"
 			subtitle: "深境一层有少量村庄"
 			tasks: [
 				{
@@ -673,8 +1126,8 @@
 				}
 			]
 			title: "简易村民"
-			x: 32.0d
-			y: 6.0d
+			x: 4.1d
+			y: 19.9d
 		}
 		{
 			dependencies: ["6E4D6662243ED7F6"]
@@ -694,6 +1147,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [
 				{
 					id: "04320E586B55DFDF"
@@ -711,8 +1165,8 @@
 					type: "item"
 				}
 			]
-			x: 34.0d
-			y: 6.0d
+			x: 5.6d
+			y: 19.9d
 		}
 		{
 			dependencies: ["6E4D6662243ED7F6"]
@@ -731,13 +1185,14 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3FA155223F769918"
 				item: "easy_villagers:breeder"
 				type: "item"
 			}]
-			x: 34.0d
-			y: 8.0d
+			x: 7.1d
+			y: 19.9d
 		}
 		{
 			dependencies: ["6E4D6662243ED7F6"]
@@ -748,13 +1203,14 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "554CB40332379159"
 				item: "easy_villagers:incubator"
 				type: "item"
 			}]
-			x: 32.0d
-			y: 8.0d
+			x: 8.6d
+			y: 19.9d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
@@ -765,14 +1221,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				count: 8L
 				id: "4890A55709D764E1"
 				item: "minecraft:gravel"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 2.0d
+			x: -7.0d
+			y: 15.5d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
@@ -783,27 +1240,29 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				count: 8L
 				id: "710F2D8AC3263BA6"
 				item: "minecraft:clay_ball"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 4.0d
+			x: -5.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["630C033031F00877"]
 			description: ["可以用于制作燧石"]
 			id: "3070257ED61256F5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "可选"
 			tasks: [{
 				id: "683B8670C9CBE82C"
 				item: "sakura:stone_mortar"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 20.0d
 			y: 2.0d
 		}
 		{
@@ -824,14 +1283,16 @@
 				item: "dustandash:cobblestone_with_moss"
 				type: "item"
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			subtitle: "烧制！"
 			tasks: [{
 				id: "42B54E335A2A751B"
 				item: "tofucraft:blocktofugrilled"
 				type: "item"
 			}]
-			x: 20.0d
-			y: 0.0d
+			x: 5.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["52726CE2A2740BF7"]
@@ -856,14 +1317,14 @@
 				type: "xp"
 				xp: 100
 			}]
-			shape: "diamond"
+			shape: "sdbf_info"
 			tasks: [{
 				id: "4FF8F9B531AF83AB"
 				type: "checkmark"
 			}]
 			title: "战斗力提升的方式"
-			x: 30.0d
-			y: -2.0d
+			x: 5.0d
+			y: 16.7d
 		}
 		{
 			dependencies: ["0B0F1D8BE89F8980"]
@@ -876,6 +1337,7 @@
 				""
 				"{\"text\":\"实操指南 · 制作苔藓毛豆石豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:moss_tofu\"}}"
 			]
+			hide_dependent_lines: true
 			id: "032BDE012A2E0222"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -884,21 +1346,31 @@
 				item: "dustandash:cobblestone_with_moss"
 				type: "item"
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			subtitle: "这还能吃吗？"
 			tasks: [{
 				id: "13C9DD3D22F40A11"
 				item: "kubejs:moss_stone_tofu"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 0.0d
+			x: 10.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
 			description: [
-				"&b圆角方形&r：普通任务、普通节点。"
-				"&b菱形&r：重要任务，通常包含重要的信息，或者任务道具本身十分重要。"
-				"&b六边形&r：阶段性任务，能够开启某个新的阶段，解锁新的章节、功能等内容。"
+				"&6金色方框&r：主线任务。沿着&6大路&r走就是主线，走过的路会变色。"
+				"&b天蓝方框&r：科技路线，可以不走。沿着&b管道&r走，最后同样通往&e土卫六&r。"
+				"&6金色星形&r：主线首领。"
+				"&c红色星形&r：可选首领。"
+				"&9蓝色切角&r：拔刀剑。"
+				"&a绿色八边形&r：结构。"
+				"&3青色折角&r：说明，或十分重要的道具。"
+				"&5紫色六边形&r：成就。"
+				"&7灰色方框&r：普通支线。"
+				""
+				"&e双层大方框&r：阶段性任务，能够开启某个新的阶段，解锁新的章节、功能等内容。"
 				""
 				"&e感叹号图标&r：信息任务，通常包含重要的信息，建议仔细阅读。"
 				""
@@ -907,13 +1379,14 @@
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "1A6C2C2203C27C5F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
 			tasks: [{
 				id: "4ACE8AB0BB6A60A6"
 				type: "checkmark"
 			}]
 			title: "任务外观的含义"
-			x: 2.0d
-			y: -2.0d
+			x: -7.0d
+			y: -3.4d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
@@ -927,15 +1400,15 @@
 			icon: "minecraft:command_block"
 			id: "7C3E3A6A00EA3031"
 			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
+			shape: "sdbf_info"
 			subtitle: "可选"
 			tasks: [{
 				id: "26B0EE6FA99DA3C1"
 				type: "checkmark"
 			}]
 			title: "关闭死亡不掉落"
-			x: -2.0d
-			y: 0.0d
+			x: -5.5d
+			y: -3.4d
 		}
 		{
 			dependencies: ["52726CE2A2740BF7"]
@@ -961,7 +1434,7 @@
 				item: "industrial_platform:industrial_platform"
 				type: "item"
 			}]
-			shape: "diamond"
+			shape: "sdbf_side"
 			subtitle: "快速扩建"
 			tasks: [{
 				consume_items: true
@@ -970,8 +1443,8 @@
 				type: "item"
 			}]
 			title: "工业平台"
-			x: 28.0d
-			y: 2.0d
+			x: 7.0d
+			y: 16.7d
 		}
 		{
 			description: [
@@ -1067,6 +1540,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_gate"
 			size: 2.0d
 			subtitle: "从这里开始|第零个世界"
 			tasks: [{
@@ -1087,6 +1561,7 @@
 				""
 				"{\"text\":\"实操指南 · 种植杜鹃树\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:azalea_tree\"}}"
 			]
+			hide_dependent_lines: true
 			icon: "minecraft:flowering_azalea"
 			id: "36DD50AE28ECF216"
 			quest_enhance_disable_scroll_paging: false
@@ -1096,6 +1571,8 @@
 				item: "minecraft:bone_meal"
 				type: "item"
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [
 				{
 					icon: "minecraft:flowering_azalea"
@@ -1112,11 +1589,12 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["36DD50AE28ECF216"]
+			hide_dependent_lines: true
 			id: "0C7B137A72152B01"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1133,6 +1611,8 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				icon: "quark:azalea_log"
 				id: "2CD15D73D94EA289"
@@ -1146,7 +1626,7 @@
 				title: "原木"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -1155,15 +1635,15 @@
 			icon: "minecraft:command_block_minecart"
 			id: "34EA39CBF68C303D"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_info"
 			subtitle: "重要"
 			tasks: [{
 				id: "2679A43447FDF509"
 				type: "checkmark"
 			}]
 			title: "跳过空岛准备"
-			x: 10.0d
-			y: -2.0d
+			x: -7.0d
+			y: -1.9d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
@@ -1171,20 +1651,21 @@
 			icon: "minecraft:command_block_minecart"
 			id: "1003BE33B2EA0823"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_info"
 			subtitle: "重要"
 			tasks: [{
 				id: "0E6C3E635B82217A"
 				type: "checkmark"
 			}]
 			title: "跳过豆腐世界"
-			x: 12.0d
-			y: -2.0d
+			x: -5.5d
+			y: -1.9d
 		}
 		{
 			dependencies: ["5748351A76910019"]
 			id: "06E71D8F3A69C33A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				icon: "tetra:basic_workbench"
 				id: "5C1E806E7D2E35B7"
@@ -1194,8 +1675,8 @@
 				to_observe: "tetra:basic_workbench"
 				type: "observation"
 			}]
-			x: 6.0d
-			y: -2.0d
+			x: 15.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
@@ -1205,6 +1686,7 @@
 			]
 			id: "6A28B4BA8709E586"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "06ED71CD0EEEF45F"
 				item: {
@@ -1219,8 +1701,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: -5.5d
+			y: 14.0d
 		}
 		{
 			description: [
@@ -1232,17 +1714,18 @@
 				"{\"text\":\"实操指南 · 钱币换算与用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:terra_coins\"}}"
 				"{\"text\":\"思索指南 · 向提炼机投料\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:extractinator\"}}"
 			]
+			hide_dependent_lines: true
 			icon: "confluence:guide_spawn_egg"
 			id: "4BD7697D6D72D38E"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_info"
 			tasks: [{
 				id: "52B60FB935414D49"
 				type: "checkmark"
 			}]
 			title: "泰拉指南"
-			x: 14.0d
-			y: 6.0d
+			x: -5.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["4BD7697D6D72D38E"]
@@ -1260,13 +1743,14 @@
 			icon: "minecraft:oak_door"
 			id: "34EDDB7717D6BF29"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
 			tasks: [{
 				id: "260332241891F02E"
 				type: "checkmark"
 			}]
 			title: "NPC 与住房"
-			x: 16.0d
-			y: 4.0d
+			x: -7.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["4BD7697D6D72D38E"]
@@ -1288,13 +1772,14 @@
 			}
 			id: "4754C9363F5D76FC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
 			tasks: [{
 				id: "12B64DB18F1C81F0"
 				type: "checkmark"
 			}]
 			title: "钓鱼"
-			x: 16.0d
-			y: 8.0d
+			x: -4.0d
+			y: 12.5d
 		}
 	]
 	title: "[I] 起始空岛"

@@ -1,84 +1,292 @@
 {
 	autofocus_id: "220AEBF0A8A46F7C"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "the_bumblezone"
 	group: "35DD57C332D61BB0"
 	icon: "the_bumblezone:beehive_beeswax"
 	id: "22702047F4B6E264"
-	images: [{
-		height: 1.5d
-		image: "ad_astra:block/flag/warning_flag"
-		quest_enhance_exclude_from_box_selection: false
-		rotation: 0.0d
-		width: 1.5d
-		x: 15.0d
-		y: 9.0d
-	}]
+	images: [
+		{
+			height: 39.0d
+			image: "sdbf:textures/gui/quest/the_bumblezone/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 53.0833d
+			x: 13.25d
+			y: 9.3d
+		}
+		{
+			dependency: "07AEFF9468658A0C"
+			height: 11.75d
+			image: "sdbf:textures/gui/quest/road/5x141_657e.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.4167d
+			x: 27.0357d
+			y: 5.0643d
+		}
+		{
+			dependency: "34C15FC6C1E469E9"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/77x5_0f33.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.4167d
+			x: 29.75d
+			y: 10.0643d
+		}
+		{
+			dependency: "0351BC9DA1C5B4F7"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/82x5_3b3a.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.8333d
+			x: 2.9286d
+			y: 0.0643d
+		}
+		{
+			dependency: "220AEBF0A8A46F7C"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/81x5_f98e.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.75d
+			x: 8.6786d
+			y: 0.0643d
+		}
+		{
+			dependency: "19B4A795254F023B"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/78x5_7837.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.5d
+			x: 14.2857d
+			y: 0.0643d
+		}
+		{
+			dependency: "1425849749F89FA6"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 19.5357d
+			y: 0.0643d
+		}
+		{
+			dependency: "05F34C96BF68DD64"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 24.5357d
+			y: 0.0643d
+		}
+		{
+			dependency: "07AEFF9468658A0C"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/77x5_22ca.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.4167d
+			x: 29.75d
+			y: 0.0643d
+		}
+	]
 	order_index: 1
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:351bc9da1c5b4f7"
+			reveal_on_hover: 0b
+			source: "q:220aebf0a8a46f7c"
+		}
+		{
+			dependency: "q:19b4a795254f023b"
+			reveal_on_hover: 0b
+			source: "q:1425849749f89fa6"
+		}
+		{
+			dependency: "q:1425849749f89fa6"
+			reveal_on_hover: 0b
+			source: "q:5f34c96bf68dd64"
+		}
+		{
+			dependency: "l:764e09af482caa4b"
+			reveal_on_hover: 0b
+			source: "l:424b79cf57e7f667"
+		}
+		{
+			dependency: "l:764e09af482caa4b"
+			reveal_on_hover: 0b
+			source: "l:2bbe602f9542b3ce"
+		}
+		{
+			dependency: "l:2bbe602f9542b3ce"
+			reveal_on_hover: 0b
+			source: "l:3dcabd7358728618"
+		}
+		{
+			dependency: "q:1425849749f89fa6"
+			reveal_on_hover: 1b
+			source: "q:7830be2bdc13cc00"
+		}
+		{
+			dependency: "q:7830be2bdc13cc00"
+			reveal_on_hover: 1b
+			source: "q:6d6fc1765f6aaa8b"
+		}
+		{
+			dependency: "q:6d6fc1765f6aaa8b"
+			reveal_on_hover: 1b
+			source: "q:67dc282a5517f481"
+		}
+		{
+			dependency: "q:67cea0f546de635f"
+			reveal_on_hover: 1b
+			source: "q:3c0f4dc6ca3b4aad"
+		}
+		{
+			dependency: "q:67cea0f546de635f"
+			reveal_on_hover: 1b
+			source: "q:6bf110540677bc99"
+		}
+		{
+			dependency: "q:5fc15782bfdb913c"
+			reveal_on_hover: 1b
+			source: "l:4e6d3e10f4ba3a7e"
+		}
+		{
+			dependency: "q:5fc15782bfdb913c"
+			reveal_on_hover: 1b
+			source: "l:4cda3daa711a9c8b"
+		}
+		{
+			dependency: "q:50810c9710385f58"
+			reveal_on_hover: 0b
+			source: "q:455a8f26e29e7db0"
+		}
+		{
+			dependency: "q:9e8dc7f68d573e9"
+			reveal_on_hover: 0b
+			source: "q:455a8f26e29e7db0"
+		}
+		{
+			dependency: "q:3ea7431f5cea94f0"
+			reveal_on_hover: 0b
+			source: "q:3b3ca7de9ad5152c"
+		}
+		{
+			dependency: "q:7fcf3eff7ef69e4d"
+			reveal_on_hover: 0b
+			source: "q:3b3ca7de9ad5152c"
+		}
+		{
+			dependency: "q:505145ba63ba4220"
+			reveal_on_hover: 1b
+			source: "q:de1df9046b9cd2e"
+		}
+		{
+			dependency: "q:3c0f4dc6ca3b4aad"
+			reveal_on_hover: 1b
+			source: "l:4925cd729e9a5550"
+		}
+		{
+			dependency: "q:5fc15782bfdb913c"
+			reveal_on_hover: 1b
+			source: "l:17d38e9416440b1"
+		}
+		{
+			dependency: "q:6ccc54d46eb1fd91"
+			reveal_on_hover: 1b
+			source: "l:7737f9dd5669dda8"
+		}
+		{
+			dependency: "l:7737f9dd5669dda8"
+			reveal_on_hover: 1b
+			source: "q:682b4755022dfad3"
+		}
+	]
 	quest_links: [
 		{
 			id: "764E09AF482CAA4B"
 			linked_quest: "07AEFF9468658A0C"
-			shape: "diamond"
-			x: 18.0d
+			shape: "sdbf_main"
+			size: 1.5d
+			x: 27.0d
 			y: 0.0d
 		}
 		{
 			id: "2BBE602F9542B3CE"
 			linked_quest: "34C15FC6C1E469E9"
-			shape: "hexagon"
-			x: 21.0d
-			y: -3.0d
+			shape: "sdbf_tech"
+			size: 1.5d
+			x: 27.0d
+			y: 10.0d
 		}
 		{
 			id: "4925CD729E9A5550"
 			linked_quest: "4D0F49CE2720FBCD"
-			x: 12.0d
-			y: 3.0d
+			shape: "sdbf_side"
+			x: -5.5d
+			y: 1.4d
 		}
 		{
 			id: "7737F9DD5669DDA8"
 			linked_quest: "05E54DE8EF83C8EB"
-			x: 24.0d
-			y: 9.0d
+			shape: "sdbf_blade"
+			x: -7.0d
+			y: 4.2d
 		}
 		{
 			id: "424B79CF57E7F667"
 			linked_quest: "713CA11C25A8A2E2"
-			shape: "hexagon"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 24.0d
+			x: 32.4d
 			y: 0.0d
 		}
 		{
 			id: "3DCABD7358728618"
 			linked_quest: "1BF032EC08E31ABB"
-			shape: "hexagon"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: 24.0d
-			y: -3.0d
+			x: 32.4d
+			y: 10.0d
 		}
 		{
 			id: "4CDA3DAA711A9C8B"
 			linked_quest: "6477045E03EE3F9E"
-			x: 6.0d
-			y: 9.0d
+			shape: "sdbf_blade"
+			x: 9.0d
+			y: 12.1d
 		}
 		{
 			id: "4E6D3E10F4BA3A7E"
 			linked_quest: "63D9F90A01E19D8A"
-			x: 12.0d
-			y: 9.0d
+			shape: "sdbf_blade"
+			x: 11.4d
+			y: 10.0d
 		}
 		{
 			id: "017D38E9416440B1"
 			linked_quest: "319D8C539D81926B"
-			shape: "hexagon"
-			x: 12.0d
-			y: 6.0d
+			shape: "sdbf_side"
+			x: -4.0d
+			y: 1.4d
 		}
 	]
 	quests: [
@@ -98,6 +306,7 @@
 			icon: "the_bumblezone:beehive_beeswax"
 			id: "220AEBF0A8A46F7C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
 				dimension: "the_bumblezone:the_bumblezone"
@@ -107,57 +316,63 @@
 				type: "dimension"
 			}]
 			title: "黄蜂领域"
-			x: 0.0d
+			x: 5.8d
 			y: 0.0d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
+			hide_dependent_lines: true
 			id: "67CEA0F546DE635F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2DCAB4AAD1B5FEEC"
 				item: "the_bumblezone:honey_crystal_shards"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 0.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["67CEA0F546DE635F"]
 			id: "6BF110540677BC99"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "08C0E86DFE41FC2B"
 				item: "the_bumblezone:pollen_puff"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 0.0d
+			y: 12.1d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
+			hide_dependent_lines: true
 			id: "5FC15782BFDB913C"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_side"
 			tasks: [{
 				id: "5322C37AF1717BD4"
 				item: "the_bumblezone:crystalline_flower"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: 9.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["67CEA0F546DE635F"]
+			hide_dependent_lines: true
 			id: "3C0F4DC6CA3B4AAD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7642BCC53B0F1E40"
 				item: "the_bumblezone:glistering_honey_crystal"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.0d
+			x: 2.6d
+			y: 10.0d
 		}
 		{
 			dependencies: [
@@ -175,13 +390,14 @@
 			hide_dependent_lines: true
 			id: "05F34C96BF68DD64"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
 				id: "2E62A8764714D952"
 				item: "the_bumblezone:essence_of_the_bees"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 22.0d
 			y: 0.0d
 		}
 		{
@@ -191,9 +407,13 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["可以使用任意的蜜蜂指南针，制作定位王座尖塔的结构羽毛笔。"]
+			hide_dependent_lines: true
 			icon: "the_bumblezone:bee_queen_spawn_egg"
+			icon_scale: 0.7d
 			id: "1425849749F89FA6"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_mboss"
+			size: 1.5d
 			tasks: [{
 				id: "74993AD3C6888951"
 				observe_type: 5
@@ -202,11 +422,12 @@
 				type: "observation"
 			}]
 			title: "观察：蜜蜂女王"
-			x: 6.0d
+			x: 17.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["05F34C96BF68DD64"]
+			hide_dependent_lines: true
 			id: "50810C9710385F58"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -215,6 +436,8 @@
 				item: "thermal:raw_lead"
 				type: "item"
 			}]
+			shape: "sdbf_site2"
+			size: 1.5d
 			tasks: [{
 				id: "7EF84AECC5EDB551"
 				item: {
@@ -230,11 +453,12 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 21.0d
-			y: 3.0d
+			x: 1.5d
+			y: 20.0d
 		}
 		{
 			dependencies: ["05F34C96BF68DD64"]
+			hide_dependent_lines: true
 			id: "09E8DC7F68D573E9"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -243,6 +467,8 @@
 				item: "thermal:raw_lead"
 				type: "item"
 			}]
+			shape: "sdbf_site2"
+			size: 1.5d
 			tasks: [{
 				id: "24000F235CD9F2EC"
 				item: {
@@ -258,11 +484,12 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 21.0d
-			y: 6.0d
+			x: 7.1d
+			y: 20.0d
 		}
 		{
 			dependencies: ["05F34C96BF68DD64"]
+			hide_dependent_lines: true
 			id: "6CCC54D46EB1FD91"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -271,6 +498,8 @@
 				item: "thermal:raw_lead"
 				type: "item"
 			}]
+			shape: "sdbf_site2"
+			size: 1.5d
 			tasks: [{
 				id: "7D48481CB600F18D"
 				item: {
@@ -286,8 +515,8 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 21.0d
-			y: 9.0d
+			x: 29.5d
+			y: 20.0d
 		}
 		{
 			dependencies: ["05F34C96BF68DD64"]
@@ -296,6 +525,7 @@
 				"·对个人属性的全方面考验"
 				"·需要强大的续航能力"
 			]
+			hide_dependent_lines: true
 			id: "7FCF3EFF7EF69E4D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -304,6 +534,8 @@
 				item: "thermal:raw_lead"
 				type: "item"
 			}]
+			shape: "sdbf_site2"
+			size: 1.5d
 			subtitle: "警告：一点都不平静"
 			tasks: [{
 				id: "042950BCB4E8CEB0"
@@ -320,11 +552,12 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 15.0d
-			y: 9.0d
+			x: 18.3d
+			y: 20.0d
 		}
 		{
 			dependencies: ["05F34C96BF68DD64"]
+			hide_dependent_lines: true
 			icon: {
 				Count: 1
 				id: "the_bumblezone:essence_knowing"
@@ -343,6 +576,8 @@
 				item: "thermal:raw_lead"
 				type: "item"
 			}]
+			shape: "sdbf_site2"
+			size: 1.5d
 			tasks: [{
 				id: "1578FADA0E323E58"
 				item: {
@@ -358,11 +593,12 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.0d
+			x: 12.7d
+			y: 20.0d
 		}
 		{
 			dependencies: ["05F34C96BF68DD64"]
+			hide_dependent_lines: true
 			id: "505145BA63BA4220"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -371,6 +607,8 @@
 				item: "thermal:raw_lead"
 				type: "item"
 			}]
+			shape: "sdbf_site2"
+			size: 1.5d
 			tasks: [{
 				id: "79B8A0600FBCBFBC"
 				item: {
@@ -386,8 +624,8 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 15.0d
-			y: 3.0d
+			x: 23.9d
+			y: 20.0d
 		}
 		{
 			dependencies: [
@@ -399,6 +637,7 @@
 			]
 			id: "3B3CA7DE9AD5152C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "44E1CF0BCDA70121"
 				item: {
@@ -413,13 +652,15 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.0d
+			x: 15.5d
+			y: 22.3d
 		}
 		{
 			dependencies: ["7830BE2BDC13CC00"]
+			hide_dependent_lines: true
 			id: "6D6FC1765F6AAA8B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "16B065909DBD63AF"
 				item: {
@@ -434,8 +675,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 12.0d
+			x: 14.8d
+			y: 2.2d
 		}
 		{
 			dependencies: [
@@ -446,6 +687,7 @@
 			]
 			id: "455A8F26E29E7DB0"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "7A6F1FA93FF5C6FE"
 				item: {
@@ -460,8 +702,8 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: 6.0d
+			x: 4.3d
+			y: 22.3d
 		}
 		{
 			dependencies: [
@@ -471,6 +713,7 @@
 			]
 			id: "0DE1DF9046B9CD2E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "6924945E575EFDD7"
 				item: {
@@ -485,32 +728,35 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 3.0d
+			x: 23.9d
+			y: 22.3d
 		}
 		{
 			dependencies: ["05E54DE8EF83C8EB"]
 			id: "682B4755022DFAD3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "2E955366CA52973D"
 				item: "last_smith:scroll_tengu_vol1"
 				type: "item"
 			}]
-			x: 27.0d
-			y: 9.0d
+			x: -5.5d
+			y: 4.2d
 		}
 		{
 			dependencies: ["1425849749F89FA6"]
+			hide_dependent_lines: true
 			id: "7830BE2BDC13CC00"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "2F6517B240C0B836"
 				item: "kubejs:multifaceted_ambrosia"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 12.0d
+			x: 17.0d
+			y: 2.2d
 		}
 		{
 			dependencies: [
@@ -519,8 +765,11 @@
 				"7174346AD8DCFBEC"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "0351BC9DA1C5B4F7"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "7994EC18FBD6D59E"
 				item: {
@@ -535,7 +784,7 @@
 				}
 				type: "item"
 			}]
-			x: -3.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -548,6 +797,7 @@
 			]
 			id: "67DC282A5517F481"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "0D61C581C47CCF10"
 				item: {
@@ -562,34 +812,36 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 12.0d
+			x: 12.6d
+			y: 2.2d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			id: "3BE92E8D1DB90EFC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
 			tasks: [{
 				advancement: "the_bumblezone:effects/getting_protection"
 				criterion: ""
 				id: "7DA2789D20047F85"
 				type: "advancement"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: -7.0d
+			y: -0.1d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			id: "08CDD7E3B51E31E8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
 			tasks: [{
 				advancement: "the_bumblezone:effects/honey_permission"
 				criterion: ""
 				id: "7051CF2EE2612C28"
 				type: "advancement"
 			}]
-			x: 3.0d
-			y: -3.0d
+			x: -5.5d
+			y: -0.1d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
@@ -600,8 +852,11 @@
 				""
 				"{\"text\":\"实操指南 · 从巢室迷宫到王座尖柱\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:bee_compass\"}}"
 			]
+			hide_dependent_lines: true
 			id: "19B4A795254F023B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "51A1175A89AC86A8"
 				item: {
@@ -611,7 +866,7 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
+			x: 11.5d
 			y: 0.0d
 		}
 		{
@@ -619,99 +874,106 @@
 			description: ["可以使用剑类物品将古蜡砖在几种变种之间互相转换。"]
 			id: "0BE994ED14E4C64D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "74BC32A78D749F05"
 				item: "the_bumblezone:ancient_wax_compound_eyes"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: 17.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "6EED41DE735FFEE4"
 			quest_enhance_disable_scroll_paging: false
-			shape: "none"
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "6E5A17FCED135589"
 				type: "checkmark"
 			}]
 			title: "Tetra材料/可获得的实用物品"
-			x: -3.0d
-			y: 3.0d
+			x: -7.0d
+			y: -3.9d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			id: "49174E5446F4AAFE"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "583D0CBFB437F628"
 				item: "the_bumblezone:redstone_honey_web"
 				type: "item"
 			}]
 			x: -6.0d
-			y: 3.0d
+			y: -3.9d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			id: "29B0358CAC665E24"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "5771174B744753D7"
 				item: "the_bumblezone:glistering_honey_crystal"
 				type: "item"
 			}]
 			x: -5.0d
-			y: 3.0d
+			y: -3.9d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			id: "59EA3F4FC187BEC4"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "331CAFEC10737170"
 				item: "the_bumblezone:ancient_wax_compound_eyes"
 				type: "item"
 			}]
 			x: -4.0d
-			y: 3.0d
+			y: -3.9d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			id: "1D2EB0F6DE9594D5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "1F97E198D280041E"
 				item: "the_bumblezone:royal_jelly_bottle"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 4.0d
+			x: -7.0d
+			y: -2.9d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			id: "34517E7A21B26601"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "77BC677118F533AE"
 				item: "kubejs:multifaceted_ambrosia"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 4.0d
+			x: -6.0d
+			y: -2.9d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
 			id: "6FC0771540F630D2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "37CD46B36CF94A31"
 				item: "kubejs:anchor_shard"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 3.0d
+			x: -5.0d
+			y: -2.9d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
@@ -722,13 +984,14 @@
 			hide_dependency_lines: true
 			id: "6BCDD042663664BE"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "62869C24E4425871"
 				item: "confluence:soul_of_flight"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -3.0d
+			x: -7.0d
+			y: 1.4d
 		}
 	]
 	title: "[X] &e黄蜂领域"

@@ -1,6 +1,6 @@
 [*]
 background:          ftblibrary:textures/gui/background_squares.png; color=#DCFFFFFF; tile_size=64
-extra_quest_shapes:  diamond, pentagon, hexagon, octagon, heart, gear
+extra_quest_shapes:  diamond, pentagon, hexagon, octagon, heart, gear, sdbf_tgate, sdbf_tech, sdbf_treq, sdbf_tboss, sdbf_medal, sdbf_medal2, sdbf_medal3, sdbf_blade2, sdbf_final, sdbf_info2, sdbf_boss2, sdbf_gate, sdbf_main, sdbf_mboss, sdbf_boss, sdbf_side, sdbf_blade, sdbf_info, sdbf_slot, sdbf_site, sdbf_site2, sdbf_req
 
 text_color:          #FFFFFF
 hover_text_color:    #FFFFA0
@@ -77,3 +77,375 @@ pinned_quest_size:                  0.75
 
 checkmark_task_active:   ftblibrary:icons/accept
 checkmark_task_inactive: ftblibrary:icons/accept_gray
+
+// 任务地图：begin（章节与其中的链接任务）
+[4A8CA01794599D76|6FD736B74327F2AF|4A57E4499E188BD7|765A0F0A66F45570|4C56CFEEBC74DE9A|5BB642BD0BE40541|6140B0BCEB7F9D64|514CF1593551F00F|51E136B4E1C27308|540057998A3DBAFD|371880BF8A2A75FC|1379B8D98C84F257|6AE2EFEC0F3BE4BE|3C1CB82ADF4FBBC1|0364B88DD91B2181|0F8DC1AEBBC762C1|750B557031EFBBEE|5D5BA71C5348297D|26B66FFB1E5C691C|7EE0F0E7324E3356|29BDBE467B479C35|0A6BF4C8A75EF242|4A6CCBA361F14167|3A897B2A72ABC032|06BB0C2EB2A5B5A1|2AB981A4A033541D|19926BF0592FDD52|65DE58C03568F5D7|0E2694C5E6E1B504]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：tofu（章节与其中的链接任务）
+[5EBAE200287C397B|52726CE2A2740BF7]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：deep_1（章节与其中的链接任务）
+[3D1F39AAD8A724BA|00880D674BE17F9A|52726CE2A2740BF7|1620FC37BD64FA7E|606961105725FF7C|750B557031EFBBEE|3C1CB82ADF4FBBC1|6130B752208314B7|71FCA5FAB43DD617|28CAD1DD57B60440|0A68F5EE8F25F036|2E482B871B147DC6|5D5BA71C5348297D|293BC8386BEEE985|3FA025D25ADB8411|15D102DE2394A495|2F9AAEA563550E3F|3BA3C4A36599BD29|54651F3B69334CF1|70E69C784F4A8D09|65E7DD9439A37CE1|7D33C38DE854952F|14E000AC12443992|40A9045B567F2928]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：twilightforest（章节与其中的链接任务）
+[33C0F33A1D4678D5|00880D674BE17F9A|0C568583CC58DAA6|6AE2EFEC0F3BE4BE|3DA6E818573A9A69|0936AB2DCC0172A8|5251AFEDB9C97974]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：aether（章节与其中的链接任务）
+[57ADB472871000CE|00880D674BE17F9A|3DA6E818573A9A69|27FEFCB730786A9B|65C246346C2C237E]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：moon（章节与其中的链接任务）
+[05ABDD9D79EF355A|750B557031EFBBEE|5251AFEDB9C97974|40B4C6CD28E7DF19|3F43656AE6F116CB|0936AB2DCC0172A8|50DB7AAA12B5B389]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：nether（章节与其中的链接任务）
+[21FDCDE620C842AA|41B8D629DFAC4BB8|203E60FD1465EC35|500ED712AFE54466|7EF76B1F3BBCC5EE|334874B5D62A9CB7|1A0616AED29D2A27]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：mars（章节与其中的链接任务）
+[2C322B5F848C22C7|40B4C6CD28E7DF19|78BE62D2851798DD|1202BBA3EB29DB70|51A9FF63F9F3E125]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：deep_2（章节与其中的链接任务）
+[6405180EFADACC88|0C568583CC58DAA6|2E482B871B147DC6|43814CD64A8A40D8|7189FD671A20C21B|090FE47DAB5A7A55]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：venus（章节与其中的链接任务）
+[347A923727781B42|319D8C539D81926B|78BE62D2851798DD|28CAD1DD57B60440|0A68F5EE8F25F036]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：deep_3（章节与其中的链接任务）
+[5C91D6143A935C11|7267904F019CEFD6|2563ABCEC67C3877|28CAD1DD57B60440|0A68F5EE8F25F036|35A8F36675442F8B]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：undergarden（章节与其中的链接任务）
+[1F2DBD95DF48A8E6|6E39BB8C6B65D2B6|0351BC9DA1C5B4F7|220AEBF0A8A46F7C|6AC63C19E46F09F3|58D261B5FA944C08|41DA5EE0AEF41A8A|53FAFE12DC339859|4A5FF776DD643D73|20C5B7CCF681A814|549AFEC23C09BA81|154580144376D976|4467B681A766AFAC|3348C0AE18D2FCE3|24BDD9F44F3AC6D6|4EE3168189F1FDAB]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：end_2（章节与其中的链接任务）
+[20367AAD44F57688|52EC914C3873AF88|11728C2FAEFCBBAD|0351BC9DA1C5B4F7|220AEBF0A8A46F7C|44DD7148C7185A28|40DEC594EA4037DF|2FCF0BACA8CCD68D|5EE24DB22B000D74]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：asteroid_belt（章节与其中的链接任务）
+[1D84C9620E8EC0D9|04B20E40DAED373B|01DBE6D12A9A3CD3|2B520DD47D46DDEB]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：the_bumblezone（章节与其中的链接任务）
+[22702047F4B6E264|07AEFF9468658A0C|34C15FC6C1E469E9|4D0F49CE2720FBCD|05E54DE8EF83C8EB|713CA11C25A8A2E2|1BF032EC08E31ABB|6477045E03EE3F9E|63D9F90A01E19D8A|319D8C539D81926B]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：overworld（章节与其中的链接任务）
+[0C53D6BD3F0492CE|4138021AE4A37632|651A03F2219EBCDE|37CF7606A44B5357|35E9C6E28966F641|65C573EE97C5117F|2F9648A58EC0C636|489E7D6A94278610|0506CD90BA40D331|2E9AD291D5058BFF|06A34C8A04B2CD83]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：end_1（章节与其中的链接任务）
+[1518056494B23302|34C15FC6C1E469E9|397C4E18445F7165|2E150AF7AD2E748B]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：saturn_ring（章节与其中的链接任务）
+[390334BC229FB9D8|34C15FC6C1E469E9|397C4E18445F7165|22E766E3904C37CD|64AC14BEB874BD8E|37CF7606A44B5357]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：titan（章节与其中的链接任务）
+[6B2AC40697D09CB6|4BABF9CAFF0F35FB|397C4E18445F7165|4239AD35803375DB]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：glacio（章节与其中的链接任务）
+[30913047B0C6C1E2|397C4E18445F7165]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：deep_4（章节与其中的链接任务）
+[23CB2F126A6644D7|606C920FEB477498|7441006B1C06F60E]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：tech_1（章节与其中的链接任务）
+[524CE9039C21DC97|73531FB69122489F|34E2C69E62618843|58F48888F1039B24|641BAE5B4E3ED25C|690B503CC20750EE|74C39C2A8B73986F|2B1F98A770D77E12|7174346AD8DCFBEC|73EC367B170C5EF6|05F34C96BF68DD64|07AEFF9468658A0C|0774BE522111CF90|59C711671F81AB45|260A17885336B776|363BE015B9EDE34B|07A9736A3BDF80B1|6E5EFB146C17C916|234E07699A873B66]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：storage（章节与其中的链接任务）
+[6E8533DE5023FA36|41B8D629DFAC4BB8|11728C2FAEFCBBAD|4D0F49CE2720FBCD|606C920FEB477498]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：bee（章节与其中的链接任务）
+[68C9AE33C87E79A6]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：slashblade（章节与其中的链接任务）
+[7D57C3AFB4E77A3B|1498BB469C25AD67]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：uma（章节与其中的链接任务）
+[23B7B6107ABF3A54]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：battle_support（章节与其中的链接任务）
+[727081F98CCAB90B|52726CE2A2740BF7]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：forge（章节与其中的链接任务）
+[63B2149CE42058E3]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：mahjong（章节与其中的链接任务）
+[4689E139E09885CE|7FDD038E442DED85]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：advancement（章节与其中的链接任务）
+[6A4583769220C94C]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF
+
+// 任务地图：index（章节与其中的链接任务）
+[4D30F8D525811915|62C0631125654B3D|6140B0BCEB7F9D64|5BB642BD0BE40541|3C1CB82ADF4FBBC1|0F8DC1AEBBC762C1|5D5BA71C5348297D|5251AFEDB9C97974|3F43656AE6F116CB|3DA6E818573A9A69|2E482B871B147DC6|51A9FF63F9F3E125|2C6833FA2E31DFF1|0A68F5EE8F25F036|35A8F36675442F8B|77DC6770CC08AEF6|37CF7606A44B5357|6035D1A1774B2FAF|220AEBF0A8A46F7C|713CA11C25A8A2E2|1BF032EC08E31ABB|4239AD35803375DB|2E150AF7AD2E748B|52726CE2A2740BF7|06E71D8F3A69C33A|3B7438B6B2554EB9|3181ADA5FB31A7DA|3A99ECAE0E68AC9F|4A0A9FD37C6F3559|42D75638781818B7|66A007F959CB4D39|0A39EECB6124B956|07FA2B8006541E21|556E05DDEC1F38D0|53F0EEE265106592|50897B1B28885B1D|27FEFCB730786A9B|65C246346C2C237E|6A08C113373CE8DE|58F48888F1039B24|1EDCA4A245137661|31BB03A6A8627AFC|59D089E2B7022FCD|0BA8603A07AAA376|74B7622BF05A0A09|00D412CBD11E29A2|392243FA70630D9E|5C6D27B1C9B98396|11E6636FF45AEEC2|03F6FFD1156D95BB|6FC0771540F630D2|6EA5A31B40D54709|30B0751DDC18E726|5866EEBB1355C9FE|22C3C124143B8AE2|4FF42435BFBF9B85|7EEE08CB9B8DE8A1|0DEF61E45DFABFCA|27549ECB240A9FF9|537BA7F0C89F76EC|0DCACD0AACE10A1E|6B7EE4B04E055DD7|729C0FD1DC2BB694|59EA3F4FC187BEC4|45F157BA898A2EB5]
+quest_completed_color:             #FFFFFF
+quest_started_color:               #FFFFFF
+quest_not_started_color:           #FFFFFF
+quest_locked_color:                #FFFFFF
+check_icon:                        sdbf:textures/gui/quest/check.png
+dependency_line_texture:           sdbf:textures/gui/quest/line_blue.png
+dependency_line_thickness:         0.25
+dependency_line_completed_color:   #FFFFFF
+dependency_line_uncompleted_color: #FFFFFF

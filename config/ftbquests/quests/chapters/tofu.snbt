@@ -1,21 +1,165 @@
 {
 	autofocus_id: "6140B0BCEB7F9D64"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "tofu"
 	group: "6900D4BA6E5FB142"
 	icon: "tofucraft:tofugrilled"
 	id: "5EBAE200287C397B"
+	images: [
+		{
+			height: 27.5d
+			image: "sdbf:textures/gui/quest/tofu/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 46.0833d
+			x: 10.25d
+			y: 4.2d
+		}
+		{
+			dependency: "6140B0BCEB7F9D64"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/78x5_7837.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.5d
+			x: 2.7857d
+			y: 0.0071d
+		}
+		{
+			dependency: "64402F8CC5046FCE"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/78x5_7837.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.5d
+			x: 8.2857d
+			y: 0.0071d
+		}
+		{
+			dependency: "3376AE50BC0EB9A5"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 13.5357d
+			y: 0.0071d
+		}
+		{
+			dependency: "6650904899D41ACD"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 18.5357d
+			y: 0.0071d
+		}
+		{
+			dependency: "5439AA19094755F7"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 23.5357d
+			y: 0.0071d
+		}
+		{
+			dependency: "765A0F0A66F45570"
+			height: 11.1667d
+			image: "sdbf:textures/gui/quest/road/5x134_c600.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.4167d
+			x: 26.0357d
+			y: 4.7571d
+		}
+	]
 	order_index: 1
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:64402f8cc5046fce"
+			reveal_on_hover: 0b
+			source: "q:3376ae50bc0eb9a5"
+		}
+		{
+			dependency: "q:3376ae50bc0eb9a5"
+			reveal_on_hover: 0b
+			source: "q:6650904899d41acd"
+		}
+		{
+			dependency: "q:6650904899d41acd"
+			reveal_on_hover: 0b
+			source: "q:5439aa19094755f7"
+		}
+		{
+			dependency: "q:5439aa19094755f7"
+			reveal_on_hover: 0b
+			source: "q:765a0f0a66f45570"
+		}
+		{
+			dependency: "q:765a0f0a66f45570"
+			reveal_on_hover: 0b
+			source: "l:7af774538f76952e"
+		}
+		{
+			dependency: "q:5d34c0bd08f21024"
+			reveal_on_hover: 1b
+			source: "q:1381805fef5cded3"
+		}
+		{
+			dependency: "q:64402f8cc5046fce"
+			reveal_on_hover: 1b
+			source: "q:4ef8b289bdf7ccb3"
+		}
+		{
+			dependency: "q:3376ae50bc0eb9a5"
+			reveal_on_hover: 1b
+			source: "q:5f7850d2932bfcbf"
+		}
+		{
+			dependency: "q:5f7850d2932bfcbf"
+			reveal_on_hover: 1b
+			source: "q:4023de67f5b0579e"
+		}
+		{
+			dependency: "q:5d34c0bd08f21024"
+			reveal_on_hover: 1b
+			source: "q:4023de67f5b0579e"
+		}
+		{
+			dependency: "q:4023de67f5b0579e"
+			reveal_on_hover: 1b
+			source: "q:146d5be1499db426"
+		}
+		{
+			dependency: "q:64402f8cc5046fce"
+			reveal_on_hover: 1b
+			source: "q:290b1ab065f93570"
+		}
+		{
+			dependency: "q:5d34c0bd08f21024"
+			reveal_on_hover: 1b
+			source: "q:290b1ab065f93570"
+		}
+	]
 	quest_links: [{
 		id: "7AF774538F76952E"
 		linked_quest: "52726CE2A2740BF7"
-		shape: "diamond"
+		shape: "sdbf_gate"
 		size: 2.0d
-		x: 15.0d
-		y: -3.0d
+		x: 26.0d
+		y: 9.5d
 	}]
 	quests: [
 		{
@@ -53,6 +197,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_gate"
 			size: 2.0d
 			subtitle: "第一个世界"
 			tasks: [
@@ -100,6 +245,7 @@
 				""
 				"&b提示：需要合成，可以使用JEI查看配方&r"
 			]
+			hide_dependent_lines: true
 			id: "765A0F0A66F45570"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -107,13 +253,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "239CEA85A90F0B89"
 				item: "tofucraft:tofu_core"
 				type: "item"
 			}]
 			title: "世界核心"
-			x: 15.0d
+			x: 26.0d
 			y: 0.0d
 		}
 		{
@@ -126,6 +274,7 @@
 				"{\"text\":\"思索指南 · 豆腐的两段锻打\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:blocktofuishi\"}}"
 				"{\"text\":\"实操指南 · 压制石豆腐块\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tofu_stone\"}}"
 			]
+			hide_dependent_lines: true
 			icon: "tofucraft:blocktofuishi"
 			id: "64402F8CC5046FCE"
 			quest_enhance_disable_scroll_paging: false
@@ -135,13 +284,15 @@
 				item: "minecraft:cobblestone"
 				type: "item"
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "21B737B28E0E9683"
 				item: "tofucraft:blocktofuishi"
 				type: "item"
 			}]
 			title: "压制准备"
-			x: 3.0d
+			x: 5.5d
 			y: 0.0d
 		}
 		{
@@ -177,13 +328,14 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6388047F0D66AF24"
 				item: "tofucraft:tofugem"
 				type: "item"
 			}]
 			x: 6.0d
-			y: 3.0d
+			y: 11.7d
 		}
 		{
 			dependencies: [
@@ -197,6 +349,7 @@
 				"{\"text\":\"思索指南 · 豆腐的两段锻打\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:blocktofuishi\"}}"
 				"{\"text\":\"实操指南 · 锻打钢豆腐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:tofu_metal\"}}"
 			]
+			hide_dependent_lines: true
 			id: "3376AE50BC0EB9A5"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -204,12 +357,14 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "026CD9BC87E8B3B0"
 				item: "tofucraft:tofumetal"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 11.0d
 			y: 0.0d
 		}
 		{
@@ -226,6 +381,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_blade"
 			subtitle: "无法被改造"
 			tasks: [{
 				id: "2BCB67F0216161BE"
@@ -262,8 +418,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 5.5d
+			y: 2.2d
 		}
 		{
 			dependencies: ["3376AE50BC0EB9A5"]
@@ -272,6 +428,7 @@
 				""
 				"提示：线可以通过破坏蜘蛛网获得。"
 			]
+			hide_dependent_lines: true
 			id: "5F7850D2932BFCBF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -279,6 +436,7 @@
 				item: "tofucraft:blocktofumetal"
 				type: "item"
 			}]
+			shape: "sdbf_blade"
 			subtitle: "无法被改造"
 			tasks: [{
 				id: "053EA927325A1143"
@@ -315,8 +473,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.0d
+			x: 11.0d
+			y: 2.2d
 		}
 		{
 			dependencies: [
@@ -325,6 +483,7 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["注意：豆腐系列的拔刀剑由于过于脆弱，无法进行模块化改造！因此，它们只适合作为初期的过渡刀，在进入深境一层之后的维度后，伤害可能会严重不足。"]
+			hide_dependent_lines: true
 			icon: {
 				Count: 1
 				ForgeCaps: {
@@ -401,6 +560,7 @@
 				item: "tofucraft:blocktofudiamond"
 				type: "item"
 			}]
+			shape: "sdbf_blade"
 			subtitle: "无法被改造"
 			tasks: [
 				{
@@ -444,8 +604,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 6.0d
+			x: 13.2d
+			y: 2.2d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
@@ -456,6 +616,7 @@
 				"&c注意：&r&e豆腐城堡&r为可选内容。"
 			]
 			hide_dependency_lines: true
+			hide_dependent_lines: true
 			id: "5D34C0BD08F21024"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -463,6 +624,8 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_site2"
+			size: 1.5d
 			tasks: [{
 				id: "333A10973EBC12B3"
 				structure: "tofucraft:tofu_castle"
@@ -470,11 +633,12 @@
 			}]
 			title: "豆腐城堡"
 			x: 6.0d
-			y: 6.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["3376AE50BC0EB9A5"]
 			description: ["碾碎豆腐后进一步制作合成材料"]
+			hide_dependent_lines: true
 			icon: "tofucraft:rollingpin"
 			id: "6650904899D41ACD"
 			quest_enhance_disable_scroll_paging: false
@@ -484,6 +648,8 @@
 				item: "tofucraft:tofugem"
 				type: "item"
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [
 				{
 					id: "7E33633B31692019"
@@ -502,12 +668,13 @@
 				}
 			]
 			title: "碾碎豆腐！"
-			x: 9.0d
+			x: 16.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6650904899D41ACD"]
 			description: ["豆腐电路板也是可锻造的材料之一"]
+			hide_dependent_lines: true
 			id: "5439AA19094755F7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -515,6 +682,8 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [
 				{
 					id: "7E11AB63FFE8BBC0"
@@ -528,7 +697,7 @@
 				}
 			]
 			title: "核心材料"
-			x: 12.0d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
@@ -536,13 +705,14 @@
 			description: ["击杀豆腐史莱姆。"]
 			id: "0491FE569AFF3401"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "58C2413E54E08AA9"
 				item: "tofucraft:tofukinu"
 				type: "item"
 			}]
-			x: 3.0d
-			y: -3.0d
+			x: -7.0d
+			y: 7.1d
 		}
 		{
 			dependencies: ["4023DE67F5B0579E"]
@@ -558,7 +728,7 @@
 				item: "slashblade:proudsoul"
 				type: "item"
 			}]
-			shape: "diamond"
+			shape: "sdbf_blade"
 			subtitle: "可以被改造"
 			tasks: [{
 				id: "256AEAAA15E8C213"
@@ -574,8 +744,8 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.0d
+			x: 15.4d
+			y: 2.2d
 		}
 		{
 			dependencies: [
@@ -590,291 +760,314 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "50D4105BB33E4C20"
 				item: "tofucraft:tofudiamond"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 9.0d
+			x: 12.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "35A9274BE0E0E54B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "6FF378DC2BAAD89C"
 				item: "tofucraft:tofuishi"
 				type: "item"
 			}]
 			x: -6.0d
-			y: 3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "7294C47190B75E2F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "12A82E6CABC17D42"
 				item: "tofucraft:tofuslate"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 3.0d
+			x: -5.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "57BFBFE595E92581"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "53120CBAD9AA64B3"
 				item: "tofucraft:tofumetal"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 4.0d
+			x: -4.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "054E7EABD63B55F2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "28F4C0EE9F28036B"
 				item: "tofucraft:tofuzunda"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 3.0d
+			x: -7.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "1507EBD124A28F31"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "70020DD5A711E130"
 				item: "tofucraft:tofugem"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 4.0d
+			x: -6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "2B4DBB41C7A18D14"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "324F94836907A69C"
 				item: "tofucraft:tofudiamond"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 5.0d
+			x: -5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "1D02A1117C2DF95A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "2577A929C879D539"
 				item: "tofucraft:tf_circuit"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 5.0d
+			x: -4.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "47269F0AF4D3C7EF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "10DB0AAD8554BAB7"
 				item: "tofucraft:tofu_core"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 6.0d
+			x: -7.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "1040E0F3C4B11637"
 			quest_enhance_disable_scroll_paging: false
-			shape: "none"
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "61FD7A0D88E19420"
 				type: "checkmark"
 			}]
 			title: "Tetra材料/可获得的实用物品"
-			x: -3.0d
-			y: 3.0d
+			x: -7.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "330DCCA1B0A2C15C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "24A22E9376DF61AF"
 				item: "terra_curio:depth_meter"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 4.0d
+			x: -4.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "48FF34028EFF66DA"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "133CE033DAE79463"
 				item: "terra_curio:compass"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 4.0d
+			x: -7.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "0F63AB76E80E0813"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "6CE5A1D3DAF8B12B"
 				item: "terra_curio:radar"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 4.0d
+			x: -6.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "4BB6D460CC69B729"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "5CD86F61BFC50402"
 				item: "terra_curio:life_form_analyzer"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 5.0d
+			x: -5.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "21B91F7784F432F1"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4836F59298CF21CA"
 				item: "terra_curio:tally_counter"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 5.0d
+			x: -4.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "199AC08D7AFB3766"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "3CDCF03DDC999D90"
 				item: "terra_curio:metal_detector"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.0d
+			x: -7.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "63AE2D61B54C30E8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4E1EFDB89F5A0098"
 				item: "terra_curio:stopwatch"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 6.0d
+			x: -6.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "5DE27D9E46B013A8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0F85CADA8A35F72D"
 				item: "terra_curio:dps_meter"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 6.0d
+			x: -5.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "519D0A65392AE4AD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "355F7D1E39065D1C"
 				item: "terra_curio:fishermans_pocket_guide"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.0d
+			x: -4.0d
+			y: 3.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "3A6B3E1941E25725"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "68C61E51B05F9DEA"
 				item: "terra_curio:weather_radio"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 7.0d
+			x: -7.0d
+			y: 4.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "24B6F457C071829E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "33919703BE265CD8"
 				item: "terra_curio:sextant"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 7.0d
+			x: -6.0d
+			y: 4.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "40D4DE38EF0DDCC9"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "5F6F0F66B4588135"
 				item: "artifacts:lucky_scarf"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: -5.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "25074776F74CCC3E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "21851C1175B8C866"
 				item: "slashblade_sendims:tofu_miner_lantern"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 3.0d
+			x: -7.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["6140B0BCEB7F9D64"]
 			id: "6D56E24FCC45D1DF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4CECC62D23E7239B"
 				item: "slashblade_sendims:tofu_hunter_knife"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 3.0d
+			x: -6.0d
+			y: 1.3d
 		}
 	]
 	title: "[I] 豆腐世界"

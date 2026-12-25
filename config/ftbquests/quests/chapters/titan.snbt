@@ -1,40 +1,266 @@
 {
 	autofocus_id: "37CF7606A44B5357"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "titan"
 	group: "72FC493D243DC969"
 	icon: "titan_moon:hardened_tholin"
 	id: "6B2AC40697D09CB6"
+	images: [
+		{
+			height: 34.1667d
+			image: "sdbf:textures/gui/quest/titan/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 56.8333d
+			x: 14.85d
+			y: 8.15d
+		}
+		{
+			dependency: "37CF7606A44B5357"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/197x5_d0f3.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 16.4167d
+			x: 7.0357d
+			y: 0.0357d
+		}
+		{
+			dependency: "532BD2C2B2815AC0"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/82x5_3174.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.8333d
+			x: 16.9286d
+			y: 0.0357d
+		}
+		{
+			dependency: "2E3E9722D50C0D8A"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/82x5_3174.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.8333d
+			x: 22.7143d
+			y: 0.0357d
+		}
+		{
+			dependency: "5FDFB60B3DDCA8B7"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/69x5_06af.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.75d
+			x: 28.0357d
+			y: 0.0357d
+		}
+		{
+			dependency: "7441006B1C06F60E"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/76x5_c8e7.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.3333d
+			x: 33.1429d
+			y: 0.0357d
+		}
+		{
+			dependency: "3D45E2C3DAA7A648"
+			height: 10.0833d
+			image: "sdbf:textures/gui/quest/road/89x121_c43b.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.4167d
+			x: 11.0357d
+			y: 4.3214d
+		}
+		{
+			dependency: "177CA816D366B146"
+			height: 10.0833d
+			image: "sdbf:textures/gui/quest/road/5x121_381d.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.4167d
+			x: 14.0357d
+			y: 4.3214d
+		}
+		{
+			dependency: "18ABBED37461A4A9"
+			height: 10.0833d
+			image: "sdbf:textures/gui/quest/road/89x121_0967.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.4167d
+			x: 17.0357d
+			y: 4.3214d
+		}
+	]
 	order_index: 0
-	quest_enhance_decorative_lines: [{
-		nodes: [
-			"l:65e7a52fa786e765"
-			"q:37cf7606a44b5357"
-		]
-	}]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop_blue.png"
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "l:65e7a52fa786e765"
+			reveal_on_hover: 0b
+			source: "q:37cf7606a44b5357"
+		}
+		{
+			dependency: "l:76b73ecc50184195"
+			reveal_on_hover: 0b
+			source: "q:37cf7606a44b5357"
+		}
+		{
+			dependency: "q:532bd2c2b2815ac0"
+			reveal_on_hover: 0b
+			source: "q:2e3e9722d50c0d8a"
+		}
+		{
+			dependency: "q:2e3e9722d50c0d8a"
+			reveal_on_hover: 0b
+			source: "q:5fdfb60b3ddca8b7"
+		}
+		{
+			dependency: "q:5fdfb60b3ddca8b7"
+			reveal_on_hover: 0b
+			source: "q:7441006b1c06f60e"
+		}
+		{
+			dependency: "q:7441006b1c06f60e"
+			reveal_on_hover: 0b
+			source: "l:559b58db1bf806aa"
+		}
+		{
+			dependency: "q:432ff7d115b1787e"
+			reveal_on_hover: 0b
+			source: "q:3d45e2c3daa7a648"
+		}
+		{
+			dependency: "q:75bb07e2d32f2939"
+			reveal_on_hover: 0b
+			source: "q:3d45e2c3daa7a648"
+		}
+		{
+			dependency: "q:20f0bbaf02e39404"
+			reveal_on_hover: 0b
+			source: "q:177ca816d366b146"
+		}
+		{
+			dependency: "q:7e7bdc4e3fd52fa8"
+			reveal_on_hover: 0b
+			source: "q:177ca816d366b146"
+		}
+		{
+			dependency: "q:1cc74f23c61a5e0c"
+			reveal_on_hover: 0b
+			source: "q:18abbed37461a4a9"
+		}
+		{
+			dependency: "q:1142dc117247491f"
+			reveal_on_hover: 0b
+			source: "q:18abbed37461a4a9"
+		}
+		{
+			dependency: "q:2e3e9722d50c0d8a"
+			reveal_on_hover: 1b
+			source: "q:2959fdb2f1511378"
+		}
+		{
+			dependency: "q:2e3e9722d50c0d8a"
+			reveal_on_hover: 0b
+			source: "q:672f4efc4c5f2a46"
+		}
+		{
+			dependency: "q:2e3e9722d50c0d8a"
+			reveal_on_hover: 0b
+			source: "q:4b20fdd943b43c9"
+		}
+		{
+			dependency: "q:3d45e2c3daa7a648"
+			reveal_on_hover: 1b
+			source: "q:7eacd821b5688c4c"
+		}
+		{
+			dependency: "q:7eacd821b5688c4c"
+			reveal_on_hover: 1b
+			source: "q:3085694729a8f349"
+		}
+		{
+			dependency: "q:7852d7309bfc86b7"
+			reveal_on_hover: 1b
+			source: "q:9506e44492a5ee7"
+		}
+		{
+			dependency: "q:7852d7309bfc86b7"
+			reveal_on_hover: 1b
+			source: "q:50d25ba74574cca2"
+		}
+		{
+			dependency: "q:26d6b0eeb3738923"
+			reveal_on_hover: 1b
+			source: "q:27549ecb240a9ff9"
+		}
+		{
+			dependency: "q:7852d7309bfc86b7"
+			reveal_on_hover: 1b
+			source: "q:27549ecb240a9ff9"
+		}
+		{
+			dependency: "q:7c65c9a7548d32e2"
+			reveal_on_hover: 1b
+			source: "q:27549ecb240a9ff9"
+		}
+		{
+			dependency: "q:35132f226d6a0319"
+			reveal_on_hover: 1b
+			source: "q:537ba7f0c89f76ec"
+		}
+		{
+			dependency: "q:3d45e2c3daa7a648"
+			reveal_on_hover: 1b
+			source: "q:537ba7f0c89f76ec"
+		}
+		{
+			dependency: "q:18abbed37461a4a9"
+			reveal_on_hover: 1b
+			source: "q:63b9146e903fdc5f"
+		}
+		{
+			dependency: "q:35132f226d6a0319"
+			reveal_on_hover: 1b
+			source: "q:63b9146e903fdc5f"
+		}
+	]
 	quest_links: [
 		{
 			id: "65E7A52FA786E765"
 			linked_quest: "4BABF9CAFF0F35FB"
-			shape: "hexagon"
-			x: -3.0d
-			y: 0.0d
+			shape: "sdbf_req"
+			x: -1.0d
+			y: -3.5d
 		}
 		{
 			id: "76B73ECC50184195"
 			linked_quest: "397C4E18445F7165"
-			shape: "hexagon"
-			x: -3.0d
-			y: -3.0d
+			shape: "sdbf_treq"
+			x: 1.0d
+			y: -3.5d
 		}
 		{
 			id: "559B58DB1BF806AA"
 			linked_quest: "4239AD35803375DB"
-			shape: "hexagon"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 27.0d
+			x: 35.8d
 			y: 0.0d
 		}
 	]
@@ -59,6 +285,7 @@
 			icon: "titan_moon:hardened_tholin"
 			id: "37CF7606A44B5357"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
 				dimension: "titan_moon:titan"
@@ -76,14 +303,17 @@
 				"37CF7606A44B5357"
 				"532BD2C2B2815AC0"
 			]
+			hide_dependent_lines: true
 			id: "2E3E9722D50C0D8A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "4454609790D7CF17"
 				item: "kubejs:storm_hydrogen_crystal"
 				type: "item"
 			}]
-			x: 15.0d
+			x: 19.8d
 			y: 0.0d
 		}
 		{
@@ -91,20 +321,23 @@
 				"37CF7606A44B5357"
 				"3D45E2C3DAA7A648"
 			]
+			hide_dependent_lines: true
 			id: "7EACD821B5688C4C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1DEBEE68E755899D"
 				item: "kubejs:titan-ii_composite_ingot"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 27.4d
+			y: 8.6d
 		}
 		{
 			dependencies: ["2E3E9722D50C0D8A"]
 			id: "2959FDB2F1511378"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "12278BBC4587261F"
 				item: {
@@ -119,168 +352,192 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: 3.0d
+			x: 19.8d
+			y: 2.1d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			description: ["异化陨铁可以在撞击陨坑荒原发现。"]
+			hide_dependent_lines: true
 			id: "432FF7D115B1787E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "29E6938652A58038"
 				item: "titan_moon:meteoric_iron_ingot"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: 7.0d
+			y: 10.8d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "75BB07E2D32F2939"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "3622533F5C6A4F4E"
 				item: "titan_moon:cryo_carapace"
 				type: "item"
 			}]
-			x: 3.0d
-			y: -3.0d
+			x: 9.0d
+			y: 10.8d
 		}
 		{
 			dependencies: [
 				"432FF7D115B1787E"
 				"75BB07E2D32F2939"
 			]
+			hide_dependent_lines: true
 			id: "3D45E2C3DAA7A648"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "2F2A59ADF585AFB7"
 				item: "titan_moon:cryo_alloy_ingot"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 8.0d
+			y: 8.6d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "7852D7309BFC86B7"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "56C24FBD8A8619B8"
 				item: "titan_moon:tholin_fibre"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 12.0d
+			x: 5.0d
+			y: 18.2d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "1142DC117247491F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "5DADFE7F45BC5A7A"
 				item: "titan_moon:condensed_acetylene"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.0d
+			x: 21.0d
+			y: 10.8d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "7E7BDC4E3FD52FA8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "6A1AA6F6FEBAA1AD"
 				item: "titan_moon:aero_membrane"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: 15.0d
+			y: 10.8d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "7C65C9A7548D32E2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1D3035210630AA7C"
 				item: "titan_moon:toxic_gland"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 15.0d
+			x: 2.2d
+			y: 20.4d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "35479BCCEC295035"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "5B556236E7EEA52F"
 				item: "titan_moon:depleted_battery"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: 12.0d
+			y: -3.4d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "35132F226D6A0319"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "494F0575F419BD7D"
 				item: "titan_moon:precision_components"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: 14.0d
+			y: -3.4d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "51BC3907F94C87A4"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "7F6CB822CA4A2371"
 				item: "titan_moon:silicon_dust"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 12.0d
+			x: 16.0d
+			y: -3.4d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "1EB7818E8E6685B6"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6192A171E7CD8639"
 				item: "titan_moon:tough_neural_gland"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 15.0d
+			x: 18.4d
+			y: 18.2d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "26D6B0EEB3738923"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1365D05BAE839119"
 				item: "titan_moon:tholin_silk_sac"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 18.0d
+			x: 7.8d
+			y: 20.4d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "20F0BBAF02E39404"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "085EE0B155EB30FC"
 				item: "titan_moon:tholin_dust"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 13.0d
+			y: 10.8d
 		}
 		{
 			dependencies: [
@@ -288,15 +545,18 @@
 				"1CC74F23C61A5E0C"
 				"1142DC117247491F"
 			]
+			hide_dependent_lines: true
 			id: "18ABBED37461A4A9"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "0A97CC6CFF9E7DD9"
 				item: "titan_moon:polyphosphazene_coenzyme"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 9.0d
+			x: 20.0d
+			y: 8.6d
 		}
 		{
 			dependencies: [
@@ -306,13 +566,15 @@
 			]
 			id: "177CA816D366B146"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "63CCAE204171A54C"
 				item: "titan_moon:azotosome_sheet"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 14.0d
+			y: 8.6d
 		}
 		{
 			dependencies: [
@@ -322,13 +584,14 @@
 			]
 			id: "537BA7F0C89F76EC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "255A18E2E6B18F33"
 				item: "titan_moon:cryo_alloy_ring_mount"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.0d
+			x: 12.4d
+			y: 18.2d
 		}
 		{
 			dependencies: [
@@ -337,13 +600,14 @@
 			]
 			id: "09506E44492A5EE7"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7E481CB8043229F3"
 				item: "titan_moon:tholin_fibre_belt_rig"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 12.0d
+			x: 2.2d
+			y: 18.2d
 		}
 		{
 			dependencies: [
@@ -352,13 +616,14 @@
 			]
 			id: "50D25BA74574CCA2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "64619E2901FFE31C"
 				item: "titan_moon:meteoric_iron_back_frame"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 9.0d
+			x: 7.8d
+			y: 18.2d
 		}
 		{
 			dependencies: [
@@ -368,13 +633,14 @@
 			]
 			id: "63B9146E903FDC5F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7E850D74E6018F59"
 				item: "titan_moon:tholin_life_support_kit"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 9.0d
+			x: 15.4d
+			y: 18.2d
 		}
 		{
 			dependencies: [
@@ -385,25 +651,28 @@
 			]
 			id: "27549ECB240A9FF9"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "5FD0CAD7CE24789E"
 				item: "titan_moon:tholin_venom_glove"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 15.0d
+			x: 5.0d
+			y: 20.4d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
+			hide_dependent_lines: true
 			id: "1CC74F23C61A5E0C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_req"
 			tasks: [{
 				id: "5E40D246967CAB25"
 				item: "titan_moon:hydrogen_capsule"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 12.0d
+			x: 19.0d
+			y: 10.8d
 		}
 		{
 			dependencies: [
@@ -417,14 +686,17 @@
 			]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
+			hide_dependent_lines: true
 			id: "532BD2C2B2815AC0"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "3C977EDE7C27CEE9"
 				item: "titan_moon:bio_battery"
 				type: "item"
 			}]
-			x: 9.0d
+			x: 14.0d
 			y: 0.0d
 		}
 		{
@@ -437,6 +709,7 @@
 			]
 			id: "672F4EFC4C5F2A46"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "727948017514565E"
 				item: {
@@ -451,34 +724,40 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 3.0d
+			x: 21.9d
+			y: 2.1d
 		}
 		{
 			dependencies: ["2E3E9722D50C0D8A"]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "5FDFB60B3DDCA8B7"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
 				id: "04FAEA2809DDCF7A"
 				item: "dog:cosmic_worm"
 				type: "item"
 			}]
-			x: 21.0d
+			x: 25.6d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5FDFB60B3DDCA8B7"]
 			dependency_requirement: "one_completed"
 			description: ["前往末地，坠入虚空。"]
+			hide_dependent_lines: true
 			id: "7441006B1C06F60E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				id: "5272327F8D662AE8"
 				item: "deeprealm_4th:mimetic_star_slurry"
 				type: "item"
 			}]
-			x: 24.0d
+			x: 30.4d
 			y: 0.0d
 		}
 		{
@@ -488,7 +767,7 @@
 			]
 			id: "04B20FDD943B43C9"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "6BD88BDC088B9DF5"
 				item: {
@@ -503,8 +782,8 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.0d
+			x: 17.7d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -514,6 +793,7 @@
 			]
 			id: "3085694729A8F349"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "6DD5A6ED94E0009C"
 				item: {
@@ -528,145 +808,155 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: 9.0d
+			x: 30.6d
+			y: 8.6d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "465F4C9B8D212D33"
 			quest_enhance_disable_scroll_paging: false
-			shape: "none"
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "77E3741CC3C67C09"
 				type: "checkmark"
 			}]
 			title: "Tetra材料/可获得的实用物品"
-			x: -3.0d
-			y: 3.0d
+			x: -7.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "3F82C8D918D80448"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "22308883C7A4F0DC"
 				item: "titan_moon:tholin_fibre"
 				type: "item"
 			}]
 			x: -6.0d
-			y: 3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "2E0F87E7756633CA"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "05B845C8B2949E8C"
 				item: "titan_moon:tough_neural_gland"
 				type: "item"
 			}]
 			x: -5.0d
-			y: 3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "3516036609FFC565"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0ADC1959851184A4"
 				item: "titan_moon:meteoric_iron_ingot"
 				type: "item"
 			}]
 			x: -4.0d
-			y: 3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "2518893E7E934722"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4C0869841F377670"
 				item: "titan_moon:azotosome_sheet"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 4.0d
+			x: -7.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "21DBEDBC1160A944"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "1495FF1D79A1F10D"
 				item: "titan_moon:cryo_alloy_ingot"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 5.0d
+			x: -6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "6DEF71D5D35815D4"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "1EB51F2BAB7F9F52"
 				item: "kubejs:titan-ii_composite_ingot"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 5.0d
+			x: -5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "02EF38B7FBA5E9FF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "16CA7447ECA3E5ED"
 				item: "kubejs:storm_hydrogen_crystal"
 				type: "item"
 			}]
 			x: -4.0d
-			y: 6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "4624B5015BB1539A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			subtitle: "异格材料"
 			tasks: [{
 				id: "75C8D46E71DEE3F0"
 				item: "kubejs:alter_netherite"
 				type: "item"
 			}]
-			x: -6.0d
-			y: 7.0d
+			x: -7.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "370B3545F4135F82"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			subtitle: "异格材料"
 			tasks: [{
 				id: "54C9F57044E5B715"
 				item: "kubejs:alter_raven_feather"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 7.0d
+			x: -6.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["37CF7606A44B5357"]
 			id: "14AF34398043BCA5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			subtitle: "异格材料"
 			tasks: [{
 				id: "5949279B42899493"
 				item: "kubejs:alter_steel"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 7.0d
+			x: -5.0d
+			y: -1.5d
 		}
 	]
 	title: "[XII] &e土卫六"

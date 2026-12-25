@@ -1,28 +1,446 @@
 {
 	autofocus_id: "4413A8820A84AB93"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "battle_support"
 	group: "0937198EE94F2B97"
 	icon: "minecraft:anvil"
 	id: "727081F98CCAB90B"
+	images: [{
+		height: 82.75d
+		image: "sdbf:textures/gui/quest/battle_support/map.png"
+		quest_enhance_exclude_from_box_selection: true
+		rotation: 0.0d
+		width: 47.5833d
+		x: 16.0d
+		y: 27.55d
+	}]
 	order_index: 2
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "l:4413a8820a84ab93"
+			reveal_on_hover: 1b
+			source: "q:421132e2c3f4644d"
+		}
+		{
+			dependency: "q:421132e2c3f4644d"
+			reveal_on_hover: 1b
+			source: "q:47bb42636510ba1"
+		}
+		{
+			dependency: "q:47bb42636510ba1"
+			reveal_on_hover: 1b
+			source: "q:2c6fa7648669e74e"
+		}
+		{
+			dependency: "q:2c6fa7648669e74e"
+			reveal_on_hover: 1b
+			source: "q:5ba4948a347e7be6"
+		}
+		{
+			dependency: "q:5ba4948a347e7be6"
+			reveal_on_hover: 1b
+			source: "q:6189315d9f8d8f27"
+		}
+		{
+			dependency: "l:4413a8820a84ab93"
+			reveal_on_hover: 0b
+			source: "q:15c68c343213d8fc"
+		}
+		{
+			dependency: "l:4413a8820a84ab93"
+			reveal_on_hover: 0b
+			source: "q:4493c85e7045bd4e"
+		}
+		{
+			dependency: "q:421132e2c3f4644d"
+			reveal_on_hover: 0b
+			source: "q:65e69fe440848b78"
+		}
+		{
+			dependency: "q:421132e2c3f4644d"
+			reveal_on_hover: 0b
+			source: "q:18416b89ac3bf527"
+		}
+		{
+			dependency: "q:47bb42636510ba1"
+			reveal_on_hover: 0b
+			source: "q:75381d6628b9bb4f"
+		}
+		{
+			dependency: "q:47bb42636510ba1"
+			reveal_on_hover: 0b
+			source: "q:30685c1409fdbdff"
+		}
+		{
+			dependency: "q:2c6fa7648669e74e"
+			reveal_on_hover: 0b
+			source: "q:561c1f6fdfb493f8"
+		}
+		{
+			dependency: "q:2c6fa7648669e74e"
+			reveal_on_hover: 0b
+			source: "q:7b68240cd80f492c"
+		}
+		{
+			dependency: "q:5ba4948a347e7be6"
+			reveal_on_hover: 0b
+			source: "q:442cc8ec603410ab"
+		}
+		{
+			dependency: "q:5ba4948a347e7be6"
+			reveal_on_hover: 0b
+			source: "q:64e89db4179e3c4c"
+		}
+		{
+			dependency: "q:6189315d9f8d8f27"
+			reveal_on_hover: 0b
+			source: "q:148d9a4d9e1cd5d9"
+		}
+		{
+			dependency: "q:6189315d9f8d8f27"
+			reveal_on_hover: 0b
+			source: "q:5d7ab6de0e2ba628"
+		}
+		{
+			dependency: "q:4c56cfeebc74de9a"
+			reveal_on_hover: 1b
+			source: "q:2cbaf8102eec9481"
+		}
+		{
+			dependency: "q:2cbaf8102eec9481"
+			reveal_on_hover: 1b
+			source: "q:4d5070bcccc63e1c"
+		}
+		{
+			dependency: "q:4d5070bcccc63e1c"
+			reveal_on_hover: 1b
+			source: "q:360410d05292960e"
+		}
+		{
+			dependency: "q:360410d05292960e"
+			reveal_on_hover: 1b
+			source: "q:7e922c255ca79c9d"
+		}
+		{
+			dependency: "q:7e922c255ca79c9d"
+			reveal_on_hover: 1b
+			source: "q:c38f6dff2f5a61e"
+		}
+		{
+			dependency: "q:c38f6dff2f5a61e"
+			reveal_on_hover: 1b
+			source: "q:40ccd51a19e67cbf"
+		}
+		{
+			dependency: "q:69932b77b63e4fe8"
+			reveal_on_hover: 0b
+			source: "q:ba3ee6a57196adf"
+		}
+		{
+			dependency: "q:69932b77b63e4fe8"
+			reveal_on_hover: 0b
+			source: "q:625841bf8e146e35"
+		}
+		{
+			dependency: "q:69932b77b63e4fe8"
+			reveal_on_hover: 0b
+			source: "q:59f3f3c385567498"
+		}
+		{
+			dependency: "q:69932b77b63e4fe8"
+			reveal_on_hover: 0b
+			source: "q:134e90efc12c4663"
+		}
+		{
+			dependency: "q:69932b77b63e4fe8"
+			reveal_on_hover: 0b
+			source: "q:1170bd4c13200dcf"
+		}
+		{
+			dependency: "q:69932b77b63e4fe8"
+			reveal_on_hover: 0b
+			source: "q:3affb8750a075e28"
+		}
+		{
+			dependency: "q:77693a4d5ef97a31"
+			reveal_on_hover: 1b
+			source: "q:c3c00c3688cea7"
+		}
+		{
+			dependency: "q:c3c00c3688cea7"
+			reveal_on_hover: 1b
+			source: "q:6d19670214234afa"
+		}
+		{
+			dependency: "q:6d19670214234afa"
+			reveal_on_hover: 1b
+			source: "q:698d94375b02d1bb"
+		}
+		{
+			dependency: "q:c3c00c3688cea7"
+			reveal_on_hover: 1b
+			source: "q:691938cba8faa31e"
+		}
+		{
+			dependency: "q:6d19670214234afa"
+			reveal_on_hover: 1b
+			source: "q:2130033541ab5127"
+		}
+		{
+			dependency: "q:319d8c539d81926b"
+			reveal_on_hover: 1b
+			source: "q:65ce602aa2a11812"
+		}
+		{
+			dependency: "q:65ce602aa2a11812"
+			reveal_on_hover: 1b
+			source: "q:22bcf53e9756bda2"
+		}
+		{
+			dependency: "q:3c14a2f8ba3c3da6"
+			reveal_on_hover: 1b
+			source: "q:77abefee93012f0a"
+		}
+		{
+			dependency: "q:77abefee93012f0a"
+			reveal_on_hover: 1b
+			source: "q:2a958a3ca94287fd"
+		}
+		{
+			dependency: "q:77abefee93012f0a"
+			reveal_on_hover: 1b
+			source: "q:1b7066e3776a8879"
+		}
+		{
+			dependency: "q:3c14a2f8ba3c3da6"
+			reveal_on_hover: 0b
+			source: "q:278a39aec26acc1a"
+		}
+		{
+			dependency: "q:278a39aec26acc1a"
+			reveal_on_hover: 1b
+			source: "q:3864617f2c8f7be0"
+		}
+		{
+			dependency: "q:419f370b5bcd93cf"
+			reveal_on_hover: 0b
+			source: "q:3d989c2ed12227e"
+		}
+		{
+			dependency: "q:3864617f2c8f7be0"
+			reveal_on_hover: 1b
+			source: "q:3d989c2ed12227e"
+		}
+		{
+			dependency: "q:3d989c2ed12227e"
+			reveal_on_hover: 1b
+			source: "q:5bb2fe532c00131e"
+		}
+		{
+			dependency: "q:3864617f2c8f7be0"
+			reveal_on_hover: 1b
+			source: "q:2597f04f3f0daeb8"
+		}
+		{
+			dependency: "q:278a39aec26acc1a"
+			reveal_on_hover: 0b
+			source: "q:419f370b5bcd93cf"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:555ab70ba3bca2f1"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:b7dee9793e3bbbb"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:2ad0d82e0283578a"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:3728e5dd86d1b747"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:5dd1e74736bc24c3"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 1b
+			source: "q:22658556fb03270a"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:1742e9cef5b616f5"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:53c4817db9bba4df"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:39e61cf4b810e24"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:40f9a99c4643c0ca"
+		}
+		{
+			dependency: "q:12cbc73afdd99f2c"
+			reveal_on_hover: 0b
+			source: "q:35a8e66c90cc1fab"
+		}
+		{
+			dependency: "q:3c14a2f8ba3c3da6"
+			reveal_on_hover: 1b
+			source: "q:71d1a86d601690a9"
+		}
+		{
+			dependency: "q:71d1a86d601690a9"
+			reveal_on_hover: 1b
+			source: "q:2563abcec67c3877"
+		}
+		{
+			dependency: "q:71d1a86d601690a9"
+			reveal_on_hover: 1b
+			source: "q:ce6997123f920f8"
+		}
+		{
+			dependency: "q:ce6997123f920f8"
+			reveal_on_hover: 0b
+			source: "q:106e4f4250b39565"
+		}
+		{
+			dependency: "q:ce6997123f920f8"
+			reveal_on_hover: 1b
+			source: "q:1fbab3542e0af351"
+		}
+		{
+			dependency: "q:ce6997123f920f8"
+			reveal_on_hover: 0b
+			source: "q:27cc0458662532a2"
+		}
+		{
+			dependency: "q:106e4f4250b39565"
+			reveal_on_hover: 1b
+			source: "q:3ad96f9416ff1927"
+		}
+		{
+			dependency: "q:2563abcec67c3877"
+			reveal_on_hover: 0b
+			source: "q:4000d795240e2c3"
+		}
+		{
+			dependency: "q:4000d795240e2c3"
+			reveal_on_hover: 1b
+			source: "q:1a36c9edcef16904"
+		}
+		{
+			dependency: "q:1a36c9edcef16904"
+			reveal_on_hover: 0b
+			source: "q:42743782562b631d"
+		}
+		{
+			dependency: "q:1a36c9edcef16904"
+			reveal_on_hover: 1b
+			source: "q:6ac74b389e658438"
+		}
+		{
+			dependency: "q:1a36c9edcef16904"
+			reveal_on_hover: 0b
+			source: "q:30ee3fc432677667"
+		}
+		{
+			dependency: "q:2563abcec67c3877"
+			reveal_on_hover: 1b
+			source: "q:5775e3020acac66a"
+		}
+		{
+			dependency: "q:5775e3020acac66a"
+			reveal_on_hover: 1b
+			source: "q:76d98d4ca2bb39af"
+		}
+		{
+			dependency: "q:76d98d4ca2bb39af"
+			reveal_on_hover: 0b
+			source: "q:6dceffab59932b78"
+		}
+		{
+			dependency: "q:76d98d4ca2bb39af"
+			reveal_on_hover: 1b
+			source: "q:17ede37b5e5ef5d3"
+		}
+		{
+			dependency: "q:76d98d4ca2bb39af"
+			reveal_on_hover: 0b
+			source: "q:589a7eb1d7ac70e2"
+		}
+		{
+			dependency: "q:17ede37b5e5ef5d3"
+			reveal_on_hover: 1b
+			source: "q:12d816d59e0d0961"
+		}
+		{
+			dependency: "q:2563abcec67c3877"
+			reveal_on_hover: 0b
+			source: "q:76c5bdb2118aa568"
+		}
+		{
+			dependency: "q:76c5bdb2118aa568"
+			reveal_on_hover: 0b
+			source: "q:423117975e035f4"
+		}
+		{
+			dependency: "q:76c5bdb2118aa568"
+			reveal_on_hover: 0b
+			source: "q:7a36663577c6779d"
+		}
+		{
+			dependency: "q:2563abcec67c3877"
+			reveal_on_hover: 0b
+			source: "q:6bd8e758f26dbe8f"
+		}
+		{
+			dependency: "q:6bd8e758f26dbe8f"
+			reveal_on_hover: 1b
+			source: "q:7c1fc62a66b05bb4"
+		}
+		{
+			dependency: "q:7c1fc62a66b05bb4"
+			reveal_on_hover: 1b
+			source: "q:56f11c76646ff3f3"
+		}
+	]
 	quest_links: [{
 		id: "4413A8820A84AB93"
 		linked_quest: "52726CE2A2740BF7"
-		shape: "diamond"
+		shape: "sdbf_info2"
+		size: 1.5d
 		x: 0.0d
 		y: 0.0d
 	}]
 	quests: [
 		{
 			dependencies: ["73531FB69122489F"]
+			hide_dependent_lines: true
 			id: "3C14A2F8BA3C3DA6"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "4FF7F8A5BE4D1636"
 				item: {
@@ -37,7 +455,7 @@
 			}]
 			title: "神化"
 			x: 0.0d
-			y: 15.0d
+			y: 34.6d
 		}
 		{
 			dependencies: ["3C14A2F8BA3C3DA6"]
@@ -49,23 +467,27 @@
 				""
 				"{\"text\":\"思索指南 · 用铁砧砸取宝石粉\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder apotheosis:gem_dust\"}}"
 			]
+			hide_dependent_lines: true
 			icon: "apotheosis:gem_dust"
 			id: "77ABEFEE93012F0A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "225DF5F889219204"
 				item: "apotheosis:gem_dust"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 15.0d
+			x: 4.4d
+			y: 34.6d
 		}
 		{
 			dependencies: ["3C14A2F8BA3C3DA6"]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			icon: "apotheosis:uncommon_material"
 			id: "278A39AEC26ACC1A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [
 				{
 					id: "35AF37FBB43428D2"
@@ -89,26 +511,29 @@
 				}
 			]
 			title: "神话材料"
-			x: 0.0d
-			y: 18.0d
+			x: 4.4d
+			y: 39.6d
 		}
 		{
 			dependencies: ["278A39AEC26ACC1A"]
+			hide_dependent_lines: true
 			id: "3864617F2C8F7BE0"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3EF599E64D6133BF"
 				item: "apotheosis:mythic_material"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 18.0d
+			x: 8.6d
+			y: 39.6d
 		}
 		{
 			dependencies: ["77ABEFEE93012F0A"]
 			icon: "apotheosis:gem_cutting_table"
 			id: "2A958A3CA94287FD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "我们俩"
 			tasks: [
 				{
@@ -123,48 +548,53 @@
 				}
 			]
 			title: "雕刻与回收"
-			x: 6.0d
-			y: 15.0d
+			x: 8.6d
+			y: 34.6d
 		}
 		{
 			dependencies: ["278A39AEC26ACC1A"]
 			description: ["简易重铸台只能重铸包括&1蓝色珍宝等级&r以下的材料"]
+			hide_dependent_lines: true
 			id: "419F370B5BCD93CF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "23BBE71F75826062"
 				item: "apotheosis:simple_reforging_table"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 21.0d
+			x: 8.6d
+			y: 41.8d
 		}
 		{
 			dependencies: [
 				"419F370B5BCD93CF"
 				"3864617F2C8F7BE0"
 			]
+			hide_dependent_lines: true
 			id: "03D989C2ED12227E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "05E68A00B3D01919"
 				item: "apotheosis:reforging_table"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 21.0d
+			x: 12.8d
+			y: 39.6d
 		}
 		{
 			dependencies: ["03D989C2ED12227E"]
 			id: "5BB2FE532C00131E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "418D0C2FFF6F4F4E"
 				item: "apotheosis:augmenting_table"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 21.0d
+			x: 16.4d
+			y: 39.6d
 		}
 		{
 			dependencies: ["77ABEFEE93012F0A"]
@@ -172,6 +602,7 @@
 			icon: "apotheosis:sigil_of_rebirth"
 			id: "1B7066E3776A8879"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [
 				{
 					id: "2C7A237233ADAF33"
@@ -200,25 +631,28 @@
 				}
 			]
 			title: "各种功能符石"
-			x: 3.0d
-			y: 12.0d
+			x: 4.4d
+			y: 36.8d
 		}
 		{
 			dependencies: ["77693A4D5EF97A31"]
+			hide_dependent_lines: true
 			id: "00C3C00C3688CEA7"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "升级版"
 			tasks: [{
 				id: "2995A922CAB45029"
 				item: "rehooked:iron_hook"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.0d
+			x: 4.4d
+			y: 23.2d
 		}
 		{
 			dependencies: ["5748351A76910019"]
 			description: ["跑图工具，byd帕克"]
+			hide_dependent_lines: true
 			id: "77693A4D5EF97A31"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -226,8 +660,8 @@
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "基础钩爪"
 			tasks: [{
 				id: "1827F027E12F1F7C"
@@ -236,59 +670,64 @@
 			}]
 			title: "跑图工具"
 			x: 0.0d
-			y: 9.0d
+			y: 23.2d
 		}
 		{
 			dependencies: ["00C3C00C3688CEA7"]
 			id: "691938CBA8FAA31E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "建筑帮手"
 			tasks: [{
 				id: "7026A0AC22EE6BBE"
 				item: "rehooked:red_hook"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 12.0d
+			x: 4.4d
+			y: 25.4d
 		}
 		{
 			dependencies: ["00C3C00C3688CEA7"]
+			hide_dependent_lines: true
 			id: "6D19670214234AFA"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "高速跑图"
 			tasks: [{
 				id: "2AA53A55E9D6E6DE"
 				item: "rehooked:diamond_hook"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 9.0d
+			x: 8.6d
+			y: 23.2d
 		}
 		{
 			dependencies: ["6D19670214234AFA"]
 			id: "2130033541AB5127"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "超高速跑图"
 			tasks: [{
 				id: "78C9FADBF7C2D50D"
 				item: "rehooked:blaze_hook"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 12.0d
+			x: 8.6d
+			y: 25.4d
 		}
 		{
 			dependencies: ["6D19670214234AFA"]
 			id: "698D94375B02D1BB"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "超高速跑图"
 			tasks: [{
 				id: "2C115F92FEDE730A"
 				item: "rehooked:ender_hook"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 9.0d
+			x: 12.8d
+			y: 23.2d
 		}
 		{
 			dependencies: ["3C14A2F8BA3C3DA6"]
@@ -300,10 +739,11 @@
 				"{\"text\":\"思索指南 · 采集与改造刷怪笼\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder minecraft:spawner\"}}"
 			]
 			hide_dependency_lines: true
+			hide_dependent_lines: true
 			id: "12CBC73AFDD99F2C"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "需要精准采集的镐子"
 			tasks: [{
 				id: "706BD07692AF0B4A"
@@ -311,162 +751,173 @@
 				type: "item"
 			}]
 			title: "神化刷怪笼"
-			x: 0.0d
-			y: 24.0d
+			x: 26.0d
+			y: 34.6d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["减小最小刷怪延迟（初始200t），每个减少 10t，最少 20t"]
 			id: "0B7DEE9793E3BBBB"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "最小刷怪延迟-"
 			tasks: [{
 				id: "6BE0EC3EAD280CA8"
 				item: "minecraft:sugar"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 24.0d
+			x: 20.24d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["减少最大刷怪延迟（初始800t），每个减少 10t，最少 20t"]
 			id: "555AB70BA3BCA2F1"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "最大刷怪延迟-"
 			tasks: [{
 				id: "2E02E73AEE043CBB"
 				item: "minecraft:clock"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 24.0d
+			x: 18.8d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["增加刷怪数量（初始4只），每个增加 1 只，上限为 16 只"]
 			id: "2AD0D82E0283578A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "刷怪数+"
 			tasks: [{
 				id: "4DAACED2EB7A847F"
 				item: "minecraft:fermented_spider_eye"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 24.0d
+			x: 21.68d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["提升最大实体数量（初始6只），每个增加 2 只，上限为 32 只"]
 			id: "3728E5DD86D1B747"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "刷怪上限+"
 			tasks: [{
 				id: "3E33FBF91D1F2649"
 				item: "minecraft:ghast_tear"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 24.0d
+			x: 23.12d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["增加激活范围（初始半径16格），每个增加 2 格，上限为 48 格"]
 			id: "22658556FB03270A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "激活范围+"
 			tasks: [{
 				id: "3FAB12FEB5C1A698"
 				item: "minecraft:prismarine_crystals"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 24.0d
+			x: 26.0d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["增加刷怪范围（初始半径4格），每个增加 1 格，上限为 32 格"]
 			id: "5DD1E74736BC24C3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "刷怪范围+"
 			tasks: [{
 				id: "266874CBB872776D"
 				item: "minecraft:blaze_rod"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 24.0d
+			x: 24.56d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["忽略生物群系"]
 			id: "40F9A99C4643C0CA"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "忽略生物群系"
 			tasks: [{
 				id: "040609F3AB2BBCCE"
 				item: "minecraft:dragon_egg"
 				type: "item"
 			}]
-			x: 30.0d
-			y: 24.0d
+			x: 31.76d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["使刷怪笼刷出的生物没有任何行为（无AI）"]
 			id: "35A8E66C90CC1FAB"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "无AI"
 			tasks: [{
 				id: "2214C6D25D6202F0"
 				item: "minecraft:chorus_fruit"
 				type: "item"
 			}]
-			x: 33.0d
-			y: 24.0d
+			x: 33.2d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["允许刷怪笼在附近没有玩家的情况下刷怪"]
 			id: "039E61CF4B810E24"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "无玩家"
 			tasks: [{
 				id: "6EC5B669432428FF"
 				item: "minecraft:nether_star"
 				type: "item"
 			}]
-			x: 27.0d
-			y: 24.0d
+			x: 30.32d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["允许玩家使用红石控制刷怪笼开关"]
 			id: "53C4817DB9BBA4DF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "红石控制"
 			tasks: [{
 				id: "42FEC9EE6885F836"
 				item: "minecraft:comparator"
 				type: "item"
 			}]
-			x: 24.0d
-			y: 24.0d
+			x: 28.88d
+			y: 37.3d
 		}
 		{
 			dependencies: ["12CBC73AFDD99F2C"]
 			description: ["允许刷怪笼无视光照刷怪"]
 			id: "1742E9CEF5B616F5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "无视光照"
 			tasks: [{
 				id: "27D6CD46E3CDDCAE"
 				item: "minecraft:soul_lantern"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 24.0d
+			x: 27.44d
+			y: 37.3d
 		}
 		{
 			dependencies: [
@@ -476,17 +927,18 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["前期弄不来的玩意，去村民吧。"]
+			hide_dependent_lines: true
 			id: "2563ABCEC67C3877"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "3C87525720F53DE7"
 				item: "minecraft:enchanting_table"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 27.0d
+			x: 13.4d
+			y: 51.0d
 		}
 		{
 			dependencies: ["52726CE2A2740BF7"]
@@ -494,6 +946,7 @@
 			icon: "minecraft:diamond"
 			id: "15C68C343213D8FC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6BF0A9CEC0C54BA8"
 				item: {
@@ -507,8 +960,8 @@
 				type: "item"
 			}]
 			title: "阶级-无-生命强化材料"
-			x: 3.0d
-			y: -6.0d
+			x: -1.1d
+			y: 2.4d
 		}
 		{
 			dependencies: ["52726CE2A2740BF7"]
@@ -516,6 +969,7 @@
 			icon: "minecraft:gold_ingot"
 			id: "4493C85E7045BD4E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3D787EE52A133ADF"
 				item: {
@@ -529,8 +983,8 @@
 				type: "item"
 			}]
 			title: "阶级-无-伤害强化材料"
-			x: 3.0d
-			y: -3.0d
+			x: 1.1d
+			y: 2.4d
 		}
 		{
 			dependencies: ["421132E2C3F4644D"]
@@ -538,6 +992,7 @@
 			icon: "minecraft:netherite_scrap"
 			id: "18416B89AC3BF527"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4E3DC197D895BEB5"
 				item: {
@@ -551,16 +1006,18 @@
 				type: "item"
 			}]
 			title: "阶级-1-伤害强化材料"
-			x: 6.0d
-			y: -3.0d
+			x: 6.7d
+			y: 2.4d
 		}
 		{
 			dependencies: ["52726CE2A2740BF7"]
 			description: ["提示：你可以点击任务的需求查看所有可用的材料。"]
+			hide_dependent_lines: true
 			icon: "cataclysm:witherite_ingot"
 			id: "421132E2C3F4644D"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "272F9248D3005FF7"
 				item: {
@@ -574,7 +1031,7 @@
 				type: "item"
 			}]
 			title: "阶级一突破材料"
-			x: 3.0d
+			x: 5.6d
 			y: 0.0d
 		}
 		{
@@ -583,6 +1040,7 @@
 			icon: "undergarden:utherium_crystal"
 			id: "65E69FE440848B78"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "0F7B2AA9BA10E65E"
 				item: {
@@ -596,8 +1054,8 @@
 				type: "item"
 			}]
 			title: "阶级-1-生命强化材料"
-			x: 6.0d
-			y: -6.0d
+			x: 4.5d
+			y: 2.4d
 		}
 		{
 			dependencies: ["047BB42636510BA1"]
@@ -605,6 +1063,7 @@
 			icon: "undergarden:forgotten_ingot"
 			id: "75381D6628B9BB4F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4F755AC7EB6141ED"
 				item: {
@@ -618,11 +1077,12 @@
 				type: "item"
 			}]
 			title: "阶级-2-生命强化材料"
-			x: 9.0d
-			y: -6.0d
+			x: 10.1d
+			y: 2.4d
 		}
 		{
 			dependencies: ["421132E2C3F4644D"]
+			hide_dependent_lines: true
 			icon: {
 				Count: 1
 				id: "ad_astra:energizer"
@@ -630,7 +1090,8 @@
 			}
 			id: "047BB42636510BA1"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "6E9B36DC97B9E52B"
 				item: {
@@ -644,7 +1105,7 @@
 				type: "item"
 			}]
 			title: "阶级二突破材料"
-			x: 6.0d
+			x: 11.2d
 			y: 0.0d
 		}
 		{
@@ -653,6 +1114,7 @@
 			icon: "undergarden:regalium_crystal"
 			id: "30685C1409FDBDFF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "35A2551107F0DDD7"
 				item: {
@@ -666,8 +1128,8 @@
 				type: "item"
 			}]
 			title: "阶级-2-伤害强化材料"
-			x: 9.0d
-			y: -3.0d
+			x: 12.3d
+			y: 2.4d
 		}
 		{
 			dependencies: [
@@ -675,24 +1137,27 @@
 				"5FC15782BFDB913C"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "319D8C539D81926B"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "4187A868570E962D"
 				item: "terra_curio:workshop"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 39.0d
+			x: 22.6d
+			y: 23.2d
 		}
 		{
 			dependencies: ["047BB42636510BA1"]
+			hide_dependent_lines: true
 			icon: "cataclysm:void_core"
 			id: "2C6FA7648669E74E"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "4735FC1E33EA3BB0"
 				item: {
@@ -706,15 +1171,17 @@
 				type: "item"
 			}]
 			title: "阶级三突破材料"
-			x: 9.0d
+			x: 16.8d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2C6FA7648669E74E"]
+			hide_dependent_lines: true
 			icon: "kubejs:galatic_cycle_component"
 			id: "5BA4948A347E7BE6"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "33238216B11FFB1D"
 				item: {
@@ -728,7 +1195,7 @@
 				type: "item"
 			}]
 			title: "阶级四突破材料"
-			x: 12.0d
+			x: 22.4d
 			y: 0.0d
 		}
 		{
@@ -737,6 +1204,7 @@
 			icon: "kubejs:ml_computing_ingot"
 			id: "561C1F6FDFB493F8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3EACD1A53D356693"
 				item: {
@@ -750,8 +1218,8 @@
 				type: "item"
 			}]
 			title: "阶级-3-生命强化材料"
-			x: 12.0d
-			y: -6.0d
+			x: 15.7d
+			y: 2.4d
 		}
 		{
 			dependencies: ["5BA4948A347E7BE6"]
@@ -759,6 +1227,7 @@
 			icon: "kubejs:virtual_gold_ingot"
 			id: "442CC8EC603410AB"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "44EEA72A133B9311"
 				item: {
@@ -772,8 +1241,8 @@
 				type: "item"
 			}]
 			title: "阶级-4-生命强化材料"
-			x: 15.0d
-			y: -6.0d
+			x: 21.3d
+			y: 2.4d
 		}
 		{
 			dependencies: ["2C6FA7648669E74E"]
@@ -781,6 +1250,7 @@
 			icon: "kubejs:titan-ii_composite_ingot"
 			id: "7B68240CD80F492C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3FA62E08E0015A58"
 				item: {
@@ -794,8 +1264,8 @@
 				type: "item"
 			}]
 			title: "阶级-3-伤害强化材料"
-			x: 12.0d
-			y: -3.0d
+			x: 17.9d
+			y: 2.4d
 		}
 		{
 			dependencies: ["5BA4948A347E7BE6"]
@@ -803,6 +1273,7 @@
 			icon: "kubejs:basepoint_alloy"
 			id: "64E89DB4179E3C4C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3F7922F389D4C60B"
 				item: {
@@ -816,21 +1287,23 @@
 				type: "item"
 			}]
 			title: "阶级-4-伤害强化材料"
-			x: 15.0d
-			y: -3.0d
+			x: 23.5d
+			y: 2.4d
 		}
 		{
 			dependencies: ["3C14A2F8BA3C3DA6"]
+			hide_dependent_lines: true
 			id: "71D1A86D601690A9"
 			quest_enhance_disable_scroll_paging: false
-			size: 1.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "7C9538C827636262"
 				item: "apotheosis:hellshelf"
 				type: "item"
 			}]
 			x: 0.0d
-			y: 27.0d
+			y: 51.0d
 		}
 		{
 			dependencies: ["2563ABCEC67C3877"]
@@ -839,243 +1312,272 @@
 				""
 				"提示：想要大量获得海晶类物品，可以使用海晶蜜蜂。"
 			]
+			hide_dependent_lines: true
 			id: "04000D795240E2C3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1A572E798A293E37"
 				item: "apotheosis:seashelf"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 27.0d
+			x: 6.6d
+			y: 54.4d
 		}
 		{
 			dependencies: ["2563ABCEC67C3877"]
+			hide_dependent_lines: true
 			id: "76C5BDB2118AA568"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7906D8F751F00548"
 				item: "apotheosis:endshelf"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 27.0d
+			x: 20.4d
+			y: 54.4d
 		}
 		{
 			dependencies: ["2563ABCEC67C3877"]
+			hide_dependent_lines: true
 			id: "5775E3020ACAC66A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "5BF8F210CEA5D4E9"
 				item: "apotheosis:dormant_deepshelf"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 27.0d
+			x: 13.4d
+			y: 54.4d
 		}
 		{
 			dependencies: ["71D1A86D601690A9"]
+			hide_dependent_lines: true
 			id: "0CE6997123F920F8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "627797A45E563878"
 				item: "apotheosis:infused_hellshelf"
 				type: "item"
 			}]
 			x: 0.0d
-			y: 30.0d
+			y: 54.4d
 		}
 		{
 			dependencies: ["0CE6997123F920F8"]
+			hide_dependent_lines: true
 			id: "106E4F4250B39565"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "16772F4A37754528"
 				item: "apotheosis:sightshelf"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 33.0d
+			x: -1.8d
+			y: 57.0d
 		}
 		{
 			dependencies: ["0CE6997123F920F8"]
 			id: "1FBAB3542E0AF351"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "74D3504C7716F32D"
 				item: "apotheosis:blazing_hellshelf"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 30.0d
+			x: 0.0d
+			y: 57.0d
 		}
 		{
 			dependencies: ["0CE6997123F920F8"]
 			id: "27CC0458662532A2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7C488D909670187C"
 				item: "apotheosis:glowing_hellshelf"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 33.0d
+			x: 1.8d
+			y: 57.0d
 		}
 		{
 			dependencies: ["106E4F4250B39565"]
 			id: "3AD96F9416FF1927"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3FB22084882B10C0"
 				item: "apotheosis:sightshelf_t2"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 36.0d
+			x: -1.8d
+			y: 59.4d
 		}
 		{
 			dependencies: ["04000D795240E2C3"]
+			hide_dependent_lines: true
 			id: "1A36C9EDCEF16904"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "17E8E7E5C07E701C"
 				item: "apotheosis:infused_seashelf"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 33.0d
+			x: 6.6d
+			y: 57.0d
 		}
 		{
 			dependencies: ["1A36C9EDCEF16904"]
 			id: "42743782562B631D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2DAF061F1BC87AC0"
 				item: "apotheosis:crystal_seashelf"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 36.0d
+			x: 4.8d
+			y: 59.4d
 		}
 		{
 			dependencies: ["1A36C9EDCEF16904"]
 			id: "6AC74B389E658438"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6DF161298BDEE22E"
 				item: "apotheosis:heart_seashelf"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 30.0d
+			x: 6.6d
+			y: 59.4d
 		}
 		{
 			dependencies: ["1A36C9EDCEF16904"]
 			id: "30EE3FC432677667"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7A98DA9481D4F3B6"
 				item: "apotheosis:filtering_shelf"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 36.0d
+			x: 8.4d
+			y: 59.4d
 		}
 		{
 			dependencies: ["5775E3020ACAC66A"]
+			hide_dependent_lines: true
 			id: "76D98D4CA2BB39AF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2A1E45375FEAE023"
 				item: "apotheosis:deepshelf"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 30.0d
+			x: 13.4d
+			y: 57.0d
 		}
 		{
 			dependencies: ["76D98D4CA2BB39AF"]
 			id: "6DCEFFAB59932B78"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7709DB3D592A607D"
 				item: "apotheosis:treasure_shelf"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 33.0d
+			x: 11.6d
+			y: 59.4d
 		}
 		{
 			dependencies: ["76D98D4CA2BB39AF"]
+			hide_dependent_lines: true
 			id: "17EDE37B5E5EF5D3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4A94AC63ECA25438"
 				item: "apotheosis:soul_touched_deepshelf"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 33.0d
+			x: 13.4d
+			y: 59.4d
 		}
 		{
 			dependencies: ["17EDE37B5E5EF5D3"]
 			id: "12D816D59E0D0961"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4D74AD340FB0EC5F"
 				item: "apotheosis:soul_touched_sculkshelf"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 36.0d
+			x: 13.4d
+			y: 61.6d
 		}
 		{
 			dependencies: ["76D98D4CA2BB39AF"]
 			id: "589A7EB1D7AC70E2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "15E90F03CDFD6EF7"
 				item: "apotheosis:echoing_sculkshelf"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 30.0d
+			x: 15.2d
+			y: 59.4d
 		}
 		{
 			dependencies: ["76C5BDB2118AA568"]
 			id: "0423117975E035F4"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "60F811D7DCADE39F"
 				item: "apotheosis:draconic_endshelf"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 30.0d
+			x: 19.3d
+			y: 57.0d
 		}
 		{
 			dependencies: ["76C5BDB2118AA568"]
 			id: "7A36663577C6779D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "46EB371A64655B4B"
 				item: "apotheosis:pearl_endshelf"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 30.0d
+			x: 21.5d
+			y: 57.0d
 		}
 		{
 			dependencies: ["4C56CFEEBC74DE9A"]
+			hide_dependent_lines: true
 			id: "2CBAF8102EEC9481"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "481F44E73243D5CD"
 				item: "slashblade_sendims:estus_flask_1"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 3.4d
+			y: 11.4d
 		}
 		{
 			dependencies: ["0B0F1D8BE89F8980"]
@@ -1088,6 +1590,7 @@
 				""
 				"{\"text\":\"实操指南 · 使用与升级原素瓶\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:estus\"}}"
 			]
+			hide_dependent_lines: true
 			id: "4C56CFEEBC74DE9A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1095,8 +1598,8 @@
 				type: "xp"
 				xp: 100
 			}]
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "重要|治疗道具"
 			tasks: [{
 				id: "10EC5CAE71EAD313"
@@ -1104,115 +1607,130 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 3.0d
+			y: 11.4d
 		}
 		{
 			dependencies: ["2CBAF8102EEC9481"]
+			hide_dependent_lines: true
 			id: "4D5070BCCCC63E1C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2D58F06353FE45A3"
 				item: "slashblade_sendims:estus_flask_2"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 6.2d
+			y: 11.4d
 		}
 		{
 			dependencies: ["4D5070BCCCC63E1C"]
+			hide_dependent_lines: true
 			id: "360410D05292960E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "60F7B993282CCAEA"
 				item: "slashblade_sendims:estus_flask_3"
 				type: "item"
 			}]
 			x: 9.0d
-			y: 3.0d
+			y: 11.4d
 		}
 		{
 			dependencies: ["360410D05292960E"]
+			hide_dependent_lines: true
 			id: "7E922C255CA79C9D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1BE0A334B8E2467A"
 				item: "slashblade_sendims:estus_flask_4"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 3.0d
+			x: 11.8d
+			y: 11.4d
 		}
 		{
 			dependencies: ["7E922C255CA79C9D"]
+			hide_dependent_lines: true
 			id: "0C38F6DFF2F5A61E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2377B867148FCD65"
 				item: "slashblade_sendims:estus_flask_5"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 3.0d
+			x: 14.6d
+			y: 11.4d
 		}
 		{
 			dependencies: ["0C38F6DFF2F5A61E"]
 			id: "40CCD51A19E67CBF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4E7F1C3038479C6B"
 				item: "slashblade_sendims:estus_flask_6"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 3.0d
+			x: 17.4d
+			y: 11.4d
 		}
 		{
 			dependencies: ["3864617F2C8F7BE0"]
 			id: "2597F04F3F0DAEB8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1057F43BEB834ADF"
 				item: "apotheosis:ancient_material"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 18.0d
+			x: 8.6d
+			y: 37.3d
 		}
 		{
 			dependencies: ["2563ABCEC67C3877"]
+			hide_dependent_lines: true
 			id: "6BD8E758F26DBE8F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4A0B4740C1E2F26A"
 				item: "apotheosis:scrap_tome"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 39.0d
+			x: 27.0d
+			y: 54.4d
 		}
 		{
 			dependencies: ["6BD8E758F26DBE8F"]
+			hide_dependent_lines: true
 			id: "7C1FC62A66B05BB4"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "68998C5197908F4C"
 				item: "apotheosis:improved_scrap_tome"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 39.0d
+			x: 27.0d
+			y: 57.0d
 		}
 		{
 			dependencies: ["7C1FC62A66B05BB4"]
 			id: "56F11C76646FF3F3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "5CB2F466B95EE6B9"
 				item: "apotheosis:extraction_tome"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 39.0d
+			x: 27.0d
+			y: 59.4d
 		}
 		{
 			dependencies: ["1DE54DDD04540738"]
@@ -1223,6 +1741,7 @@
 				item: "minecraft:compass"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "02520A65C8F194E7"
 				item: {
@@ -1232,102 +1751,111 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 12.0d
+			x: 17.0d
+			y: 23.2d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
+			hide_dependent_lines: true
 			id: "69932B77B63E4FE8"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "长距离跑图工具"
 			tasks: [{
 				id: "32BC67AEB2C4E199"
 				item: "rodofdiscord:chaos_rod_1500"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.0d
+			x: 26.4d
+			y: 11.4d
 		}
 		{
 			dependencies: ["69932B77B63E4FE8"]
 			id: "0BA3EE6A57196ADF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6846601EB4C3C50C"
 				item: "rodofdiscord:chaos_rod_10"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: 21.65d
+			y: 14.0d
 		}
 		{
 			dependencies: ["69932B77B63E4FE8"]
 			id: "625841BF8E146E35"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "237458026AD8E10F"
 				item: "rodofdiscord:chaos_rod_25"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: 23.55d
+			y: 14.0d
 		}
 		{
 			dependencies: ["69932B77B63E4FE8"]
 			id: "59F3F3C385567498"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "5AEC8B800055387B"
 				item: "rodofdiscord:chaos_rod_50"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 6.0d
+			x: 25.45d
+			y: 14.0d
 		}
 		{
 			dependencies: ["69932B77B63E4FE8"]
 			id: "134E90EFC12C4663"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "38E0EDC96CB17ED0"
 				item: "rodofdiscord:chaos_rod_100"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 27.35d
+			y: 14.0d
 		}
 		{
 			dependencies: ["69932B77B63E4FE8"]
 			id: "1170BD4C13200DCF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6F45D11FACD2C2D5"
 				item: "rodofdiscord:chaos_rod_250"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.0d
+			x: 29.25d
+			y: 14.0d
 		}
 		{
 			dependencies: ["69932B77B63E4FE8"]
 			id: "3AFFB8750A075E28"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "66D18C1683C5640C"
 				item: "rodofdiscord:chaos_rod_500"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.0d
+			x: 31.15d
+			y: 14.0d
 		}
 		{
 			dependencies: ["5BA4948A347E7BE6"]
+			hide_dependent_lines: true
 			icon: "deeprealm_4th:star_slurry"
 			id: "6189315D9F8D8F27"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "128F5C2B0AEDD7B0"
 				item: {
@@ -1341,7 +1869,7 @@
 				type: "item"
 			}]
 			title: "阶级五突破材料"
-			x: 18.0d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
@@ -1350,6 +1878,7 @@
 			icon: "titan_moon:cryo_alloy_ingot"
 			id: "148D9A4D9E1CD5D9"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1767AC101828091E"
 				item: {
@@ -1363,8 +1892,8 @@
 				type: "item"
 			}]
 			title: "阶级-5-生命强化材料"
-			x: 18.0d
-			y: -6.0d
+			x: 26.9d
+			y: 2.4d
 		}
 		{
 			dependencies: ["6189315D9F8D8F27"]
@@ -1372,6 +1901,7 @@
 			icon: "titan_moon:bio_battery"
 			id: "5D7AB6DE0E2BA628"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6CCEAFE1C66A07AB"
 				item: {
@@ -1385,8 +1915,8 @@
 				type: "item"
 			}]
 			title: "阶级-5-伤害强化材料"
-			x: 18.0d
-			y: -3.0d
+			x: 29.1d
+			y: 2.4d
 		}
 		{
 			dependencies: ["319D8C539D81926B"]
@@ -1395,17 +1925,19 @@
 				"·怪物、宝箱、宝藏袋也会掉落饰品"
 				"·饰品放进饰品栏才生效"
 			]
+			hide_dependent_lines: true
 			icon: "terra_curio:band_of_regeneration"
 			id: "65CE602AA2A11812"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "泰拉饰品"
 			tasks: [{
 				id: "70C20F5E53B9F69B"
 				type: "checkmark"
 			}]
 			title: "泰拉饰品"
-			x: 0.0d
-			y: 42.0d
+			x: 27.0d
+			y: 23.2d
 		}
 		{
 			dependencies: ["65CE602AA2A11812"]
@@ -1417,13 +1949,14 @@
 			icon: "confluence:goblin_tinkerer_spawn_egg"
 			id: "22BCF53E9756BDA2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "57527BCFC2D15889"
 				type: "checkmark"
 			}]
 			title: "重铸"
-			x: 3.0d
-			y: 42.0d
+			x: 31.2d
+			y: 23.2d
 		}
 	]
 	title: "战斗辅助"

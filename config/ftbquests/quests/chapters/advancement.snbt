@@ -1,12 +1,22 @@
 {
 	autofocus_id: "1C7A16CB4CD91DA5"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "advancement"
 	group: "09172E2BE2B038C0"
 	icon: "twilightforest:trophy_pedestal"
 	id: "6A4583769220C94C"
+	images: [{
+		height: 34.0833d
+		image: "sdbf:textures/gui/quest/advancement/map.png"
+		quest_enhance_exclude_from_box_selection: true
+		rotation: 0.0d
+		width: 38.25d
+		x: 1.0d
+		y: -5.0d
+	}]
 	order_index: 0
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
@@ -22,14 +32,15 @@
 				item: "slashblade:proudsoul_tiny"
 				type: "item"
 			}]
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "732B2B3C53DD5572"
 				type: "checkmark"
 			}]
 			title: "成就"
 			x: 0.0d
-			y: 0.0d
+			y: 4.6d
 		}
 		{
 			description: [
@@ -40,15 +51,16 @@
 			id: "5DBFA0017A81D5B7"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal"
+			size: 1.5d
 			tasks: [{
 				id: "5DBFA0027A81D5B7"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "迟来的安息"
-			x: 0.0d
-			y: 3.0d
+			x: -4.6d
+			y: 0.6d
 		}
 		{
 			description: [
@@ -60,15 +72,16 @@
 			id: "5DBFA001DCC49FC4"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal2"
+			size: 2.0d
 			tasks: [{
 				id: "5DBFA002DCC49FC4"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "千界万锻"
-			x: 0.0d
-			y: 6.0d
+			x: 3.6d
+			y: -2.2d
 		}
 		{
 			description: [
@@ -80,15 +93,16 @@
 			id: "5DBFA0013165B589"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal"
+			size: 1.5d
 			tasks: [{
 				id: "5DBFA0023165B589"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "逆锋而上"
-			x: 0.0d
-			y: 9.0d
+			x: -3.2d
+			y: -5.2d
 		}
 		{
 			description: [
@@ -100,15 +114,16 @@
 			id: "5DBFA001189EF814"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal2"
+			size: 2.0d
 			tasks: [{
 				id: "5DBFA002189EF814"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "百战不退"
-			x: 0.0d
-			y: 12.0d
+			x: 2.6d
+			y: -8.2d
 		}
 		{
 			description: [
@@ -120,15 +135,16 @@
 			id: "5DBFA001E28C6FAE"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal2"
+			size: 2.0d
 			tasks: [{
 				id: "5DBFA002E28C6FAE"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "万劫不折"
-			x: 0.0d
-			y: 15.0d
+			x: -1.6d
+			y: -11.2d
 		}
 		{
 			description: [
@@ -140,15 +156,16 @@
 			id: "5DBFA0017B291E63"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal3"
+			size: 3.0d
 			tasks: [{
 				id: "5DBFA0027B291E63"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "活着的传奇"
-			x: 0.0d
-			y: 18.0d
+			x: 1.0d
+			y: -15.0d
 		}
 		{
 			description: [
@@ -160,15 +177,16 @@
 			id: "5DBFA00106EF030A"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal"
+			size: 1.5d
 			tasks: [{
 				id: "5DBFA00206EF030A"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "极限模式"
-			x: 6.0d
-			y: 9.0d
+			x: 11.6d
+			y: 4.6d
 		}
 		{
 			description: [
@@ -222,15 +240,16 @@
 			id: "5DBFA00163A018C5"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal"
+			size: 1.5d
 			tasks: [{
 				id: "5DBFA00263A018C5"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "通天路"
-			x: 0.0d
-			y: -3.0d
+			x: -11.0d
+			y: 4.6d
 		}
 		{
 			description: [
@@ -241,15 +260,16 @@
 			id: "5DBFA001649AEFA8"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal"
+			size: 1.5d
 			tasks: [{
 				id: "5DBFA002649AEFA8"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "触及天顶"
-			x: 3.0d
-			y: 9.0d
+			x: -11.2d
+			y: -3.6d
 		}
 		{
 			description: [
@@ -337,15 +357,16 @@
 			id: "5DBFA00176D4E6EB"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal2"
+			size: 2.0d
 			tasks: [{
 				id: "5DBFA00276D4E6EB"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "登峰造极"
-			x: 3.0d
-			y: 15.0d
+			x: -11.2d
+			y: -11.2d
 		}
 		{
 			description: [
@@ -356,15 +377,16 @@
 			id: "5DBFA001672F71C9"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal"
+			size: 1.5d
 			tasks: [{
 				id: "5DBFA002672F71C9"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "点燃太阳"
-			x: -3.0d
-			y: 6.0d
+			x: 11.8d
+			y: -3.6d
 		}
 		{
 			description: [
@@ -375,15 +397,16 @@
 			id: "5DBFA001A36983D7"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
+			shape: "sdbf_medal2"
+			size: 2.0d
 			tasks: [{
 				id: "5DBFA002A36983D7"
 				title: "个人成就"
 				type: "custom"
 			}]
 			title: "点亮黑洞"
-			x: -3.0d
-			y: 9.0d
+			x: 11.8d
+			y: -11.6d
 		}
 	]
 	title: "成就"

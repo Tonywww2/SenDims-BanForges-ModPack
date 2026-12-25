@@ -1,32 +1,161 @@
 {
 	autofocus_id: "77DC6770CC08AEF6"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "asteroid_belt"
 	group: "35DD57C332D61BB0"
 	icon: "kubejs:carbon_rich_asteroid_rock"
 	id: "1D84C9620E8EC0D9"
+	images: [
+		{
+			height: 33.75d
+			image: "sdbf:textures/gui/quest/asteroid_belt/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 47.25d
+			x: 10.75d
+			y: 7.95d
+		}
+		{
+			dependency: "77DC6770CC08AEF6"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/93x5_1afd.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.75d
+			x: 3.3214d
+			y: 0.0357d
+		}
+		{
+			dependency: "21EA0520FC403E65"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/97x5_7fc4.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.0833d
+			x: 10.0357d
+			y: 0.0357d
+		}
+		{
+			dependency: "14D5D5ADCDC5B859"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/99x5_f474.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.25d
+			x: 16.9643d
+			y: 0.0357d
+		}
+	]
 	order_index: 0
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop_blue.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "l:73ffe4547dcf0edd"
+			reveal_on_hover: 1b
+			source: "q:77dc6770cc08aef6"
+		}
+		{
+			dependency: "q:21ea0520fc403e65"
+			reveal_on_hover: 0b
+			source: "q:14d5d5adcdc5b859"
+		}
+		{
+			dependency: "q:14d5d5adcdc5b859"
+			reveal_on_hover: 0b
+			source: "q:690b503cc20750ee"
+		}
+		{
+			dependency: "q:2e4ab72ec5d3f108"
+			reveal_on_hover: 1b
+			source: "q:690b503cc20750ee"
+		}
+		{
+			dependency: "q:690b503cc20750ee"
+			reveal_on_hover: 1b
+			source: "q:399f39f1e6d8f717"
+		}
+		{
+			dependency: "q:326c6376d5e34ff"
+			reveal_on_hover: 1b
+			source: "q:49271c4646459dee"
+		}
+		{
+			dependency: "q:1ac714332ac4104e"
+			reveal_on_hover: 1b
+			source: "q:49271c4646459dee"
+		}
+		{
+			dependency: "q:49271c4646459dee"
+			reveal_on_hover: 1b
+			source: "q:2a648235d6da1509"
+		}
+		{
+			dependency: "q:690b503cc20750ee"
+			reveal_on_hover: 1b
+			source: "l:3681e7753ddb2152"
+		}
+		{
+			dependency: "l:3681e7753ddb2152"
+			reveal_on_hover: 1b
+			source: "l:640b49985101d0ee"
+		}
+		{
+			dependency: "l:640b49985101d0ee"
+			reveal_on_hover: 1b
+			source: "q:1498bb469c25ad67"
+		}
+		{
+			dependency: "q:1498bb469c25ad67"
+			reveal_on_hover: 1b
+			source: "q:60bc7df019b63722"
+		}
+		{
+			dependency: "q:1498bb469c25ad67"
+			reveal_on_hover: 1b
+			source: "q:281bd02608adf2ee"
+		}
+		{
+			dependency: "q:3c99585fe904acdc"
+			reveal_on_hover: 1b
+			source: "q:697ffc9ee89dc1dd"
+		}
+		{
+			dependency: "q:697ffc9ee89dc1dd"
+			reveal_on_hover: 1b
+			source: "q:45770550fcf01c94"
+		}
+		{
+			dependency: "q:45770550fcf01c94"
+			reveal_on_hover: 1b
+			source: "q:33ae46297ac49922"
+		}
+	]
 	quest_links: [
 		{
 			id: "640B49985101D0EE"
 			linked_quest: "04B20E40DAED373B"
-			x: 12.0d
-			y: 3.0d
+			shape: "sdbf_side"
+			x: 21.4d
+			y: 9.2d
 		}
 		{
 			id: "73FFE4547DCF0EDD"
 			linked_quest: "01DBE6D12A9A3CD3"
-			x: -3.0d
-			y: 0.0d
+			shape: "sdbf_treq"
+			x: 0.0d
+			y: -3.5d
 		}
 		{
 			id: "3681E7753DDB2152"
 			linked_quest: "2B520DD47D46DDEB"
-			x: 9.0d
-			y: 3.0d
+			shape: "sdbf_side"
+			x: 17.4d
+			y: 9.2d
 		}
 	]
 	quests: [
@@ -36,6 +165,7 @@
 			icon: "kubejs:asteroid_rock"
 			id: "77DC6770CC08AEF6"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tgate"
 			size: 2.0d
 			tasks: [{
 				dimension: "sdbf:asteroid_belt"
@@ -49,38 +179,46 @@
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
+			hide_dependent_lines: true
 			id: "21EA0520FC403E65"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			tasks: [{
 				id: "089DC678FEFBC8E3"
 				item: "kubejs:asteroid_rock"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 6.6d
 			y: 0.0d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
+			hide_dependent_lines: true
 			id: "0326C6376D5E34FF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "398DC37E91DDC578"
 				item: "nuclearcraft:thorium_ingot"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.0d
+			x: 1.6d
+			y: 9.2d
 		}
 		{
 			dependencies: ["21EA0520FC403E65"]
+			hide_dependent_lines: true
 			id: "14D5D5ADCDC5B859"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			tasks: [{
 				id: "566D0CE17A04E535"
 				item: "kubejs:bizarre_matter_dust"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 13.4d
 			y: 0.0d
 		}
 		{
@@ -88,14 +226,17 @@
 				"14D5D5ADCDC5B859"
 				"2E4AB72EC5D3F108"
 			]
+			hide_dependent_lines: true
 			id: "690B503CC20750EE"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			tasks: [{
 				id: "01705BEAC893FF77"
 				item: "kubejs:delta_dust"
 				type: "item"
 			}]
-			x: 9.0d
+			x: 20.4d
 			y: 0.0d
 		}
 		{
@@ -113,6 +254,7 @@
 			]
 			id: "399F39F1E6D8F717"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "5B242DFED58C18BA"
 				item: {
@@ -127,7 +269,7 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
+			x: 25.6d
 			y: 0.0d
 		}
 		{
@@ -136,15 +278,17 @@
 				"1AC714332AC4104E"
 			]
 			description: ["需要使用 压缩氦收集器制作"]
+			hide_dependent_lines: true
 			id: "49271C4646459DEE"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "0F54D2C5081A1D62"
 				item: "kubejs:galatic_cycle_component"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 9.0d
+			x: 6.4d
+			y: 9.2d
 		}
 		{
 			dependencies: [
@@ -156,6 +300,7 @@
 			]
 			id: "2A648235D6DA1509"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "0060DDFA043583C8"
 				item: {
@@ -170,13 +315,15 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 9.0d
+			x: 10.2d
+			y: 9.2d
 		}
 		{
 			dependencies: ["04B20E40DAED373B"]
+			hide_dependent_lines: true
 			id: "1498BB469C25AD67"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "1E11F9D6960449E1"
 				item: {
@@ -191,8 +338,8 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: 3.0d
+			x: 24.6d
+			y: 9.2d
 		}
 		{
 			dependencies: [
@@ -200,35 +347,41 @@
 				"77DC6770CC08AEF6"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "697FFC9EE89DC1DD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "24DC11F1992BD7FF"
 				item: "cataclysm:essence_of_the_storm"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: 6.4d
+			y: 18.4d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
+			hide_dependent_lines: true
 			id: "3C99585FE904ACDC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2B1BF68CC5B66F30"
 				item: "cataclysm:storm_eye"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: 1.6d
+			y: 18.4d
 		}
 		{
 			dependencies: [
 				"697FFC9EE89DC1DD"
 				"65C573EE97C5117F"
 			]
+			hide_dependent_lines: true
 			id: "45770550FCF01C94"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "0B19CFF664E318E7"
 				item: {
@@ -243,8 +396,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 6.0d
+			x: 9.4d
+			y: 18.4d
 		}
 		{
 			dependencies: [
@@ -254,6 +407,7 @@
 			]
 			id: "60BC7DF019B63722"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "025503F8EDD7FEB2"
 				item: {
@@ -268,8 +422,8 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 3.0d
+			x: 27.2d
+			y: 9.2d
 		}
 		{
 			dependencies: [
@@ -279,6 +433,7 @@
 			]
 			id: "281BD02608ADF2EE"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "6BD3784AD81DD679"
 				item: {
@@ -293,20 +448,22 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.0d
+			x: 24.6d
+			y: 11.3d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
+			hide_dependent_lines: true
 			id: "2E4AB72EC5D3F108"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_treq"
 			tasks: [{
 				id: "1DE6BA24BCF03E5D"
 				item: "nuclearcraft:lead_platinum_ingot"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: 20.4d
+			y: 2.3d
 		}
 		{
 			dependencies: [
@@ -315,6 +472,7 @@
 			]
 			id: "33AE46297AC49922"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "5EB943451BCECBC9"
 				item: {
@@ -330,191 +488,206 @@
 				type: "item"
 			}]
 			x: 12.0d
-			y: 6.0d
+			y: 18.4d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
+			hide_dependent_lines: true
 			id: "1AC714332AC4104E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "55DF3991AE588169"
 				item: "ad_astra:etrium_panel"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 12.0d
+			x: 6.4d
+			y: 11.3d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "7FCD0A38B1ECF2F0"
 			quest_enhance_disable_scroll_paging: false
-			shape: "none"
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "1D57C92E6FC58B75"
 				type: "checkmark"
 			}]
 			title: "Tetra材料/可获得的实用物品"
-			x: -3.0d
-			y: 3.0d
+			x: -7.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "05CBA3A576A54788"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "1A84C1E19662411D"
 				item: "kubejs:silica_rich_asteroid_rock"
 				type: "item"
 			}]
 			x: -6.0d
-			y: 3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "210D55E19019541A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4C713065108C9864"
 				item: "cataclysm:lacrima"
 				type: "item"
 			}]
 			x: -5.0d
-			y: 3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "55BB3008DC6592AD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4DF5A36ED43BAB4B"
 				item: "kubejs:bizarre_matter_dust"
 				type: "item"
 			}]
 			x: -4.0d
-			y: 3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "300F27E36B279255"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4356AE5C058C3F51"
 				item: "cataclysm:essence_of_the_storm"
 				type: "item"
 			}]
-			x: -6.0d
-			y: 4.0d
+			x: -7.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "16AA7FC0FB9875E3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "00103E319990AD6F"
 				item: "kubejs:delta_dust"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 4.0d
+			x: -6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "3223B3845E7041AB"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "67C88982FA4DD5BE"
 				item: "kubejs:galatic_cycle_component"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 5.0d
+			x: -5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "5DABC7B2F45B35D1"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4B1CC788A1408ECE"
 				item: "botania:terrasteel_ingot"
 				type: "item"
 			}]
 			x: -4.0d
-			y: 4.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "11E6636FF45AEEC2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "737025D028F72F38"
 				item: "botania:terra_plate"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 3.0d
+			x: -7.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "03F6FFD1156D95BB"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "64E59C3845AB8177"
 				item: "nuclearcraft:fission_reactor_controller"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 3.0d
+			x: -6.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "13AE23E0F674B64D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "625DD620B82A73FC"
 				item: "botania:mana_ring_greater"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: -5.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "37668892EA4A7230"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "79CFFCC0AC86F8B5"
 				item: "botania:entropinnyum"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 4.0d
+			x: -4.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "79693498D838A840"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			subtitle: "异格材料"
 			tasks: [{
 				id: "6C1D5D7C7973047B"
 				item: "kubejs:alter_neptune"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 6.0d
+			x: -7.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "31D17EEDC0C0CE2B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			subtitle: "异格材料"
 			tasks: [{
 				id: "25997239ACD35BE9"
 				item: "kubejs:alter_ironwood"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 6.0d
+			x: -6.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
@@ -524,9 +697,11 @@
 			]
 			hide_dependency_lines: true
 			icon: "terra_curio:angel_wings"
+			icon_scale: 0.7d
 			id: "0308AECB33891370"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_boss"
+			size: 1.5d
 			subtitle: "飞翔"
 			tasks: [{
 				entity: "confluence:wyvern"
@@ -535,20 +710,21 @@
 				value: 1L
 			}]
 			title: "飞龙"
-			x: 3.0d
-			y: 3.0d
+			x: 24.4d
+			y: 17.2d
 		}
 		{
 			dependencies: ["77DC6770CC08AEF6"]
 			id: "18388C1B6E91AA47"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0B16D91C3E467F64"
 				item: "confluence:soul_of_flight"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 3.0d
+			x: -5.0d
+			y: -1.5d
 		}
 	]
 	title: "[IX] 小行星带"

@@ -1,40 +1,212 @@
 {
 	autofocus_id: "3F43656AE6F116CB"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "mars"
 	group: "49FC4157519361C1"
 	icon: "ad_astra:mars_globe"
 	id: "2C322B5F848C22C7"
+	images: [
+		{
+			height: 32.5833d
+			image: "sdbf:textures/gui/quest/mars/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 46.6667d
+			x: 10.5d
+			y: 7.45d
+		}
+		{
+			dependency: "3F43656AE6F116CB"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_9754.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 2.5357d
+			y: 0.0357d
+		}
+		{
+			dependency: "2E0B8635A864C99E"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_9754.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 7.5357d
+			y: 0.0357d
+		}
+		{
+			dependency: "260A17885336B776"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_9754.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 12.5357d
+			y: 0.0357d
+		}
+		{
+			dependency: "1202BBA3EB29DB70"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_9754.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 17.5357d
+			y: 0.0357d
+		}
+		{
+			dependency: "78BE62D2851798DD"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/85x5_89de.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.0833d
+			x: 23.0357d
+			y: 0.0357d
+		}
+	]
 	order_index: 5
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop_blue.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "l:4feab9c1dee7d47e"
+			reveal_on_hover: 1b
+			source: "q:3f43656ae6f116cb"
+		}
+		{
+			dependency: "q:2e0b8635a864c99e"
+			reveal_on_hover: 0b
+			source: "q:260a17885336b776"
+		}
+		{
+			dependency: "q:260a17885336b776"
+			reveal_on_hover: 0b
+			source: "l:4b9f0a2ef86e7ce5"
+		}
+		{
+			dependency: "l:4b9f0a2ef86e7ce5"
+			reveal_on_hover: 0b
+			source: "l:2f44949a84f7b6ae"
+		}
+		{
+			dependency: "l:2f44949a84f7b6ae"
+			reveal_on_hover: 0b
+			source: "l:68d78f9ef7633ef2"
+		}
+		{
+			dependency: "q:51641ef8104fa8f"
+			reveal_on_hover: 1b
+			source: "q:3d2f6fbfcd40c3f5"
+		}
+		{
+			dependency: "q:8afb6c900a95c4b"
+			reveal_on_hover: 1b
+			source: "q:1922b02256a88b09"
+		}
+		{
+			dependency: "q:2bd02cd617e0bb89"
+			reveal_on_hover: 1b
+			source: "q:1d327a774ea080aa"
+		}
+		{
+			dependency: "q:2e0b8635a864c99e"
+			reveal_on_hover: 1b
+			source: "q:6335105681d9b581"
+		}
+		{
+			dependency: "q:6335105681d9b581"
+			reveal_on_hover: 1b
+			source: "q:37b81c6d7d0e665"
+		}
+		{
+			dependency: "q:37b81c6d7d0e665"
+			reveal_on_hover: 1b
+			source: "q:14dbafaf7b62438d"
+		}
+		{
+			dependency: "q:37b81c6d7d0e665"
+			reveal_on_hover: 1b
+			source: "q:1802cda40f0a4853"
+		}
+		{
+			dependency: "q:14dbafaf7b62438d"
+			reveal_on_hover: 1b
+			source: "q:1802cda40f0a4853"
+		}
+		{
+			dependency: "q:1802cda40f0a4853"
+			reveal_on_hover: 1b
+			source: "q:203e60fd1465ec35"
+		}
+		{
+			dependency: "q:203e60fd1465ec35"
+			reveal_on_hover: 1b
+			source: "q:500ed712afe54466"
+		}
+		{
+			dependency: "q:20c5b7ccf681a814"
+			reveal_on_hover: 1b
+			source: "q:549afec23c09ba81"
+		}
+		{
+			dependency: "q:20c5b7ccf681a814"
+			reveal_on_hover: 1b
+			source: "q:4467b681a766afac"
+		}
+		{
+			dependency: "q:20c5b7ccf681a814"
+			reveal_on_hover: 0b
+			source: "q:3348c0ae18d2fce3"
+		}
+		{
+			dependency: "q:3348c0ae18d2fce3"
+			reveal_on_hover: 1b
+			source: "q:24bdd9f44f3ac6d6"
+		}
+		{
+			dependency: "q:260a17885336b776"
+			reveal_on_hover: 1b
+			source: "q:154580144376d976"
+		}
+	]
 	quest_links: [
 		{
 			id: "4FEAB9C1DEE7D47E"
 			linked_quest: "40B4C6CD28E7DF19"
-			x: -3.0d
-			y: 0.0d
+			shape: "sdbf_treq"
+			x: 0.0d
+			y: -3.5d
 		}
 		{
 			id: "2F44949A84F7B6AE"
 			linked_quest: "78BE62D2851798DD"
-			shape: "hexagon"
-			x: 12.0d
+			shape: "sdbf_tech"
+			size: 1.5d
+			x: 20.0d
 			y: 0.0d
 		}
 		{
 			id: "4B9F0A2EF86E7CE5"
 			linked_quest: "1202BBA3EB29DB70"
-			x: 9.0d
+			shape: "sdbf_tech"
+			size: 1.5d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
 			id: "68D78F9EF7633EF2"
 			linked_quest: "51A9FF63F9F3E125"
-			shape: "hexagon"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: 15.0d
+			x: 26.0d
 			y: 0.0d
 		}
 	]
@@ -45,6 +217,7 @@
 			hide_dependent_lines: true
 			id: "3F43656AE6F116CB"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tgate"
 			size: 2.0d
 			tasks: [{
 				dimension: "ad_astra:mars"
@@ -58,27 +231,33 @@
 		}
 		{
 			dependencies: ["3F43656AE6F116CB"]
+			hide_dependent_lines: true
 			id: "2E0B8635A864C99E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			tasks: [{
 				id: "73997F672A50E944"
 				item: "ad_astra:raw_ostrum"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2E0B8635A864C99E"]
 			description: ["可以制作冥界竞技场的结构羽毛笔。"]
+			hide_dependent_lines: true
 			id: "260A17885336B776"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			tasks: [{
 				id: "4364672E087539C6"
 				item: "ad_astra:ostrum_ingot"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -88,9 +267,10 @@
 				"30737C99F940A46E"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "203E60FD1465EC35"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "1E8CDCAA7EB560FF"
 				item: {
@@ -105,8 +285,8 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.0d
+			x: 22.4d
+			y: 17.8d
 		}
 		{
 			dependencies: [
@@ -115,8 +295,10 @@
 			]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
+			hide_dependent_lines: true
 			id: "20C5B7CCF681A814"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "3C8CEEDCB21244B2"
 				item: {
@@ -131,8 +313,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 9.0d
+			x: -7.0d
+			y: -0.7d
 		}
 		{
 			dependencies: [
@@ -145,6 +327,7 @@
 			dependency_requirement: "one_completed"
 			id: "154580144376D976"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "149B65DE39E1422C"
 				item: {
@@ -159,25 +342,28 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 12.0d
+			x: -7.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["20C5B7CCF681A814"]
+			hide_dependent_lines: true
 			id: "549AFEC23C09BA81"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "10244535320ECABC"
 				item: "last_smith:scroll_muramasa"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 9.0d
+			x: -5.5d
+			y: -0.7d
 		}
 		{
 			dependencies: ["203E60FD1465EC35"]
 			id: "500ED712AFE54466"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "04E7FDF0D9064986"
 				item: {
@@ -192,13 +378,15 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.0d
+			x: 25.0d
+			y: 17.8d
 		}
 		{
 			dependencies: ["3F43656AE6F116CB"]
+			hide_dependent_lines: true
 			id: "051641EF8104FA8F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "狩猎"
 			tasks: [{
 				id: "45A9A44E12CDB276"
@@ -219,13 +407,15 @@
 				type: "item"
 			}]
 			title: "灵魂瓶：火星迅猛龙"
-			x: 9.0d
-			y: 3.0d
+			x: 3.2d
+			y: 9.2d
 		}
 		{
 			dependencies: ["20C5B7CCF681A814"]
+			hide_dependent_lines: true
 			id: "3348C0AE18D2FCE3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "78D9D83B24B5FD01"
 				item: {
@@ -240,13 +430,14 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 12.0d
+			x: -5.5d
+			y: 0.8d
 		}
 		{
 			dependencies: ["3348C0AE18D2FCE3"]
 			id: "24BDD9F44F3AC6D6"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "56CD585340E2E3C0"
 				item: {
@@ -261,13 +452,14 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: 12.0d
+			x: -4.0d
+			y: 0.8d
 		}
 		{
 			dependencies: ["20C5B7CCF681A814"]
 			id: "4467B681A766AFAC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "7EAB4C4F0E0D234B"
 				item: {
@@ -282,14 +474,16 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 12.0d
+			x: -7.0d
+			y: 0.8d
 		}
 		{
 			dependencies: ["3F43656AE6F116CB"]
 			description: ["可以制作斗兽场的结构羽毛笔。"]
+			hide_dependent_lines: true
 			id: "08AFB6C900A95C4B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "586279C3644D24EB"
 				item: {
@@ -302,27 +496,31 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.0d
+			x: 12.6d
+			y: 9.2d
 		}
 		{
 			dependencies: ["08AFB6C900A95C4B"]
 			id: "1922B02256A88B09"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_site2"
+			size: 1.5d
 			tasks: [{
 				id: "5C5D0F7E7C34E473"
 				structure: "dungeons_arise:coliseum"
 				type: "structure"
 			}]
 			title: "斗兽场"
-			x: 6.0d
-			y: 9.0d
+			x: 16.4d
+			y: 9.2d
 		}
 		{
 			dependencies: ["3F43656AE6F116CB"]
 			description: ["可以制作天际骑士团战舰的结构羽毛笔。"]
+			hide_dependent_lines: true
 			id: "2BD02CD617E0BB89"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6E86EA41C0DF78F7"
 				item: {
@@ -335,28 +533,30 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 20.2d
+			y: 9.2d
 		}
 		{
 			dependencies: ["2BD02CD617E0BB89"]
 			description: ["他们是怎么到这的？"]
 			id: "1D327A774EA080AA"
 			quest_enhance_disable_scroll_paging: false
-			size: 1.0d
+			shape: "sdbf_site2"
+			size: 1.5d
 			tasks: [{
 				id: "56BBDCBD8DBF5D09"
 				structure: "dungeons_arise:heavenly_rider"
 				type: "structure"
 			}]
 			title: "天际骑士团战舰"
-			x: 6.0d
-			y: 3.0d
+			x: 24.0d
+			y: 9.2d
 		}
 		{
 			dependencies: ["051641EF8104FA8F"]
 			id: "3D2F6FBFCD40C3F5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "通过战斗获得资源"
 			tasks: [{
 				id: "4D2578621E51BC39"
@@ -369,8 +569,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 3.0d
+			x: 6.6d
+			y: 9.2d
 		}
 		{
 			dependencies: [
@@ -378,9 +578,11 @@
 				"6335105681D9B581"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			icon: "block_factorys_bosses:underworld_arena_key"
 			id: "037B81C6D7D0E665"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_site2"
 			size: 1.5d
 			tasks: [{
 				id: "03B10B4C08A946F0"
@@ -388,8 +590,8 @@
 				type: "structure"
 			}]
 			title: "冥界竞技场"
-			x: 6.0d
-			y: 6.0d
+			x: 9.0d
+			y: 17.8d
 		}
 		{
 			dependencies: [
@@ -397,33 +599,41 @@
 				"14DBAFAF7B62438D"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "1802CDA40F0A4853"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4CFAC6E4AE78566E"
 				item: "block_factorys_bosses:underworld_arena_door"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 18.6d
+			y: 17.8d
 		}
 		{
 			dependencies: ["037B81C6D7D0E665"]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "14DBAFAF7B62438D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_boss"
+			size: 1.5d
 			tasks: [{
 				advancement: "block_factorys_bosses:kill_underworld_knight"
 				criterion: ""
 				id: "5BAE02DDA53EECBE"
 				type: "advancement"
 			}]
-			x: 9.0d
-			y: 6.0d
+			x: 13.4d
+			y: 17.8d
 		}
 		{
 			dependencies: ["2E0B8635A864C99E"]
+			hide_dependent_lines: true
 			id: "6335105681D9B581"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "53585B81AA25B905"
 				item: {
@@ -436,46 +646,48 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: 3.2d
+			y: 17.8d
 		}
 		{
 			dependencies: ["3F43656AE6F116CB"]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "14841DB71B3E1362"
 			quest_enhance_disable_scroll_paging: false
-			shape: "none"
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "49A74D4C670B98A3"
 				type: "checkmark"
 			}]
 			title: "Tetra材料/可获得的实用物品"
-			x: -3.0d
-			y: 3.0d
+			x: -7.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["3F43656AE6F116CB"]
 			id: "28F75076D5756287"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "76076D28BB7ADB49"
 				item: "ad_astra:ostrum_ingot"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 3.0d
+			x: -6.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["3F43656AE6F116CB"]
 			id: "7B146DA38E1D8AA1"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "3FAFA2293359D813"
 				item: "dustandash:milling_machine"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 3.0d
+			x: -5.0d
+			y: -3.5d
 		}
 	]
 	title: "[V] 火星"

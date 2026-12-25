@@ -1,47 +1,316 @@
 {
 	autofocus_id: "6035D1A1774B2FAF"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "saturn_ring"
 	group: "35DD57C332D61BB0"
 	icon: "kubejs:titan-ii_composite_ingot"
 	id: "390334BC229FB9D8"
+	images: [
+		{
+			height: 33.9167d
+			image: "sdbf:textures/gui/quest/saturn_ring/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 53.75d
+			x: 13.55d
+			y: 8.05d
+		}
+		{
+			dependency: "6035D1A1774B2FAF"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/79x5_968e.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.5833d
+			x: 2.8214d
+			y: 0.0357d
+		}
+		{
+			dependency: "5ED601006671E6C2"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/80x5_79d0.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.6667d
+			x: 8.4286d
+			y: 0.0357d
+		}
+		{
+			dependency: "61B796D6D2E64C88"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/79x5_968e.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.5833d
+			x: 14.0357d
+			y: 0.0357d
+		}
+		{
+			dependency: "363BE015B9EDE34B"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/74x5_f333.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.1667d
+			x: 19.4286d
+			y: 0.0357d
+		}
+		{
+			dependency: "07A9736A3BDF80B1"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_9754.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 24.5357d
+			y: 0.0357d
+		}
+		{
+			dependency: "397C4E18445F7165"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/85x5_89de.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.0833d
+			x: 30.0357d
+			y: 0.0357d
+		}
+		{
+			dependency: "6035D1A1774B2FAF"
+			height: 11.0d
+			image: "sdbf:textures/gui/quest/road/81x132_1eb2.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.75d
+			x: 2.75d
+			y: 4.7143d
+		}
+		{
+			dependency: "41F7CE2B7D83F4BE"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/80x5_79d0.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.6667d
+			x: 8.4286d
+			y: 9.25d
+		}
+	]
 	order_index: 4
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop_blue.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "l:70f662e3fba7e7dd"
+			reveal_on_hover: 1b
+			source: "q:6035d1a1774b2faf"
+		}
+		{
+			dependency: "q:5ed601006671e6c2"
+			reveal_on_hover: 0b
+			source: "q:61b796d6d2e64c88"
+		}
+		{
+			dependency: "q:61b796d6d2e64c88"
+			reveal_on_hover: 0b
+			source: "q:363be015b9ede34b"
+		}
+		{
+			dependency: "q:363be015b9ede34b"
+			reveal_on_hover: 0b
+			source: "q:7a9736a3bdf80b1"
+		}
+		{
+			dependency: "l:70f662e3fba7e7dd"
+			reveal_on_hover: 1b
+			source: "l:4e904ccf8202b42c"
+		}
+		{
+			dependency: "q:7a9736a3bdf80b1"
+			reveal_on_hover: 0b
+			source: "l:4e904ccf8202b42c"
+		}
+		{
+			dependency: "l:4e904ccf8202b42c"
+			reveal_on_hover: 0b
+			source: "l:6915c1fc05bc3639"
+		}
+		{
+			dependency: "q:363be015b9ede34b"
+			reveal_on_hover: 1b
+			source: "q:dd91faa270a0e24"
+		}
+		{
+			dependency: "q:41f7ce2b7d83f4be"
+			reveal_on_hover: 0b
+			source: "q:5bbd689230d7e397"
+		}
+		{
+			dependency: "q:5bbd689230d7e397"
+			reveal_on_hover: 1b
+			source: "q:47f0bd0de4fbb853"
+		}
+		{
+			dependency: "q:41f7ce2b7d83f4be"
+			reveal_on_hover: 1b
+			source: "q:47f0bd0de4fbb853"
+		}
+		{
+			dependency: "q:363be015b9ede34b"
+			reveal_on_hover: 1b
+			source: "q:6e5efb146c17c916"
+		}
+		{
+			dependency: "q:41b3fa768c85daec"
+			reveal_on_hover: 1b
+			source: "q:234e07699a873b66"
+		}
+		{
+			dependency: "q:234e07699a873b66"
+			reveal_on_hover: 1b
+			source: "q:5b536bfb80e3e416"
+		}
+		{
+			dependency: "q:234e07699a873b66"
+			reveal_on_hover: 0b
+			source: "q:57ffc670f65feebc"
+		}
+		{
+			dependency: "q:234e07699a873b66"
+			reveal_on_hover: 0b
+			source: "q:518129c6c09e4dfc"
+		}
+		{
+			dependency: "q:41b3fa768c85daec"
+			reveal_on_hover: 1b
+			source: "q:52a0dda2744e3cca"
+		}
+		{
+			dependency: "q:3fea807d7584a291"
+			reveal_on_hover: 1b
+			source: "q:52a0dda2744e3cca"
+		}
+		{
+			dependency: "q:3fea807d7584a291"
+			reveal_on_hover: 0b
+			source: "q:449c67b5cdc28f5d"
+		}
+		{
+			dependency: "q:3fea807d7584a291"
+			reveal_on_hover: 0b
+			source: "q:702a393fb43b477b"
+		}
+		{
+			dependency: "q:693c912db9e27674"
+			reveal_on_hover: 1b
+			source: "q:1fc1a62930b9d276"
+		}
+		{
+			dependency: "q:363be015b9ede34b"
+			reveal_on_hover: 1b
+			source: "q:1fc1a62930b9d276"
+		}
+		{
+			dependency: "q:49631f88eaf0261b"
+			reveal_on_hover: 0b
+			source: "q:245c93d5dc91d776"
+		}
+		{
+			dependency: "q:1fc1a62930b9d276"
+			reveal_on_hover: 1b
+			source: "q:245c93d5dc91d776"
+		}
+		{
+			dependency: "l:43668de8f7546633"
+			reveal_on_hover: 0b
+			source: "q:245c93d5dc91d776"
+		}
+		{
+			dependency: "q:245c93d5dc91d776"
+			reveal_on_hover: 1b
+			source: "q:48da68b946b84166"
+		}
+		{
+			dependency: "q:5a155c23c2ab2163"
+			reveal_on_hover: 1b
+			source: "q:48da68b946b84166"
+		}
+		{
+			dependency: "q:7a9736a3bdf80b1"
+			reveal_on_hover: 1b
+			source: "q:49631f88eaf0261b"
+		}
+		{
+			dependency: "l:5364104969f3e688"
+			reveal_on_hover: 1b
+			source: "l:43668de8f7546633"
+		}
+		{
+			dependency: "q:7a9736a3bdf80b1"
+			reveal_on_hover: 1b
+			source: "q:5a155c23c2ab2163"
+		}
+		{
+			dependency: "l:5364104969f3e688"
+			reveal_on_hover: 1b
+			source: "q:5a155c23c2ab2163"
+		}
+		{
+			dependency: "q:5ed601006671e6c2"
+			reveal_on_hover: 1b
+			source: "q:2c06c05377a55e40"
+		}
+		{
+			dependency: "q:61b796d6d2e64c88"
+			reveal_on_hover: 1b
+			source: "q:6899831613ac8f4b"
+		}
+	]
 	quest_links: [
 		{
 			id: "70F662E3FBA7E7DD"
 			linked_quest: "34C15FC6C1E469E9"
-			x: -3.0d
-			y: 0.0d
+			shape: "sdbf_treq"
+			x: 0.0d
+			y: -3.5d
 		}
 		{
 			id: "4E904CCF8202B42C"
 			linked_quest: "397C4E18445F7165"
-			shape: "hexagon"
-			x: 18.0d
+			shape: "sdbf_tech"
+			size: 1.5d
+			x: 27.0d
 			y: 0.0d
 		}
 		{
 			id: "5364104969F3E688"
 			linked_quest: "22E766E3904C37CD"
-			x: 6.0d
-			y: 9.0d
+			shape: "sdbf_side"
+			x: 14.8d
+			y: 20.5d
 		}
 		{
 			id: "43668DE8F7546633"
 			linked_quest: "64AC14BEB874BD8E"
-			shape: "diamond"
-			x: 15.0d
-			y: 9.0d
+			shape: "sdbf_side"
+			x: 9.6d
+			y: 20.5d
 		}
 		{
 			id: "6915C1FC05BC3639"
 			linked_quest: "37CF7606A44B5357"
-			shape: "hexagon"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 24.0d
+			x: 33.0d
 			y: 0.0d
 		}
 	]
@@ -55,8 +324,10 @@
 				"47820A4E592EE375"
 				"363BE015B9EDE34B"
 			]
+			hide_dependent_lines: true
 			id: "1FC1A62930B9D276"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "1A0CB84360E28FA9"
 				item: {
@@ -71,8 +342,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 3.0d
+			x: 5.0d
+			y: 18.4d
 		}
 		{
 			dependencies: ["34C15FC6C1E469E9"]
@@ -84,6 +355,7 @@
 			hide_dependent_lines: true
 			id: "6035D1A1774B2FAF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tgate"
 			size: 2.0d
 			tasks: [{
 				dimension: "slashblade_sendims:saturn_ring"
@@ -98,27 +370,32 @@
 		}
 		{
 			dependencies: ["363BE015B9EDE34B"]
+			hide_dependent_lines: true
 			id: "07A9736A3BDF80B1"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			tasks: [{
 				id: "526E4885B7C3FE58"
 				item: "kubejs:celestial_filling_alloy_ingot"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 22.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
+			hide_dependent_lines: true
 			id: "693C912DB9E27674"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7791FDFB1C2DC47C"
 				item: "kubejs:ancient_soul"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 1.4d
+			y: 18.4d
 		}
 		{
 			dependencies: [
@@ -126,8 +403,10 @@
 				"06A34C8A04B2CD83"
 				"07A9736A3BDF80B1"
 			]
+			hide_dependent_lines: true
 			id: "49631F88EAF0261B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "500A1511DDEA42F9"
 				item: {
@@ -142,8 +421,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 7.6d
+			y: 20.5d
 		}
 		{
 			dependencies: [
@@ -153,9 +432,10 @@
 				"64AC14BEB874BD8E"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "245C93D5DC91D776"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "5D9792A64F68E887"
 				item: {
@@ -170,8 +450,8 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.0d
+			x: 8.6d
+			y: 18.4d
 		}
 		{
 			dependencies: [
@@ -181,8 +461,10 @@
 				"07A9736A3BDF80B1"
 				"22E766E3904C37CD"
 			]
+			hide_dependent_lines: true
 			id: "5A155C23C2AB2163"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "24DEB990C30AF04A"
 				item: {
@@ -197,8 +479,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 9.0d
+			x: 12.2d
+			y: 20.5d
 		}
 		{
 			dependencies: [
@@ -207,6 +489,7 @@
 			]
 			id: "2C06C05377A55E40"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6A9B36A4909E3FC2"
 				item: {
@@ -218,8 +501,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: -7.0d
+			y: 3.1d
 		}
 		{
 			dependencies: [
@@ -228,6 +511,7 @@
 			]
 			id: "6899831613AC8F4B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "74FF83F16F7D2259"
 				item: {
@@ -239,14 +523,16 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: -5.5d
+			y: 3.1d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
+			hide_dependent_lines: true
 			icon: "minecraft:sand"
 			id: "41F7CE2B7D83F4BE"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
 			size: 1.5d
 			tasks: [{
 				id: "62652E1A4729A65A"
@@ -254,21 +540,25 @@
 				type: "structure"
 			}]
 			title: "沙虫巢穴"
-			x: 3.0d
-			y: -3.0d
+			x: 5.6d
+			y: 9.2d
 		}
 		{
 			dependencies: ["41F7CE2B7D83F4BE"]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "5BBD689230D7E397"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tboss"
+			size: 1.5d
 			tasks: [{
 				advancement: "block_factorys_bosses:kill_sandworm"
 				criterion: ""
 				id: "78EAF15D62C89C71"
 				type: "advancement"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: 11.2d
+			y: 9.2d
 		}
 		{
 			dependencies: [
@@ -278,6 +568,7 @@
 			dependency_requirement: "one_completed"
 			id: "47F0BD0DE4FBB853"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1B6AD12647678D56"
 				item: {
@@ -289,35 +580,41 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: -3.0d
+			x: 14.8d
+			y: 9.2d
 		}
 		{
 			dependencies: [
 				"5ED601006671E6C2"
 				"69A40782E4BC7364"
 			]
+			hide_dependent_lines: true
 			id: "61B796D6D2E64C88"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			subtitle: "警告：此配方会产生巨量的辐射"
 			tasks: [{
 				id: "66FC0FBD20FC0F86"
 				item: "kubejs:irradiated_saturn_dust"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 11.2d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
+			hide_dependent_lines: true
 			id: "5ED601006671E6C2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			tasks: [{
 				id: "352AE3FAF830AB3A"
 				item: "kubejs:saturn_regolith"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 5.6d
 			y: 0.0d
 		}
 		{
@@ -325,27 +622,31 @@
 				"61B796D6D2E64C88"
 				"14D5D5ADCDC5B859"
 			]
+			hide_dependent_lines: true
 			id: "363BE015B9EDE34B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.5d
 			tasks: [{
 				id: "4EE1CF11C4350CE0"
 				item: "kubejs:saturn_ring_alloy_ingot"
 				type: "item"
 			}]
-			x: 9.0d
+			x: 16.8d
 			y: 0.0d
 		}
 		{
 			dependencies: ["363BE015B9EDE34B"]
 			id: "0DD91FAA270A0E24"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "68E8A3CF5A33E25C"
 				item: "slashblade_sendims:integral_component_5"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 6.0d
+			x: 16.8d
+			y: 2.3d
 		}
 		{
 			dependencies: [
@@ -365,25 +666,28 @@
 			hide_dependent_lines: true
 			id: "6E5EFB146C17C916"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4528F17A58379590"
 				item: "pneumaticcraft:ingot_iron_compressed"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 12.0d
+			x: 20.4d
+			y: 9.2d
 		}
 		{
 			dependencies: ["6E5EFB146C17C916"]
+			hide_dependent_lines: true
 			id: "41B3FA768C85DAEC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "499A176C8F80F2BA"
 				item: "pneumaticcraft:reinforced_stone"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 12.0d
+			x: 24.6d
+			y: 9.2d
 		}
 		{
 			dependencies: [
@@ -391,15 +695,17 @@
 				"6E5EFB146C17C916"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "234E07699A873B66"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "66DA9EAFABFA1581"
 				item: "pneumaticcraft:pressure_chamber_wall"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 12.0d
+			x: 29.0d
+			y: 9.2d
 		}
 		{
 			dependencies: [
@@ -408,85 +714,93 @@
 			]
 			id: "52A0DDA2744E3CCA"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "19E51435669B897A"
 				item: "pneumaticcraft:air_compressor"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 15.0d
+			x: 24.6d
+			y: 13.4d
 		}
 		{
 			dependencies: ["234E07699A873B66"]
 			id: "57FFC670F65FEEBC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6ED05AD6CB315AB1"
 				item: "pneumaticcraft:pressure_chamber_interface"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 12.0d
+			x: 28.0d
+			y: 11.3d
 		}
 		{
 			dependencies: ["234E07699A873B66"]
 			id: "5B536BFB80E3E416"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "35891269361C3F76"
 				item: "pneumaticcraft:pressure_chamber_valve"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 12.0d
+			x: 32.4d
+			y: 9.2d
 		}
 		{
 			dependencies: ["6E5EFB146C17C916"]
+			hide_dependent_lines: true
 			id: "3FEA807D7584A291"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3C4542C2FC5D73A7"
 				item: "pneumaticcraft:pressure_tube"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 15.0d
+			x: 20.4d
+			y: 13.4d
 		}
 		{
 			dependencies: ["3FEA807D7584A291"]
 			id: "449C67B5CDC28F5D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "228164B9AE426FCA"
 				item: "pneumaticcraft:regulator_tube_module"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 18.0d
+			x: 19.4d
+			y: 15.5d
 		}
 		{
 			dependencies: ["3FEA807D7584A291"]
 			id: "702A393FB43B477B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "564BD7C657BE362E"
 				item: "pneumaticcraft:safety_tube_module"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 18.0d
+			x: 21.4d
+			y: 15.5d
 		}
 		{
 			dependencies: ["234E07699A873B66"]
 			id: "518129C6C09E4DFC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "097658B36B632BF5"
 				item: "pneumaticcraft:air_canister"
 				type: "item"
 			}]
-			x: 24.0d
-			y: 12.0d
+			x: 30.0d
+			y: 11.3d
 		}
 		{
 			dependencies: [
@@ -498,7 +812,7 @@
 			dependency_requirement: "one_completed"
 			id: "48DA68B946B84166"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "26A888C20C4AB70E"
 				item: {
@@ -513,123 +827,132 @@
 				}
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.0d
+			x: 12.2d
+			y: 18.4d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "55B33A9A41534593"
 			quest_enhance_disable_scroll_paging: false
-			shape: "none"
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "5C96809A469C7533"
 				type: "checkmark"
 			}]
 			title: "Tetra材料/可获得的实用物品"
-			x: -3.0d
-			y: 3.0d
+			x: -7.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "0FD209C0A2124A14"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "3CE85456E104B53F"
 				item: "pneumaticcraft:ingot_iron_compressed"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 3.0d
+			x: -6.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "150AA888AD81B1DF"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "3BC319E8AEBD00A3"
 				item: "kubejs:saturn_ring_alloy_ingot"
 				type: "item"
 			}]
 			x: -5.0d
-			y: 4.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "7B7E6CE215698EA0"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0A5E97C98D32712F"
 				item: "kubejs:ancient_soul"
 				type: "item"
 			}]
 			x: -4.0d
-			y: 4.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "78B313FCA4F670B0"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0CBFBA748C8EE595"
 				item: "pneumaticcraft:plastic"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 5.0d
+			x: -7.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "26224FED2B0F4494"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "31B8DC41106C1D8B"
 				item: "kubejs:compressed_proudsoul_cake"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 5.0d
+			x: -6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "0C460266D1D9D5E8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "01755B4C2BC35189"
 				item: "kubejs:celestial_filling_alloy_ingot"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 6.0d
+			x: -5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "0EF1EAFDABD07E38"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "38684BB6768C96EC"
 				item: "slashblade_sendims:integral_component_5"
 				type: "item"
 			}]
-			x: -2.0d
-			y: 3.0d
+			x: -7.0d
+			y: 0.3d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "6F5A420F2B0D6F32"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "3A037D00E8CE65BF"
 				item: "pneumaticcraft:pressure_chamber_wall"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 3.0d
+			x: -6.0d
+			y: 0.3d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
 			id: "0DEF61E45DFABFCA"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "277DCA00169DAE78"
 				item: {
@@ -641,8 +964,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: -5.0d
+			y: 0.3d
 		}
 	]
 	title: "[XI] 土星环"

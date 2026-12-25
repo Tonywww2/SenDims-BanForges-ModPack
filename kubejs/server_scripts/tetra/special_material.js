@@ -88,4 +88,70 @@ ServerEvents.highPriorityData(event => {
         .addItemMaterial('sdbf:flammable_ingot')
         .setRequiredTool("hammer_dig", 1)
         .build();
+
+    // 4.1.4 苍赫晶石
+    tetraMaterialBuilder(event, "azure_crimson_gem").setCategory("gem")
+        .setPrimary(76).setSecondary(66).setTertiary(36)
+        .setDurability(42).setIntegrityCost(1).setIntegrityGain(1)
+        .setMagicCapacity(260).setToolLevel("sdbf:luminite").setToolEfficiency(8.5)
+        .addAttributes("slashblade_sendims:magic_penetration", 6)
+        .addEffects("sdbf_loan", 1)
+        .setTints("3f8af0", "d43a56")
+        .addTexture("shiny").addTexture("default")
+        .addItemMaterial('sdbf:azure_crimson_gem')
+        .setRequiredTool("hammer_dig", 1)
+        .build();
+
+    // 4.1.4 癫火星核
+    tetraMaterialBuilder(event, "frenzied_star_core").setCategory("gem")
+        .setPrimary(78).setSecondary(60).setTertiary(36)
+        .setDurability(42).setIntegrityCost(1).setIntegrityGain(1)
+        .setMagicCapacity(215).setToolLevel("sdbf:luminite").setToolEfficiency(8)
+        .addAttributes("slashblade_sendims:frenzy_damage", 0.2)
+        .addAttributes("slashblade_sendims:madness_reduce", -20)
+        .setTints("ffe14a", "e0a020")
+        .addTexture("shiny").addTexture("default")
+        .addItemMaterial('sdbf:frenzied_star_core')
+        .setRequiredTool("hammer_dig", 1)
+        .build();
+
+    // 4.1.4 优骏之石
+    tetraMaterialBuilder(event, "uma_gem").setCategory("gem")
+        .setPrimary(58).setSecondary(50).setTertiary(36)
+        .setDurability(42).setIntegrityCost(1).setIntegrityGain(1)
+        .setMagicCapacity(200).setToolLevel("sdbf:luminite").setToolEfficiency(8)
+        .addEffects("sdbf_uma_power", 1)
+        .setTints("ffb040", "f07d1e")
+        .addTexture("shiny").addTexture("default")
+        .addItemMaterial('sdbf:uma_gem')
+        .setRequiredTool("hammer_dig", 1)
+        .build();
+
+    // 4.1.4 以太之泪
+    tetraMaterialBuilder(event, "aether_tear").setCategory("gem")
+        .setPrimary(70).setSecondary(70).setTertiary(36)
+        .setDurability(42).setIntegrityCost(1).setIntegrityGain(1)
+        .setMagicCapacity(225).setToolLevel("sdbf:luminite").setToolEfficiency(8.5)
+        .addAttributes("minecraft:generic.attack_damage", 2)
+        .addAttributes("attributeslib:cold_damage", 20)
+        .addAttributes("attributeslib:fire_damage", 20)
+        .addAttributes("**minecraft:generic.movement_speed", 0.03)
+        .setTints("a8e2ff", "f0a8dc")
+        .addTexture("shiny").addTexture("default")
+        .addItemMaterial('sdbf:aether_tear')
+        .setRequiredTool("hammer_dig", 1)
+        .build();
+
+    // 2.2.2 永世无穷之录
+    tetraMaterialBuilder(event, "endless_chronicle").setCategory("metal")
+        .setPrimary(19).setSecondary(18).setTertiary(10)
+        .setDurability(42).setIntegrityCost(1).setIntegrityGain(1)
+        .setMagicCapacity(140).setToolLevel("sdbf:chlorophyte").setToolEfficiency(8)
+        .addAttributes("attributeslib:experience_gained", 0.25)
+        .addEnchantment("apotheosis:knowledge", 1)
+        .setTints("dde0e4", "8a9099")
+        .addTexture("heavy").addTexture("metal")
+        .addItemMaterial('sdbf:endless_chronicle')
+        .setRequiredTool("hammer_dig", 1)
+        .build();
 })

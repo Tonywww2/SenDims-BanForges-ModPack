@@ -1,27 +1,165 @@
 {
 	autofocus_id: "572AF696CAC6C564"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "mahjong"
 	group: "09172E2BE2B038C0"
 	icon: "riichi_mahjong_forge:tile_dragon_red"
 	id: "4689E139E09885CE"
+	images: [{
+		height: 46.4167d
+		image: "sdbf:textures/gui/quest/mahjong/map.png"
+		quest_enhance_exclude_from_box_selection: true
+		rotation: 0.0d
+		width: 46.6667d
+		x: 15.4d
+		y: 11.5d
+	}]
 	order_index: 1
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:572af696cac6c564"
+			reveal_on_hover: 1b
+			source: "q:7aa96c81895c53e0"
+		}
+		{
+			dependency: "q:7aa96c81895c53e0"
+			reveal_on_hover: 1b
+			source: "q:32ecfb41d48a71c"
+		}
+		{
+			dependency: "q:21d9071c961e904"
+			reveal_on_hover: 1b
+			source: "q:32ecfb41d48a71c"
+		}
+		{
+			dependency: "q:32ecfb41d48a71c"
+			reveal_on_hover: 1b
+			source: "q:7054e15504000736"
+		}
+		{
+			dependency: "q:18a5d93725bc306e"
+			reveal_on_hover: 1b
+			source: "q:2df2ebaea051209"
+		}
+		{
+			dependency: "q:572af696cac6c564"
+			reveal_on_hover: 1b
+			source: "q:21d9071c961e904"
+		}
+		{
+			dependency: "q:21d9071c961e904"
+			reveal_on_hover: 1b
+			source: "q:45a8ee304d8553f7"
+		}
+		{
+			dependency: "q:18a5d93725bc306e"
+			reveal_on_hover: 1b
+			source: "q:45a8ee304d8553f7"
+		}
+		{
+			dependency: "q:45a8ee304d8553f7"
+			reveal_on_hover: 1b
+			source: "q:69ad4f5f7729532f"
+		}
+		{
+			dependency: "q:37c0f1a4e8e8e2a4"
+			reveal_on_hover: 0b
+			source: "q:4b16c3355b14a57b"
+		}
+		{
+			dependency: "q:7574ed01e183b60d"
+			reveal_on_hover: 0b
+			source: "q:4b16c3355b14a57b"
+		}
+		{
+			dependency: "q:74deca735d9109e0"
+			reveal_on_hover: 1b
+			source: "q:2dcc905c9f01d57a"
+		}
+		{
+			dependency: "q:7edf174f2b294191"
+			reveal_on_hover: 0b
+			source: "q:645ebdb31d9332e8"
+		}
+		{
+			dependency: "q:3909ee6ce05427ee"
+			reveal_on_hover: 0b
+			source: "q:645ebdb31d9332e8"
+		}
+		{
+			dependency: "q:e2c92ce65ee095c"
+			reveal_on_hover: 0b
+			source: "q:d3b0557eb13cf44"
+		}
+		{
+			dependency: "q:74e00fb525c9b4f6"
+			reveal_on_hover: 0b
+			source: "q:d3b0557eb13cf44"
+		}
+		{
+			dependency: "q:72b80b39eededc6e"
+			reveal_on_hover: 0b
+			source: "q:244320a5d1242a2a"
+		}
+		{
+			dependency: "q:3b09889e30294794"
+			reveal_on_hover: 0b
+			source: "q:244320a5d1242a2a"
+		}
+		{
+			dependency: "q:273899c32692a51f"
+			reveal_on_hover: 0b
+			source: "q:46bbfa98850f9f33"
+		}
+		{
+			dependency: "q:26b0ee73bc1eb363"
+			reveal_on_hover: 0b
+			source: "q:46bbfa98850f9f33"
+		}
+		{
+			dependency: "q:2dcc905c9f01d57a"
+			reveal_on_hover: 1b
+			source: "q:e7bd4d68b4ff199"
+		}
+		{
+			dependency: "q:7574ed01e183b60d"
+			reveal_on_hover: 0b
+			source: "q:e7bd4d68b4ff199"
+		}
+		{
+			dependency: "q:3909ee6ce05427ee"
+			reveal_on_hover: 0b
+			source: "q:e7bd4d68b4ff199"
+		}
+		{
+			dependency: "q:e2c92ce65ee095c"
+			reveal_on_hover: 1b
+			source: "q:2fc1870d0cbc4b5"
+		}
+		{
+			dependency: "q:e7bd4d68b4ff199"
+			reveal_on_hover: 1b
+			source: "q:2fc1870d0cbc4b5"
+		}
+	]
 	quest_links: [{
 		id: "3D2BD1DBD7217E0D"
 		linked_quest: "7FDD038E442DED85"
-		x: 24.0d
-		y: 0.0d
+		shape: "sdbf_side"
+		x: 32.2d
+		y: 22.0d
 	}]
 	quests: [
 		{
 			dependencies: ["5251AFEDB9C97974"]
+			hide_dependent_lines: true
 			id: "572AF696CAC6C564"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "48AFC856E27449ED"
 				item: "riichi_mahjong_forge:tile_dragon_white"
@@ -37,28 +175,32 @@
 				""
 				"{\"text\":\"思索指南 · 麻将祭坛的番数与产物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder riichi_mahjong_forge:mahjong_altar\"}}"
 			]
+			hide_dependent_lines: true
 			id: "7AA96C81895C53E0"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "44D9FA1E1526EAC3"
 				item: "riichi_mahjong_forge:mahjong_altar"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 5.4d
 			y: 0.0d
 		}
 		{
 			dependencies: ["572AF696CAC6C564"]
 			description: ["这不是摸鱼，这是帮家里发电！"]
+			hide_dependent_lines: true
 			id: "021D9071C961E904"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2CDF79B9DDF7F9D7"
 				item: "riichi_mahjong_forge:yaku_generator_tier_1"
 				type: "item"
 			}]
-			x: 3.0d
-			y: -3.0d
+			x: 0.0d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -73,14 +215,16 @@
 				""
 				"{\"text\":\"思索指南 · 麻将祭坛的番数与产物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder riichi_mahjong_forge:mahjong_altar\"}}"
 			]
+			hide_dependent_lines: true
 			id: "032ECFB41D48A71C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "248729F55BFE4447"
 				item: "riichi_mahjong_forge:tile_dragon_red"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 10.4d
 			y: 0.0d
 		}
 		{
@@ -88,14 +232,14 @@
 			hide_dependent_lines: true
 			id: "7054E15504000736"
 			quest_enhance_disable_scroll_paging: false
-			shape: "pentagon"
+			shape: "sdbf_info2"
 			size: 1.5d
 			tasks: [{
 				id: "2C3A0C78FA967564"
 				item: "riichi_mahjong_forge:mahjong_table_new"
 				type: "item"
 			}]
-			x: 9.0d
+			x: 16.4d
 			y: 0.0d
 		}
 		{
@@ -104,243 +248,266 @@
 				"18A5D93725BC306E"
 				"6EA2DE0DEBD7A693"
 			]
+			hide_dependent_lines: true
 			id: "45A8EE304D8553F7"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "48160065295B76F7"
 				item: "riichi_mahjong_forge:yaku_generator_tier_2"
 				type: "item"
 			}]
-			x: 15.0d
-			y: -3.0d
+			x: 22.4d
+			y: 2.6d
 		}
 		{
 			dependencies: ["7054E15504000736"]
+			hide_dependent_lines: true
 			id: "18A5D93725BC306E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4D8FF129609B8111"
 				item: "riichi_mahjong_forge:mahjong_star"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 22.4d
 			y: 0.0d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "4AAEA42F23EAD17B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "49EC0699E8B981F8"
 				item: "kubejs:yakuman_certificate_kokushi_musou"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 3.0d
+			x: 13.95d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "08B2CCF600382C0B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "20925DAD85C1D0DC"
 				item: "kubejs:yakuman_certificate_kokushi_musou_juusanmen_machi"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 3.0d
+			x: 14.95d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "68AC6903FD6FC99E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "491520D29DCF328B"
 				item: "kubejs:yakuman_certificate_suu_ankou"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.0d
+			x: 15.95d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "29517B7F248F28C7"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "1B8F87C2132DE9A5"
 				item: "kubejs:yakuman_certificate_suu_ankou_tanki"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 6.0d
+			x: 16.95d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "78FA169E9FAC0AC3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "3C91112FD25406C7"
 				item: "kubejs:yakuman_certificate_daisangen"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 15.0d
+			x: 17.95d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "4DC2AFA55C45E50D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "278CE2841CA01399"
 				item: "kubejs:yakuman_certificate_shousuushii"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 12.0d
+			x: 18.95d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "73EDDEF445C7D6C8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "72EA18ADC5741D6C"
 				item: "kubejs:yakuman_certificate_daisuushii"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 12.0d
+			x: 13.95d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "04FD6C64FB2F779B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0E24136148C6F06D"
 				item: "kubejs:yakuman_certificate_tsuuiisou"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 12.0d
+			x: 14.95d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "0A57C20D2F302F48"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "431A4C2C5B7682DF"
 				item: "kubejs:yakuman_certificate_chinroutou"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 3.0d
+			x: 15.95d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "70548E05AC24F170"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "1DC7B97E144EDA7D"
 				item: "kubejs:yakuman_certificate_ryuuiisou"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 16.95d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "5CE283E7FE233A17"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "36572BCB6540FE6C"
 				item: "kubejs:yakuman_certificate_chuuren_poutou"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 9.0d
+			x: 17.95d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "7180C05808A160C5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4A544CC43A1BA2C7"
 				item: "kubejs:yakuman_certificate_junsei_chuuren_poutou"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 9.0d
+			x: 18.95d
+			y: 7.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "408FCAD9ABD097DD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "1580C3B4C4BF3340"
 				item: "kubejs:yakuman_certificate_suukantsu"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.0d
+			x: 13.95d
+			y: 8.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "3EE97ACA884752D2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "633DE5D47845EDF3"
 				item: "kubejs:yakuman_certificate_tenhou"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 15.0d
+			x: 14.95d
+			y: 8.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "457D0E4B658CFE6D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "16D6721D7C5975D0"
 				item: "kubejs:yakuman_certificate_chiihou"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 15.0d
+			x: 15.95d
+			y: 8.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "643B09387820A345"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0B463B48E837EE0B"
 				item: "kubejs:yakuman_certificate_renhou"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 15.0d
+			x: 16.95d
+			y: 8.5d
 		}
 		{
 			dependencies: ["7054E15504000736"]
 			id: "2BE0F7C2240AFB74"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "2CF207E1A559BDE0"
 				item: "kubejs:yakuman_certificate_kazoe_yakuman"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 3.0d
+			x: 17.95d
+			y: 8.5d
 		}
 		{
 			dependencies: ["18A5D93725BC306E"]
 			hide_dependent_lines: true
 			id: "02DF2EBAEA051209"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "094D7840E2BDDF77"
 				item: "kubejs:yakuman_forging_soul"
 				type: "item"
 			}]
-			x: 21.0d
+			x: 29.4d
 			y: 0.0d
 		}
 		{
@@ -350,18 +517,21 @@
 			]
 			id: "69AD4F5F7729532F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4BB8E52286C0F52A"
 				item: "riichi_mahjong_forge:yaku_generator_tier_3"
 				type: "item"
 			}]
-			x: 24.0d
-			y: -3.0d
+			x: 25.4d
+			y: 2.6d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "74DECA735D9109E0"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "05BBFB9111CED27A"
 				item: {
@@ -376,13 +546,15 @@
 				}
 				type: "item"
 			}]
-			x: 30.0d
-			y: 12.0d
+			x: 7.0d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "3909EE6CE05427EE"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "7DE6D4FB7542AAEA"
 				item: {
@@ -397,13 +569,15 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: 12.0d
+			x: 9.8d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "7574ED01E183B60D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "67E6249A8DE88E53"
 				item: {
@@ -418,13 +592,15 @@
 				}
 				type: "item"
 			}]
-			x: 30.0d
-			y: 6.0d
+			x: 4.2d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "7EDF174F2B294191"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "0B0EAA04FBAFCAC6"
 				item: {
@@ -439,13 +615,15 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: 15.0d
+			x: 12.6d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "37C0F1A4E8E8E2A4"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "44487CD2EADAC7DB"
 				item: {
@@ -460,13 +638,15 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: 3.0d
+			x: 1.4d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "72B80B39EEDEDC6E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "501AC631BB91A91A"
 				item: {
@@ -481,13 +661,15 @@
 				}
 				type: "item"
 			}]
-			x: 30.0d
-			y: 3.0d
+			x: 21.0d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "3B09889E30294794"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "357013BE554668A9"
 				item: {
@@ -502,13 +684,15 @@
 				}
 				type: "item"
 			}]
-			x: 36.0d
-			y: -3.0d
+			x: 23.8d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "74E00FB525C9B4F6"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "1A999F9C3448C0BC"
 				item: {
@@ -523,13 +707,15 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: 6.0d
+			x: 18.2d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "273899C32692A51F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "20492AFC16C46BE0"
 				item: {
@@ -544,13 +730,15 @@
 				}
 				type: "item"
 			}]
-			x: 30.0d
-			y: 9.0d
+			x: 26.6d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "0E2C92CE65EE095C"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "5DE11087671FABD3"
 				item: {
@@ -565,13 +753,15 @@
 				}
 				type: "item"
 			}]
-			x: 27.0d
-			y: 6.0d
+			x: 15.4d
+			y: 18.4d
 		}
 		{
 			dependencies: ["02DF2EBAEA051209"]
+			hide_dependent_lines: true
 			id: "26B0EE73BC1EB363"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "0676AC90D68A9025"
 				item: {
@@ -586,8 +776,8 @@
 				}
 				type: "item"
 			}]
-			x: 36.0d
-			y: 0.0d
+			x: 29.4d
+			y: 18.4d
 		}
 		{
 			dependencies: [
@@ -596,6 +786,7 @@
 			]
 			id: "244320A5D1242A2A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "04C9BCD14103E8EE"
 				item: {
@@ -610,8 +801,8 @@
 				}
 				type: "item"
 			}]
-			x: 36.0d
-			y: 3.0d
+			x: 22.4d
+			y: 22.0d
 		}
 		{
 			dependencies: [
@@ -620,6 +811,7 @@
 			]
 			id: "0D3B0557EB13CF44"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "7CBEDB5401CF784C"
 				item: {
@@ -634,8 +826,8 @@
 				}
 				type: "item"
 			}]
-			x: 33.0d
-			y: 6.0d
+			x: 16.8d
+			y: 22.0d
 		}
 		{
 			dependencies: [
@@ -644,6 +836,7 @@
 			]
 			id: "46BBFA98850F9F33"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "131230D1BCE1CB56"
 				item: {
@@ -658,13 +851,15 @@
 				}
 				type: "item"
 			}]
-			x: 36.0d
-			y: 9.0d
+			x: 28.0d
+			y: 22.0d
 		}
 		{
 			dependencies: ["74DECA735D9109E0"]
+			hide_dependent_lines: true
 			id: "2DCC905C9F01D57A"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "2D7D5324696D0394"
 				item: {
@@ -679,8 +874,8 @@
 				}
 				type: "item"
 			}]
-			x: 33.0d
-			y: 12.0d
+			x: 7.0d
+			y: 22.0d
 		}
 		{
 			dependencies: [
@@ -689,6 +884,7 @@
 			]
 			id: "645EBDB31D9332E8"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "1C9AD09AADBC0798"
 				item: {
@@ -703,8 +899,8 @@
 				}
 				type: "item"
 			}]
-			x: 33.0d
-			y: 15.0d
+			x: 11.2d
+			y: 22.0d
 		}
 		{
 			dependencies: [
@@ -713,6 +909,7 @@
 			]
 			id: "4B16C3355B14A57B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "287DB97C3F099CEE"
 				item: {
@@ -727,8 +924,8 @@
 				}
 				type: "item"
 			}]
-			x: 33.0d
-			y: 3.0d
+			x: 2.8d
+			y: 22.0d
 		}
 		{
 			dependencies: [
@@ -736,9 +933,11 @@
 				"7574ED01E183B60D"
 				"3909EE6CE05427EE"
 			]
+			hide_dependent_lines: true
 			id: "0E7BD4D68B4FF199"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_blade2"
+			size: 1.5d
 			tasks: [{
 				id: "49147B8958E63127"
 				item: {
@@ -753,8 +952,8 @@
 				}
 				type: "item"
 			}]
-			x: 42.0d
-			y: 12.0d
+			x: 7.0d
+			y: 26.4d
 		}
 		{
 			dependencies: [
@@ -763,7 +962,8 @@
 			]
 			id: "02FC1870D0CBC4B5"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_blade2"
+			size: 1.5d
 			tasks: [{
 				id: "563E4E159A37C440"
 				item: {
@@ -778,8 +978,8 @@
 				}
 				type: "item"
 			}]
-			x: 42.0d
-			y: 6.0d
+			x: 15.4d
+			y: 26.4d
 		}
 	]
 	title: "雀之路"

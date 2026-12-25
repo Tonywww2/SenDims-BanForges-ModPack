@@ -251,5 +251,15 @@ ItemEvents.tooltip(event => {
     event.add('sdbf:dream_cat', Text.translatable('info.kubejs.dream_cat').color(Color.GRAY));
     event.add('sdbf:dream_cat', Text.translatable('info.kubejs.dream_cat_2').color(Color.GRAY));
     event.add('sdbf:stationary_matter', Text.translatable('info.kubejs.stationary_matter').color(Color.GRAY));
+    event.add('sdbf:flammable_ingot', Text.translatable('info.kubejs.flammable_ingot').color(Color.GRAY));
+    event.add('sdbf:azure_crimson_gem', Text.translatable('info.kubejs.azure_crimson_gem').color(Color.GRAY));
+    event.add('sdbf:frenzied_star_core', Text.translatable('info.kubejs.frenzied_star_core').color(Color.GRAY));
+    event.add('sdbf:frenzied_star_core', Text.translatable('info.kubejs.frenzied_star_core_2').color(Color.GRAY));
+    event.add('sdbf:frenzied_star_core', Text.translatable('info.kubejs.frenzied_star_core_3').color(Color.GRAY));
+    event.add('sdbf:frenzied_star_core', Text.translatable('info.kubejs.frenzied_star_core_4').color(Color.GRAY));
+    event.add('sdbf:frenzied_star_core', Text.translatable('info.kubejs.frenzied_star_core_5').color(Color.GRAY));
+    event.add('sdbf:uma_gem', Text.translatable('info.kubejs.uma_gem').color(Color.GRAY));
+    event.add('sdbf:aether_tear', Text.translatable('info.kubejs.aether_tear').color(Color.GRAY));
+    event.add('sdbf:endless_chronicle', Text.translatable('info.kubejs.endless_chronicle').color(Color.GRAY));
 
 })

@@ -1,38 +1,368 @@
 {
 	autofocus_id: "26B66FFB1E5C691C"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "storage"
 	group: "70C8850B64AECE42"
 	icon: "minecraft:barrel"
 	id: "6E8533DE5023FA36"
+	images: [{
+		height: 68.8333d
+		image: "sdbf:textures/gui/quest/storage/map.png"
+		quest_enhance_exclude_from_box_selection: true
+		rotation: 0.0d
+		width: 43.25d
+		x: 13.05d
+		y: 22.3d
+	}]
 	order_index: 1
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop_blue.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:6b3d579b97b1a48a"
+			reveal_on_hover: 1b
+			source: "q:51ca5057e08316cd"
+		}
+		{
+			dependency: "q:51ca5057e08316cd"
+			reveal_on_hover: 1b
+			source: "q:116e7f71e17268d2"
+		}
+		{
+			dependency: "q:6b3d579b97b1a48a"
+			reveal_on_hover: 1b
+			source: "q:2e0180cc89bf8f88"
+		}
+		{
+			dependency: "q:2e0180cc89bf8f88"
+			reveal_on_hover: 1b
+			source: "q:5681e5ce0d0bb140"
+		}
+		{
+			dependency: "q:5681e5ce0d0bb140"
+			reveal_on_hover: 1b
+			source: "q:133ce8febf15eef4"
+		}
+		{
+			dependency: "q:133ce8febf15eef4"
+			reveal_on_hover: 1b
+			source: "q:32c0a5f8fab3fac3"
+		}
+		{
+			dependency: "q:32c0a5f8fab3fac3"
+			reveal_on_hover: 1b
+			source: "q:7ba0af6df7e200ac"
+		}
+		{
+			dependency: "q:7ba0af6df7e200ac"
+			reveal_on_hover: 1b
+			source: "q:157d35363af91770"
+		}
+		{
+			dependency: "q:157d35363af91770"
+			reveal_on_hover: 1b
+			source: "q:658a36445071f1d2"
+		}
+		{
+			dependency: "q:6b3d579b97b1a48a"
+			reveal_on_hover: 0b
+			source: "q:1be6c15af5630662"
+		}
+		{
+			dependency: "q:6b3d579b97b1a48a"
+			reveal_on_hover: 0b
+			source: "q:616aba3b2dc20e26"
+		}
+		{
+			dependency: "q:616aba3b2dc20e26"
+			reveal_on_hover: 1b
+			source: "q:3ab1c9f3b370dcb2"
+		}
+		{
+			dependency: "q:19926bf0592fdd52"
+			reveal_on_hover: 1b
+			source: "q:65de58c03568f5d7"
+		}
+		{
+			dependency: "q:19926bf0592fdd52"
+			reveal_on_hover: 1b
+			source: "q:e2694c5e6e1b504"
+		}
+		{
+			dependency: "q:7ee0f0e7324e3356"
+			reveal_on_hover: 1b
+			source: "q:29bdbe467b479c35"
+		}
+		{
+			dependency: "q:184dd4d014074a2e"
+			reveal_on_hover: 0b
+			source: "q:29bdbe467b479c35"
+		}
+		{
+			dependency: "q:29bdbe467b479c35"
+			reveal_on_hover: 1b
+			source: "q:6ff53f6f54ad8231"
+		}
+		{
+			dependency: "q:6ff53f6f54ad8231"
+			reveal_on_hover: 1b
+			source: "q:2073258833aa2518"
+		}
+		{
+			dependency: "l:1bd6ca98bd597015"
+			reveal_on_hover: 1b
+			source: "q:2073258833aa2518"
+		}
+		{
+			dependency: "q:2073258833aa2518"
+			reveal_on_hover: 1b
+			source: "q:2532c9da3a8ae04"
+		}
+		{
+			dependency: "l:56c579b5526a9e46"
+			reveal_on_hover: 1b
+			source: "q:2532c9da3a8ae04"
+		}
+		{
+			dependency: "q:2532c9da3a8ae04"
+			reveal_on_hover: 1b
+			source: "q:7086f81a2fed14f3"
+		}
+		{
+			dependency: "l:69ffbf241c4c22b9"
+			reveal_on_hover: 1b
+			source: "q:7086f81a2fed14f3"
+		}
+		{
+			dependency: "q:7086f81a2fed14f3"
+			reveal_on_hover: 1b
+			source: "q:7aacfaeab3e4a28f"
+		}
+		{
+			dependency: "l:79455adae6f46ca5"
+			reveal_on_hover: 1b
+			source: "q:7aacfaeab3e4a28f"
+		}
+		{
+			dependency: "l:1bd6ca98bd597015"
+			reveal_on_hover: 1b
+			source: "l:56c579b5526a9e46"
+		}
+		{
+			dependency: "l:56c579b5526a9e46"
+			reveal_on_hover: 1b
+			source: "l:69ffbf241c4c22b9"
+		}
+		{
+			dependency: "l:69ffbf241c4c22b9"
+			reveal_on_hover: 1b
+			source: "l:79455adae6f46ca5"
+		}
+		{
+			dependency: "q:332da24a75e89ab3"
+			reveal_on_hover: 1b
+			source: "q:184dd4d014074a2e"
+		}
+		{
+			dependency: "q:29bdbe467b479c35"
+			reveal_on_hover: 0b
+			source: "q:214de56b137fb46d"
+		}
+		{
+			dependency: "q:332da24a75e89ab3"
+			reveal_on_hover: 1b
+			source: "q:2270e6360eab923f"
+		}
+		{
+			dependency: "q:2270e6360eab923f"
+			reveal_on_hover: 1b
+			source: "q:27fefcb730786a9b"
+		}
+		{
+			dependency: "q:27fefcb730786a9b"
+			reveal_on_hover: 1b
+			source: "q:54651f3b69334cf1"
+		}
+		{
+			dependency: "q:54651f3b69334cf1"
+			reveal_on_hover: 1b
+			source: "q:72dd99e0436a2b7e"
+		}
+		{
+			dependency: "q:2270e6360eab923f"
+			reveal_on_hover: 1b
+			source: "q:4dd041fa7a7fc14d"
+		}
+		{
+			dependency: "q:27fefcb730786a9b"
+			reveal_on_hover: 0b
+			source: "q:65c246346c2c237e"
+		}
+		{
+			dependency: "q:27fefcb730786a9b"
+			reveal_on_hover: 0b
+			source: "q:cb166040f63b526"
+		}
+		{
+			dependency: "q:cb166040f63b526"
+			reveal_on_hover: 1b
+			source: "q:1f5979d8e0eee997"
+		}
+		{
+			dependency: "q:6130b752208314b7"
+			reveal_on_hover: 1b
+			source: "q:61a84790382576f6"
+		}
+		{
+			dependency: "q:6130b752208314b7"
+			reveal_on_hover: 1b
+			source: "q:2c5fd8e929d9efe2"
+		}
+		{
+			dependency: "q:2c5fd8e929d9efe2"
+			reveal_on_hover: 1b
+			source: "q:1a673e1dcfa4f798"
+		}
+		{
+			dependency: "q:15ba421aed2c3186"
+			reveal_on_hover: 0b
+			source: "q:1a673e1dcfa4f798"
+		}
+		{
+			dependency: "q:1a673e1dcfa4f798"
+			reveal_on_hover: 1b
+			source: "q:5cd1e75078a2b2d3"
+		}
+		{
+			dependency: "q:5cd1e75078a2b2d3"
+			reveal_on_hover: 1b
+			source: "q:6ff629728cfb4cb"
+		}
+		{
+			dependency: "q:286353df1716b4d6"
+			reveal_on_hover: 1b
+			source: "q:5067d14fbd343295"
+		}
+		{
+			dependency: "q:6ff629728cfb4cb"
+			reveal_on_hover: 1b
+			source: "q:5067d14fbd343295"
+		}
+		{
+			dependency: "q:6130b752208314b7"
+			reveal_on_hover: 1b
+			source: "q:71fca5fab43dd617"
+		}
+		{
+			dependency: "q:71fca5fab43dd617"
+			reveal_on_hover: 1b
+			source: "q:15ba421aed2c3186"
+		}
+		{
+			dependency: "q:71fca5fab43dd617"
+			reveal_on_hover: 1b
+			source: "q:5d9e583b3af2cdde"
+		}
+		{
+			dependency: "q:5cd1e75078a2b2d3"
+			reveal_on_hover: 1b
+			source: "q:286353df1716b4d6"
+		}
+		{
+			dependency: "q:286353df1716b4d6"
+			reveal_on_hover: 0b
+			source: "q:49f9a5ba316f6a3b"
+		}
+		{
+			dependency: "q:49f9a5ba316f6a3b"
+			reveal_on_hover: 1b
+			source: "q:38c6cd1288226fca"
+		}
+		{
+			dependency: "q:286353df1716b4d6"
+			reveal_on_hover: 1b
+			source: "q:37f1b3c1d1d0190b"
+		}
+		{
+			dependency: "q:37f1b3c1d1d0190b"
+			reveal_on_hover: 1b
+			source: "q:778f764da543e290"
+		}
+		{
+			dependency: "q:286353df1716b4d6"
+			reveal_on_hover: 0b
+			source: "q:598f27d3913e3551"
+		}
+		{
+			dependency: "q:598f27d3913e3551"
+			reveal_on_hover: 1b
+			source: "q:502610cd875af923"
+		}
+		{
+			dependency: "q:502610cd875af923"
+			reveal_on_hover: 1b
+			source: "q:45d61951c69ae3ec"
+		}
+		{
+			dependency: "q:45d61951c69ae3ec"
+			reveal_on_hover: 1b
+			source: "q:1b11f5240b2fd26f"
+		}
+		{
+			dependency: "q:1b11f5240b2fd26f"
+			reveal_on_hover: 1b
+			source: "q:4c441b8e2507b62"
+		}
+		{
+			dependency: "q:5cd1e75078a2b2d3"
+			reveal_on_hover: 1b
+			source: "q:488ba89d6cf595c2"
+		}
+		{
+			dependency: "q:488ba89d6cf595c2"
+			reveal_on_hover: 0b
+			source: "q:48e4c12098d7985f"
+		}
+		{
+			dependency: "q:488ba89d6cf595c2"
+			reveal_on_hover: 0b
+			source: "q:98fcfd67cc0febd"
+		}
+		{
+			dependency: "q:98fcfd67cc0febd"
+			reveal_on_hover: 1b
+			source: "q:1671926bd9108745"
+		}
+	]
 	quest_links: [
 		{
 			id: "1BD6CA98BD597015"
 			linked_quest: "41B8D629DFAC4BB8"
-			x: 10.0d
-			y: -2.5d
+			shape: "sdbf_side"
+			x: 13.8d
+			y: 12.6d
 		}
 		{
 			id: "56C579B5526A9E46"
 			linked_quest: "11728C2FAEFCBBAD"
-			x: 12.5d
-			y: -2.5d
+			shape: "sdbf_side"
+			x: 18.4d
+			y: 12.6d
 		}
 		{
 			id: "69FFBF241C4C22B9"
 			linked_quest: "4D0F49CE2720FBCD"
-			x: 15.0d
-			y: -2.5d
+			shape: "sdbf_side"
+			x: 23.0d
+			y: 12.6d
 		}
 		{
 			id: "79455ADAE6F46CA5"
 			linked_quest: "606C920FEB477498"
-			x: 17.5d
-			y: -2.5d
+			shape: "sdbf_side"
+			x: 27.6d
+			y: 12.6d
 		}
 	]
 	quests: [
@@ -68,7 +398,8 @@
 					type: "item"
 				}
 			]
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "48BE8864EB543F1A"
 				item: {
@@ -95,6 +426,7 @@
 				""
 				"&b提示：&r简单发展AE后，可以为你提供强大的仓储系统。继续深入也可以为你提供自动化系统。"
 			]
+			hide_dependent_lines: true
 			id: "6130B752208314B7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -115,6 +447,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_info2"
 			size: 1.5d
 			subtitle: "奇异材料"
 			tasks: [{
@@ -122,15 +455,16 @@
 				item: "ae2:certus_quartz_crystal"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 7.5d
+			x: 4.4d
+			y: 32.0d
 		}
 		{
 			dependencies: ["26B66FFB1E5C691C"]
+			hide_dependent_lines: true
 			icon: "storagedrawers:oak_full_drawers_1"
 			id: "6B3D579B97B1A48A"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_side"
 			tasks: [{
 				id: "62B3EB15A67E3204"
 				item: {
@@ -144,11 +478,12 @@
 				type: "item"
 			}]
 			title: "抽屉"
-			x: -2.5d
+			x: 5.4d
 			y: 0.0d
 		}
 		{
 			dependencies: ["26B66FFB1E5C691C"]
+			hide_dependent_lines: true
 			id: "7EE0F0E7324E3356"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -165,14 +500,15 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			subtitle: "合成材料，不建议实际使用"
 			tasks: [{
 				id: "04B93ED562C8AFAB"
 				item: "quark:crate"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: 10.4d
 		}
 		{
 			dependencies: ["6130B752208314B7"]
@@ -181,6 +517,7 @@
 				""
 				"{\"text\":\"实操指南 · 压印器的输入与输出\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:inscriber\"}}"
 			]
+			hide_dependent_lines: true
 			id: "2C5FD8E929D9EFE2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -189,24 +526,27 @@
 				item: "ae2:certus_quartz_crystal"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "524BB7E9FB2B6DD3"
 				item: "ae2:inscriber"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 7.5d
+			x: 9.2d
+			y: 32.0d
 		}
 		{
 			dependencies: ["6B3D579B97B1A48A"]
+			hide_dependent_lines: true
 			id: "51CA5057E08316CD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2618D8A84A85D7C2"
 				item: "storagedrawers:controller"
 				type: "item"
 			}]
-			x: -5.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -215,8 +555,10 @@
 				"332DA24A75E89AB3"
 			]
 			dependency_requirement: "one_completed"
+			hide_dependent_lines: true
 			id: "2270E6360EAB923F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info2"
 			size: 1.5d
 			tasks: [{
 				id: "4E24BF6E94668E01"
@@ -224,7 +566,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -5.0d
+			y: 21.2d
 		}
 		{
 			dependencies: [
@@ -233,15 +575,17 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["提示：&b逻辑线缆&r拥有两种合成方法，其中一种可以在游戏的早期制作。"]
+			hide_dependent_lines: true
 			id: "27FEFCB730786A9B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4929507EA9B32E04"
 				item: "integrateddynamics:cable"
 				type: "item"
 			}]
-			x: 2.5d
-			y: -5.0d
+			x: 5.6d
+			y: 21.2d
 		}
 		{
 			dependencies: [
@@ -251,13 +595,14 @@
 			description: ["提示：&b物品接口&r拥有两种合成方法，其中一种可以在游戏的早期制作。"]
 			id: "65C246346C2C237E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4AF741D0DD3F95A3"
 				item: "integratedtunnels:part_interface_item"
 				type: "item"
 			}]
-			x: 2.5d
-			y: -7.5d
+			x: 4.5d
+			y: 23.4d
 		}
 		{
 			dependencies: [
@@ -274,6 +619,7 @@
 				""
 				"{\"text\":\"思索指南 · 把箱子接入存储终端\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder integratedterminals:part_terminal_storage\"}}"
 			]
+			hide_dependent_lines: true
 			id: "54651F3B69334CF1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -281,110 +627,121 @@
 				item: "integrateddynamics:cable"
 				type: "item"
 			}]
-			shape: "diamond"
+			shape: "sdbf_info2"
 			size: 1.5d
 			tasks: [{
 				id: "1A26021D56EEDF5E"
 				item: "integratedterminals:part_terminal_storage"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -5.0d
+			x: 11.4d
+			y: 21.2d
 		}
 		{
 			dependencies: ["54651F3B69334CF1"]
 			id: "72DD99E0436A2B7E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "660F339F00C1A740"
 				item: "integratedterminals:terminal_storage_portable"
 				type: "item"
 			}]
-			x: 7.5d
-			y: -5.0d
+			x: 16.6d
+			y: 21.2d
 		}
 		{
 			dependencies: ["27FEFCB730786A9B"]
+			hide_dependent_lines: true
 			id: "0CB166040F63B526"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "23B566498C8972F6"
 				item: "integrateddynamics:part_connector_mono_directional"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -7.5d
+			x: 6.7d
+			y: 23.4d
 		}
 		{
 			dependencies: ["0CB166040F63B526"]
 			id: "1F5979D8E0EEE997"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "0083CF5A6520DF94"
 				item: "integrateddynamics:part_connector_omni_directional"
 				type: "item"
 			}]
-			x: 7.5d
-			y: -7.5d
+			x: 8.9d
+			y: 23.4d
 		}
 		{
 			dependencies: ["6B3D579B97B1A48A"]
 			id: "1BE6C15AF5630662"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2D58D491EBEDD0C2"
 				item: "storagedrawers:framing_table"
 				type: "item"
 			}]
-			x: -2.5d
-			y: 2.5d
+			x: 4.3d
+			y: 2.2d
 		}
 		{
 			dependencies: ["6B3D579B97B1A48A"]
+			hide_dependent_lines: true
 			id: "616ABA3B2DC20E26"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "52F78AEAAEDBB4E5"
 				item: "storagedrawers:drawer_key"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 2.5d
+			x: 6.5d
+			y: 2.2d
 		}
 		{
 			dependencies: ["616ABA3B2DC20E26"]
 			id: "3AB1C9F3B370DCB2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "57DC720DB66CE79E"
 				item: "storagedrawers:keyring"
 				type: "item"
 			}]
-			x: -7.5d
-			y: 2.5d
+			x: 8.7d
+			y: 2.2d
 		}
 		{
 			dependencies: ["6B3D579B97B1A48A"]
+			hide_dependent_lines: true
 			id: "2E0180CC89BF8F88"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "51B024AFD47C13E7"
 				item: "storagedrawers:obsidian_storage_upgrade"
 				type: "item"
 			}]
-			x: -5.0d
-			y: -2.5d
+			x: 5.4d
+			y: -3.6d
 		}
 		{
 			dependencies: ["51CA5057E08316CD"]
 			id: "116E7F71E17268D2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6EBBB349FCB051E6"
 				item: "storagedrawers:remote_upgrade"
 				type: "item"
 			}]
-			x: -7.5d
+			x: 14.6d
 			y: 0.0d
 		}
 		{
@@ -394,15 +751,17 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["在压印机中使用。"]
+			hide_dependent_lines: true
 			id: "1A673E1DCFA4F798"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "331F7EED3C649560"
 				item: "ae2:silicon_press"
 				type: "item"
 			}]
-			x: 7.5d
-			y: 7.5d
+			x: 13.8d
+			y: 32.0d
 		}
 		{
 			dependencies: ["1A673E1DCFA4F798"]
@@ -412,6 +771,7 @@
 				"{\"text\":\"思索指南 · 搭建最小 ME 仓储网络\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder ae2:storage_bus\"}}"
 				"{\"text\":\"实操指南 · 验证 ME 网络读写\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:ae_access\"}}"
 			]
+			hide_dependent_lines: true
 			id: "5CD1E75078A2B2D3"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -427,66 +787,76 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			subtitle: "基础的合成材料"
 			tasks: [{
 				id: "3270B85C9EBF67D7"
 				item: "ae2:printed_silicon"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 7.5d
+			x: 18.4d
+			y: 32.0d
 		}
 		{
 			dependencies: ["5CD1E75078A2B2D3"]
+			hide_dependent_lines: true
 			id: "06FF629728CFB4CB"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "38566EB18CC51442"
 				item: "ae2:calculation_processor"
 				type: "item"
 			}]
-			x: 12.5d
-			y: 7.5d
+			x: 23.0d
+			y: 32.0d
 		}
 		{
 			dependencies: ["5CD1E75078A2B2D3"]
+			hide_dependent_lines: true
 			id: "286353DF1716B4D6"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "649BFDE15FE28767"
 				item: "ae2:logic_processor"
 				type: "item"
 			}]
-			x: 12.5d
-			y: 10.0d
+			x: 0.4d
+			y: 45.4d
 		}
 		{
 			dependencies: ["5CD1E75078A2B2D3"]
+			hide_dependent_lines: true
 			id: "488BA89D6CF595C2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "03A636769E63EAE4"
 				item: "ae2:engineering_processor"
 				type: "item"
 			}]
-			x: 12.5d
-			y: 5.0d
+			x: 20.4d
+			y: 45.4d
 		}
 		{
 			dependencies: ["488BA89D6CF595C2"]
 			id: "48E4C12098D7985F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "机房"
 			tasks: [{
 				id: "4A67A084C5A2EA44"
 				item: "ae2:drive"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 2.5d
+			x: 24.8d
+			y: 43.8d
 		}
 		{
 			dependencies: ["286353DF1716B4D6"]
+			hide_dependent_lines: true
 			id: "49F9A5BA316F6A3B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -505,38 +875,41 @@
 					type: "item"
 				}
 			]
-			shape: "diamond"
+			shape: "sdbf_side"
 			tasks: [{
 				id: "22408021483002D1"
 				item: "ae2:cell_component_1k"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 10.0d
+			x: 4.6d
+			y: 43.0d
 		}
 		{
 			dependencies: ["286353DF1716B4D6"]
+			hide_dependent_lines: true
 			id: "37F1B3C1D1D0190B"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "38D77A1E7D78AB5A"
 				item: "ae2:interface"
 				type: "item"
 			}]
-			x: 12.5d
-			y: 12.5d
+			x: 4.6d
+			y: 45.4d
 		}
 		{
 			dependencies: ["37F1B3C1D1D0190B"]
 			id: "778F764DA543E290"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2179A134F9C1DAE5"
 				item: "ae2:storage_bus"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 12.5d
+			x: 7.6d
+			y: 45.4d
 		}
 		{
 			dependencies: [
@@ -545,98 +918,111 @@
 			]
 			id: "5067D14FBD343295"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "巨大工作台"
 			tasks: [{
 				id: "4EAB0394D9805448"
 				item: "ae2:crafting_terminal"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 7.5d
+			x: 27.6d
+			y: 32.0d
 		}
 		{
 			dependencies: ["49F9A5BA316F6A3B"]
 			id: "38C6CD1288226FCA"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6EA269649035B50C"
 				item: "ae2:cell_component_64k"
 				type: "item"
 			}]
-			x: 17.5d
-			y: 10.0d
+			x: 7.6d
+			y: 43.0d
 		}
 		{
 			dependencies: ["2E0180CC89BF8F88"]
+			hide_dependent_lines: true
 			id: "5681E5CE0D0BB140"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "60593E8AF3E5AD34"
 				item: "storagedrawers:copper_storage_upgrade"
 				type: "item"
 			}]
-			x: -7.5d
-			y: -2.5d
+			x: 7.35d
+			y: -3.6d
 		}
 		{
 			dependencies: ["5681E5CE0D0BB140"]
+			hide_dependent_lines: true
 			id: "133CE8FEBF15EEF4"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "51A4B173D68137E4"
 				item: "storagedrawers:iron_storage_upgrade"
 				type: "item"
 			}]
-			x: -10.0d
-			y: -2.5d
+			x: 9.3d
+			y: -3.6d
 		}
 		{
 			dependencies: ["133CE8FEBF15EEF4"]
+			hide_dependent_lines: true
 			id: "32C0A5F8FAB3FAC3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "53C0B5C11072412B"
 				item: "storagedrawers:gold_storage_upgrade"
 				type: "item"
 			}]
-			x: -12.5d
-			y: -2.5d
+			x: 11.25d
+			y: -3.6d
 		}
 		{
 			dependencies: ["32C0A5F8FAB3FAC3"]
+			hide_dependent_lines: true
 			id: "7BA0AF6DF7E200AC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "43318EA7545EF0F3"
 				item: "storagedrawers:emerald_storage_upgrade"
 				type: "item"
 			}]
-			x: -15.0d
-			y: -2.5d
+			x: 13.2d
+			y: -3.6d
 		}
 		{
 			dependencies: ["7BA0AF6DF7E200AC"]
+			hide_dependent_lines: true
 			id: "157D35363AF91770"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "79EFAAD42D03DE23"
 				item: "storagedrawers:diamond_storage_upgrade"
 				type: "item"
 			}]
-			x: -17.5d
-			y: -2.5d
+			x: 15.15d
+			y: -3.6d
 		}
 		{
 			dependencies: ["157D35363AF91770"]
 			id: "658A36445071F1D2"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "56B71801584256BB"
 				item: "storagedrawers:netherite_storage_upgrade"
 				type: "item"
 			}]
-			x: -20.0d
-			y: -2.5d
+			x: 17.1d
+			y: -3.6d
 		}
 		{
 			dependencies: [
@@ -644,98 +1030,111 @@
 				"184DD4D014074A2E"
 			]
 			description: ["&m它不是经验泵+高炉+喂食机+工作台+灵魂瓶+抽屉&r"]
+			hide_dependent_lines: true
 			id: "29BDBE467B479C35"
 			quest_enhance_disable_scroll_paging: false
-			shape: "diamond"
+			shape: "sdbf_side"
 			subtitle: "背包，只是背包"
 			tasks: [{
 				id: "4A80A9CC3DF29B3D"
 				item: "sophisticatedbackpacks:backpack"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 4.6d
+			y: 10.4d
 		}
 		{
 			dependencies: ["26B66FFB1E5C691C"]
+			hide_dependent_lines: true
 			id: "332DA24A75E89AB3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "5BFE0E63BE37A228"
 				item: "integrateddynamics:drying_basin"
 				type: "item"
 			}]
-			x: 2.5d
-			y: -2.5d
+			x: 0.2d
+			y: 12.6d
 		}
 		{
 			dependencies: ["332DA24A75E89AB3"]
+			hide_dependent_lines: true
 			id: "184DD4D014074A2E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "33A56EB1207CDA8B"
 				item: "minecraft:leather"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -2.5d
+			x: 2.6d
+			y: 12.6d
 		}
 		{
 			dependencies: ["29BDBE467B479C35"]
+			hide_dependent_lines: true
 			id: "6FF53F6F54AD8231"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2F834CA7EC0612EE"
 				item: "sophisticatedbackpacks:copper_backpack"
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 9.2d
+			y: 10.4d
 		}
 		{
 			dependencies: [
 				"6FF53F6F54AD8231"
 				"41B8D629DFAC4BB8"
 			]
+			hide_dependent_lines: true
 			id: "2073258833AA2518"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "680795C0C6F0E5F6"
 				item: "sophisticatedbackpacks:iron_backpack"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 13.8d
+			y: 10.4d
 		}
 		{
 			dependencies: [
 				"2073258833AA2518"
 				"11728C2FAEFCBBAD"
 			]
+			hide_dependent_lines: true
 			id: "02532C9DA3A8AE04"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "75945BF2AF30E65D"
 				item: "sophisticatedbackpacks:gold_backpack"
 				type: "item"
 			}]
-			x: 12.5d
-			y: 0.0d
+			x: 18.4d
+			y: 10.4d
 		}
 		{
 			dependencies: [
 				"02532C9DA3A8AE04"
 				"4D0F49CE2720FBCD"
 			]
+			hide_dependent_lines: true
 			id: "7086F81A2FED14F3"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7D32492D1CA25C1E"
 				item: "sophisticatedbackpacks:diamond_backpack"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 0.0d
+			x: 23.0d
+			y: 10.4d
 		}
 		{
 			dependencies: [
@@ -744,55 +1143,61 @@
 			]
 			id: "7AACFAEAB3E4A28F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "38B3F2A0EA11F625"
 				item: "sophisticatedbackpacks:netherite_backpack"
 				type: "item"
 			}]
-			x: 17.5d
-			y: 0.0d
+			x: 27.6d
+			y: 10.4d
 		}
 		{
 			dependencies: ["29BDBE467B479C35"]
 			id: "214DE56B137FB46D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "34FDEA4736576964"
 				item: "sophisticatedbackpacks:upgrade_base"
 				type: "item"
 			}]
-			x: 7.5d
-			y: -2.5d
+			x: 6.6d
+			y: 12.6d
 		}
 		{
 			dependencies: ["488BA89D6CF595C2"]
+			hide_dependent_lines: true
 			id: "098FCFD67CC0FEBD"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "编写样板"
 			tasks: [{
 				id: "2B00B64A27B315CE"
 				item: "ae2:pattern_encoding_terminal"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 5.0d
+			x: 24.8d
+			y: 47.0d
 		}
 		{
 			dependencies: ["098FCFD67CC0FEBD"]
 			id: "1671926BD9108745"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "发配的起点"
 			tasks: [{
 				id: "4D08336ECAA5DC46"
 				item: "ae2:pattern_provider"
 				type: "item"
 			}]
-			x: 17.5d
-			y: 5.0d
+			x: 28.0d
+			y: 47.0d
 		}
 		{
 			dependencies: ["6130B752208314B7"]
 			description: ["可以通过充能的方式，加工一些材料。"]
+			hide_dependent_lines: true
 			id: "71FCA5FAB43DD617"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -801,85 +1206,97 @@
 				item: "minecraft:diamond"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "75B74148E2E36AA5"
 				item: "ae2:charger"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 10.0d
+			x: 4.4d
+			y: 34.4d
 		}
 		{
 			dependencies: ["71FCA5FAB43DD617"]
+			hide_dependent_lines: true
 			id: "15BA421AED2C3186"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "2A7F81975618BADA"
 				item: "ae2:mysterious_cube"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 10.0d
+			x: 9.2d
+			y: 34.4d
 		}
 		{
 			dependencies: ["286353DF1716B4D6"]
+			hide_dependent_lines: true
 			id: "598F27D3913E3551"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3E141EF6948D4362"
 				item: "appflux:core_1k"
 				type: "item"
 			}]
-			x: 12.5d
-			y: 15.0d
+			x: 4.6d
+			y: 47.8d
 		}
 		{
 			dependencies: ["598F27D3913E3551"]
+			hide_dependent_lines: true
 			id: "502610CD875AF923"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7913AE8719D1B0A0"
 				item: "appflux:core_16k"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 15.0d
+			x: 7.4d
+			y: 47.8d
 		}
 		{
 			dependencies: ["502610CD875AF923"]
+			hide_dependent_lines: true
 			id: "45D61951C69AE3EC"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "330A45B1FE538CC6"
 				item: "appflux:core_256k"
 				type: "item"
 			}]
-			x: 17.5d
-			y: 15.0d
+			x: 10.2d
+			y: 47.8d
 		}
 		{
 			dependencies: ["45D61951C69AE3EC"]
+			hide_dependent_lines: true
 			id: "1B11F5240B2FD26F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "1060F5A1217ACF54"
 				item: "aeinfinitybooster:infinity_card"
 				type: "item"
 			}]
-			x: 20.0d
-			y: 15.0d
+			x: 13.0d
+			y: 47.8d
 		}
 		{
 			dependencies: ["1B11F5240B2FD26F"]
 			id: "04C441B8E2507B62"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "37B18F41C45B63BE"
 				item: "aeinfinitybooster:dimension_card"
 				type: "item"
 			}]
-			x: 22.5d
-			y: 15.0d
+			x: 15.8d
+			y: 47.8d
 		}
 		{
 			dependencies: ["71FCA5FAB43DD617"]
@@ -1000,6 +1417,7 @@
 			}
 			id: "5D9E583B3AF2CDDE"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "麻烦的母岩"
 			tasks: [{
 				id: "00520439AC77DB36"
@@ -1007,21 +1425,23 @@
 				type: "item"
 			}]
 			title: "福鲁伊克斯研究员"
-			x: 2.5d
-			y: 12.5d
+			x: 2.2d
+			y: 34.4d
 		}
 		{
 			dependencies: ["26B66FFB1E5C691C"]
+			hide_dependent_lines: true
 			id: "19926BF0592FDD52"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "精妙存储"
 			tasks: [{
 				id: "5632D25F4ACEC304"
 				item: "minecraft:lever"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 2.5d
+			x: 24.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["19926BF0592FDD52"]
@@ -1047,7 +1467,7 @@
 				}
 				type: "item"
 			}]
-			shape: "diamond"
+			shape: "sdbf_side"
 			subtitle: "大桶"
 			tasks: [{
 				id: "7EB2EA29858A4534"
@@ -1061,8 +1481,8 @@
 				type: "item"
 			}]
 			title: "精妙木桶"
-			x: 5.0d
-			y: 2.5d
+			x: 20.4d
+			y: 0.0d
 		}
 		{
 			dependencies: ["19926BF0592FDD52"]
@@ -1088,7 +1508,7 @@
 				}
 				type: "item"
 			}]
-			shape: "diamond"
+			shape: "sdbf_side"
 			subtitle: "大箱子"
 			tasks: [{
 				id: "18D99522F36B672A"
@@ -1102,8 +1522,8 @@
 				type: "item"
 			}]
 			title: "精妙箱子"
-			x: 7.5d
-			y: 2.5d
+			x: 27.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2270E6360EAB923F"]
@@ -1116,6 +1536,7 @@
 			]
 			id: "4DD041FA7A7FC14D"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "简易的能量存储"
 			tasks: [{
 				id: "527CD21D59453775"
@@ -1130,21 +1551,22 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -7.5d
+			y: 23.6d
 		}
 		{
 			dependencies: ["6130B752208314B7"]
 			description: ["被动产生20AE/t，但是同一个AE网络内只能存在一个。"]
 			id: "61A84790382576F6"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			subtitle: "方便的发电机"
 			tasks: [{
 				id: "6C6BAF2B78622006"
 				item: "ae2:crystal_resonance_generator"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 5.0d
+			x: 0.0d
+			y: 32.0d
 		}
 	]
 	title: "库存管理"

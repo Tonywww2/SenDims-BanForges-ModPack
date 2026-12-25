@@ -217,6 +217,7 @@ dungeons_arise_seven_seas:unicorn_galleon
 dungeons_arise_seven_seas:victory_frigate
 elder_bosses:malenia_arena
 elder_bosses:promised_consort_arena
+elder_bosses:stone_coffin_fissure
 explorify:badlands_pyramid
 explorify:black_spiral
 explorify:campsite

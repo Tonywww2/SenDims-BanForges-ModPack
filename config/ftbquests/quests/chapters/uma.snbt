@@ -1,14 +1,135 @@
 {
 	autofocus_id: "2C21F5DDCC8B3890"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "uma"
 	group: "0937198EE94F2B97"
 	icon: "umapyoi:jewel"
 	id: "23B7B6107ABF3A54"
+	images: [{
+		height: 40.1667d
+		image: "sdbf:textures/gui/quest/uma/map.png"
+		quest_enhance_exclude_from_box_selection: true
+		rotation: 0.0d
+		width: 45.5d
+		x: 14.9d
+		y: 10.4d
+	}]
 	order_index: 1
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:5bc9056fbea395c4"
+			reveal_on_hover: 1b
+			source: "q:7d818ad425fc2a9d"
+		}
+		{
+			dependency: "q:3427f0eb26787ad4"
+			reveal_on_hover: 1b
+			source: "q:7ee81d3b46857e30"
+		}
+		{
+			dependency: "q:7d818ad425fc2a9d"
+			reveal_on_hover: 1b
+			source: "q:7ee81d3b46857e30"
+		}
+		{
+			dependency: "q:5f0a0c96a6ad7cf1"
+			reveal_on_hover: 1b
+			source: "q:5f5fbcd93eb0b99c"
+		}
+		{
+			dependency: "q:7ee81d3b46857e30"
+			reveal_on_hover: 1b
+			source: "q:5f5fbcd93eb0b99c"
+		}
+		{
+			dependency: "q:5f5fbcd93eb0b99c"
+			reveal_on_hover: 1b
+			source: "q:3b260e8bebd4be0d"
+		}
+		{
+			dependency: "q:5bc9056fbea395c4"
+			reveal_on_hover: 0b
+			source: "q:2cd69ca797ed9076"
+		}
+		{
+			dependency: "q:5bc9056fbea395c4"
+			reveal_on_hover: 0b
+			source: "q:3427f0eb26787ad4"
+		}
+		{
+			dependency: "q:3427f0eb26787ad4"
+			reveal_on_hover: 1b
+			source: "q:4d8fde5769575b98"
+		}
+		{
+			dependency: "q:7d818ad425fc2a9d"
+			reveal_on_hover: 1b
+			source: "q:4d8fde5769575b98"
+		}
+		{
+			dependency: "q:7d818ad425fc2a9d"
+			reveal_on_hover: 0b
+			source: "q:44276b696c7522ed"
+		}
+		{
+			dependency: "q:5bc9056fbea395c4"
+			reveal_on_hover: 1b
+			source: "q:5f0a0c96a6ad7cf1"
+		}
+		{
+			dependency: "q:5f5fbcd93eb0b99c"
+			reveal_on_hover: 0b
+			source: "q:560791fd0b56e4dc"
+		}
+		{
+			dependency: "q:560791fd0b56e4dc"
+			reveal_on_hover: 1b
+			source: "q:318497b5aecdace3"
+		}
+		{
+			dependency: "q:3b260e8bebd4be0d"
+			reveal_on_hover: 1b
+			source: "q:291be5789ce1f72c"
+		}
+		{
+			dependency: "q:291be5789ce1f72c"
+			reveal_on_hover: 1b
+			source: "q:2cf47fe0ac0619ed"
+		}
+		{
+			dependency: "q:291be5789ce1f72c"
+			reveal_on_hover: 0b
+			source: "q:124327202b8781fc"
+		}
+		{
+			dependency: "q:291be5789ce1f72c"
+			reveal_on_hover: 0b
+			source: "q:22d747a4b54acf00"
+		}
+		{
+			dependency: "q:4c5c0ced4b02cadc"
+			reveal_on_hover: 1b
+			source: "q:4907e1d813188f04"
+		}
+		{
+			dependency: "q:4907e1d813188f04"
+			reveal_on_hover: 1b
+			source: "q:6081596defe9524e"
+		}
+		{
+			dependency: "q:4cb5eb6c0c65ae6e"
+			reveal_on_hover: 1b
+			source: "q:648e2792c9de4600"
+		}
+		{
+			dependency: "q:69c0fb78c878a50f"
+			reveal_on_hover: 1b
+			source: "q:2620c4a1382ef083"
+		}
+	]
 	quest_links: [ ]
 	quests: [
 		{
@@ -34,8 +155,8 @@
 				item: "quark:carrot_crate"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "重要支线"
 			tasks: [{
 				id: "4651807DD63D927A"
@@ -48,6 +169,7 @@
 		}
 		{
 			dependencies: ["2C21F5DDCC8B3890"]
+			hide_dependent_lines: true
 			id: "5BC9056FBEA395C4"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -55,12 +177,13 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "5F4D1E536DE4D9EA"
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 5.6d
 			y: 0.0d
 		}
 		{
@@ -75,6 +198,7 @@
 				"{\"text\":\"思索指南 · 银色基座与支援相册\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder umapyoi:silver_uma_pedestal\"}}"
 				"{\"text\":\"实操指南 · 使用银色召唤基座\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_summon\"}}"
 			]
+			hide_dependent_lines: true
 			id: "7D818AD425FC2A9D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -82,18 +206,20 @@
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			subtitle: "与召唤基座交互时副手不能有任何物品！"
 			tasks: [{
 				id: "130006DF138EEFD5"
 				item: "umapyoi:silver_uma_pedestal"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 11.2d
 			y: 0.0d
 		}
 		{
 			dependencies: ["5BC9056FBEA395C4"]
 			description: ["单抽出奇迹！"]
+			hide_dependent_lines: true
 			id: "3427F0EB26787AD4"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -101,13 +227,14 @@
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4087B39B49C04097"
 				item: "umapyoi:blank_ticket"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 6.8d
+			y: 2.6d
 		}
 		{
 			dependencies: ["5BC9056FBEA395C4"]
@@ -119,6 +246,7 @@
 				"{\"text\":\"思索指南 · 激活马娘之魂与继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder umapyoi:three_goddess\"}}"
 				"{\"text\":\"实操指南 · 激活与因子继承\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_goddess\"}}"
 			]
+			hide_dependent_lines: true
 			id: "5F0A0C96A6AD7CF1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -126,13 +254,14 @@
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "65B9D1874DE55F69"
 				item: "umapyoi:three_goddess"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: 23.6d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -140,6 +269,7 @@
 				"7D818AD425FC2A9D"
 			]
 			description: ["众多的支援卡，可以在训练设施终端为马娘提供不同效果的提升"]
+			hide_dependent_lines: true
 			id: "7EE81D3B46857E30"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -147,6 +277,7 @@
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "74CD39C6065A28CC"
 				item: {
@@ -157,7 +288,7 @@
 				type: "item"
 			}]
 			title: "支援卡"
-			x: 9.0d
+			x: 17.2d
 			y: 0.0d
 		}
 		{
@@ -173,6 +304,7 @@
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "35538C56D4575EB7"
 				item: {
@@ -182,8 +314,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.0d
+			x: 11.2d
+			y: 2.6d
 		}
 		{
 			dependencies: [
@@ -197,6 +329,7 @@
 				""
 				"{\"text\":\"实操指南 · 使用训练设施\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_training\"}}"
 			]
+			hide_dependent_lines: true
 			id: "5F5FBCD93EB0B99C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -204,13 +337,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "74AC2965C1EC2F7E"
 				item: "umapyoi:training_facility"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 6.0d
+			x: 23.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5F5FBCD93EB0B99C"]
@@ -221,6 +356,7 @@
 				""
 				"{\"text\":\"实操指南 · 本格化前的最后检查\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_finalize\"}}"
 			]
+			hide_dependent_lines: true
 			id: "3B260E8BEBD4BE0D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -228,14 +364,16 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_info2"
+			size: 1.5d
 			subtitle: "本格化"
 			tasks: [{
 				id: "1BB686A5DA4C9362"
 				item: "umapyoi:register_lectern"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 30.4d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5F5FBCD93EB0B99C"]
@@ -244,6 +382,7 @@
 				""
 				"{\"text\":\"实操指南 · 学习马娘技能\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:uma_skill\"}}"
 			]
+			hide_dependent_lines: true
 			id: "560791FD0B56E4DC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -251,17 +390,19 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "68F533A2B967B20F"
 				item: "umapyoi:skill_learning_table"
 				type: "item"
 			}]
-			x: 9.0d
-			y: 9.0d
+			x: 26.4d
+			y: 2.6d
 		}
 		{
 			dependencies: ["3B260E8BEBD4BE0D"]
 			description: ["获取马蹄铁和水晶的途径。"]
+			hide_dependent_lines: true
 			id: "291BE5789CE1F72C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -269,13 +410,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "74D62E1AF947B41C"
 				item: "umapyoi:disassembly_block"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.0d
+			x: 30.4d
+			y: 22.6d
 		}
 		{
 			dependencies: ["7D818AD425FC2A9D"]
@@ -286,16 +429,18 @@
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7F1531C9744E9E4B"
 				item: "umapyoi:uma_pedestal"
 				type: "item"
 			}]
-			x: 15.0d
-			y: 0.0d
+			x: 13.4d
+			y: 2.6d
 		}
 		{
 			dependencies: ["2C21F5DDCC8B3890"]
+			hide_dependent_lines: true
 			id: "4C5C0CED4B02CADC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -303,6 +448,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			subtitle: "行动力+"
 			tasks: [{
 				id: "669C0598654238E0"
@@ -310,10 +456,11 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 12.0d
+			y: 22.6d
 		}
 		{
 			dependencies: ["4C5C0CED4B02CADC"]
+			hide_dependent_lines: true
 			id: "4907E1D813188F04"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -321,14 +468,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			subtitle: "行动力++"
 			tasks: [{
 				id: "270DFCB5F1CA6318"
 				item: "umapyoi:medium_energy_drink"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 12.0d
+			x: 2.6d
+			y: 22.6d
 		}
 		{
 			dependencies: ["4907E1D813188F04"]
@@ -339,14 +487,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			subtitle: "行动力+++"
 			tasks: [{
 				id: "78F7932B5842F6F1"
 				item: "umapyoi:large_energy_drink"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 12.0d
+			x: 5.2d
+			y: 22.6d
 		}
 		{
 			dependencies: [
@@ -367,6 +516,7 @@
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [
 				{
 					id: "7021D18665F8BAD5"
@@ -387,11 +537,12 @@
 				}
 			]
 			title: "众多技能书"
-			x: 12.0d
-			y: 9.0d
+			x: 28.6d
+			y: 2.6d
 		}
 		{
 			dependencies: ["2C21F5DDCC8B3890"]
+			hide_dependent_lines: true
 			id: "4CB5EB6C0C65AE6E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -399,17 +550,19 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			subtitle: "心情+"
 			tasks: [{
 				id: "753BE738467FE942"
 				item: "umapyoi:hachimi_mid"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 9.0d
+			x: 9.6d
+			y: 22.6d
 		}
 		{
 			dependencies: ["2C21F5DDCC8B3890"]
+			hide_dependent_lines: true
 			id: "69C0FB78C878A50F"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -417,14 +570,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			subtitle: "心情+"
 			tasks: [{
 				id: "2F348F5A15993FA9"
 				item: "umapyoi:cupcake"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.0d
+			x: 16.6d
+			y: 22.6d
 		}
 		{
 			dependencies: ["69C0FB78C878A50F"]
@@ -435,14 +589,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			subtitle: "心情++"
 			tasks: [{
 				id: "103F432DD2E5ED85"
 				item: "umapyoi:sweet_cupcake"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: 19.2d
+			y: 22.6d
 		}
 		{
 			dependencies: ["4CB5EB6C0C65AE6E"]
@@ -453,14 +608,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			subtitle: "心情++"
 			tasks: [{
 				id: "5E8764D6A589FF63"
 				item: "umapyoi:hachimi_big"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.0d
+			x: 12.2d
+			y: 22.6d
 		}
 		{
 			dependencies: ["5BC9056FBEA395C4"]
@@ -471,13 +627,14 @@
 				item: "umapyoi:jewel"
 				type: "item"
 			}]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "601E796A99337366"
 				item: "umapyoi:uma_select_block"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: 4.4d
+			y: 2.6d
 		}
 		{
 			dependencies: ["2C21F5DDCC8B3890"]
@@ -490,13 +647,14 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_info"
 			tasks: [{
 				id: "700F5474546355D3"
 				type: "checkmark"
 			}]
 			title: "提示"
 			x: 0.0d
-			y: 3.0d
+			y: 2.6d
 		}
 		{
 			dependencies: ["291BE5789CE1F72C"]
@@ -514,14 +672,15 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			subtitle: "有拆解上限"
 			tasks: [{
 				id: "67B374C3F632E3D3"
 				item: "umapyoi:factor_decompose_table"
 				type: "item"
 			}]
-			x: 21.0d
-			y: 6.0d
+			x: 29.3d
+			y: 25.0d
 		}
 		{
 			dependencies: ["291BE5789CE1F72C"]
@@ -550,13 +709,14 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "57590F05E6F98C64"
 				item: "umapyoi:factor_research_table"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.0d
+			x: 31.5d
+			y: 25.0d
 		}
 		{
 			dependencies: ["291BE5789CE1F72C"]
@@ -573,6 +733,7 @@
 				type: "xp"
 				xp: 100
 			}]
+			shape: "sdbf_side"
 			tasks: [
 				{
 					id: "7C8A3610A36A1919"
@@ -606,8 +767,8 @@
 				}
 			]
 			title: "马娘水晶与蹄铁"
-			x: 18.0d
-			y: 3.0d
+			x: 24.4d
+			y: 22.6d
 		}
 	]
 	title: "马娘之魂"

@@ -1,56 +1,472 @@
 {
 	autofocus_id: "3C1CB82ADF4FBBC1"
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "sdbf_side"
 	filename: "twilightforest"
 	group: "49FC4157519361C1"
 	icon: "twilightforest:twilight_portal_miniature_structure"
 	id: "33C0F33A1D4678D5"
+	images: [
+		{
+			height: 34.5d
+			image: "sdbf:textures/gui/quest/twilightforest/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 46.0833d
+			x: 10.25d
+			y: 7.4d
+		}
+		{
+			dependency: "3C1CB82ADF4FBBC1"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 2.5357d
+			y: 0.0643d
+		}
+		{
+			dependency: "0744B470A3294C51"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 7.5357d
+			y: 0.0643d
+		}
+		{
+			dependency: "34296A83D4A8142A"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 12.5357d
+			y: 0.0643d
+		}
+		{
+			dependency: "6442E0C760FAF02B"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 17.5357d
+			y: 0.0643d
+		}
+		{
+			dependency: "130E888E57C723AC"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 22.5357d
+			y: 0.0643d
+		}
+		{
+			dependency: "2B54682ADC820C2A"
+			height: 8.5833d
+			image: "sdbf:textures/gui/quest/road/38x103_6ba6.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.1667d
+			x: 26.3571d
+			y: 3.5643d
+		}
+		{
+			dependency: "1AC43C7A226EA9E4"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 22.5357d
+			y: 7.0643d
+		}
+		{
+			dependency: "2EDA6C0823CAF5BE"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 17.5357d
+			y: 7.0643d
+		}
+		{
+			dependency: "1228411DE12CCDA4"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 12.5357d
+			y: 7.0643d
+		}
+		{
+			dependency: "20FDE881446DF8AF"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 7.5357d
+			y: 7.0643d
+		}
+		{
+			dependency: "6FC69F6C86DA91E0"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 2.5357d
+			y: 7.0643d
+		}
+		{
+			dependency: "4B5C544E097417A0"
+			height: 11.6667d
+			image: "sdbf:textures/gui/quest/road/38x140_ceec.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.1667d
+			x: -1.2857d
+			y: 11.8857d
+		}
+		{
+			dependency: "3AA758300110DA33"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 2.5357d
+			y: 16.7071d
+		}
+		{
+			dependency: "46D7551ADB56C59D"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 7.5357d
+			y: 16.7071d
+		}
+		{
+			dependency: "3AA48697057EBF80"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 12.5357d
+			y: 16.7071d
+		}
+		{
+			dependency: "0631080913A35DC4"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 17.5357d
+			y: 16.7071d
+		}
+		{
+			dependency: "0C568583CC58DAA6"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/71x5_ac40.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.9167d
+			x: 22.5357d
+			y: 16.7071d
+		}
+		{
+			dependency: "3AA758300110DA33"
+			height: 2.4167d
+			image: "sdbf:textures/gui/quest/road/5x29_0e50.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.4167d
+			x: 0.0357d
+			y: 17.7071d
+		}
+		{
+			dependency: "0936AB2DCC0172A8"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/64x5_a0ed.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.3333d
+			x: -2.2143d
+			y: 18.7071d
+		}
+	]
 	order_index: 1
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "l:21e158717848be90"
+			reveal_on_hover: 1b
+			source: "q:3c1cb82adf4fbbc1"
+		}
+		{
+			dependency: "q:744b470a3294c51"
+			reveal_on_hover: 0b
+			source: "q:34296a83d4a8142a"
+		}
+		{
+			dependency: "q:34296a83d4a8142a"
+			reveal_on_hover: 0b
+			source: "q:6442e0c760faf02b"
+		}
+		{
+			dependency: "q:6442e0c760faf02b"
+			reveal_on_hover: 0b
+			source: "q:130e888e57c723ac"
+		}
+		{
+			dependency: "q:130e888e57c723ac"
+			reveal_on_hover: 0b
+			source: "q:2b54682adc820c2a"
+		}
+		{
+			dependency: "q:2b54682adc820c2a"
+			reveal_on_hover: 0b
+			source: "q:1ac43c7a226ea9e4"
+		}
+		{
+			dependency: "q:1ac43c7a226ea9e4"
+			reveal_on_hover: 0b
+			source: "q:2eda6c0823caf5be"
+		}
+		{
+			dependency: "q:2eda6c0823caf5be"
+			reveal_on_hover: 0b
+			source: "q:1228411de12ccda4"
+		}
+		{
+			dependency: "q:1228411de12ccda4"
+			reveal_on_hover: 0b
+			source: "q:20fde881446df8af"
+		}
+		{
+			dependency: "q:20fde881446df8af"
+			reveal_on_hover: 0b
+			source: "q:6fc69f6c86da91e0"
+		}
+		{
+			dependency: "q:6fc69f6c86da91e0"
+			reveal_on_hover: 0b
+			source: "q:4b5c544e097417a0"
+		}
+		{
+			dependency: "q:4b5c544e097417a0"
+			reveal_on_hover: 0b
+			source: "q:3aa758300110da33"
+		}
+		{
+			dependency: "q:3aa758300110da33"
+			reveal_on_hover: 0b
+			source: "q:46d7551adb56c59d"
+		}
+		{
+			dependency: "q:46d7551adb56c59d"
+			reveal_on_hover: 0b
+			source: "q:3aa48697057ebf80"
+		}
+		{
+			dependency: "q:3aa48697057ebf80"
+			reveal_on_hover: 0b
+			source: "q:631080913a35dc4"
+		}
+		{
+			dependency: "q:631080913a35dc4"
+			reveal_on_hover: 0b
+			source: "l:7b2b26c5693d25e5"
+		}
+		{
+			dependency: "l:7b2b26c5693d25e5"
+			reveal_on_hover: 0b
+			source: "l:14dd5f50793297c7"
+		}
+		{
+			dependency: "q:2eda6c0823caf5be"
+			reveal_on_hover: 1b
+			source: "q:32a264f98a0c9140"
+		}
+		{
+			dependency: "q:2eda6c0823caf5be"
+			reveal_on_hover: 1b
+			source: "q:4e3bafcceb91837f"
+		}
+		{
+			dependency: "q:1228411de12ccda4"
+			reveal_on_hover: 1b
+			source: "q:2533c5844fd4d67"
+		}
+		{
+			dependency: "q:20fde881446df8af"
+			reveal_on_hover: 1b
+			source: "q:6e604bad9f8d769c"
+		}
+		{
+			dependency: "q:6e604bad9f8d769c"
+			reveal_on_hover: 1b
+			source: "q:44eb434977e45ffc"
+		}
+		{
+			dependency: "q:44eb434977e45ffc"
+			reveal_on_hover: 1b
+			source: "q:5cc520193ad1dfc2"
+		}
+		{
+			dependency: "q:3aa758300110da33"
+			reveal_on_hover: 1b
+			source: "q:5cc520193ad1dfc2"
+		}
+		{
+			dependency: "q:4b5c544e097417a0"
+			reveal_on_hover: 1b
+			source: "q:2e2f1882e71fe497"
+		}
+		{
+			dependency: "q:3aa48697057ebf80"
+			reveal_on_hover: 1b
+			source: "q:3e497da5dacc3b62"
+		}
+		{
+			dependency: "q:3aa758300110da33"
+			reveal_on_hover: 1b
+			source: "q:2a77f71a98b01a27"
+		}
+		{
+			dependency: "q:3aa758300110da33"
+			reveal_on_hover: 0b
+			source: "l:dc715732d0fcbc1"
+		}
+		{
+			dependency: "l:dc715732d0fcbc1"
+			reveal_on_hover: 0b
+			source: "l:723c14b1ed8a013"
+		}
+		{
+			dependency: "q:46d7551adb56c59d"
+			reveal_on_hover: 1b
+			source: "q:73458a1e4638b8c5"
+		}
+		{
+			dependency: "q:73458a1e4638b8c5"
+			reveal_on_hover: 1b
+			source: "q:6f05ed7fbcb64a3e"
+		}
+		{
+			dependency: "q:222d394d6fddc479"
+			reveal_on_hover: 1b
+			source: "q:14e282f8699e935b"
+		}
+		{
+			dependency: "q:222d394d6fddc479"
+			reveal_on_hover: 1b
+			source: "q:67e435039c0eb3fa"
+		}
+		{
+			dependency: "q:2d5f554083b41c4e"
+			reveal_on_hover: 1b
+			source: "q:5d3b1f040bbb2af2"
+		}
+		{
+			dependency: "q:5d3b1f040bbb2af2"
+			reveal_on_hover: 1b
+			source: "q:572b2824ef41a64d"
+		}
+		{
+			dependency: "q:64234e17ab63222"
+			reveal_on_hover: 1b
+			source: "q:5ffeb598be2cb116"
+		}
+		{
+			dependency: "q:5ffeb598be2cb116"
+			reveal_on_hover: 1b
+			source: "l:70b49c8b011567bb"
+		}
+		{
+			dependency: "q:5b48dd82ce048231"
+			reveal_on_hover: 1b
+			source: "q:1e82afa5ec50f0ac"
+		}
+	]
 	quest_links: [
 		{
 			id: "70B49C8B011567BB"
 			linked_quest: "00880D674BE17F9A"
-			x: 6.0d
-			y: 9.0d
+			shape: "sdbf_blade"
+			x: -4.0d
+			y: 1.5d
 		}
 		{
 			id: "7B2B26C5693D25E5"
 			linked_quest: "0C568583CC58DAA6"
-			shape: "hexagon"
-			x: 48.0d
-			y: 0.0d
+			shape: "sdbf_main"
+			size: 1.5d
+			x: 20.0d
+			y: 16.7d
 		}
 		{
 			id: "21E158717848BE90"
 			linked_quest: "6AE2EFEC0F3BE4BE"
-			x: -3.0d
-			y: 0.0d
+			shape: "sdbf_side"
+			x: 0.0d
+			y: -3.5d
 		}
 		{
 			id: "14DD5F50793297C7"
 			linked_quest: "3DA6E818573A9A69"
-			shape: "hexagon"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 51.0d
-			y: 0.0d
+			x: 25.0d
+			y: 16.7d
 		}
 		{
 			id: "0DC715732D0FCBC1"
 			linked_quest: "0936AB2DCC0172A8"
-			shape: "hexagon"
-			x: 36.0d
-			y: -3.0d
+			shape: "sdbf_main"
+			size: 1.5d
+			x: 0.0d
+			y: 18.7d
 		}
 		{
 			id: "0723C14B1ED8A013"
 			linked_quest: "5251AFEDB9C97974"
-			shape: "hexagon"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 39.0d
-			y: -3.0d
+			x: -4.5d
+			y: 18.7d
 		}
 	]
 	quests: [
@@ -93,6 +509,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
 				dimension: "twilightforest:twilight_forest"
@@ -122,16 +539,18 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "23FC31CDC20AE7E5"
 				item: "twilightforest:magic_map"
 				type: "item"
 			}]
-			x: 18.0d
-			y: -6.0d
+			x: -7.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
+			hide_dependent_lines: true
 			id: "222D394D6FDDC479"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -148,14 +567,15 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				advancement: "twilightforest:twilight_hunter"
 				criterion: ""
 				id: "47E44D45FB41E26E"
 				type: "advancement"
 			}]
-			x: 18.0d
-			y: -3.0d
+			x: -5.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1228411DE12CCDA4"]
@@ -168,6 +588,8 @@
 				""
 				"{\"text\":\"实操指南 · 娜迦的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_naga\"}}"
 			]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "20FDE881446DF8AF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -184,6 +606,8 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_mboss"
+			size: 1.5d
 			subtitle: "娜迦"
 			tasks: [{
 				advancement: "twilightforest:progress_naga"
@@ -191,8 +615,8 @@
 				id: "0E52B292979BE956"
 				type: "advancement"
 			}]
-			x: 27.0d
-			y: 0.0d
+			x: 10.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["4B5C544E097417A0"]
@@ -209,6 +633,8 @@
 				""
 				"{\"text\":\"实操指南 · 巫妖的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_lich\"}}"
 			]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "3AA758300110DA33"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -225,6 +651,8 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_mboss"
+			size: 1.5d
 			subtitle: "巫妖"
 			tasks: [{
 				advancement: "twilightforest:progress_lich"
@@ -232,8 +660,8 @@
 				id: "5D17AD0A33BFFB4F"
 				type: "advancement"
 			}]
-			x: 36.0d
-			y: 0.0d
+			x: 0.0d
+			y: 16.7d
 		}
 		{
 			dependencies: ["20FDE881446DF8AF"]
@@ -244,6 +672,8 @@
 				""
 				"{\"text\":\"实操指南 · 幻影骑士的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_knights\"}}"
 			]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "6FC69F6C86DA91E0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -260,14 +690,16 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_mboss"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:progress_knights"
 				criterion: ""
 				id: "47531649AEE8B3D9"
 				type: "advancement"
 			}]
-			x: 30.0d
-			y: 0.0d
+			x: 5.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["1AC43C7A226EA9E4"]
@@ -278,6 +710,8 @@
 				""
 				"{\"text\":\"实操指南 · 米诺菇的挑战与解锁\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:twilight_minoshroom\"}}"
 			]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "2EDA6C0823CAF5BE"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -294,14 +728,16 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_mboss"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:progress_labyrinth"
 				criterion: ""
 				id: "15EA1C2B0855EF75"
 				type: "advancement"
 			}]
-			x: 21.0d
-			y: 0.0d
+			x: 20.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["3AA758300110DA33"]
@@ -310,6 +746,8 @@
 				""
 				"击败雪怪王后，可以进入&b冰川&r。"
 			]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "46D7551ADB56C59D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -326,14 +764,16 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_mboss"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:progress_yeti"
 				criterion: ""
 				id: "1B7A740A09BBC79E"
 				type: "advancement"
 			}]
-			x: 39.0d
-			y: 0.0d
+			x: 5.0d
+			y: 16.7d
 		}
 		{
 			dependencies: ["6FC69F6C86DA91E0"]
@@ -342,6 +782,8 @@
 				""
 				"击败它之后，&b巫妖塔&r的屏障才会消失。"
 			]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "4B5C544E097417A0"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -358,14 +800,16 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_mboss"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:progress_ur_ghast"
 				criterion: ""
 				id: "13695AD53F7708EA"
 				type: "advancement"
 			}]
-			x: 33.0d
-			y: 0.0d
+			x: 0.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["2EDA6C0823CAF5BE"]
@@ -374,6 +818,8 @@
 				""
 				"完成「铲除祸害」之后，森林庭院里的&b娜迦&r才会出现。"
 			]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "1228411DE12CCDA4"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -390,18 +836,22 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_mboss"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:progress_hydra"
 				criterion: ""
 				id: "0B0B2970B56803A0"
 				type: "advancement"
 			}]
-			x: 24.0d
-			y: 0.0d
+			x: 15.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["46D7551ADB56C59D"]
 			description: ["冰川上的极光宫殿顶端，是暮色森林的最终首领：&b冰雪女王&r。"]
+			hide_dependent_lines: true
+			icon_scale: 0.7d
 			id: "3AA48697057EBF80"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -418,17 +868,20 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_mboss"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:progress_glacier"
 				criterion: ""
 				id: "74A7EF3FED4DF68D"
 				type: "advancement"
 			}]
-			x: 42.0d
-			y: 0.0d
+			x: 10.0d
+			y: 16.7d
 		}
 		{
 			dependencies: ["20FDE881446DF8AF"]
+			hide_dependent_lines: true
 			id: "6E604BAD9F8D769C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -445,6 +898,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "7D51326A9C211610"
 				item: {
@@ -459,11 +913,12 @@
 				}
 				type: "item"
 			}]
-			x: 27.0d
-			y: 3.0d
+			x: 10.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["6E604BAD9F8D769C"]
+			hide_dependent_lines: true
 			id: "44EB434977E45FFC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -480,6 +935,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "58E3FA612362DF04"
 				item: {
@@ -494,8 +950,8 @@
 				}
 				type: "item"
 			}]
-			x: 27.0d
-			y: 6.0d
+			x: 11.5d
+			y: 9.0d
 		}
 		{
 			dependencies: [
@@ -518,6 +974,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "158E51512D530CEB"
 				item: {
@@ -532,8 +989,8 @@
 				}
 				type: "item"
 			}]
-			x: 36.0d
-			y: 6.0d
+			x: 13.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3AA48697057EBF80"]
@@ -553,6 +1010,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "2CB5F6B84039B548"
 				item: {
@@ -567,8 +1025,8 @@
 				}
 				type: "item"
 			}]
-			x: 42.0d
-			y: 3.0d
+			x: 10.0d
+			y: 18.7d
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
@@ -586,18 +1044,20 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				advancement: "twilightforest:quest_ram"
 				criterion: ""
 				id: "2463B8E591F9350D"
 				type: "advancement"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: -7.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["3AA48697057EBF80"]
 			description: ["你已经走完了暮色森林的全部旅程。"]
+			hide_dependent_lines: true
 			id: "0631080913A35DC4"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -614,14 +1074,16 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:progress_merge"
 				criterion: ""
 				id: "35CB460B37C7E0C8"
 				type: "advancement"
 			}]
-			x: 45.0d
-			y: 0.0d
+			x: 15.0d
+			y: 16.7d
 		}
 		{
 			dependencies: ["130E888E57C723AC"]
@@ -630,6 +1092,7 @@
 				""
 				"{\"text\":\"实操指南 · 登云寻找巨人矿工\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:cloud_miner\"}}"
 			]
+			hide_dependent_lines: true
 			id: "2B54682ADC820C2A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -646,13 +1109,15 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:giants"
 				criterion: ""
 				id: "062614A380FD9033"
 				type: "advancement"
 			}]
-			x: 15.0d
+			x: 25.0d
 			y: 0.0d
 		}
 		{
@@ -666,6 +1131,7 @@
 				""
 				"{\"text\":\"思索指南 · 用余烬之灯离开城堡\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:lamp_of_cinders\"}}"
 			]
+			hide_dependent_lines: true
 			id: "6442E0C760FAF02B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -682,13 +1148,15 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:progress_troll"
 				criterion: ""
 				id: "533B2858172590D0"
 				type: "advancement"
 			}]
-			x: 9.0d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -710,6 +1178,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "1F2EA1B3DDABEBE5"
 				item: {
@@ -724,8 +1193,8 @@
 				}
 				type: "item"
 			}]
-			x: 21.0d
-			y: 6.0d
+			x: 21.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["222D394D6FDDC479"]
@@ -745,6 +1214,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "49B7701860E69ABF"
 				item: {
@@ -759,11 +1229,12 @@
 				}
 				type: "item"
 			}]
-			x: 21.0d
-			y: -3.0d
+			x: -4.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
+			hide_dependent_lines: true
 			id: "5B48DD82CE048231"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -780,13 +1251,14 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "0E013267F59847D9"
 				item: "twilightforest:raw_ironwood"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 12.0d
+			x: -7.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -810,16 +1282,18 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3DA0B365DC61112D"
 				item: "twilightforest:ironwood_ingot"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 12.0d
+			x: -5.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
+			hide_dependent_lines: true
 			id: "064234E17AB63222"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -836,16 +1310,18 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "6FA07963B61D3892"
 				item: "twilightforest:steeleaf_ingot"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 9.0d
+			x: -7.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
+			hide_dependent_lines: true
 			id: "2D5F554083B41C4E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -862,6 +1338,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "24634126873F413C"
 				item: {
@@ -876,11 +1353,12 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.0d
+			x: -7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2D5F554083B41C4E"]
+			hide_dependent_lines: true
 			id: "5D3B1F040BBB2AF2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -897,6 +1375,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "19AA987128FF3389"
 				item: {
@@ -911,8 +1390,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: -5.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5D3B1F040BBB2AF2"]
@@ -932,6 +1411,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "1DAECC240584B1D7"
 				item: {
@@ -946,8 +1426,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: -4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1228411DE12CCDA4"]
@@ -967,6 +1447,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "0F23BE952EDE0212"
 				item: {
@@ -981,8 +1462,8 @@
 				}
 				type: "item"
 			}]
-			x: 24.0d
-			y: 3.0d
+			x: 15.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["4B5C544E097417A0"]
@@ -1002,6 +1483,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "0F385CEE3E3E938F"
 				item: {
@@ -1016,8 +1498,8 @@
 				}
 				type: "item"
 			}]
-			x: 33.0d
-			y: 3.0d
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["2EDA6C0823CAF5BE"]
@@ -1037,6 +1519,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "541550596104D980"
 				item: {
@@ -1051,14 +1534,15 @@
 				}
 				type: "item"
 			}]
-			x: 21.0d
-			y: 3.0d
+			x: 20.0d
+			y: 9.0d
 		}
 		{
 			dependencies: [
 				"244DE4322B5B3EA5"
 				"064234E17AB63222"
 			]
+			hide_dependent_lines: true
 			id: "5FFEB598BE2CB116"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1075,6 +1559,7 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_blade"
 			tasks: [{
 				id: "372840A63504F3CC"
 				item: {
@@ -1089,8 +1574,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.0d
+			x: -5.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3AA758300110DA33"]
@@ -1110,126 +1595,136 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_side"
 			tasks: [{
 				id: "3ED57AFE7A23E680"
 				item: "minecraft:cherry_sapling"
 				type: "item"
 			}]
-			x: 36.0d
-			y: 3.0d
+			x: 2.1d
+			y: 18.7d
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "7A7BBCE6BD45FE1E"
 			quest_enhance_disable_scroll_paging: false
-			shape: "none"
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "5FBC0CE5381C7035"
 				type: "checkmark"
 			}]
 			title: "Tetra材料/可获得的实用物品"
-			x: -6.0d
-			y: 3.0d
+			x: -7.0d
+			y: 7.5d
 		}
 		{
 			id: "42573797E5F05BA5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "595EC64DE8CE2B80"
 				item: "twilightforest:ironwood_ingot"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 3.0d
+			x: -6.0d
+			y: 7.5d
 		}
 		{
 			id: "71A840413F746F9F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "4C2D3BE6837A5B56"
 				item: "twilightforest:steeleaf_ingot"
 				type: "item"
 			}]
-			x: -8.0d
-			y: 3.0d
+			x: -5.0d
+			y: 7.5d
 		}
 		{
 			id: "0E081170899CF5A1"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "2226A6A389B0B9E2"
 				item: "twilightforest:raven_feather"
 				type: "item"
 			}]
-			x: -9.0d
-			y: 3.0d
+			x: -4.0d
+			y: 7.5d
 		}
 		{
 			id: "01BB1E54B0625FA1"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "67170078B0628EB0"
 				item: "twilightforest:arctic_fur"
 				type: "item"
 			}]
 			x: -7.0d
-			y: 6.0d
+			y: 9.5d
 		}
 		{
 			id: "360177DD774AC85F"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0D4F8C3C12D8286B"
 				item: "twilightforest:naga_scale"
 				type: "item"
 			}]
-			x: -8.0d
-			y: 4.0d
+			x: -6.0d
+			y: 8.5d
 		}
 		{
 			id: "1F169D1A179F8123"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "644F42F6E21348EA"
 				item: "twilightforest:carminite"
 				type: "item"
 			}]
-			x: -8.0d
-			y: 5.0d
+			x: -5.0d
+			y: 8.5d
 		}
 		{
 			id: "42D75638781818B7"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "31F3408315B4754A"
 				item: "twilightforest:knightmetal_ingot"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 5.0d
+			x: -4.0d
+			y: 8.5d
 		}
 		{
 			id: "66A007F959CB4D39"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "34053C885F68669B"
 				item: "twilightforest:alpha_yeti_fur"
 				type: "item"
 			}]
-			x: -8.0d
-			y: 6.0d
+			x: -6.0d
+			y: 9.5d
 		}
 		{
 			id: "46F40387760C8804"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
 			tasks: [{
 				id: "0C32DE1512C8DF53"
 				item: "twilightforest:fiery_ingot"
 				type: "item"
 			}]
 			x: -7.0d
-			y: 4.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
@@ -1249,6 +1744,7 @@
 				"{\"text\":\"思索指南 · 主厅四色路线示意\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:castle_rune_shard_violet\"}}"
 				"{\"text\":\"实操指南 · 找齐四色符文碎片\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:castle_keys\"}}"
 			]
+			hide_dependent_lines: true
 			icon: "kubejs:castle_rune_shard_violet"
 			id: "0744B470A3294C51"
 			quest_enhance_disable_scroll_paging: false
@@ -1266,6 +1762,8 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [
 				{
 					id: "39A03DE804A199EB"
@@ -1295,11 +1793,12 @@
 				}
 			]
 			title: "终焉城堡"
-			x: 3.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: [
+				"0744B470A3294C51"
 				"0B0F1D8BE89F8980"
 				"3C1CB82ADF4FBBC1"
 			]
@@ -1315,7 +1814,9 @@
 				""
 				"{\"text\":\"思索指南 · 暮刃守卫的三层仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:finale_sigil\"}}"
 			]
+			hide_dependent_lines: true
 			icon: "kubejs:finale_sigil"
+			icon_scale: 0.7d
 			id: "34296A83D4A8142A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1332,7 +1833,8 @@
 					type: "item"
 				}
 			]
-			shape: "diamond"
+			shape: "sdbf_mboss"
+			size: 1.5d
 			tasks: [
 				{
 					id: "3AAE19F800E0004A"
@@ -1356,7 +1858,7 @@
 				}
 			]
 			title: "结构召唤仪式：暮刃守卫"
-			x: 6.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -1368,6 +1870,7 @@
 				""
 				"{\"text\":\"思索指南 · 从肥沃泥土登云\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder twilightforest:magic_beans\"}}"
 			]
+			hide_dependent_lines: true
 			id: "130E888E57C723AC"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1384,13 +1887,15 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:beanstalk"
 				criterion: ""
 				id: "18B291C1BE526D5F"
 				type: "advancement"
 			}]
-			x: 12.0d
+			x: 20.0d
 			y: 0.0d
 		}
 		{
@@ -1402,6 +1907,7 @@
 				""
 				"{\"text\":\"实操指南 · 解除普通森林与沼泽限制\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:mazebreaker\"}}"
 			]
+			hide_dependent_lines: true
 			id: "1AC43C7A226EA9E4"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1418,14 +1924,16 @@
 					type: "item"
 				}
 			]
+			shape: "sdbf_main"
+			size: 1.5d
 			tasks: [{
 				advancement: "twilightforest:mazebreaker"
 				criterion: ""
 				id: "30AA876A5025A39F"
 				type: "advancement"
 			}]
-			x: 18.0d
-			y: 0.0d
+			x: 25.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["3C1CB82ADF4FBBC1"]
@@ -1439,13 +1947,14 @@
 			hide_dependency_lines: true
 			id: "426840C1DE6DCF94"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "4AAA9C2B00CAC28D"
 				item: "confluence:life_crystal"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -3.0d
+			x: -5.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["46D7551ADB56C59D"]
@@ -1456,22 +1965,27 @@
 				""
 				"{\"text\":\"实操指南 · 鹿华的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_deer\"}}"
 			]
+			hide_dependent_lines: true
 			id: "73458A1E4638B8C5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
 			tasks: [{
 				id: "241E1318BEFEC5EC"
 				item: "confluence:deer_thing"
 				type: "item"
 			}]
-			x: 39.0d
-			y: 3.0d
+			x: 5.0d
+			y: 18.7d
 		}
 		{
 			dependencies: ["73458A1E4638B8C5"]
 			description: ["·在积雪森林使用&b鹿华&r召唤"]
 			icon: "confluence:deerclops_treasure_bag"
+			icon_scale: 0.7d
 			id: "6F05ED7FBCB64A3E"
 			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_boss"
+			size: 1.5d
 			tasks: [{
 				entity: "confluence:deerclops"
 				id: "026FDC3413941F76"
@@ -1479,8 +1993,8 @@
 				value: 1L
 			}]
 			title: "独眼巨鹿"
-			x: 39.0d
-			y: 6.0d
+			x: 6.8d
+			y: 18.7d
 		}
 	]
 	title: "[III] &e暮色秘境"

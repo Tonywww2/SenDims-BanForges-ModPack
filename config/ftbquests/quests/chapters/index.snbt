@@ -1,432 +1,785 @@
 {
 	autofocus_id: "7092B1DCAD1988CE"
 	default_hide_dependency_lines: false
-	default_quest_shape: "square"
+	default_quest_shape: "sdbf_side"
 	default_quest_size: 2.0d
 	filename: "index"
 	group: "6900D4BA6E5FB142"
 	icon: "botania:cosmetic_questgiver_mark"
 	id: "4D30F8D525811915"
-	images: [{
-		height: 25.0d
-		image: "sdbf:textures/gui/task_index.png"
-		quest_enhance_exclude_from_box_selection: false
-		rotation: 0.0d
-		width: 75.0d
-		x: 5.0d
-		y: 0.27d
-	}]
+	images: [
+		{
+			height: 54.25d
+			image: "sdbf:textures/gui/quest/index/map.png"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 82.8333d
+			x: 24.0d
+			y: 6.75d
+		}
+		{
+			dependency: "5BB642BD0BE40541"
+			height: 11.9167d
+			image: "sdbf:textures/gui/quest/road/160x143_7b3a.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 13.3333d
+			x: 20.5714d
+			y: -5.0357d
+		}
+		{
+			dependency: "5D5BA71C5348297D"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/211x5_5c67.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 17.5833d
+			x: 33.75d
+			y: -9.9643d
+		}
+		{
+			dependency: "3F43656AE6F116CB"
+			height: 11.9167d
+			image: "sdbf:textures/gui/quest/road/189x143_452a.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 15.75d
+			x: 47.9643d
+			y: -5.0357d
+		}
+		{
+			dependency: "51A9FF63F9F3E125"
+			height: 15.25d
+			image: "sdbf:textures/gui/quest/road/5x183_07d9.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.4167d
+			x: 54.5357d
+			y: 6.5357d
+		}
+		{
+			dependency: "2C6833FA2E31DFF1"
+			height: 13.0833d
+			image: "sdbf:textures/gui/quest/road/409x157_56a7.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 34.0833d
+			x: 40.1071d
+			y: 18.6071d
+		}
+		{
+			dependency: "77DC6770CC08AEF6"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/99x5_f474.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.25d
+			x: 22.0357d
+			y: 24.0357d
+		}
+		{
+			dependency: "6035D1A1774B2FAF"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/85x5_89de.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.0833d
+			x: 15.5357d
+			y: 24.0357d
+		}
+		{
+			dependency: "1BF032EC08E31ABB"
+			height: 13.0833d
+			image: "sdbf:textures/gui/quest/road/73x157_006e.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 6.0833d
+			x: 9.9643d
+			y: 18.6071d
+		}
+		{
+			dependency: "5D5BA71C5348297D"
+			height: 11.9167d
+			image: "sdbf:textures/gui/quest/road/161x143_2501.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 13.4167d
+			x: 31.9643d
+			y: -5.0357d
+		}
+		{
+			dependency: "2C6833FA2E31DFF1"
+			height: 13.0833d
+			image: "sdbf:textures/gui/quest/road/348x157_5b3b.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 29.0d
+			x: 42.2857d
+			y: 18.6071d
+		}
+		{
+			dependency: "1BF032EC08E31ABB"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/155x5_8e46.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.9167d
+			x: 7.0357d
+			y: 24.0357d
+		}
+		{
+			dependency: "62C0631125654B3D"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/54x5_ca15.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.5d
+			x: 1.9286d
+			y: 0.0357d
+		}
+		{
+			dependency: "52726CE2A2740BF7"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/53x5_9783.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.4167d
+			x: 5.6786d
+			y: 0.0357d
+		}
+		{
+			dependency: "6140B0BCEB7F9D64"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 11.2857d
+			y: 0.0357d
+		}
+		{
+			dependency: "5BB642BD0BE40541"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 18.7857d
+			y: 0.0357d
+		}
+		{
+			dependency: "3C1CB82ADF4FBBC1"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 26.2857d
+			y: 0.0357d
+		}
+		{
+			dependency: "0F8DC1AEBBC762C1"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 33.7857d
+			y: 0.0357d
+		}
+		{
+			dependency: "5251AFEDB9C97974"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 41.2857d
+			y: 0.0357d
+		}
+		{
+			dependency: "3DA6E818573A9A69"
+			height: 15.25d
+			image: "sdbf:textures/gui/quest/road/5x183_8712.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.4167d
+			x: 45.0357d
+			y: 6.5357d
+		}
+		{
+			dependency: "2E482B871B147DC6"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_36ae.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 41.2857d
+			y: 13.0357d
+		}
+		{
+			dependency: "35A8F36675442F8B"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 33.7857d
+			y: 13.0357d
+		}
+		{
+			dependency: "0A68F5EE8F25F036"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 26.2857d
+			y: 13.0357d
+		}
+		{
+			dependency: "220AEBF0A8A46F7C"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 18.7857d
+			y: 13.0357d
+		}
+		{
+			dependency: "713CA11C25A8A2E2"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 11.2857d
+			y: 13.0357d
+		}
+		{
+			dependency: "37CF7606A44B5357"
+			height: 0.4167d
+			image: "sdbf:textures/gui/quest/road/106x5_ea9c.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.8333d
+			x: 3.7857d
+			y: 13.0357d
+		}
+	]
 	order_index: 2
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop_blue.png"
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "l:8573d67a836577f"
+			reveal_on_hover: 0b
+			source: "l:b35ad6b916f145e"
+		}
+		{
+			dependency: "l:47b3f29ba85dd590"
+			reveal_on_hover: 1b
+			source: "l:54f572d1b1c3633e"
+		}
+	]
 	quest_links: [
 		{
 			id: "7092B1DCAD1988CE"
 			linked_quest: "62C0631125654B3D"
-			shape: "square"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: -22.0d
-			y: 5.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "0DD649A29C741F4D"
 			linked_quest: "6140B0BCEB7F9D64"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: -16.0d
-			y: 5.0d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			id: "0B35AD6B916F145E"
 			linked_quest: "5BB642BD0BE40541"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: -10.0d
-			y: 5.0d
+			x: 15.0d
+			y: 0.0d
 		}
 		{
 			id: "4F0063BA516E69E6"
 			linked_quest: "3C1CB82ADF4FBBC1"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: -7.0d
-			y: 5.0d
+			x: 22.5d
+			y: 0.0d
 		}
 		{
 			id: "1A0C30BE0996DD28"
 			linked_quest: "0F8DC1AEBBC762C1"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: -7.0d
-			y: 2.0d
+			x: 30.0d
+			y: 0.0d
 		}
 		{
 			id: "5402403B552A8D4D"
 			linked_quest: "5D5BA71C5348297D"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: -7.0d
-			y: -1.0d
+			x: 26.25d
+			y: -10.0d
 		}
 		{
 			id: "6943A36C9B726F47"
 			linked_quest: "5251AFEDB9C97974"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: -4.0d
-			y: 2.0d
+			x: 37.5d
+			y: 0.0d
 		}
 		{
 			id: "64DF3F9FCAB26C79"
 			linked_quest: "3F43656AE6F116CB"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: -1.0d
-			y: -1.0d
+			x: 41.25d
+			y: -10.0d
 		}
 		{
 			id: "5A79F45F14E6FD1F"
 			linked_quest: "3DA6E818573A9A69"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 2.0d
-			y: 5.0d
+			x: 45.0d
+			y: 0.0d
 		}
 		{
 			id: "79491289E6A3843B"
 			linked_quest: "2E482B871B147DC6"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 5.0d
-			y: 5.0d
+			x: 45.0d
+			y: 13.0d
 		}
 		{
 			id: "1192F70EB2D730D8"
 			linked_quest: "51A9FF63F9F3E125"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: 2.0d
-			y: -1.0d
+			x: 54.5d
+			y: 0.0d
 		}
 		{
 			id: "7B89B8A2C4382412"
 			linked_quest: "2C6833FA2E31DFF1"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: 5.0d
-			y: -1.0d
+			x: 54.5d
+			y: 13.0d
 		}
 		{
 			id: "69DA6025FDF424E2"
 			linked_quest: "0A68F5EE8F25F036"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 8.0d
-			y: 2.0d
+			x: 30.0d
+			y: 13.0d
 		}
 		{
 			id: "1572A906C283821F"
 			linked_quest: "35A8F36675442F8B"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 8.0d
-			y: 5.0d
+			x: 37.5d
+			y: 13.0d
 		}
 		{
 			id: "6F5CE9AD5FA5B38D"
 			linked_quest: "77DC6770CC08AEF6"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: 14.0d
-			y: -1.0d
+			x: 25.5d
+			y: 24.0d
 		}
 		{
 			id: "5825F03B6CB9E2EB"
 			linked_quest: "37CF7606A44B5357"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 26.0d
-			y: 5.0d
+			x: 7.5d
+			y: 13.0d
 		}
 		{
 			id: "1CB534867E8049BE"
 			linked_quest: "6035D1A1774B2FAF"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: 20.0d
-			y: 2.0d
+			x: 18.5d
+			y: 24.0d
 		}
 		{
 			id: "50B962F0F3CAAF88"
 			linked_quest: "220AEBF0A8A46F7C"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 17.0d
-			y: 5.0d
+			x: 22.5d
+			y: 13.0d
 		}
 		{
 			icon: "minecraft:grass_block"
 			id: "5FB15CF7BC54A15A"
 			linked_quest: "713CA11C25A8A2E2"
+			shape: "sdbf_gate"
 			size: 2.0d
-			x: 20.0d
-			y: 5.0d
+			x: 15.0d
+			y: 13.0d
 		}
 		{
 			id: "131AB37C3867336C"
 			linked_quest: "1BF032EC08E31ABB"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: 20.0d
-			y: -1.0d
+			x: 12.5d
+			y: 24.0d
 		}
 		{
 			id: "52704AD20F8923CA"
 			linked_quest: "4239AD35803375DB"
-			size: 2.0d
-			x: 29.0d
-			y: 5.0d
+			shape: "sdbf_final"
+			size: 3.0d
+			x: 0.0d
+			y: 13.0d
 		}
 		{
 			id: "4FFF7163DE2E3EDF"
 			linked_quest: "2E150AF7AD2E748B"
+			shape: "sdbf_tgate"
 			size: 2.0d
-			x: 26.0d
-			y: -1.0d
+			x: 1.5d
+			y: 24.0d
 		}
 		{
 			id: "08573D67A836577F"
 			linked_quest: "52726CE2A2740BF7"
-			x: -16.5d
-			y: 8.0d
+			shape: "sdbf_main"
+			size: 1.5d
+			x: 3.75d
+			y: 0.0d
 		}
 		{
 			id: "1EE45D51AE65EC56"
 			linked_quest: "06E71D8F3A69C33A"
-			x: -21.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 0.0d
+			y: 3.85d
 		}
 		{
 			id: "17F3A1B3EB2FAE3C"
 			linked_quest: "3B7438B6B2554EB9"
-			x: -10.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 12.6d
+			y: 3.85d
 		}
 		{
 			id: "5A952C3165063789"
 			linked_quest: "3181ADA5FB31A7DA"
-			x: -9.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 13.8d
+			y: 3.85d
 		}
 		{
 			id: "39AEECE44BFA842D"
 			linked_quest: "3A99ECAE0E68AC9F"
-			x: -9.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 17.4d
+			y: 3.85d
 		}
 		{
 			id: "648B02EFB47D1217"
 			linked_quest: "4A0A9FD37C6F3559"
-			x: -10.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 16.2d
+			y: 3.85d
 		}
 		{
 			id: "09514AB04A3A4D2E"
 			linked_quest: "42D75638781818B7"
-			x: -7.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 21.9d
+			y: 3.85d
 		}
 		{
 			id: "6A888CA4E2800729"
 			linked_quest: "66A007F959CB4D39"
-			x: -7.5d
-			y: 9.0d
+			shape: "sdbf_slot"
+			x: 23.1d
+			y: 3.85d
 		}
 		{
 			id: "280A76B1D1D6EDFC"
 			linked_quest: "0A39EECB6124B956"
-			x: -7.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 29.8d
+			y: -8.0d
 		}
 		{
 			id: "4222CBC1B6B46210"
 			linked_quest: "07FA2B8006541E21"
-			x: -6.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 31.0d
+			y: -8.0d
 		}
 		{
 			id: "364672758F3701DB"
 			linked_quest: "556E05DDEC1F38D0"
-			x: -7.5d
-			y: 12.0d
+			shape: "sdbf_slot"
+			x: 32.2d
+			y: -8.0d
 		}
 		{
 			id: "49816B4BC261B78D"
 			linked_quest: "53F0EEE265106592"
-			x: -4.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 36.9d
+			y: 3.85d
 		}
 		{
 			id: "5A0AEF2E1431D632"
 			linked_quest: "50897B1B28885B1D"
-			x: -3.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 38.1d
+			y: 3.85d
 		}
 		{
 			id: "47B3F29BA85DD590"
 			linked_quest: "27FEFCB730786A9B"
-			x: -6.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 29.4d
+			y: 3.85d
 		}
 		{
 			id: "54F572D1B1C3633E"
 			linked_quest: "65C246346C2C237E"
-			x: -6.5d
-			y: 9.0d
+			shape: "sdbf_slot"
+			x: 30.6d
+			y: 3.85d
 		}
 		{
 			id: "11546BDE186E7FF4"
 			linked_quest: "6A08C113373CE8DE"
-			x: 2.5d
-			y: 12.0d
+			shape: "sdbf_slot"
+			x: 43.15d
+			y: 3.85d
 		}
 		{
 			id: "5A7C3717E5F70588"
 			linked_quest: "58F48888F1039B24"
-			x: 1.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 40.75d
+			y: 3.85d
 		}
 		{
 			id: "590FF8906A9EA637"
 			linked_quest: "1EDCA4A245137661"
-			x: 2.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 41.95d
+			y: 3.85d
 		}
 		{
 			id: "430AC70490A21755"
 			linked_quest: "31BB03A6A8627AFC"
-			x: 1.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 56.2d
+			y: 3.85d
 		}
 		{
 			id: "2A0D2E081CE5B13F"
 			linked_quest: "59D089E2B7022FCD"
-			x: 2.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 57.4d
+			y: 3.85d
 		}
 		{
 			id: "6481B9B8A02CBEDF"
 			linked_quest: "0BA8603A07AAA376"
-			x: 7.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 36.9d
+			y: 16.85d
 		}
 		{
 			id: "5730C2359DA167A0"
 			linked_quest: "74B7622BF05A0A09"
-			x: 5.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 44.4d
+			y: 16.85d
 		}
 		{
 			id: "50DC5320A8E68CCF"
 			linked_quest: "00D412CBD11E29A2"
-			x: 8.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 38.1d
+			y: 16.85d
 		}
 		{
 			id: "1000AEE253C7D874"
 			linked_quest: "392243FA70630D9E"
-			x: 7.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 31.75d
+			y: 16.85d
 		}
 		{
 			id: "09D919137BC4A2AF"
 			linked_quest: "5C6D27B1C9B98396"
-			x: 8.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 32.95d
+			y: 16.85d
 		}
 		{
 			id: "25EE6732A6479C74"
 			linked_quest: "11E6636FF45AEEC2"
-			x: 13.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 24.3d
+			y: 27.85d
 		}
 		{
 			id: "4D63EDC75C65A156"
 			linked_quest: "03F6FFD1156D95BB"
-			x: 14.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 25.5d
+			y: 27.85d
 		}
 		{
 			id: "3799C7E484ABDDD0"
 			linked_quest: "6FC0771540F630D2"
-			x: 17.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 21.9d
+			y: 16.85d
 		}
 		{
 			id: "626C71ECB815C34D"
 			linked_quest: "6EA5A31B40D54709"
-			x: 19.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 14.4d
+			y: 16.85d
 		}
 		{
 			id: "0233B9EFA222C466"
 			linked_quest: "30B0751DDC18E726"
-			x: 20.5d
-			y: 11.0d
+			shape: "sdbf_slot"
+			x: 15.6d
+			y: 16.85d
 		}
 		{
 			id: "3CFB63D6960F337C"
 			linked_quest: "5866EEBB1355C9FE"
-			x: 19.5d
-			y: 12.0d
+			shape: "sdbf_slot"
+			x: 16.8d
+			y: 16.85d
 		}
 		{
 			id: "350BFCE189ED7358"
 			linked_quest: "22C3C124143B8AE2"
-			x: 20.5d
-			y: 12.0d
+			shape: "sdbf_slot"
+			x: 11.9d
+			y: 27.85d
 		}
 		{
 			id: "29D07FD31E153C54"
 			linked_quest: "4FF42435BFBF9B85"
-			x: 19.5d
-			y: 13.0d
+			shape: "sdbf_slot"
+			x: 13.1d
+			y: 27.85d
 		}
 		{
 			id: "4D6B991F223196CC"
 			linked_quest: "7EEE08CB9B8DE8A1"
-			x: 14.5d
-			y: 12.0d
+			shape: "sdbf_slot"
+			x: 26.7d
+			y: 27.85d
 		}
 		{
 			id: "1DF08A4BAED3BDBF"
 			linked_quest: "0DEF61E45DFABFCA"
-			x: 20.5d
-			y: 13.0d
+			shape: "sdbf_slot"
+			x: 18.5d
+			y: 27.85d
 		}
 		{
 			id: "38882222664C15BA"
 			linked_quest: "27549ECB240A9FF9"
-			x: 25.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 9.25d
+			y: 16.85d
 		}
 		{
 			id: "75A45F9EBF8895C9"
 			linked_quest: "537BA7F0C89F76EC"
-			x: 26.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 10.45d
+			y: 16.85d
 		}
 		{
 			id: "4FA7C6256FC3806B"
 			linked_quest: "0DCACD0AACE10A1E"
-			x: 28.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 0.0d
+			y: 16.85d
 		}
 		{
 			id: "481BA5BDABAB680B"
 			linked_quest: "6B7EE4B04E055DD7"
-			x: -10.5d
-			y: 9.0d
+			shape: "sdbf_slot"
+			x: 15.0d
+			y: 3.85d
 		}
 		{
 			id: "3EE448B098834BD6"
 			linked_quest: "729C0FD1DC2BB694"
-			x: 4.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 45.6d
+			y: 16.85d
 		}
 		{
 			id: "50097D6C941FDE5F"
 			linked_quest: "59EA3F4FC187BEC4"
-			x: 16.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 23.1d
+			y: 16.85d
 		}
 		{
 			id: "60F4BE1E582236CB"
 			linked_quest: "45F157BA898A2EB5"
-			x: 19.5d
-			y: 8.0d
+			shape: "sdbf_slot"
+			x: 13.2d
+			y: 16.85d
 		}
 	]
 	quests: [
@@ -463,29 +816,35 @@
 					type: "choice"
 				}
 			]
-			shape: "gear"
-			size: 2.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "0359F2FE62FF49C4"
 				type: "checkmark"
 			}]
 			title: "命令和作弊"
-			x: -25.0d
-			y: 8.0d
+			x: -6.4d
+			y: -1.4d
 		}
 		{
-			description: ["右边这条任务线会展示每个阶段的关键道具。"]
+			description: [
+				"地图上的&6大路&r是主线，蓝图上的&b管道&r是科技路线，可以不走。"
+				"两条路在&e下界&r、&e末地&r、&e土卫六&r相通。"
+				""
+				"每一站旁边的纸片是该阶段的关键道具。"
+			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "5092958EFFE03C21"
 			quest_enhance_disable_scroll_paging: false
-			size: 1.0d
+			shape: "sdbf_info2"
+			size: 1.5d
 			tasks: [{
 				id: "0E0BF76A458BEAC4"
 				type: "checkmark"
 			}]
 			title: "关键节点"
-			x: -22.5d
-			y: 8.0d
+			x: -6.4d
+			y: 1.6d
 		}
 	]
 	title: "索引"

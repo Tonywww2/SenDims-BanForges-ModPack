@@ -92,6 +92,11 @@ StartupEvents.registry('item', event => {
     event.create('sdbf:dream_cat').fireResistant().rarity('epic')
     event.create('sdbf:stationary_matter').fireResistant().rarity('epic')
     event.create('sdbf:flammable_ingot').fireResistant().rarity('epic')
+    event.create('sdbf:azure_crimson_gem').fireResistant().rarity('epic')
+    event.create('sdbf:frenzied_star_core').fireResistant().rarity('epic')
+    event.create('sdbf:uma_gem').fireResistant().rarity('epic')
+    event.create('sdbf:aether_tear').fireResistant().rarity('epic')
+    event.create('sdbf:endless_chronicle').fireResistant().rarity('epic')
 
 })
 
