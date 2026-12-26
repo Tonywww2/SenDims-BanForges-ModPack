@@ -8,6 +8,7 @@
 	id: "2C322B5F848C22C7"
 	images: [
 		{
+			alpha: 220
 			height: 32.5833d
 			image: "sdbf:textures/gui/quest/mars/map.png"
 			quest_enhance_exclude_from_box_selection: true

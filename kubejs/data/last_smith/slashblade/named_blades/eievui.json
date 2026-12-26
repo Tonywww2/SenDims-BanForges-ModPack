@@ -2,7 +2,8 @@
   "creativeGroup": "last_smith:slashblade",
   "name": "last_smith:eievui",
   "properties": {
-    "attack_base": 4.0,
+    "attack_base": 7.0,
+    "slash_art": "slashblade_sendims:evolution",
     "max_damage": 113
   },
   "render": {

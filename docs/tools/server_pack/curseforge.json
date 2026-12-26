@@ -19,6 +19,7 @@
     "SDBF_DLC/pack/SDBF-DLC3-Tetra*.zip",
     "config/ftbquests/quests/chapters/sdbf_dlc3_tetra.snbt",
     "kubejs/contentpacks/sdbf_dlc3_tetra",
+    "kubejs/server_scripts/sdbf_dlc3_tetra",
     "kubejs/server_scripts/tetra/dlc3_material_hammers.js",
     "kubejs/config/probejs.json"
   ]

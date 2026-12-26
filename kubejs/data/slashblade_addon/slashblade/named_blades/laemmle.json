@@ -9,7 +9,7 @@
     "name": "slashblade_addon:laemmle",
     "properties":
     {
-        "attack_base": 11.0,
+        "attack_base": 16.0,
         "max_damage": 80
     },
     "render":

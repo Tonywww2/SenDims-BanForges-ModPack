@@ -11,7 +11,7 @@
   ],
   "name": "slashblade:tagayasan",
   "properties": {
-    "attack_base": 5.0,
+    "attack_base": 11.0,
     "max_damage": 70,
     "slash_art": "slashblade:drive_vertical",
     "sword_type": [

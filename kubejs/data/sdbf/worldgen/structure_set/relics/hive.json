@@ -2,6 +2,10 @@
   "structures": [
     {
       "structure": "sdbf:relics/hive",
+      "weight": 4
+    },
+    {
+      "structure": "sdbf:mega/wax",
       "weight": 1
     }
   ],

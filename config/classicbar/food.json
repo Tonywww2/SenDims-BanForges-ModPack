@@ -1,11 +1,11 @@
 {
     "bar_settings": {
         "color_provider": {
-            "secondary": "#ffffcc00",
-            "primary_under_effect": "#ff249016",
-            "secondary_under_effect": "#ff87bc00",
+            "secondary": "#ffffec79",
+            "primary_under_effect": "#ff78ad2d",
+            "secondary_under_effect": "#ffd1ec60",
             "mob_effect": "minecraft:hunger",
-            "primary": "#ffb34d00",
+            "primary": "#ffff913f",
             "type": "dual_effect"
         },
         "show_text": true,

@@ -2,6 +2,10 @@
   "structures": [
     {
       "structure": "sdbf:relics/menril",
+      "weight": 3
+    },
+    {
+      "structure": "sdbf:mega/tide",
       "weight": 1
     }
   ],

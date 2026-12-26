@@ -1,3 +1,3 @@
 #是否显示假人的伤害数字粒子（仅影响当前客户端）
-showDamageNumbers = true
+showDamageNumbers = false
 

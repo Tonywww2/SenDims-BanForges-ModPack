@@ -7,9 +7,9 @@
     ],
     "name": "slashblade_sendims:cf_lights_bane",
     "properties": {
-        "attack_base": 5.0,
+        "attack_base": 6.0,
         "max_damage": 80,
-        "slash_art": "slashblade:drive_horizontal",
+        "slash_art": "sjap_adder:dark_cuts",
         "special_effects": [
             "slashblade_sendims:cf_demon_light"
         ],

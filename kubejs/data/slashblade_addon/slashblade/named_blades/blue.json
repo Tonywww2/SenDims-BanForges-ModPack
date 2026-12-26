@@ -2,7 +2,8 @@
     "name": "slashblade_addon:blue",
     "properties":
     {
-        "attack_base": 4.5,
+        "attack_base": 5.0,
+        "slash_art": "slashblade_sendims:five_petal_plum",
         "max_damage": 75,
         "sword_type":
         [

@@ -7,9 +7,9 @@
     ],
     "name": "slashblade_sendims:cf_blood_butcherer",
     "properties": {
-        "attack_base": 5.0,
+        "attack_base": 6.0,
         "max_damage": 80,
-        "slash_art": "slashblade:circle_slash",
+        "slash_art": "slashblade:corpse_piler",
         "special_effects": [
             "slashblade_sendims:cf_blood_butcher"
         ],

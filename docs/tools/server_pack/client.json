@@ -20,9 +20,10 @@
   "required": ["options.txt"],
   "optional": ["resourcepacks", "shaderpacks"],
   "exclude_paths": [
-    "SDBF_DLC/pack", "SDBF_DLC/preset",
+    "SDBF_DLC/pack", "SDBF_DLC/preset", "SDBF_DLC/sdbf-dlc-authoring",
     "config/jei/world", "config/ItemLocks", "config/jei_bookmark_group.json",
     "config/brandon3055/servers", "config/brandon3055/contributors.json*",
+    "config/dlc_manager/servers.dc",
     "config/skyblockbuilder/data/*.txt", "config/resourceful-config-web.json",
     "config/serverconfigs/simplelogin-server.toml",
     "kubejs/jsconfig.json", "kubejs/docs", "kubejs/tools", "kubejs/python",

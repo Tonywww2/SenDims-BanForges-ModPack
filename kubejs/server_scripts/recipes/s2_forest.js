@@ -8,6 +8,12 @@ ServerEvents.recipes(event => {
         "twilightforest:alpha_yeti_trophy"
     ]).id("sdbf:alpha_yeti_fur_s2")
 
+    // 3 极地毛皮 + 1 雪怪首领毛皮 = 2 雪怪首领毛皮
+    event.shapeless("2x twilightforest:alpha_yeti_fur", [
+        "3x twilightforest:arctic_fur",
+        "twilightforest:alpha_yeti_fur"
+    ]).id("sdbf:alpha_yeti_fur_from_arctic_s2")
+
     event.recipes.thermal.smelter('twilightforest:carminite', [
         '6x #forge:dusts/arsenic',
         '2x #forge:ingots/lead',

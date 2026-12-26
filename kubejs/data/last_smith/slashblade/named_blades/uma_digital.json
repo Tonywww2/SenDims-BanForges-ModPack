@@ -8,9 +8,9 @@
   ],
   "name": "last_smith:uma_digital",
   "properties": {
-    "attack_base": 5.0,
+    "attack_base": 8.5,
     "max_damage": 70,
-    "slash_art": "last_smith:sakura_blistering_swords",
+    "slash_art": "slashblade:quick_draw",
     "special_effects": [
       "last_smith:extra_sharpness",
       "blades_derby:uma_special"

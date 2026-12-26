@@ -10,7 +10,7 @@
     "name": "pseudoedge_break_dawn:purplesblade",
     "properties":
     {
-        "attack_base": 6.5,
+        "attack_base": 10.0,
         "max_damage": 80,
         "slash_art": "pseudoedge_break_dawn:thrust_slash",
         "special_effects":

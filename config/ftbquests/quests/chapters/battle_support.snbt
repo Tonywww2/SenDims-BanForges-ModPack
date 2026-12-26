@@ -7,6 +7,7 @@
 	icon: "minecraft:anvil"
 	id: "727081F98CCAB90B"
 	images: [{
+		alpha: 233
 		height: 82.75d
 		image: "sdbf:textures/gui/quest/battle_support/map.png"
 		quest_enhance_exclude_from_box_selection: true
@@ -103,6 +104,11 @@
 			dependency: "q:6189315d9f8d8f27"
 			reveal_on_hover: 0b
 			source: "q:5d7ab6de0e2ba628"
+		}
+		{
+			dependency: "q:4c56cfeebc74de9a"
+			reveal_on_hover: 1b
+			source: "q:38070c581a5b291e"
 		}
 		{
 			dependency: "q:4c56cfeebc74de9a"
@@ -308,11 +314,6 @@
 			dependency: "q:3c14a2f8ba3c3da6"
 			reveal_on_hover: 1b
 			source: "q:71d1a86d601690a9"
-		}
-		{
-			dependency: "q:71d1a86d601690a9"
-			reveal_on_hover: 1b
-			source: "q:2563abcec67c3877"
 		}
 		{
 			dependency: "q:71d1a86d601690a9"
@@ -920,13 +921,13 @@
 			y: 37.3d
 		}
 		{
-			dependencies: [
-				"26527CD8C76043BE"
-				"71D1A86D601690A9"
-				"511247D5AA551013"
+			dependencies: ["6AE2EFEC0F3BE4BE"]
+			description: [
+				"·合成：书 ×1、钻石 ×2、黑曜石 ×4"
+				"·想要指定的附魔书，找&b图书管理员&r刷新更快"
+				""
+				"{\"text\":\"前往任务 · 刷到想要的交易\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2D41A7C05B9E6F13\"}}"
 			]
-			dependency_requirement: "one_completed"
-			description: ["前期弄不来的玩意，去村民吧。"]
 			hide_dependent_lines: true
 			id: "2563ABCEC67C3877"
 			quest_enhance_disable_scroll_paging: false
@@ -1608,6 +1609,29 @@
 			}]
 			x: 0.0d
 			y: 11.4d
+		}
+		{
+			dependencies: ["4C56CFEEBC74DE9A"]
+			description: [
+				"·喝下后立刻回复生命"
+				"·喝过后有一分钟的&b耐药性&r，期间不能再喝治疗药水"
+				"·在&b炼药桌&r用玻璃瓶、生命蘑菇和凝胶制作，配方见 JEI"
+				"·弱效、治疗、强效、超级，品质越高回复越多"
+				"·主线任务也会送"
+			]
+			icon: "confluence:healing_potion"
+			id: "38070C581A5B291E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
+			subtitle: "应急回血"
+			tasks: [{
+				id: "64CDB4897C707077"
+				item: "confluence:lesser_healing_potion"
+				type: "item"
+			}]
+			title: "治疗药水"
+			x: 0.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["2CBAF8102EEC9481"]

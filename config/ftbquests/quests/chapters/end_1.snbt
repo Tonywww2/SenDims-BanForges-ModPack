@@ -8,6 +8,7 @@
 	id: "1518056494B23302"
 	images: [
 		{
+			alpha: 233
 			height: 44.8333d
 			image: "sdbf:textures/gui/quest/end_1/map.png"
 			quest_enhance_exclude_from_box_selection: true

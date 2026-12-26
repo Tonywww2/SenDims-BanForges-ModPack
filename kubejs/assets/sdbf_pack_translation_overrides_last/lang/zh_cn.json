@@ -1,0 +1,22 @@
+{
+  "enchantment.draconicevolution.reaper_enchantment.desc": "击杀时有概率掉落该生物的灵魂。",
+  "enchantment.confluence.reckless.desc": "失去全部护甲，按失去的护甲提升伤害。",
+  "enchantment.confluence.deflect.desc": "有概率完全挡下弹射物。",
+  "enchantment.confluence.potion_shield.desc": "使用治疗药水后短时间提升护甲。",
+  "enchantment.confluence.food_reserve.desc": "使用治疗药水时获得随机食物。",
+  "enchantment.confluence.selfless_sacrifice.desc": "自己受伤时治疗附近的其他玩家。",
+  "enchantment.enderio.soulbound.desc": "死亡时不会掉落。",
+  "enchantment.deep_aether.gloves_reach.desc": "增加方块触及距离。",
+  "enchantment.minecraft.fire_protection.desc": "护甲：减少火焰伤害，缩短着火时间。拔刀剑：手持时免疫火焰伤害。",
+  "enchantment.minecraft.feather_falling.desc": "靴子：减少摔落伤害。拔刀剑：空中连段时下落更慢。",
+  "enchantment.minecraft.thorns.desc": "护甲：反伤攻击者。拔刀剑：可以潜行格挡。",
+  "enchantment.minecraft.soul_speed.desc": "靴子：在灵魂沙、灵魂土上加速。拔刀剑：放宽精准格挡和蓄力的判定。",
+  "enchantment.midnight.cleansing_edge.desc": "对午夜的腐化生物造成额外伤害。",
+  "enchantment.minecraft.knockback.desc": "提升近战攻击的击退距离，对拔刀剑无效。",
+  "enchantment.minecraft.sweeping.desc": "剑：提升横扫伤害。拔刀剑：小幅提升基础伤害。",
+  "enchantment.minecraft.power.desc": "拔刀剑：可以放出幻影剑，等级越高伤害越高。",
+  "enchantment.last_smith.spirit_slash.desc": "击杀时额外增加杀敌数。",
+  "enchantment.last_smith.spirit_absorption.desc": "获得更多耀魂。",
+  "enchantment.tofucraft.batch.desc": "一次挖掘一片同种方块，挖掘速度降低。",
+  "enchantment.apotheosis.berserkers_fury.desc": "受到攻击时失去少量生命，换取一段时间的力量。"
+}

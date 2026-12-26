@@ -169,8 +169,6 @@ if (Platform.isClientEnvironment()) {
         // FindMe
         'key.findme.pull_one',
         'key.findme.pull_stack',
-        // UIQuest
-        'key.uiquest.open',
         // 龙之研究
         'key.draconicevolution.tool_config',
         // Jade
@@ -370,7 +368,6 @@ if (Platform.isClientEnvironment()) {
         "Item Zoom": 'info',
         "ehp.binding.group": 'info',
         "key.categories.ftbquests": 'info',
-        "key.categories.uiquest": 'info',
         "key.guideme.category": 'info',
         "modmenu.nameTranslation.jade": 'info',
         "key.categories.integratedterminals": 'storage',

@@ -8,6 +8,7 @@
 	id: "30913047B0C6C1E2"
 	images: [
 		{
+			alpha: 220
 			height: 34.3333d
 			image: "sdbf:textures/gui/quest/glacio/map.png"
 			quest_enhance_exclude_from_box_selection: true

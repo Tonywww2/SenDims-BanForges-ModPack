@@ -1,7 +1,8 @@
 {
   "name": "slashblade_addon:snow_crow",
   "properties": {
-    "attack_base": 6.0,
+    "attack_base": 8.5,
+    "slash_art": "slashblade:ice_thunder_sword",
     "max_damage": 60,
     "sword_type": [
       "none"

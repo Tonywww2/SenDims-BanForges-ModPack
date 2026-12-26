@@ -1,9 +1,9 @@
 // priority: 1900
 
-// 扩展包接口。扩展包（KubeLoader 内容包）的脚本通过 SDBF.* 调用，用法见 SDBF_DLC/DLC_README.md。
+// 扩展包接口。扩展包（KubeLoader 内容包）的服务端脚本通过 SDBF.* 调用，用法见 SDBF_DLC/DLC_README.md。
 // 这些方法调用时才去找整合包本体脚本里的对象（配方黑名单、SA 消耗表、难度系统等），
-// 所以要在本体脚本加载完之后调用：扩展包脚本在本体之后加载，可以直接在脚本顶层调用；
-// 整合包本体的脚本只能在事件回调里调用。
+// 所以要在本体脚本加载完之后调用：内容包在 contentpack.json 里声明排在 kubejs 之后，就可以直接在脚本顶层调用；
+// 没有声明的内容包先后不固定，和整合包本体的脚本一样，只能在事件回调里调用。
 let SDBF = {
     // 接口版本。新增方法时加一，扩展包可以据此判断能用哪些方法。
     apiVersion: 2,
@@ -14,6 +14,7 @@ let SDBF = {
     getRecipeHelper: () => $RecipeRemovalHelper,
 
     // 移除整合包本体用 KubeJS 添加的配方，参数是一个配方 ID 或 ID 数组。
+    // 只能写在 ServerEvents.recipes 里：配方事件开始前名单会清空，写在脚本顶层不起作用。
     removeRecipes: ids => {
         (Array.isArray(ids) ? ids : [ids]).forEach(id => $RecipeRemovalHelper.addRemovedIdStr(String(id)));
     },
@@ -51,3 +52,6 @@ let SDBF = {
         getNearbyLevel: entity => global.getHighestNearbyDifficulty(entity).level
     }
 };
+
+// 内容包与本体脚本的作用域分开，只共用上一层。把 SDBF 放到那一层，内容包才能直接写 SDBF.*。
+this.__parent__.SDBF = SDBF;

@@ -16,7 +16,7 @@
   ],
   "name": "pseudoedge_break_dawn:magicblade",
   "properties": {
-    "attack_base": 11.5,
+    "attack_base": 13.5,
     "max_damage": 65,
     "slash_art": "pseudoedge_break_dawn:blackslash",
     "sword_type": [

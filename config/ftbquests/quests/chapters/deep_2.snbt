@@ -8,6 +8,7 @@
 	id: "6405180EFADACC88"
 	images: [
 		{
+			alpha: 233
 			height: 46.5833d
 			image: "sdbf:textures/gui/quest/deep_2/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -306,61 +307,69 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"使用&6岗哨石&r建造3x3平台，在中心放置&6岗哨基石&r"
-				"使用&6变量卡&r右键&6岗哨基石&r激活传送"
+				"{sdbf.quest.deep_2.line1}"
+				"{sdbf.quest.deep_2.line2}"
 				""
-				"完成本任务后可领取&b强化版马娘之魂&r。与开局的基础版相比，五项属性各提升&b2档&r，行动力上限提升至&b9000&r。"
+				"{sdbf.quest.deep_2.line3}"
 				""
-				"{\"text\":\"思索指南 · 岗哨平台前往深境二层\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether:sentry_stone\"}}"
+				"{\"translate\":\"sdbf.quest.deep_2.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder aether:sentry_stone\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "integrateddynamics:menril_sapling"
 			id: "3DA6E818573A9A69"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "4D29EA819E771ABA"
-				item: {
-					Count: 1
-					id: "umapyoi:uma_soul"
-					tag: {
-						actionPoint: 9000
-						extraProperty: [I;
-							0
-							4
-							5
-							7304
-						]
-						growth: "retired"
-						maxProperty: [I;
-							18
-							18
-							18
-							18
-							18
-						]
-						motivation: "perfect"
-						name: "umapyoi:happy_meek"
-						property: [I;
-							6
-							3
-							3
-							3
-							8
-						]
-						propertyRate: [I;
-							6
-							6
-							6
-							6
-							6
-						]
-						ranking: "sr"
-						resultRanking: 4
-						skills: ["umapyoi:top_umamusme"]
+			rewards: [
+				{
+					id: "4D29EA819E771ABA"
+					item: {
+						Count: 1
+						id: "umapyoi:uma_soul"
+						tag: {
+							actionPoint: 9000
+							extraProperty: [I;
+								0
+								4
+								5
+								7304
+							]
+							growth: "retired"
+							maxProperty: [I;
+								18
+								18
+								18
+								18
+								18
+							]
+							motivation: "perfect"
+							name: "umapyoi:happy_meek"
+							property: [I;
+								6
+								3
+								3
+								3
+								8
+							]
+							propertyRate: [I;
+								6
+								6
+								6
+								6
+								6
+							]
+							ranking: "sr"
+							resultRanking: 4
+							skills: ["umapyoi:top_umamusme"]
+						}
 					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 2
+					id: "175A2852AB34BA14"
+					item: "confluence:greater_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [
@@ -383,7 +392,7 @@
 					type: "item"
 				}
 			]
-			title: "深境二层"
+			title: "{sdbf.quest.deep_2.title}"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -649,6 +658,12 @@
 			hide_dependent_lines: true
 			id: "4A962D0462EBA5FF"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "143419DC36CC1949"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -664,6 +679,12 @@
 			hide_dependent_lines: true
 			id: "58F48888F1039B24"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "463AF7A14F1CD90F"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "1CFB90B804E1B158"
@@ -713,6 +734,12 @@
 			hide_dependent_lines: true
 			id: "078E92000B6E3912"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "7D02428C81AF4B32"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -734,6 +761,12 @@
 			icon_scale: 0.7d
 			id: "20D8DB313AF6ED7F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "71F665F32F4D7E6A"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -797,6 +830,12 @@
 			icon: "block_factorys_bosses:kraken_cannon_item"
 			id: "51C5BB3124FCCCF9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "7232AD4FCB2D395A"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -876,6 +915,12 @@
 			icon_scale: 0.7d
 			id: "01EF5D894D324559"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "691A9AFCEDD2FCA7"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -892,6 +937,12 @@
 			hide_dependent_lines: true
 			id: "1600B014D174B4A7"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "70AB402976E06EF9"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{

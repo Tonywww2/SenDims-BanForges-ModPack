@@ -8,13 +8,14 @@
 	id: "4A8CA01794599D76"
 	images: [
 		{
-			height: 35.6667d
+			alpha: 233
+			height: 40.8333d
 			image: "sdbf:textures/gui/quest/begin/map.png"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
 			width: 46.0833d
 			x: 10.25d
-			y: 7.7d
+			y: 9.9d
 		}
 		{
 			dependency: "750B557031EFBBEE"
@@ -202,6 +203,116 @@
 			width: 5.5833d
 			x: 19.6786d
 			y: 14.5071d
+		}
+		{
+			height: 0.86d
+			image: "#553C26"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.68d
+			x: -5.5d
+			y: -5.35d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.setup"
+			color: 16768928
+			height: 0.66d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.46d
+			x: -5.5d
+			y: -5.35d
+		}
+		{
+			height: 0.86d
+			image: "#553C26"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.68d
+			x: -5.5d
+			y: -0.48d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.blade"
+			color: 16768928
+			height: 0.66d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.46d
+			x: -5.5d
+			y: -0.48d
+		}
+		{
+			height: 0.86d
+			image: "#553C26"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.68d
+			x: -5.5d
+			y: 5.28d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.storage"
+			color: 16768928
+			height: 0.66d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.46d
+			x: -5.5d
+			y: 5.28d
+		}
+		{
+			height: 0.86d
+			image: "#553C26"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.68d
+			x: -5.5d
+			y: 11.11d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.adventure"
+			color: 16768928
+			height: 0.66d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.46d
+			x: -5.5d
+			y: 11.11d
+		}
+		{
+			height: 0.86d
+			image: "#553C26"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.68d
+			x: -5.5d
+			y: 16.91d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.industry"
+			color: 16768928
+			height: 0.66d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.46d
+			x: -5.5d
+			y: 16.91d
 		}
 	]
 	order_index: 0
@@ -404,6 +515,16 @@
 			source: "q:3324a922c738f3e"
 		}
 		{
+			dependency: "q:3324a922c738f3e"
+			reveal_on_hover: 1b
+			source: "q:2d41a7c05b9e6f13"
+		}
+		{
+			dependency: "q:3324a922c738f3e"
+			reveal_on_hover: 1b
+			source: "q:5c7e20b9146da38f"
+		}
+		{
 			dependency: "q:6e4d6662243ed7f6"
 			reveal_on_hover: 1b
 			source: "q:6a7dade65bb55882"
@@ -575,22 +696,22 @@
 			id: "0D09F404AEF7B769"
 			linked_quest: "0A6BF4C8A75EF242"
 			shape: "sdbf_side"
-			x: 13.6d
-			y: 19.9d
+			x: -7.0d
+			y: 18.3d
 		}
 		{
 			id: "383B751440AD9984"
 			linked_quest: "4A6CCBA361F14167"
 			shape: "sdbf_side"
-			x: 15.1d
-			y: 19.9d
+			x: -5.5d
+			y: 18.3d
 		}
 		{
 			id: "304B55FB32102ECA"
 			linked_quest: "3A897B2A72ABC032"
 			shape: "sdbf_side"
-			x: 16.6d
-			y: 19.9d
+			x: -4.0d
+			y: 18.3d
 		}
 		{
 			id: "56C9A6736855924D"
@@ -646,6 +767,12 @@
 					item: "minecraft:bone_meal"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "24DEC5E5FB2A1194"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -695,6 +822,12 @@
 					item: "minecraft:bone_meal"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "5A7291F71DCB539C"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -719,12 +852,20 @@
 			icon: "minecraft:furnace"
 			id: "02003846DA642A0D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "5B3F235A628D9A3B"
-				item: "minecraft:bread"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "5B3F235A628D9A3B"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "46D70D88688E2B93"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -752,6 +893,12 @@
 					item: "rehooked:iron_hook"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "758D442D529E0EDB"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -769,11 +916,19 @@
 			hide_dependent_lines: true
 			id: "13B6F6AC7608F794"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "5CD6027E55A1A4C2"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "5CD6027E55A1A4C2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "2ED3E04ACCAAE5FC"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -833,6 +988,12 @@
 					id: "346A4919C5BB4841"
 					table_id: 7269548285138339695L
 					type: "choice"
+				}
+				{
+					count: 2
+					id: "2C7CE6B3D7468D5F"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
 				}
 			]
 			shape: "sdbf_main"
@@ -942,6 +1103,12 @@
 					table_id: 2163174655912441002L
 					type: "choice"
 				}
+				{
+					count: 2
+					id: "2CB5CDE5F5C6A13F"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -972,8 +1139,8 @@
 				item: "minecraft:iron_ingot"
 				type: "item"
 			}]
-			x: 2.6d
-			y: 19.9d
+			x: 10.2d
+			y: 23.2d
 		}
 		{
 			dependencies: ["02003846DA642A0D"]
@@ -1068,86 +1235,83 @@
 			description: [
 				"&e&l蹲下身右键村民即可拿起，压榨奸商！&r"
 				""
-				"这是前期获得&a绿宝石&r与&d附魔书&r的最好方法"
+				"村民是前期最划算的投入："
+				"·&a绿宝石&r：木棍、腐肉、黏土球、石头、纸都能换"
+				"·&d附魔书&r：可以一直刷新，直到出现想要的那一本"
+				"·其他：拔刀剑、AE2 压印模板、萝卜宝石"
 				""
-				"&b绿宝石象征幸运，以其为材料的工具自带时运效果！"
+				"村庄在&b深境一层&r，用&b结构羽毛笔&r定位，找到一座就够。"
 				""
+				"&b绿宝石象征幸运，以其为材料的工具自带时运效果！&r"
+				""
+				"{\"text\":\"前往任务 · 泥砖村庄\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3C4875514F38F6E4\"}}"
+				"{\"text\":\"前往任务 · 石头村庄\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0E88B89884D28C35\"}}"
 				"{\"text\":\"思索指南 · 收纳村民与选择职业\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:villager\"}}"
 				"{\"text\":\"实操指南 · 收纳村民\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:villager_pickup\"}}"
 			]
 			hide_dependent_lines: true
-			icon: {
-				Count: 1
-				id: "slashblade_sendims:structure_quill"
-				tag: {
-					skipKnown: 1b
-					targetStructure: "cavernous:lush_village"
-				}
-			}
 			id: "6E4D6662243ED7F6"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 16
-				id: "270FD1BD00F20AF0"
-				item: "minecraft:sand"
-				type: "item"
-			}]
-			shape: "sdbf_side"
-			subtitle: "深境一层有少量村庄"
-			tasks: [
+			rewards: [
 				{
-					id: "684A2AEF710C13B4"
-					item: {
-						Count: 1
-						id: "slashblade_sendims:structure_quill"
-						tag: {
-							skipKnown: 1b
-							targetStructure: "cavernous:stone_village"
-						}
-					}
+					count: 16
+					id: "270FD1BD00F20AF0"
+					item: "minecraft:sand"
 					type: "item"
 				}
 				{
-					id: "71AE870675AD84BC"
-					item: {
-						Count: 1
-						id: "slashblade_sendims:structure_quill"
-						tag: {
-							skipKnown: 1b
-							targetStructure: "cavernous:lush_village"
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "3418EA6C9BAACACA"
-					item: "easy_villagers:villager"
+					count: 8
+					id: "14C9E0A35D7B2F68"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 			]
+			shape: "sdbf_info2"
+			size: 1.5d
+			subtitle: "重要，越早越好"
+			tasks: [{
+				id: "3418EA6C9BAACACA"
+				item: "easy_villagers:villager"
+				type: "item"
+			}]
 			title: "简易村民"
-			x: 4.1d
-			y: 19.9d
+			x: 13.9d
+			y: 23.2d
 		}
 		{
 			dependencies: ["6E4D6662243ED7F6"]
 			description: [
-				"C键刷新交易"
-				"制箭师可以木棍换绿宝石"
-				"图书管理员交换附魔书"
+				"放入村民和工作站，村民就会获得对应的职业："
+				"·&b制箭台&r → 制箭师：32 木棍换 1 绿宝石"
+				"·&b讲台&r → 图书管理员：出售附魔书"
 				""
+				"没成交过的村民，可以随意更换工作站、刷新交易。"
+				"&c成交一次后，职业和交易就会固定。&r"
+				""
+				"{\"text\":\"前往任务 · 刷到想要的交易\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2D41A7C05B9E6F13\"}}"
 				"{\"text\":\"思索指南 · 配置村民交易所\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder easy_villagers:trader\"}}"
 				"{\"text\":\"实操指南 · 刷新村民交易\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:trade_cycle\"}}"
 			]
+			hide_dependent_lines: true
 			icon: "easy_villagers:trader"
 			id: "03324A922C738F3E"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "2A0DA6B6417FC85D"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "sdbf_side"
+			rewards: [
+				{
+					id: "2A0DA6B6417FC85D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "31F7B52C9A6E04D8"
+					item: "minecraft:book"
+					type: "item"
+				}
+			]
+			shape: "sdbf_info2"
+			size: 1.5d
+			subtitle: "重要"
 			tasks: [
 				{
 					id: "04320E586B55DFDF"
@@ -1165,8 +1329,73 @@
 					type: "item"
 				}
 			]
-			x: 5.6d
-			y: 19.9d
+			x: 19.3d
+			y: 23.2d
+		}
+		{
+			dependencies: ["03324A922C738F3E"]
+			description: [
+				"交易界面里按 &b[T]&r 刷新一次，按住会连续刷新。"
+				""
+				"&e刷到指定的商品会自动停下：&r"
+				"1. 在右侧 JEI 搜到想要的商品，按 &b[Enter]&r 退出搜索框"
+				"2. 鼠标停在那件商品上，按住 &b[T]&r"
+				"3. 交易里出现它时自动停下，并响一声"
+				""
+				"注意："
+				"·附魔书要指到对应的等级"
+				"·&b保护&r最高只会出现 III 级"
+				"·成交过的村民不能再刷新"
+				"·点界面上的刷新按钮不会自动停下"
+				""
+				"{\"text\":\"实操指南 · 刷新村民交易\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:trade_cycle\"}}"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "2D41A7C05B9E6F13"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "05E8C1D6479B3A2F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "sdbf_info2"
+			size: 1.5d
+			subtitle: "自动停下"
+			tasks: [{
+				id: "6B0D3F9172C8A54E"
+				type: "checkmark"
+			}]
+			title: "刷到想要的交易"
+			x: 24.7d
+			y: 23.2d
+		}
+		{
+			dependencies: ["03324A922C738F3E"]
+			description: [
+				"·制箭台 → 制箭师：32 木棍换 1 绿宝石"
+				"·酿造台 → 牧师：32 腐肉换 1 绿宝石，3 级起出售萝卜宝石"
+				"·切石机 → 石匠：10 黏土球换 1 绿宝石，2 级起收 20 石头"
+				"·讲台 → 图书管理员：24 纸换 1 绿宝石，出售附魔书"
+				"·砂轮 → 武器匠：2 级起出售拔刀剑「洞爷湖」"
+				"·充能器 → 福鲁伊克斯研究员：4 级起出售压印模板"
+				"·训练设施终端 → 训练员：萝卜宝石换马娘券、支援卡券"
+			]
+			icon: "minecraft:emerald"
+			id: "5C7E20B9146DA38F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7E16405BD3F2A98C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "sdbf_info"
+			tasks: [{
+				id: "47A2D8E60C15B93F"
+				type: "checkmark"
+			}]
+			title: "村民能换什么"
+			x: 19.3d
+			y: 25.3d
 		}
 		{
 			dependencies: ["6E4D6662243ED7F6"]
@@ -1191,8 +1420,8 @@
 				item: "easy_villagers:breeder"
 				type: "item"
 			}]
-			x: 7.1d
-			y: 19.9d
+			x: 13.1d
+			y: 25.3d
 		}
 		{
 			dependencies: ["6E4D6662243ED7F6"]
@@ -1209,8 +1438,8 @@
 				item: "easy_villagers:incubator"
 				type: "item"
 			}]
-			x: 8.6d
-			y: 19.9d
+			x: 14.7d
+			y: 25.3d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
@@ -1277,12 +1506,20 @@
 			]
 			id: "1CABE32AC23C7BDE"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "4CD05CD6F711C62A"
-				item: "dustandash:cobblestone_with_moss"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "4CD05CD6F711C62A"
+					item: "dustandash:cobblestone_with_moss"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "35D6D3D48187F146"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			subtitle: "烧制！"
@@ -1308,6 +1545,8 @@
 				"·使用&b耀魂材料&r在&b铁砧&r内强化&b拔刀剑&r的精炼数：提供少量基础攻击力，SSS评价后会额外提升。"
 				"·附魔：通过村民获取保护、锋利等附魔书，不过较为费时。"
 				"·强化深境证章的伤害加成：虽然前期提升幅度较小，但是后期提升幅度将会非常大。"
+				""
+				"{\"text\":\"前往任务 · 简易村民\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6E4D6662243ED7F6\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "3FBEE593F7DB4278"
@@ -1340,12 +1579,20 @@
 			hide_dependent_lines: true
 			id: "032BDE012A2E0222"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "2E9436023EA5D02C"
-				item: "dustandash:cobblestone_with_moss"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "2E9436023EA5D02C"
+					item: "dustandash:cobblestone_with_moss"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7322C72E6CFC7EF8"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			subtitle: "这还能吃吗？"
@@ -1360,21 +1607,18 @@
 		{
 			dependencies: ["62C0631125654B3D"]
 			description: [
-				"&6金色方框&r：主线任务。沿着&6大路&r走就是主线，走过的路会变色。"
-				"&b天蓝方框&r：科技路线，可以不走。沿着&b管道&r走，最后同样通往&e土卫六&r。"
-				"&6金色星形&r：主线首领。"
-				"&c红色星形&r：可选首领。"
-				"&9蓝色切角&r：拔刀剑。"
-				"&a绿色八边形&r：结构。"
-				"&3青色折角&r：说明，或十分重要的道具。"
-				"&5紫色六边形&r：成就。"
-				"&7灰色方框&r：普通支线。"
+				"{sdbf.quest.legend.line1}"
+				"{sdbf.quest.legend.line2}"
+				"{sdbf.quest.legend.line3}"
 				""
-				"&e双层大方框&r：阶段性任务，能够开启某个新的阶段，解锁新的章节、功能等内容。"
+				"{sdbf.quest.legend.line4}"
+				"{sdbf.quest.legend.line5}"
+				"{sdbf.quest.legend.line6}"
+				"{sdbf.quest.legend.line7}"
 				""
-				"&e感叹号图标&r：信息任务，通常包含重要的信息，建议仔细阅读。"
-				""
-				"{\"text\":\"实操指南 · 用 JEI 查看配方和用途\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
+				"{\"translate\":\"sdbf.quest.link.navigation\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5092958EFFE03C21\"}}"
+				"{\"translate\":\"sdbf.quest.link.guide\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:quest_book\"}}"
+				"{\"translate\":\"sdbf.quest.legend.link3\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:jei_basics\"}}"
 			]
 			icon: "botania:cosmetic_questgiver_mark"
 			id: "1A6C2C2203C27C5F"
@@ -1384,7 +1628,7 @@
 				id: "4ACE8AB0BB6A60A6"
 				type: "checkmark"
 			}]
-			title: "任务外观的含义"
+			title: "{sdbf.quest.legend.title}"
 			x: -7.0d
 			y: -3.4d
 		}
@@ -1448,8 +1692,15 @@
 		}
 		{
 			description: [
-				"记得先拿好箱子里面的锤子吧"
-				"开局会自动发放&b基础马娘之魂&r。将它装备到马娘之魂栏位，即可使用行动力。"
+				"{sdbf.quest.start.line1}"
+				"{sdbf.quest.start.line2}"
+				""
+				"{sdbf.quest.start.line3}"
+				""
+				"{\"translate\":\"sdbf.quest.start.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"36DD50AE28ECF216\"}}"
+				"{\"translate\":\"sdbf.quest.link.navigation\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5092958EFFE03C21\"}}"
+				"{\"translate\":\"sdbf.quest.link.legend\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1A6C2C2203C27C5F\"}}"
+				"{\"translate\":\"sdbf.quest.link.guide\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:quest_book\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "minecraft:moss_block"
@@ -1481,12 +1732,6 @@
 					id: "2FF697EF38A9BDDB"
 					title: "死亡不掉落"
 					type: "command"
-				}
-				{
-					auto: "enabled"
-					id: "02B55C3D0E5438CC"
-					item: "kubejs:linear_quest_book"
-					type: "item"
 				}
 				{
 					auto: "enabled"
@@ -1539,10 +1784,16 @@
 					}
 					type: "item"
 				}
+				{
+					count: 2
+					id: "7140A2FBE11C3DC8"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_gate"
 			size: 2.0d
-			subtitle: "从这里开始|第零个世界"
+			subtitle: "{sdbf.quest.start.subtitle}"
 			tasks: [{
 				dimension: "minecraft:overworld"
 				icon: "minecraft:moss_block"
@@ -1550,27 +1801,36 @@
 				title: "主世界"
 				type: "dimension"
 			}]
-			title: "起点"
+			title: "{sdbf.quest.start.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
 			description: [
-				"催熟收获你的第一颗树"
+				"{sdbf.quest.tree.line1}"
 				""
-				"{\"text\":\"实操指南 · 种植杜鹃树\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:azalea_tree\"}}"
+				""
+				"{\"translate\":\"sdbf.quest.tree.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:azalea_tree\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "minecraft:flowering_azalea"
 			id: "36DD50AE28ECF216"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 8
-				id: "27EA9C0E2F394549"
-				item: "minecraft:bone_meal"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "27EA9C0E2F394549"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6DA50127B021775A"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [
@@ -1610,6 +1870,12 @@
 					item: "minecraft:bone_meal"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "380A965176F66288"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -1631,33 +1897,47 @@
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
-			description: ["如果你希望&e跳过空岛的流程&r，直接进入&e第一个新世界：豆腐世界&r，可以打开&b难度选择器&r，并且选择位于&bN0&r难度下的&b跳过初始空岛部分&r。"]
+			description: [
+				"{sdbf.quest.skip_island.line1}"
+				"{sdbf.quest.skip_island.line2}"
+				""
+				"{sdbf.quest.shared.before_tofu}"
+				""
+				"{\"translate\":\"sdbf.quest.skip_island.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6140B0BCEB7F9D64\"}}"
+			]
 			icon: "minecraft:command_block_minecart"
 			id: "34EA39CBF68C303D"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_info"
-			subtitle: "重要"
+			subtitle: "{sdbf.quest.skip_island.subtitle}"
 			tasks: [{
 				id: "2679A43447FDF509"
 				type: "checkmark"
 			}]
-			title: "跳过空岛准备"
+			title: "{sdbf.quest.skip_island.title}"
 			x: -7.0d
 			y: -1.9d
 		}
 		{
 			dependencies: ["62C0631125654B3D"]
-			description: ["如果你希望&e跳过豆腐世界的流程&r，直接进入&e第二章节&r，可以打开&b难度选择器&r，并且选择位于&bN0&r难度下的&b跳过豆腐世界部分&r。"]
+			description: [
+				"{sdbf.quest.skip_tofu.line1}"
+				"{sdbf.quest.skip_tofu.line2}"
+				""
+				"{sdbf.quest.skip_tofu.line3}"
+				""
+				"{\"translate\":\"sdbf.quest.skip_tofu.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5BB642BD0BE40541\"}}"
+			]
 			icon: "minecraft:command_block_minecart"
 			id: "1003BE33B2EA0823"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_info"
-			subtitle: "重要"
+			subtitle: "{sdbf.quest.skip_tofu.subtitle}"
 			tasks: [{
 				id: "0E6C3E635B82217A"
 				type: "checkmark"
 			}]
-			title: "跳过豆腐世界"
+			title: "{sdbf.quest.skip_tofu.title}"
 			x: -5.5d
 			y: -1.9d
 		}
@@ -1782,5 +2062,5 @@
 			y: 12.5d
 		}
 	]
-	title: "[I] 起始空岛"
+	title: "{sdbf.quest.chapter.begin}"
 }

@@ -8,9 +8,9 @@
   ],
   "name": "last_smith:exorcism_yuki",
   "properties": {
-    "attack_base": 5.0,
+    "attack_base": 8.0,
     "max_damage": 70,
-    "slash_art": "last_smith:sakura_blistering_swords",
+    "slash_art": "slashblade:heavens_thirteen_slashes",
     "special_effects": [
       "last_smith:smite_se"
     ],

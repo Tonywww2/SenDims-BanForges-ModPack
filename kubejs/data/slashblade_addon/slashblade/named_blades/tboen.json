@@ -1,9 +1,9 @@
 {
   "name": "slashblade_addon:tboen",
   "properties": {
-    "attack_base": 4.25,
+    "attack_base": 4.5,
     "max_damage": 70,
-    "slash_art": "slashblade:sakura_end",
+    "slash_art": "last_smith:fushigiri",
     "sword_type": [
       "none"
     ]

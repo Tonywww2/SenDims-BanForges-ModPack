@@ -8,6 +8,7 @@
 	id: "1D84C9620E8EC0D9"
 	images: [
 		{
+			alpha: 220
 			height: 33.75d
 			image: "sdbf:textures/gui/quest/asteroid_belt/map.png"
 			quest_enhance_exclude_from_box_selection: true

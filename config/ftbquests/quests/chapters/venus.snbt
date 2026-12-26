@@ -8,6 +8,7 @@
 	id: "347A923727781B42"
 	images: [
 		{
+			alpha: 220
 			height: 33.75d
 			image: "sdbf:textures/gui/quest/venus/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -323,15 +324,16 @@
 		{
 			dependencies: ["78BE62D2851798DD"]
 			description: [
-				"三阶火箭可抵达。"
-				"&c警告：需要太空耐火附魔或者抗火药水效果。&r"
+				"{sdbf.quest.venus.line1}"
+				"{sdbf.quest.venus.line2}"
+				"{sdbf.quest.shared.oxygen_tank}"
 			]
 			hide_dependent_lines: true
 			id: "51A9FF63F9F3E125"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_tgate"
 			size: 2.0d
-			subtitle: "警告：需要火焰防护"
+			subtitle: "{sdbf.quest.venus.subtitle}"
 			tasks: [{
 				dimension: "ad_astra:venus"
 				icon: "ad_astra:venus_globe"
@@ -394,7 +396,10 @@
 				"7D98EABF3232321E"
 			]
 			dependency_requirement: "one_completed"
-			description: ["三阶火箭可抵达。"]
+			description: [
+				"{sdbf.quest.mercury.line1}"
+				"{sdbf.quest.shared.oxygen_tank}"
+			]
 			hide_dependent_lines: true
 			icon: "ad_astra:mercury_globe"
 			id: "2C6833FA2E31DFF1"

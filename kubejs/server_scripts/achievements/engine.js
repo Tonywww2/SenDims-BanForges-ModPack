@@ -41,4 +41,3 @@ global.sdbfAchievementDifficultyLocked = (player, level) => {
     let state = achievementInitialize(player);
     if (achievementRules.earlyLock(player, state, level)) achievementSync(player, state);
 };
-global.sdbfAchievementAnchorUnlocked = player => achievementRecord(player, 'signal', 'anchor_unlocked');

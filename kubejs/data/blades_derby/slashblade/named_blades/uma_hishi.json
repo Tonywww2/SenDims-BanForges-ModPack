@@ -1,24 +1,29 @@
 {
-  "enchantments": [
-    {
-      "id": "minecraft:sharpness"
-    }
-  ],
-  "name": "blades_derby:uma_hishi",
-  "properties": {
-    "attack_base": 4.5,
-    "max_damage": 50,
-    "slash_art": "slashblade:drive_vertical",
-    "special_effects": [
-      "blades_derby:uma_special"
+    "enchantments":
+    [
+        {
+            "id": "minecraft:sharpness"
+        }
     ],
-    "sword_type": [
-      "bewitched"
-    ]
-  },
-  "render": {
-    "carry_type": "katana",
-    "model": "blades_derby:model/uma_hishi.obj",
-    "texture": "blades_derby:model/uma_hishi.png"
-  }
+    "name": "blades_derby:uma_hishi",
+    "properties":
+    {
+        "attack_base": 7.5,
+        "max_damage": 50,
+        "slash_art": "sjap_adder:xross_thunder",
+        "special_effects":
+        [
+            "blades_derby:uma_special"
+        ],
+        "sword_type":
+        [
+            "bewitched"
+        ]
+    },
+    "render":
+    {
+        "carry_type": "katana",
+        "model": "blades_derby:model/uma_hishi.obj",
+        "texture": "blades_derby:model/uma_hishi.png"
+    }
 }

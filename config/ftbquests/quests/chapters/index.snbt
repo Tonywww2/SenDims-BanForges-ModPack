@@ -5,10 +5,11 @@
 	default_quest_size: 2.0d
 	filename: "index"
 	group: "6900D4BA6E5FB142"
-	icon: "botania:cosmetic_questgiver_mark"
+	icon: "minecraft:compass"
 	id: "4D30F8D525811915"
 	images: [
 		{
+			alpha: 233
 			height: 54.25d
 			image: "sdbf:textures/gui/quest/index/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -292,8 +293,492 @@
 			x: 3.7857d
 			y: 13.0357d
 		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 0.0d
+			y: 1.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.begin"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 0.0d
+			y: 1.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 7.5d
+			y: 1.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.tofu"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 7.5d
+			y: 1.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 15.0d
+			y: 1.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.deep_1"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 15.0d
+			y: 1.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 22.5d
+			y: 1.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.twilightforest"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 22.5d
+			y: 1.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 30.0d
+			y: 1.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.aether"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 30.0d
+			y: 1.94d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 26.25d
+			y: -8.06d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.moon"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 26.25d
+			y: -8.06d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 37.5d
+			y: 1.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.nether"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 37.5d
+			y: 1.94d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 41.25d
+			y: -8.06d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.mars"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 41.25d
+			y: -8.06d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 45.0d
+			y: 1.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.deep_2"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 45.0d
+			y: 1.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 45.0d
+			y: 14.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.deep_3"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 45.0d
+			y: 14.94d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 54.5d
+			y: 1.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.venus"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 54.5d
+			y: 1.94d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 54.5d
+			y: 14.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.mercury"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 54.5d
+			y: 14.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 30.0d
+			y: 14.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.end_2"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 30.0d
+			y: 14.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 37.5d
+			y: 14.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.undergarden"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 37.5d
+			y: 14.94d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 25.5d
+			y: 25.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.asteroid_belt"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 25.5d
+			y: 25.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 7.5d
+			y: 14.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.titan"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 7.5d
+			y: 14.94d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 18.5d
+			y: 25.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.saturn_ring"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 18.5d
+			y: 25.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 22.5d
+			y: 14.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.the_bumblezone"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 22.5d
+			y: 14.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 15.0d
+			y: 14.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.overworld"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 15.0d
+			y: 14.94d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 12.5d
+			y: 25.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.end_1"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 12.5d
+			y: 25.94d
+		}
+		{
+			height: 1.19d
+			image: "#493421"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 0.0d
+			y: 15.02d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.deep_4"
+			color: 16768928
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 0.0d
+			y: 15.02d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.55d
+			x: 1.5d
+			y: 25.94d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.glacio"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.33d
+			x: 1.5d
+			y: 25.94d
+		}
 	]
-	order_index: 2
+	order_index: 1
 	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop_blue.png"
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [
@@ -568,14 +1053,7 @@
 			id: "49816B4BC261B78D"
 			linked_quest: "53F0EEE265106592"
 			shape: "sdbf_slot"
-			x: 36.9d
-			y: 3.85d
-		}
-		{
-			id: "5A0AEF2E1431D632"
-			linked_quest: "50897B1B28885B1D"
-			shape: "sdbf_slot"
-			x: 38.1d
+			x: 37.5d
 			y: 3.85d
 		}
 		{
@@ -785,22 +1263,20 @@
 	quests: [
 		{
 			description: [
-				"&e本整合包强烈不推荐在常规游玩时使用作弊指令！"
-				"以下的指令都是经过仔细配置的，它们都拥有合理的冷却时间与功能性。&r"
+				"{sdbf.quest.travel.line1}"
+				"{sdbf.quest.travel.line2}"
+				"{sdbf.quest.travel.line3}"
+				"{sdbf.quest.travel.line4}"
 				""
-				"&d如果你需要传送功能，请使用以下指令：&r"
-				"·/tpa <玩家>： 请求传送到目标玩家。"
-				"·/tpahere <玩家>：请求玩家传送到你的位置。"
-				"·/back: 返回上一个传送点或死亡点。"
-				"·/sethome：设置一个家。"
-				"·/home：返回设置过的家。"
-				"·/skyblock home：返回空岛的出生点。"
+				"{sdbf.quest.travel.line5}"
+				"{sdbf.quest.travel.line6}"
+				"{sdbf.quest.travel.line7}"
 				""
-				"在任务地图空白处按住 &eCtrl&r 并滚动鼠标滚轮，即可缩放任务视图。"
+				"{sdbf.quest.travel.line8}"
 				""
-				"{\"text\":\"实操指南 · 任务书缩放与导航\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:quest_book\"}}"
+				"{\"translate\":\"sdbf.quest.link.navigation\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5092958EFFE03C21\"}}"
 			]
-			icon: "botania:cosmetic_questgiver_mark"
+			icon: "minecraft:ender_pearl"
 			id: "2AB981A4A033541D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -822,18 +1298,31 @@
 				id: "0359F2FE62FF49C4"
 				type: "checkmark"
 			}]
-			title: "命令和作弊"
+			title: "{sdbf.quest.travel.title}"
 			x: -6.4d
 			y: -1.4d
 		}
 		{
 			description: [
-				"地图上的&6大路&r是主线，蓝图上的&b管道&r是科技路线，可以不走。"
-				"两条路在&e下界&r、&e末地&r、&e土卫六&r相通。"
+				"{sdbf.quest.navigation.line1}"
+				"{sdbf.quest.navigation.line2}"
 				""
-				"每一站旁边的纸片是该阶段的关键道具。"
+				"{sdbf.quest.navigation.line3}"
+				""
+				"{\"translate\":\"sdbf.quest.link.guide\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:quest_book\"}}"
+				"{\"translate\":\"sdbf.quest.link.legend\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1A6C2C2203C27C5F\"}}"
+				"{\"translate\":\"sdbf.quest.navigation.link3\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2AB981A4A033541D\"}}"
+				""
+				"{sdbf.quest.navigation.line4}"
+				"{\"translate\":\"sdbf.quest.navigation.link4\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"62C0631125654B3D\"}}"
+				"{\"translate\":\"sdbf.quest.navigation.link5\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6140B0BCEB7F9D64\"}}"
+				"{\"translate\":\"sdbf.quest.navigation.link6\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5BB642BD0BE40541\"}}"
+				"{\"translate\":\"sdbf.quest.navigation.link7\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"15D102DE2394A495\"}}"
+				"{\"translate\":\"sdbf.quest.navigation.link8\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0A68F5EE8F25F036\"}}"
+				"{\"translate\":\"sdbf.quest.navigation.link9\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"713CA11C25A8A2E2\"}}"
+				"{\"translate\":\"sdbf.quest.navigation.link10\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4239AD35803375DB\"}}"
 			]
-			icon: "botania:cosmetic_questgiver_mark"
+			icon: "minecraft:compass"
 			id: "5092958EFFE03C21"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_info2"
@@ -842,10 +1331,10 @@
 				id: "0E0BF76A458BEAC4"
 				type: "checkmark"
 			}]
-			title: "关键节点"
+			title: "{sdbf.quest.navigation.title}"
 			x: -6.4d
 			y: 1.6d
 		}
 	]
-	title: "索引"
+	title: "{sdbf.quest.chapter.index}"
 }

@@ -8,9 +8,9 @@
   ],
   "name": "last_smith:uma_rice_shower",
   "properties": {
-    "attack_base": 5.0,
+    "attack_base": 8.5,
     "max_damage": 70,
-    "slash_art": "last_smith:sakura_blistering_swords",
+    "slash_art": "foxextra:thrust",
     "special_effects": [
       "last_smith:extra_power",
       "blades_derby:uma_special"

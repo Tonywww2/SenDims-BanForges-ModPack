@@ -26,7 +26,7 @@
     "name": "pseudoedge_break_dawn:blackpixie",
     "properties":
     {
-        "attack_base": 8.0,
+        "attack_base": 13.0,
         "max_damage": 75,
         "slash_art": "pseudoedge_break_dawn:black_hole",
         "sword_type":

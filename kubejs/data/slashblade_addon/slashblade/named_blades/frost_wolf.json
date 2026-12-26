@@ -1,7 +1,7 @@
 {
   "name": "slashblade_addon:frost_wolf",
   "properties": {
-    "attack_base": 7.0,
+    "attack_base": 16.0,
     "max_damage": 150,
     "slash_art": "slashblade_addon:gale_swords",
     "sword_type": [

@@ -1,7 +1,7 @@
 {
     "bar_settings": {
         "color_provider": {
-            "color": "#ff00e6e6",
+            "color": "#ff4edffc",
             "type": "single"
         },
         "show_text": true,

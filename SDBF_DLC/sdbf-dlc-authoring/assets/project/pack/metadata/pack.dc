@@ -1,0 +1,18 @@
+[basic]
+identifier = "{{ID}}"
+version = "{{VERSION}}"
+author = {{AUTHORS_LIST}}
+platform = "universal"
+gameVersion = "1.20.1"
+modLoader = "forge"
+
+[modpack]
+modpack = ["sdbf"]
+
+[DisplayName]
+zh_cn = "{{NAME_ZH}}"
+en_us = "{{NAME_EN}}"
+
+[description]
+zh_cn = ""
+en_us = ""

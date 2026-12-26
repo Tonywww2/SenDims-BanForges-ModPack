@@ -46,6 +46,7 @@ saPrices.set("slashblade_sendims:nameless_threefold", 300, 0.15);
 saPrices.set("slashblade_sendims:caliburn", 350, 0.15);
 saPrices.set("slashblade_sendims:excalibur", 600, 0.25);
 saPrices.set("slashblade_sendims:malevolent_shrine", 450, 0.2);
+saPrices.set("slashblade_sendims:unlimited_void", 450, 0.2);
 
 saPrices.set("slashblade_sendims:true_judgement_cut", 400, 0.35);
 
@@ -148,6 +149,19 @@ saPrices.set("sjap_adder:xross_thunder", 200, 0.15);
 saPrices.set("sjap_adder:fire_dance", 400, 0.25);
 saPrices.set("sjap_adder:the_x_slash_l", 500, 0.3);
 saPrices.set("slashblade_sendims:unendurable_frenzy", 150, 0.1);
+
+// 早期刀的新剑技，按上面的分档。
+saPrices.set("slashblade_sendims:sculk_echo", 200, 0.1);
+saPrices.set("slashblade_sendims:five_petal_plum", 150, 0.05);
+saPrices.set("slashblade_sendims:yuzuki_drive", 200, 0.05);
+saPrices.set("slashblade_sendims:faded_twofold", 150, 0.05);
+saPrices.set("slashblade_sendims:ginkgo_fall", 200, 0.1);
+saPrices.set("slashblade_sendims:orochi_bite", 200, 0.1);
+saPrices.set("slashblade_sendims:ghost_wail", 200, 0.15);
+saPrices.set("slashblade_sendims:crow_feathers", 200, 0.1);
+saPrices.set("slashblade_sendims:gathering_clouds", 300, 0.15);
+saPrices.set("slashblade_sendims:fox_fire", 200, 0.1);
+saPrices.set("slashblade_sendims:evolution", 200, 0.1);
 saPrices.set("slashblade_sendims:cf_night_slash", 200, 0.15);
 saPrices.set("slashblade_sendims:cf_true_night_slash", 300, 0.2);
 saPrices.set("slashblade_sendims:cf_holy_rend", 200, 0.15);

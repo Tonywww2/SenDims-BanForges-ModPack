@@ -12,7 +12,7 @@
     "name": "slashblade_addon:aquablaze",
     "properties":
     {
-        "attack_base": 11.0,
+        "attack_base": 16.5,
         "max_damage": 60,
         "slash_art": "slashblade_addon:spiral_edge",
         "sword_type":

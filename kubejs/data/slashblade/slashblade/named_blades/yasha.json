@@ -1,9 +1,9 @@
 {
   "name": "slashblade:yasha",
   "properties": {
-    "attack_base": 6.0,
+    "attack_base": 8.0,
     "max_damage": 70,
-    "slash_art": "slashblade:sakura_end"
+    "slash_art": "slashblade:swallow_return"
   },
   "render": {
     "model": "slashblade:model/named/yasha/yasha.obj",

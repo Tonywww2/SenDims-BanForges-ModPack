@@ -8,6 +8,16 @@
 
 https://github.com/WhiseNT/kubeloader/wiki
 
+内容包`server_scripts`里的脚本可以直接使用整合包提供的`SDBF`接口（见 1.1.2、1.1.4、1.1.5）。整合包本体脚本里的其他变量在内容包里看不到。
+
+内容包与整合包本体的加载先后默认不固定。要在脚本顶层使用`SDBF`，在`contentpack.json`里声明在本体之后加载；写在事件回调里的不受影响。
+
+```json
+"dependencies": [
+    { "type": "required", "source": "pack", "id": "kubejs", "ordering": "after" }
+]
+```
+
 
 
 #### 1.1.1 全新脚本
@@ -67,7 +77,7 @@ ServerEvents.recipes(event => {
 
 #### 1.1.4 难度系统子修正项
 
-用`SDBF.difficulty.addSubModifier`往难度界面里追加子修正项。扩展包脚本在整合包本体之后加载，直接在脚本顶层调用即可。
+用`SDBF.difficulty.addSubModifier`往难度界面里追加子修正项。按 1.1.0 声明加载顺序后，直接在脚本顶层调用即可。
 
 ```javascript
 SDBF.difficulty.addSubModifier({
@@ -104,7 +114,7 @@ SDBF.difficulty.addSubModifier({
 
 ```javascript
 SDBF.apiVersion;                                 // 接口版本，当前为 2
-SDBF.removeRecipes(['sdbf:xxx', 'sdbf:yyy']);    // 移除本体用 KubeJS 添加的配方，等同于逐个 addRemovedIdStr
+SDBF.removeRecipes(['sdbf:xxx', 'sdbf:yyy']);    // 移除本体用 KubeJS 添加的配方，等同于逐个 addRemovedIdStr；只能写在 ServerEvents.recipes 里
 SDBF.setSaApCost('mydlc:my_sa', 300, 0.15);      // SA 的行动力消耗：固定 300 + 上限的 15%；未登记的 SA 按 200 + 20%
 SDBF.getSaApCost('slashblade:judgement_cut');    // { fixed: 100, ratio: 0.05 }，未登记时为 null
 SDBF.banItemUse('mydlc:dangerous_egg');          // 禁止右键使用某个物品

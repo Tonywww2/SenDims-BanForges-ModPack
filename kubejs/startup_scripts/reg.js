@@ -33,11 +33,12 @@ StartupEvents.registry('item', event => {
         .texture('midnight:item/crystalotus')
         .color(0, 0xDC143C)
 
+    // 保留旧存档里的书，统一打开 FTB 任务地图。
     event.create('linear_quest_book')
         .use((level, player, hand) => {
             if (level.clientSide) {
                 if ($ClientQuestFile.exists()) {
-                    $Minecraft.getInstance().setScreen(new $QuestBrowserScreen());
+                    $ClientQuestFile.openGui();
                 } else {
                     player.displayClientMessage(Text.translatable('info.kubejs.linear_quest_book.no_data'), true);
                 }

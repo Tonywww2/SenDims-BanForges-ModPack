@@ -7,9 +7,9 @@
     ],
     "name": "slashblade_sendims:cf_phaseblade",
     "properties": {
-        "attack_base": 8.0,
+        "attack_base": 9.5,
         "max_damage": 100,
-        "slash_art": "slashblade:drive_vertical",
+        "slash_art": "slashblade_addon:spiral_edge",
         "special_effects": [],
         "sword_type": [
             "bewitched"

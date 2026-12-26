@@ -8,6 +8,7 @@
 	id: "05ABDD9D79EF355A"
 	images: [
 		{
+			alpha: 220
 			height: 35.25d
 			image: "sdbf:textures/gui/quest/moon/map.png"
 			quest_enhance_exclude_from_box_selection: true

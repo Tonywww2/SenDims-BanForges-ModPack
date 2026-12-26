@@ -1,6 +1,6 @@
 # SGJourney：拨号时生成星门
 
-初版 2026-11-19，最近验证于 2026-12-15。当前环境为 Stargate Journey 0.6.55、Minecraft 1.20.1、Forge 47.4.28、特供模组 slashblade_sendims 1.2.1。
+初版 2026-11-19，最近验证于 2026-12-25。当前环境为 Stargate Journey 0.6.56、Minecraft 1.20.1、Forge 47.4.28、特供模组 slashblade_sendims 1.2.2。
 
 ## 目标
 
@@ -16,16 +16,55 @@
 
 ## 拨号时的处理
 
-特供模组在 `compat/sgjourney/StargateAutoGen` 监听 SGJourney 的 `StargateEvent.Dial`，只在装了 SGJourney 时注册。2026-12-15 起，编译期依赖使用与实例相同的 `libs/sgjourney-1.20.1-0.6.55.jar`。`StargateEvent.getStargate()` 的返回类型已移到 `net.povstalec.sgjourney.api.stargate.Stargate`。使用旧包名编译的监听器会在执行拨号时触发 `NoSuchMethodError`。门环方块的同名三参数方法不受此项变化影响。
+特供模组在 `compat/sgjourney/StargateAutoGen` 监听 SGJourney 的 `StargateEvent.Dial`，只在装了 SGJourney 时注册。编译期依赖为 `libs/sgjourney-1.20.1-0.6.55.jar`，用到的接口与 0.6.56 相同。`StargateEvent.getStargate()` 的返回类型已移到 `net.povstalec.sgjourney.api.stargate.Stargate`。使用旧包名编译的监听器会在执行拨号时触发 `NoSuchMethodError`。门环方块的同名三参数方法不受此项变化影响。
 
 满足以下条件才生成：
 
-1. 真正拨出（`Dialing.Action.EXECUTE`），不是自动拨号器的模拟；拨号方不是刷怪用的星门。
+1. 真正拨出（`Dialing.Action.EXECUTE`），或自动拨号器拨号前的能量模拟（`SIMULATE_ENOUGH_ENERGY`）。这次模拟成功后，自动拨号器才会真正拨号。普通模拟（`SIMULATE`）不处理；拨号方不是刷怪用的星门。
 2. 7 位或 8 位地址，用与 `Dialing` 相同的方法解析出目标恒星系，且不是本恒星系。
-3. 星门网络里该恒星系没有星门。先对恒星系的每个维度调用一次 `StargateNetwork.findStargatesInLevel`，有尚未登记的自然星门就直接使用。
+3. 星门网络里该恒星系没有星门。先按拨号顺序检查已登记的星门：方块已经不存在的（例如删除过该维度的区域文件）移出网络，遇到第一座可用的就停止。受阻挡的星门仍算存在，不另建。随后对恒星系的每个维度调用一次 `StargateNetwork.findStargatesInLevel`，有尚未登记的自然星门就直接使用。
 4. 恒星系里有可用维度：服务器上存在、在星门网络内、路径不以 `_orbit` 结尾、不在排除列表里。取第一个。
 
 监听器不取消事件。星门建好并登记后，原模组继续查找目标并检查能量等连接条件。起点能量不足时，目标星门也可能已经生成，补充能量后可再次拨号。
+
+移出失效星门时，日志会记录：
+
+```text
+Stargate auto-generation: removed missing Stargate <九位地址> from solar system <恒星系>
+```
+
+比邻星自带的星门是冰封变体，生成时就处于受阻挡状态。清开之前，拨号会提示「目标星门受到阻挡」。
+
+## 区块重新加载后的 DHD
+
+SGJourney 0.6.55 和 0.6.56 有一个影响所有星门的问题：星门所在区块在服务器运行期间卸载再加载，星门仍缓存着旧的 DHD 对象。重新加载的 DHD 因此把星门当成已被占用，输入符号和拨号都提示「DHD 未连接星门」，直到有别处拨入、重置星门或重启服务端。拨号生成的星门离玩家很远，区块更容易卸载，因此更常遇到。
+
+特供模组的 `mixin/sgjourney/ReloadedDhdMixin` 让 DHD 把「缓存着同一位置旧 DHD」的星门也算作可用，重新接上原来的星门。
+
+上游已在 `development` 分支（0.6.57）改了这部分缓存，尚未发布。更新到 0.6.57 时：
+
+- 删除 `ReloadedDhdMixin`。
+- `StargateNetwork.findStargatesInLevel` 的返回类型有变化，特供模组要用新版重新编译。没有重新编译时，拨号生成会失效并在日志中报错，不会崩溃。
+
+## 拨号提示
+
+SGJourney 接通时没有文字，失败时只在 DHD 旁 5 格内显示 3 秒动作栏；没有 DHD 的星门（红石、接口拨号）成功和失败都不显示。特供模组在聊天栏补上提示，发给同一维度、距星门中心 24 格内的玩家：
+
+| 时机 | 文字 |
+| --- | --- |
+| 目标恒星系没有已登记的星门，查找或建造开始之前 | `§b[星门]§r 正在唤醒所拨恒星系的星门，服务器可能会停顿十几秒。` |
+| 接通 | `§a[星门]§r 已接通，数秒后开启，请勿站在星门正前方。` |
+| 失败 | `§c[星门]§r 拨号失败：<SGJourney 给出的原因>` |
+| 拨号途中抛出异常，或 SGJourney 返回未知错误 | `§c[星门]§r 拨号出错，详情已写入服务器日志。` |
+
+- 第一条由 `StargateAutoGen` 在 `ensureStargate` 之前发出。其余由 `mixin/sgjourney/StargateDialNoticeMixin` 在 `AbstractStargateEntity.engageStargate(boolean, Dialing.Action)` 得到结果后发出，DHD、红石和接口拨号都经过这个方法。
+- 发送在 `compat/sgjourney/StargateDialNotice`，语言键前缀为 `message.slashblade_sendims.stargate.`。
+- 自动拨号器的模拟只会触发第一条。手动断开连接不提示。
+- 拨号途中的异常原本会被 Forge 丢弃（DHD）或让服务端崩溃（红石）。现在会重置拨号的星门，并在日志中记录：
+
+```text
+Stargate at <坐标> in <维度> failed to dial <地址>
+```
 
 ## 选址
 
@@ -91,6 +130,20 @@ Stargate auto-generation: solar system <恒星系> has a new Stargate in <维度
 
 在隔离世界中用 `/place template` 逐一放置 26 份覆盖模板，星门方块全部匹配且连接 ID 均为空。主世界至火星的虫洞在放置前后保持开启，三次读取到的连接 UUID 一致。整轮[游戏日志](../archive/sgjourney-uuid-20261215/natural/latest.log)未出现无效星门连接 UUID 错误。
 
+2026-12-25 在独立的 Forge 47.4.28 服务端（Stargate Journey 0.6.56、Ad Astra、主包数据包）复测：
+
+- 首次拨月球、火星、金星、水星、末地和下界都能建门并接通，300 至 500 个游戏刻后仍保持连接；重复拨号和重启后再拨也正常。
+- 删除月球的区域文件后拨号，修改前一直提示「无法抵达目标星门」；修改后移除失效记录、重建星门并接通。
+- 月球星门所在区块卸载再加载后，修改前 DHD 提示「DHD 未连接星门」；修改后可以输入全部符号并拨通火星。
+- 自动拨号器首次拨金星，修改前提示「所拨恒星系没有星门」；修改后建门并接通。
+
+同日在整包服务端（pr_261224 全部模组）验证拨号提示：
+
+- 首次拨 `undergarden:undergarden`，「正在唤醒」在约 10 秒的停顿之前发出，建门后显示「已接通」。
+- 拨 `ad_astra:glacio` 显示目标星门受到阻挡，拨 `sgjourney:athos` 显示能量不足。没有 DHD 的星门显示同样的文字。
+- 人为让拨号抛出异常，显示「拨号出错」，日志有记录，随后再拨恢复正常。
+- 离星门 40 格的玩家收不到提示。
+
 ### 手动复测
 
 在新世界里，从主世界星门拨上述维度的地址（星图同步的银河系地址）：
@@ -99,3 +152,4 @@ Stargate auto-generation: solar system <恒星系> has a new Stargate in <维度
 2. `/sgjourney stargateNetwork getAllStargates <维度>` 列出一座星门，坐标与日志一致。
 3. 星门与 DHD 受保护，基座方块为该维度的主题。
 4. 再次拨号不再生成。
+5. 离开星门直到区块卸载，再回来用同一座 DHD 拨号，仍能拨出。

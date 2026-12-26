@@ -11,7 +11,7 @@
     ],
     "name": "slashblade_sendims:cf_volcano",
     "properties": {
-        "attack_base": 10.0,
+        "attack_base": 12.0,
         "max_damage": 120,
         "slash_art": "slashblade:blaze_reborn",
         "special_effects": [

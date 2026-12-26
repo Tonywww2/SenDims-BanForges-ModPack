@@ -38,7 +38,7 @@
 
     # Does a portal require a dimensional core for interdimensional travel? (WIP)
     # Allowed values: true, false - Default: true
-    requireDimensionalCore = true
+    requireDimensionalCore = false
 
 ["Target Devices"]
     # The maximum number of targets that can be stored in the basic target definition device.

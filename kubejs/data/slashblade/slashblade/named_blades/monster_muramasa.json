@@ -11,7 +11,7 @@
   ],
   "name": "slashblade:monster_muramasa",
   "properties": {
-    "attack_base": 6.5,
+    "attack_base": 16.0,
     "max_damage": 85,
     "slash_art": "slashblade:drive_horizontal",
     "sword_type": [

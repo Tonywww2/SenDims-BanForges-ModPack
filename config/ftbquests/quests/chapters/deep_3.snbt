@@ -8,6 +8,7 @@
 	id: "5C91D6143A935C11"
 	images: [
 		{
+			alpha: 233
 			height: 47.1667d
 			image: "sdbf:textures/gui/quest/deep_3/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -304,11 +305,6 @@
 			reveal_on_hover: 1b
 			source: "q:3c0882022833f540"
 		}
-		{
-			dependency: "q:26527cd8c76043be"
-			reveal_on_hover: 1b
-			source: "l:7483981bdc9935e5"
-		}
 	]
 	quest_links: [
 		{
@@ -317,13 +313,6 @@
 			shape: "sdbf_side"
 			x: 0.0d
 			y: -3.7d
-		}
-		{
-			id: "7483981BDC9935E5"
-			linked_quest: "2563ABCEC67C3877"
-			shape: "sdbf_side"
-			x: -7.0d
-			y: 3.7d
 		}
 		{
 			id: "4614C32155EBEA48"
@@ -366,6 +355,12 @@
 			icon: "midnight:shadowroot_leaves"
 			id: "2E482B871B147DC6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "6A3B2F072D1BCCFD"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
@@ -586,6 +581,12 @@
 			hide_dependent_lines: true
 			id: "40570CBD9A0E5C38"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "3552EF44C658EB93"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -620,6 +621,12 @@
 			hide_dependent_lines: true
 			id: "3787442E50D08560"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "245A8FFA4C5D4A6B"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -649,6 +656,12 @@
 			hide_dependent_lines: true
 			id: "5945B33D973DD2A5"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "699541A51D2E8FC6"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "1261ADE69D350F81"
@@ -663,6 +676,12 @@
 			hide_dependent_lines: true
 			id: "1A8ED47E4400DEA8"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "1DD440E524FCD202"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "2FAAB9BAB5DC42F8"
@@ -702,12 +721,20 @@
 			hide_dependent_lines: true
 			id: "26527CD8C76043BE"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "5F0C3736384B9DF6"
-				table_id: 7269548285138339695L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5F0C3736384B9DF6"
+					table_id: 7269548285138339695L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "5B45984F3EB6AD53"
+					item: "confluence:greater_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -724,6 +751,12 @@
 			hide_dependent_lines: true
 			id: "5A5D5E71A6C8851E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "30E9DAD06EA92A88"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "562B4499C82175AD"
@@ -742,6 +775,12 @@
 			hide_dependent_lines: true
 			id: "6E39BB8C6B65D2B6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "2865F6E92887E080"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -762,6 +801,12 @@
 			icon: "block_factorys_bosses:dragon_skull"
 			id: "22A314B00893C4D7"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "23A6B7B13D33D078"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -779,6 +824,12 @@
 			icon_scale: 0.7d
 			id: "363048E664F173C2"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "29C058233C468A9D"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -795,6 +846,12 @@
 			hide_dependent_lines: true
 			id: "5326175477B9A513"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "69B398F726CCDBFB"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -810,6 +867,12 @@
 			hide_dependent_lines: true
 			id: "38FCF6A10FAC5584"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "5BE057027467C762"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -832,6 +895,12 @@
 			icon: "elder_bosses:haligtree_root"
 			id: "0B9B24404A473CCA"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "22A3450106C897E1"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -849,6 +918,12 @@
 			icon_scale: 0.7d
 			id: "558D3ECCC65569D9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "2D6DB207231678E9"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -862,13 +937,19 @@
 		{
 			dependencies: ["40570CBD9A0E5C38"]
 			description: [
-				"使用腐化晶莲与圣树祈愿石交互。"
+				"潜行时，主手持腐化晶莲右键圣树祈愿石。"
 				""
 				"{\"text\":\"思索指南 · 腐化晶莲与圣树祈愿石\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:corrupted_crystalotus\"}}"
 			]
 			hide_dependent_lines: true
 			id: "2A9D15C315A89924"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "67EE7A1E144602E2"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			subtitle: "召唤道具"
@@ -993,19 +1074,6 @@
 		}
 		{
 			dependencies: ["2E482B871B147DC6"]
-			id: "30850DC5D35A1CBB"
-			quest_enhance_disable_scroll_paging: false
-			shape: "sdbf_slot"
-			tasks: [{
-				id: "58A5FFD71849D072"
-				item: "minecraft:enchanting_table"
-				type: "item"
-			}]
-			x: -5.0d
-			y: 0.9d
-		}
-		{
-			dependencies: ["2E482B871B147DC6"]
 			id: "74B7622BF05A0A09"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_slot"
@@ -1023,7 +1091,7 @@
 				}
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.0d
 			y: 0.9d
 		}
 		{

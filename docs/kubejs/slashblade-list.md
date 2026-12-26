@@ -254,13 +254,14 @@
 |---|---|---|
 | `energyblade:hf_blade` | item.energyblade.hf_blade | 高周波刀 |
 
-## slashblade_sendims · 圣剑系列（新增 2 把）
+## slashblade_sendims · 圣剑与领域刀
 
 | ID | 翻译键 | 本地化名 |
 |---|---|---|
 | `slashblade_sendims:caliburn` | item.slashblade_sendims.caliburn | 「必胜黄金之剑」 |
 | `slashblade_sendims:excalibur` | item.slashblade_sendims.excalibur | 「誓约胜利之剑」 |
 | `slashblade_sendims:mizushi` | item.slashblade_sendims.mizushi | 咒王刀「御厨子」 |
+| `slashblade_sendims:limitless` | item.slashblade_sendims.limitless | 六眼刀「无下限」 |
 
 必胜黄金之剑：基础攻击力 70，锋利 VII、亡灵杀手 V、耐久 V、抢夺 III。
 誓约胜利之剑：基础攻击力 90，锋利 X、亡灵杀手 VII、耐久 VII、抢夺 IV。
@@ -270,6 +271,36 @@
 咒王刀「御厨子」：基础攻击力65，锋利V、耐久III、抢夺III；SE为魔虚罗·伪、空间斩、反转术式。
 SA为领域展开·伏魔御厨子：半径16格，上下各6格，持续7.5秒；每0.5秒斩击一次，共15轮，每轮0.5倍物理＋0.5倍真实伤害，总倍率15倍。消耗450＋最大AP的20%。
 配方位于阶段四末期·空岛之下，前置为神威刀「诺克特」、炼狱刀「血雨红樱」、炼狱刀「死念」，三把均要求锻造100；另需最后的天狗刀匠之书（`last_smith:scroll_tengu_full`）。脚本 `s4_overworld.js`，配方ID `sdbf:mizushi_s4`。
+
+[伏魔御厨子模型预览](../model-previews/malevolent-shrine.png)。御厨子在施术者身后 8.5 格显形，领域的伤害中心仍是施术者展开领域时的位置。
+
+[御厨子刀身与物品栏模型](../model-previews/mizushi.png) · [两把刀的领域动画预览](../model-previews/domain-blades.gif)
+
+御厨子的金色法轮由一颗轴心珠、圆环和八根直辐组成，每根直辐末端各有一颗金珠。展开领域后，刀身的八处镂空从刀根到刀尖分三段点亮，每一轮斩击都让法轮转过 45°。结束后刃上的火光熄灭，法轮归位。
+
+### 六眼刀「无下限」
+
+基础攻击力 65，锋利 V、耐久 III、抢夺 III。[查看刀身、刀鞘与物品栏模型](../model-previews/limitless.png)。
+
+常态下，黑靛色眼罩覆盖刀镡两面的六眼。施术成功后，眼罩在 6 刻内向两侧收起，虹膜随信息层数的积累节奏闪光。收束后，眼罩在 7 刻内重新合拢。中断时直接复位。[查看眼罩的三种姿态](../model-previews/limitless-veil.png)。
+
+第四阶段末期可在工作台合成。中间一行的三把刀均需精炼至少 100 次。配方 `sdbf:limitless_s4` 位于 `s4_overworld.js`。
+
+| 左列 | 中列 | 右列 |
+|---|---|---|
+| 耀魂结晶 | 星空循环组件 | 耀魂结晶 |
+| 神威刀「乌卡」 | 天云「无念」 | 神威刀「阿贝」 |
+| 奇点合金 | 补天合金锭 | 奇点合金 |
+
+**SA 领域展开·无量空处** 普通与超级 SA 的基础消耗均为 450 加上最大 AP 的 20%。以展开位置为中心形成半径 12 格的球形领域，持续 3 秒。每 5 刻刷新一次持续 6 刻的次元凝滞。普通敌人受到凝滞 II，无法移动或造成伤害。玩家、首领、Leader 及免击退目标受到凝滞 I，移动和飞行速度降低 80%。施术者仍可在域内移动和攻击。
+
+第 0、10、20、30、40、50 刻分别给域内敌人积累 1 层信息，最多 6 层。短暂离开会停止叠层，重返领域后保留本次施术的已有层数。第 60 刻只结算仍在域内且有层数的敌人。以收束时拔刀剑对该目标的一次攻击伤害为基准，每层造成 1 倍物理伤害和 1 倍间接魔法伤害，满层共 12 倍，分别计算减免。每个命中目标只触发一次附魔与耐久结算。换刀、断刀、封印、变更 SA、离开领域、切换维度、死亡或退出都会取消收束。
+
+- **无限** 主手持刀时抵消来自 3 格外生物的一次投射物伤害，冷却 4 秒。冷却随玩家保存，换刀不能刷新。爆炸及穿透护甲、盾牌或无敌的伤害除外。
+- **反转术式** 每累计 12 次有效挥击命中，恢复最大生命值的 2%。一次挥击命中多个目标只计一次，领域结算不计入。持有该效果的刀共用玩家的命中计数。
+
+两种 SE 都要求主手的刀未折断、未封印。动图由 `docs/tools/domain_blades.py` 读取 JAR 内的 OBJ 离线渲染。物品栏保留静态图标，实物模型按施术者的领域进度播放动画。
+
 上方统计为原始导出，不含此处新增刀。
 
 
@@ -314,3 +345,35 @@ SA为领域展开·伏魔御厨子：半径16格，上下各6格，持续7.5秒�
 | `slashblade_sendims:cf_terra_blade` | item.slashblade_sendims.cf_terra_blade | 「泰拉刃」 |
 
 还原泰拉瑞亚的一些剑和它们的升级路线，刀定义、配方、SE、SA 详见 [汇流系列](confluence-blades.md)。
+
+## 早期刀的攻击与剑技（2026-12-25）
+
+0.x、1.x 的刀按阶段拉开了基础攻击，同阶段的合成链后一把都强于前一把。
+
+| 阶段 | 基础攻击 |
+|---|---|
+| 0.1 | 2～5.5 |
+| 1.1 | 5～7.5 |
+| 1.2 | 7～10.5 |
+| 1.3 | 11～14.5 |
+| 1.4 | 15～18 |
+
+- 攻击和剑技写在 `kubejs/data/<命名空间>/slashblade/named_blades/*.json`。豆腐「利金」「金刚」的攻击写在物品代码里，由特供模组 `se/BladeDefinitionMigration` 在启动时改。
+- 已经做好的刀放在玩家背包里时自动换成新数值，只处理仍是旧默认值的刀（同一个类的 `BEFORE` 表）。
+- 露台系列没有调整。
+
+新增 11 个剑技，都在特供模组里。伤害时间表在 `sa/EarlyBladeArts`，画面在 `client/bladevfx/sa/EarlyArtScripts`，行动力在 `kubejs/server_scripts/miscs/sa_ap_cost.js`。倍率是对单个目标打满、不跳劈时的总伤害，1 倍等于面板攻击。
+
+| 剑技 | ID | 刀 | 倍率 | 行动力 |
+|---|---|---|---|---|
+| 幽匿回响 | `slashblade_sendims:sculk_echo` | 幽匿「斩月」 | 4.5 | 200＋10% |
+| 五瓣梅 | `slashblade_sendims:five_petal_plum` | 利刀「苍梅」 | 3 | 150＋5% |
+| 幻影刃·结月 | `slashblade_sendims:yuzuki_drive` | 結月刀「付喪-改」 | 3 | 200＋5% |
+| 褪色二式 | `slashblade_sendims:faded_twofold` | 无名「褪名」 | 3 | 150＋5% |
+| 杏流「落叶」 | `slashblade_sendims:ginkgo_fall` | 驱魔刃「杏」 | 4（亡灵 6） | 200＋10% |
+| 鄂噬 | `slashblade_sendims:orochi_bite` | 「鄂门」、伪物「鄂门」 | 5 | 200＋10% |
+| 鬼哭 | `slashblade_sendims:ghost_wail` | 夜叉「鬼哭」 | 3.6，周围全体 | 200＋15% |
+| 鸦羽 | `slashblade_sendims:crow_feathers` | 「暗鸦」 | 4.5 | 200＋10% |
+| 丛云 | `slashblade_sendims:gathering_clouds` | 神剑「天丛云」 | 7 | 300＋15% |
+| 狐火 | `slashblade_sendims:fox_fire` | 狐月刀「白狐」 | 4.2 | 200＋10% |
+| 进化 | `slashblade_sendims:evolution` | 「伊布之刃」 | 3.5 | 200＋10% |

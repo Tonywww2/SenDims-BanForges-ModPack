@@ -9,9 +9,9 @@
     "name": "slashblade:nameless_lone",
     "properties":
     {
-        "attack_base": 10.0,
+        "attack_base": 13.0,
         "max_damage": 80,
-        "slash_art": "slashblade:storm_bias_start",
+        "slash_art": "slashblade:storm_bias",
         "special_effects":
         [
             "slashblade_sendims:nameless_se_faded",

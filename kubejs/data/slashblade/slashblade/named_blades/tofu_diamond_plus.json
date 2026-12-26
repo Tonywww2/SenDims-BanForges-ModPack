@@ -8,7 +8,7 @@
     }
   ],
   "properties": {
-    "attack_base": 7.5,
+    "attack_base": 5.5,
     "max_damage": 60,
     "slash_art": "slashblade:circle_slash",
     "special_effects":

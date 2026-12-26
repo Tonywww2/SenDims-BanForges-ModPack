@@ -51,6 +51,11 @@ BlockEvents.rightClicked(event => {
             return
         }
 
+        if (event.level.dimension != 'midnight:the_midnight' && event.level.isDay()
+                && !player.cooldowns.isOnCooldown(item.getItem())) {
+            player.tell(Text.translatable('info.kubejs.rift_placer.daytime').gold());
+        }
+
         player.stages.add(MIDNIGHT_STAGE);
         event.server.scheduleInTicks(1, callback => {
             player.addItemCooldown('midnight:rift_placer', 200);

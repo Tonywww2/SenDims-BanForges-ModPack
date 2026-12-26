@@ -8,9 +8,9 @@
   ],
   "name": "last_smith:uma_cafe",
   "properties": {
-    "attack_base": 5.0,
+    "attack_base": 8.5,
     "max_damage": 70,
-    "slash_art": "last_smith:sakura_blistering_swords",
+    "slash_art": "slashblade:transient_moonlight",
     "special_effects": [
       "last_smith:smite_se",
       "blades_derby:uma_special"

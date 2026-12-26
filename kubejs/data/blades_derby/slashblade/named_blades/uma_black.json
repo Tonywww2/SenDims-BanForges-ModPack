@@ -6,7 +6,7 @@
   ],
   "name": "blades_derby:uma_black",
   "properties": {
-    "attack_base": 7.0,
+    "attack_base": 11.5,
     "max_damage": 50,
     "slash_art": "slashblade:void_slash",
     "special_effects": [

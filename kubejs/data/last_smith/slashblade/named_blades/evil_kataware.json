@@ -13,7 +13,7 @@
     "name": "last_smith:evil_kataware",
     "properties":
     {
-        "attack_base": 11.0,
+        "attack_base": 17.0,
         "max_damage": 70,
         "slash_art": "slashblade:circle_slash",
         "special_effects":

@@ -10,6 +10,7 @@
     "properties":
     {
         "attack_base": 2.0,
+        "slash_art": "slashblade_addon:rapid_blistering_swords",
         "max_damage": 80,
         "sword_type":
         [

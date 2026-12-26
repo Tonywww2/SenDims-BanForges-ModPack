@@ -8,6 +8,7 @@
 	id: "57ADB472871000CE"
 	images: [
 		{
+			alpha: 233
 			height: 43.75d
 			image: "sdbf:textures/gui/quest/aether/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -409,6 +410,12 @@
 			hide_dependent_lines: true
 			id: "0F8DC1AEBBC762C1"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "4912D07FF2C9851E"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
@@ -427,6 +434,12 @@
 			hide_dependent_lines: true
 			id: "4B49B929B1C14728"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "6DC3882E63B50224"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -450,6 +463,12 @@
 			hide_dependent_lines: true
 			id: "0B8FAEFD583DAAA2"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "1DB6B66DEA7DFE4D"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -473,6 +492,12 @@
 			hide_dependent_lines: true
 			id: "123278FEAC1E9548"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "4A57A36185022FCC"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "708EBAF711E31C49"
@@ -493,6 +518,12 @@
 			icon_scale: 0.7d
 			id: "7CBB12CD9FDCA6A4"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "12C8842C04CE2330"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -515,6 +546,12 @@
 			icon_scale: 0.7d
 			id: "48E30F8BC43E9AD4"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "28AD6053BB961E1D"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -538,6 +575,12 @@
 			icon_scale: 0.7d
 			id: "6B7C4E19A6FD6939"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "55195A771245F521"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -676,6 +719,12 @@
 			hide_dependent_lines: true
 			id: "465AFA19A305AB81"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "1CDE04F14ADCE336"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "2C9A88DBC62C82CE"
@@ -690,6 +739,12 @@
 			hide_dependent_lines: true
 			id: "4678FBC8BCAFCA82"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "5829EC94AAE586AA"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "0338BD6B59DCDF90"
@@ -717,6 +772,12 @@
 			hide_dependent_lines: true
 			id: "08363FF74B938904"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "3333712ABB5463B8"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "4C6B297180D6745F"
@@ -735,12 +796,20 @@
 			hide_dependent_lines: true
 			id: "370F691D89AF5467"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "73359424DE3B291F"
-				item: "minecraft:diamond"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "73359424DE3B291F"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4E153F31A53C5293"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -769,6 +838,12 @@
 			hide_dependent_lines: true
 			id: "6543C211F987A5FF"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "5133811CA8F605BA"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "73F25BB5719ECB82"
@@ -783,6 +858,12 @@
 			hide_dependent_lines: true
 			id: "01604A3C5394A6B9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "477DDE773E38AABF"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "214869CD87398367"
@@ -876,12 +957,20 @@
 			icon: "deep_aether:stratus_ingot"
 			id: "3E8E74B1D1E90894"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "5B8C24D411DB0AE1"
-				table_id: 7269548285138339695L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B8C24D411DB0AE1"
+					table_id: 7269548285138339695L
+					type: "loot"
+				}
+				{
+					count: 2
+					id: "14C79A7C32C252A0"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -897,6 +986,12 @@
 			hide_dependent_lines: true
 			id: "3F0F05D26289CF7B"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "63F22C442A204360"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1127,6 +1222,12 @@
 			hide_dependent_lines: true
 			id: "5DC17402B959C2E9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "2D0F0A6D5C3A26AA"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			subtitle: "重要"
@@ -1152,6 +1253,12 @@
 			hide_dependent_lines: true
 			id: "0C568583CC58DAA6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "2399C0934F7695BB"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			subtitle: "重要"
@@ -1172,11 +1279,19 @@
 			hide_dependent_lines: true
 			id: "0364B88DD91B2181"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "39091015A192C07D"
-				item: "minecraft:bucket"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "39091015A192C07D"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "720B185C05E5C6D5"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1192,6 +1307,12 @@
 			hide_dependent_lines: true
 			id: "3DC00915CB991311"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "276A04E208C0702F"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "0991345053AF8DA0"

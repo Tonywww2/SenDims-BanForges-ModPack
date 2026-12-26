@@ -8,6 +8,7 @@
 	id: "1F2DBD95DF48A8E6"
 	images: [
 		{
+			alpha: 233
 			height: 48.9167d
 			image: "sdbf:textures/gui/quest/undergarden/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -454,6 +455,12 @@
 					item: "nuclearcraft:geiger_counter"
 					type: "item"
 				}
+				{
+					count: 3
+					id: "6F246B8CAFA8EBC8"
+					item: "confluence:greater_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_gate"
 			size: 2.0d
@@ -472,6 +479,12 @@
 			hide_dependent_lines: true
 			id: "4384A4237A88E317"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "38CAC5B60923AE36"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "4CE9DBEAE4482AD0"
@@ -486,6 +499,12 @@
 			hide_dependent_lines: true
 			id: "2DFEC40399DF07EC"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "6636C44ACB01B18A"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "5C7DB4BD2247C237"
@@ -501,6 +520,12 @@
 			hide_dependent_lines: true
 			id: "26FBCD46CCE1BABC"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "76684C5C91B92279"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -528,6 +553,12 @@
 			icon_scale: 0.7d
 			id: "0565456A2B5996BE"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "4D62EED172B4E1E6"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -544,6 +575,12 @@
 			hide_dependent_lines: true
 			id: "6974BDB798A698A6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "77094D819933BE67"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -560,6 +597,12 @@
 			icon: "nuclearcraft:wasteland_earth"
 			id: "368D4A353C73D192"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "754B93A5BD5EC780"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
@@ -592,6 +635,12 @@
 			hide_dependent_lines: true
 			id: "4FDDFCD61DCA1D6D"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "6B2914770AC434D7"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -607,6 +656,12 @@
 			hide_dependent_lines: true
 			id: "77521D83617F9CBA"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "4CEFA9711E1CE156"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "5BB2F030C78BE7D9"
@@ -779,6 +834,12 @@
 			hide_dependent_lines: true
 			id: "3434AD43BC82144D"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "3069B98E7B3AEEBF"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -794,6 +855,12 @@
 			hide_dependent_lines: true
 			id: "3C9875B4348ADAAA"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "185EADFAEDCE1F46"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "49F715D0AC9F2591"
@@ -809,6 +876,12 @@
 			icon_scale: 0.7d
 			id: "7CF8D7EE360EE8FD"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "574DF79EECBA154F"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -840,6 +913,12 @@
 			icon: "slashblade:proudsoul_tiny"
 			id: "3CEF98F6DE8C6375"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "250C19EF456CDD7A"
+				item: "confluence:greater_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{

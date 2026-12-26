@@ -15,7 +15,7 @@
   ],
   "name": "last_smith:bamboo_hermit",
   "properties": {
-    "attack_base": 6.0,
+    "attack_base": 8.0,
     "max_damage": 75,
     "slash_art": "slashblade:void_slash",
     "sword_type": [

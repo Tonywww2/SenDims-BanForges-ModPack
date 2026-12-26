@@ -2,7 +2,6 @@ let toRemoveID = new Set([
     "deeprealm_4th:base_container",
     "easy_villagers:farmer",
     "easy_villagers:iron_farm",
-    "minecraft:enchanting_table",
     "apotheosis:library",
     "apotheosis:enchanting/ender_library",
     "dustandash:crafting/sharpen_flint",
@@ -106,6 +105,8 @@ let toRemoveID = new Set([
     "pseudoedge_break_dawn:magicblade",
     "pseudoedge_break_dawn:xblades",
     "enderio:void_chassis",
+    "enderio:enchanting/repellent",
+    "enderio:enchanting/withering",
 
     "pseudoedge_break_dawn:pseudosword",
     "pseudoedge_break_dawn:blackpixie",

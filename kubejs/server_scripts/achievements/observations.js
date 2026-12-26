@@ -148,6 +148,8 @@ NativeEvents.onEvent($AchievementModEvent, event => {
     let player = event.server.playerList.getPlayer(event.playerId);
     if (signal === 'queen_prize') {
         if (achievementRealPlayer(player)) achievementInitialize(player).putBoolean('queenPrize', true);
+    } else if (signal === 'anchor_unlocked') {
+        achievementRecord(player, 'signal', signal);
     } else if (achievementMachineSignals.includes(signal)) {
         if (achievementRealPlayer(player)) {
             achievementRecord(player, 'signal', signal);

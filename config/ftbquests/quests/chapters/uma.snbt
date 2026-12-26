@@ -7,6 +7,7 @@
 	icon: "umapyoi:jewel"
 	id: "23B7B6107ABF3A54"
 	images: [{
+		alpha: 233
 		height: 40.1667d
 		image: "sdbf:textures/gui/quest/uma/map.png"
 		quest_enhance_exclude_from_box_selection: true
@@ -638,7 +639,11 @@
 		}
 		{
 			dependencies: ["2C21F5DDCC8B3890"]
-			description: ["如果你能寻找一些村民，将他们培养成训练员的话，或许可以更轻松的发展......"]
+			description: [
+				"如果你能寻找一些村民，将他们培养成训练员的话，或许可以更轻松的发展......"
+				""
+				"{\"text\":\"前往任务 · 村民能换什么\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5C7E20B9146DA38F\"}}"
+			]
 			icon: "minecraft:map"
 			id: "78FB3FF91E3368AA"
 			quest_enhance_disable_scroll_paging: false

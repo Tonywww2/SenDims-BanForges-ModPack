@@ -25,7 +25,7 @@
   ],
   "name": "slashblade_addon:nihilex",
   "properties": {
-    "attack_base": 10.0,
+    "attack_base": 14.0,
     "max_damage": 60,
     "slash_art": "slashblade:wave_edge",
     "sword_type": [

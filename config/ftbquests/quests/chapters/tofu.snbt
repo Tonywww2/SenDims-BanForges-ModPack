@@ -8,6 +8,7 @@
 	id: "5EBAE200287C397B"
 	images: [
 		{
+			alpha: 233
 			height: 27.5d
 			image: "sdbf:textures/gui/quest/tofu/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -83,7 +84,7 @@
 			y: 4.7571d
 		}
 	]
-	order_index: 1
+	order_index: 2
 	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [
@@ -169,15 +170,16 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"使用&6烤豆腐块&r建造3x3平台，在中心放置&6苔藓块&r。"
-				"使用&6豆腐魔杖&r右键&6苔藓块&r激活传送。"
+				"{sdbf.quest.tofu.line1}"
+				"{sdbf.quest.tofu.line2}"
 				""
+				"{sdbf.quest.shared.before_tofu}"
 				""
-				"注意：烤豆腐块可以使用特殊的配方合成。"
+				"{sdbf.quest.tofu.line4}"
 				""
 				"{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"
 				""
-				"{\"text\":\"思索指南 · 搭建传送门仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
+				"{\"translate\":\"sdbf.quest.tofu.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder tofucraft:tofustick\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "tofucraft:blocktofuishi"
@@ -196,10 +198,16 @@
 					item: "kubejs:garden_lighter"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "4B95615F85F417C1"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_gate"
 			size: 2.0d
-			subtitle: "第一个世界"
+			subtitle: "{sdbf.quest.tofu.subtitle}"
 			tasks: [
 				{
 					dimension: "tofucraft:tofu_world"
@@ -230,7 +238,7 @@
 					type: "item"
 				}
 			]
-			title: "豆腐世界"
+			title: "{sdbf.quest.tofu.title}"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -248,11 +256,19 @@
 			hide_dependent_lines: true
 			id: "765A0F0A66F45570"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "02E5C9B69BDBE013"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "02E5C9B69BDBE013"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "6A7F2DC3DFEB29DA"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -278,12 +294,20 @@
 			icon: "tofucraft:blocktofuishi"
 			id: "64402F8CC5046FCE"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 16
-				id: "74D3E5A3D2641BB9"
-				item: "minecraft:cobblestone"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 16
+					id: "74D3E5A3D2641BB9"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3314F6A560E7A8EE"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -352,11 +376,19 @@
 			hide_dependent_lines: true
 			id: "3376AE50BC0EB9A5"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "1FF3FE646FBB83F5"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "1FF3FE646FBB83F5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "6ED28C5142271D81"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -642,12 +674,20 @@
 			icon: "tofucraft:rollingpin"
 			id: "6650904899D41ACD"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "34566B80D39C4426"
-				item: "tofucraft:tofugem"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "34566B80D39C4426"
+					item: "tofucraft:tofugem"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "54C5D014AFF6B0A8"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [
@@ -677,11 +717,19 @@
 			hide_dependent_lines: true
 			id: "5439AA19094755F7"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "24BAF60BACA82D3A"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "24BAF60BACA82D3A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "3A3FAB0837010293"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [

@@ -13,9 +13,9 @@
     "name": "sjap_adder:break_moon",
     "properties":
     {
-        "attack_base": 3.0,
+        "attack_base": 5.5,
         "max_damage": 100,
-        "slash_art": "slashblade:wave_edge",
+        "slash_art": "slashblade_sendims:sculk_echo",
         "sword_type":
         [
             "bewitched"

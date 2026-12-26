@@ -2,6 +2,10 @@
   "structures": [
     {
       "structure": "sdbf:relics/reactor",
+      "weight": 2
+    },
+    {
+      "structure": "sdbf:mega/ring",
       "weight": 1
     }
   ],

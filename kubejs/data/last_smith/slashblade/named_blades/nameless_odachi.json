@@ -2,7 +2,7 @@
   "creativeGroup": "last_smith:slashblade",
   "name": "last_smith:nameless_odachi",
   "properties": {
-    "attack_base": 5.0,
+    "attack_base": 15.0,
     "max_damage": 70
   },
   "render": {

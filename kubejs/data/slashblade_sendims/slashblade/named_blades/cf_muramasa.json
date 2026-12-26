@@ -7,7 +7,7 @@
     ],
     "name": "slashblade_sendims:cf_muramasa",
     "properties": {
-        "attack_base": 6.5,
+        "attack_base": 7.0,
         "max_damage": 100,
         "slash_art": "slashblade:swallow_return",
         "special_effects": [

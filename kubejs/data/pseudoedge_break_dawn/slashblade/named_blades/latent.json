@@ -14,7 +14,7 @@
     "name": "pseudoedge_break_dawn:latent",
     "properties":
     {
-        "attack_base": 9.0,
+        "attack_base": 14.0,
         "max_damage": 85,
         "sword_type":
         [

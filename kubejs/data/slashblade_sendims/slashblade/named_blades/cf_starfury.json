@@ -1,9 +1,9 @@
 {
     "name": "slashblade_sendims:cf_starfury",
     "properties": {
-        "attack_base": 3.0,
+        "attack_base": 4.0,
         "max_damage": 70,
-        "slash_art": "slashblade:drive_vertical",
+        "slash_art": "slashblade:ground_pound",
         "special_effects": [
             "slashblade_sendims:cf_starfall"
         ],

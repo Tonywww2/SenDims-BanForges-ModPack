@@ -2,6 +2,10 @@
   "structures": [
     {
       "structure": "sdbf:relics/fallout",
+      "weight": 4
+    },
+    {
+      "structure": "sdbf:mega/rain",
       "weight": 1
     }
   ],

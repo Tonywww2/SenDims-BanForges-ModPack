@@ -10,7 +10,7 @@
     "name": "slashblade_addon:wanderer_hf",
     "properties":
     {
-        "attack_base": 6.0,
+        "attack_base": 9.5,
         "max_damage": 70,
         "slash_art": "slashblade_addon:rapid_blistering_swords",
         "sword_type":

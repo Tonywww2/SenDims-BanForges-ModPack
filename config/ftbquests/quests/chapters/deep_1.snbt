@@ -8,6 +8,7 @@
 	id: "3D1F39AAD8A724BA"
 	images: [
 		{
+			alpha: 233
 			height: 41.0833d
 			image: "sdbf:textures/gui/quest/deep_1/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -496,14 +497,14 @@
 			linked_quest: "6130B752208314B7"
 			shape: "sdbf_side"
 			x: -7.0d
-			y: 8.1d
+			y: 5.1d
 		}
 		{
 			id: "05407B7FA2D2C562"
 			linked_quest: "71FCA5FAB43DD617"
 			shape: "sdbf_side"
 			x: -5.5d
-			y: 8.1d
+			y: 5.1d
 		}
 		{
 			id: "596A8AC4B21A5688"
@@ -628,12 +629,20 @@
 			hide_dependent_lines: true
 			id: "6AE2EFEC0F3BE4BE"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "6D8F9FA127D484A8"
-				item: "minecraft:diamond"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "6D8F9FA127D484A8"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2E3FD308175260EF"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -734,7 +743,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 5.1d
+			y: 2.1d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -748,7 +757,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: 3.6d
+			y: 0.6d
 		}
 		{
 			dependencies: ["0402AC2E4A8127A4"]
@@ -771,7 +780,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 3.6d
+			y: 0.6d
 		}
 		{
 			dependencies: ["21AAA0495A97DD6A"]
@@ -793,7 +802,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 5.1d
+			y: 2.1d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -802,6 +811,12 @@
 			icon_scale: 0.7d
 			id: "6005126CA254EC52"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7D1051FAFFD2C0BC"
+				item: "confluence:lesser_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -824,7 +839,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 6.6d
+			y: 3.6d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -844,13 +859,13 @@
 					id: "slashblade_sendims:structure_quill"
 					tag: {
 						skipKnown: 1b
-						targetStructure: "cavernous:stone_village"
+						targetStructure: "cavernous:lush_village"
 					}
 				}
 				type: "item"
 			}]
-			x: -7.0d
-			y: -2.2d
+			x: 1.8d
+			y: 2.1d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -870,13 +885,13 @@
 					id: "slashblade_sendims:structure_quill"
 					tag: {
 						skipKnown: 1b
-						targetStructure: "cavernous:lush_village"
+						targetStructure: "cavernous:stone_village"
 					}
 				}
 				type: "item"
 			}]
-			x: -7.0d
-			y: -3.7d
+			x: 4.65d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -902,7 +917,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: 6.6d
+			y: 3.6d
 		}
 		{
 			dependencies: ["1DE54DDD04540738"]
@@ -935,15 +950,16 @@
 		{
 			dependencies: ["52726CE2A2740BF7"]
 			description: [
-				"使用&6裂纹砖块&r建造3x3平台，在中心放置&6红砖块&r"
-				"使用&6深渊证章&r右键&6红砖块&r激活传送"
+				"{sdbf.quest.deep_1.line1}"
+				"{sdbf.quest.deep_1.line2}"
 				""
-				"深境一层的不同地层分布着不同矿物。准备远征时，可用&b结构羽毛笔&r定位目标建筑。"
+				"{sdbf.quest.deep_1.line3}"
 				""
-				"{\"text\":\"思索指南 · 前往深境一层\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder biomemakeover:cracked_bricks\"}}"
-				"{\"text\":\"实操指南 · 深境一层的分层探索\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_survey\"}}"
-				"{\"text\":\"实操指南 · 使用结构羽毛笔\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:structure_quill\"}}"
-				"{\"text\":\"思索指南 · 地图传送仪式\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:map_teleport_powder\"}}"
+				"{\"translate\":\"sdbf.quest.deep_1.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder biomemakeover:cracked_bricks\"}}"
+				"{\"translate\":\"sdbf.quest.deep_1.link2\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_survey\"}}"
+				"{\"translate\":\"sdbf.quest.deep_1.link3\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:structure_quill\"}}"
+				"{\"translate\":\"sdbf.quest.deep_1.link4\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder kubejs:map_teleport_powder\"}}"
+				"{\"translate\":\"sdbf.quest.deep_1.link5\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6E4D6662243ED7F6\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "minecraft:deepslate"
@@ -979,10 +995,16 @@
 					item: "minecraft:map"
 					type: "item"
 				}
+				{
+					count: 4
+					id: "21629A032AFDE68B"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_gate"
 			size: 2.0d
-			subtitle: "第二个世界"
+			subtitle: "{sdbf.quest.deep_1.subtitle}"
 			tasks: [
 				{
 					dimension: "sdbf:deep_realm_level_1"
@@ -1002,7 +1024,7 @@
 					type: "item"
 				}
 			]
-			title: "深境一层"
+			title: "{sdbf.quest.deep_1.title}"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -1012,6 +1034,12 @@
 			hide_dependent_lines: true
 			id: "4A7A22C5F8893EB8"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "69713BBB5BA96791"
+				item: "confluence:lesser_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1076,12 +1104,20 @@
 			icon_scale: 0.7d
 			id: "5CCEAB83DF5ACE81"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2B49BF624FB4A8EE"
-				table_id: 7214542327696130213L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2B49BF624FB4A8EE"
+					table_id: 7214542327696130213L
+					type: "loot"
+				}
+				{
+					count: 4
+					id: "409C63E1F2EF4F1B"
+					item: "confluence:lesser_healing_potion"
+					type: "item"
+				}
+			]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -1104,6 +1140,12 @@
 			hide_dependent_lines: true
 			id: "7267904F019CEFD6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "39250A2610091764"
+				item: "confluence:lesser_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1135,7 +1177,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 0.8d
+			y: -2.2d
 		}
 		{
 			dependencies: [
@@ -1161,7 +1203,7 @@
 			}]
 			title: "瘟疫疯人院"
 			x: -5.5d
-			y: 0.8d
+			y: -2.2d
 		}
 		{
 			dependencies: [
@@ -1178,7 +1220,8 @@
 				item: "easy_villagers:villager"
 				type: "item"
 			}]
-			shape: "sdbf_site"
+			shape: "sdbf_site2"
+			size: 1.5d
 			subtitle: "重要"
 			tasks: [{
 				id: "384686EA62407ED2"
@@ -1186,8 +1229,8 @@
 				type: "structure"
 			}]
 			title: "泥砖村庄"
-			x: -5.5d
-			y: -2.2d
+			x: 3.15d
+			y: 2.1d
 		}
 		{
 			dependencies: [
@@ -1204,7 +1247,8 @@
 				item: "easy_villagers:villager"
 				type: "item"
 			}]
-			shape: "sdbf_site"
+			shape: "sdbf_site2"
+			size: 1.5d
 			subtitle: "重要"
 			tasks: [{
 				id: "736F0EADAA2A1694"
@@ -1212,8 +1256,8 @@
 				type: "structure"
 			}]
 			title: "石头村庄"
-			x: -5.5d
-			y: -3.7d
+			x: 6.0d
+			y: 2.1d
 		}
 		{
 			dependencies: ["69856593B46ECD9E"]
@@ -1235,7 +1279,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 0.8d
+			y: -2.2d
 		}
 		{
 			dependencies: [
@@ -1252,7 +1296,7 @@
 			}]
 			title: "古代实验室"
 			x: -5.5d
-			y: -0.7d
+			y: -3.7d
 		}
 		{
 			dependencies: ["09282B67B7D8CF17"]
@@ -1298,7 +1342,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 3.6d
+			y: 0.6d
 		}
 		{
 			dependencies: ["1DE54DDD04540738"]
@@ -1319,7 +1363,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: -0.7d
+			y: -3.7d
 		}
 		{
 			dependencies: ["0402AC2E4A8127A4"]
@@ -1341,7 +1385,7 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: 5.1d
+			y: 2.1d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1376,7 +1420,7 @@
 			}]
 			title: "Tetra材料/可获得的实用物品"
 			x: -7.0d
-			y: 10.9d
+			y: 7.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1389,7 +1433,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 10.9d
+			y: 7.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1402,7 +1446,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 10.9d
+			y: 7.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1415,7 +1459,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 10.9d
+			y: 7.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1428,7 +1472,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 11.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1441,7 +1485,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 11.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1454,7 +1498,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 11.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1467,7 +1511,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 11.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1480,7 +1524,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 12.9d
+			y: 9.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1493,7 +1537,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 12.9d
+			y: 9.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1506,7 +1550,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 12.9d
+			y: 9.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1519,7 +1563,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 12.9d
+			y: 9.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1532,7 +1576,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 13.9d
+			y: 10.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1545,7 +1589,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 18.7d
+			y: 15.7d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1558,7 +1602,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 18.7d
+			y: 15.7d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1571,7 +1615,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 18.7d
+			y: 15.7d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1584,7 +1628,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 18.7d
+			y: 15.7d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1597,7 +1641,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 19.7d
+			y: 16.7d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1754,6 +1798,12 @@
 			hide_dependent_lines: true
 			id: "5C6643AD302B9CFB"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3E2BC6D3EE95E97B"
+				item: "confluence:lesser_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1787,6 +1837,12 @@
 			hide_dependent_lines: true
 			id: "0FBB7596ACF679E6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "378AE2E409BD283C"
+				item: "confluence:lesser_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1809,7 +1865,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 13.9d
+			y: 10.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1822,7 +1878,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 13.9d
+			y: 10.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1835,7 +1891,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 13.9d
+			y: 10.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1848,7 +1904,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 14.9d
+			y: 11.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1862,7 +1918,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 14.9d
+			y: 11.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1876,7 +1932,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 14.9d
+			y: 11.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1889,7 +1945,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 14.9d
+			y: 11.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1902,7 +1958,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: 15.9d
+			y: 12.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1915,7 +1971,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 15.9d
+			y: 12.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1929,7 +1985,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 15.9d
+			y: 12.9d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -1943,7 +1999,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: 15.9d
+			y: 12.9d
 		}
 		{
 			dependencies: [
@@ -2019,7 +2075,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 19.7d
+			y: 16.7d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
@@ -2033,7 +2089,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: 19.7d
+			y: 16.7d
 		}
 	]
 	title: "[II] &e深境：深邃洞穴"

@@ -7,7 +7,7 @@
     ],
     "name": "slashblade_sendims:cf_blade_of_grass",
     "properties": {
-        "attack_base": 4.5,
+        "attack_base": 6.0,
         "max_damage": 80,
         "slash_art": "slashblade:wave_edge",
         "special_effects": [

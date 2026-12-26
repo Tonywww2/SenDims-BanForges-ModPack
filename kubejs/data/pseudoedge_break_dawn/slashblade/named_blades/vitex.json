@@ -14,7 +14,7 @@
     "name": "pseudoedge_break_dawn:vitex",
     "properties":
     {
-        "attack_base": 9.5,
+        "attack_base": 10.5,
         "max_damage": 110,
         "slash_art": "pseudoedge_break_dawn:thrust_slash_ex",
         "special_effects":

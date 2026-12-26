@@ -2,24 +2,24 @@
     "bar_settings": {
         "color_provider": {
             "normal": {
-                "0.25": "#ffff0000",
-                "0.5": "#ffffff00",
-                "0.75": "#ff00ff00"
+                "0.25": "#ffff495a",
+                "0.5": "#ffffb84c",
+                "0.75": "#ff39e3a3"
             },
             "poison": {
-                "0.25": "#ff00ff00",
-                "0.5": "#ff55ff55",
-                "0.75": "#ff00ff00"
+                "0.25": "#ff8abd27",
+                "0.5": "#ffa7d93b",
+                "0.75": "#ffc4ec45"
             },
             "wither": {
-                "0.25": "#ff555555",
-                "0.5": "#ffaaaaaa",
-                "0.75": "#ff555555"
+                "0.25": "#ff846988",
+                "0.5": "#ff9a89b1",
+                "0.75": "#ffada5c8"
             },
             "frozen": {
-                "0.25": "#ff7fafff",
-                "0.5": "#ff7fafff",
-                "0.75": "#ff7fafff"
+                "0.25": "#ff56a8ff",
+                "0.5": "#ff74d0ff",
+                "0.75": "#ff99f1ff"
             },
             "type": "transitioning_effect"
         },

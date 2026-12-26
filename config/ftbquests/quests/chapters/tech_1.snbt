@@ -8,6 +8,7 @@
 	id: "524CE9039C21DC97"
 	images: [
 		{
+			alpha: 220
 			height: 43.1667d
 			image: "sdbf:textures/gui/quest/tech_1/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -642,6 +643,182 @@
 			width: 15.6667d
 			x: 120.3286d
 			y: 0.0071d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.65d
+			x: 22.2d
+			y: 2.62d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_1"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.43d
+			x: 22.2d
+			y: 2.62d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.65d
+			x: 36.2d
+			y: 2.62d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_2"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.43d
+			x: 36.2d
+			y: 2.62d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.65d
+			x: 50.2d
+			y: 2.62d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_3"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.43d
+			x: 50.2d
+			y: 2.62d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.65d
+			x: 77.6d
+			y: 2.62d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_4"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.43d
+			x: 77.6d
+			y: 2.62d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.65d
+			x: 96.4d
+			y: 2.62d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_5"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.43d
+			x: 96.4d
+			y: 2.62d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.65d
+			x: 113.6d
+			y: 2.62d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_6"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.43d
+			x: 113.6d
+			y: 2.62d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.65d
+			x: 127.0d
+			y: 2.62d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.omni_route"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.43d
+			x: 127.0d
+			y: 2.62d
+		}
+		{
+			height: 1.19d
+			image: "#182E48"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.65d
+			x: 147.0d
+			y: 2.62d
+		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.omni_alloy"
+			color: 12971775
+			height: 0.91d
+			image: "none"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.43d
+			x: 147.0d
+			y: 2.62d
 		}
 	]
 	order_index: 0
@@ -3646,7 +3823,7 @@
 			id: "6AAA96CEB00F318B"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_side"
-			subtitle: "TBD"
+			subtitle: "{sdbf.quest.pearl.subtitle}"
 			tasks: [{
 				id: "22B17DFC8B56F97B"
 				item: "apotheosis:mythic_material"
@@ -4656,5 +4833,5 @@
 			y: 12.2d
 		}
 	]
-	title: "工业"
+	title: "{sdbf.quest.chapter.tech_1}"
 }

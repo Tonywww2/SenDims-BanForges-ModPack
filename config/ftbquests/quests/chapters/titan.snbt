@@ -8,6 +8,7 @@
 	id: "6B2AC40697D09CB6"
 	images: [
 		{
+			alpha: 220
 			height: 34.1667d
 			image: "sdbf:textures/gui/quest/titan/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -285,6 +286,12 @@
 			icon: "titan_moon:hardened_tholin"
 			id: "37CF7606A44B5357"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "44AB66466D984183"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
@@ -306,6 +313,12 @@
 			hide_dependent_lines: true
 			id: "2E3E9722D50C0D8A"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "319F19B1B7668AB0"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -361,6 +374,12 @@
 			hide_dependent_lines: true
 			id: "432FF7D115B1787E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "60FD8FB02743DE88"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "29E6938652A58038"
@@ -375,6 +394,12 @@
 			hide_dependent_lines: true
 			id: "75BB07E2D32F2939"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "32F273D6AB0F2F31"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "3622533F5C6A4F4E"
@@ -392,6 +417,12 @@
 			hide_dependent_lines: true
 			id: "3D45E2C3DAA7A648"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "2A550467EE74A35A"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -421,6 +452,12 @@
 			hide_dependent_lines: true
 			id: "1142DC117247491F"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "75ECCB814B7909D5"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "5DADFE7F45BC5A7A"
@@ -435,6 +472,12 @@
 			hide_dependent_lines: true
 			id: "7E7BDC4E3FD52FA8"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "38A613AF8E7150DA"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "6A1AA6F6FEBAA1AD"
@@ -462,6 +505,12 @@
 			dependencies: ["37CF7606A44B5357"]
 			id: "35479BCCEC295035"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "6FC6DB4EF2F4EA0C"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "5B556236E7EEA52F"
@@ -476,6 +525,12 @@
 			hide_dependent_lines: true
 			id: "35132F226D6A0319"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "24D0F768008C6E98"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "494F0575F419BD7D"
@@ -489,6 +544,12 @@
 			dependencies: ["37CF7606A44B5357"]
 			id: "51BC3907F94C87A4"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7F114F59F641D289"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "7F6CB822CA4A2371"
@@ -530,6 +591,12 @@
 			hide_dependent_lines: true
 			id: "20F0BBAF02E39404"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "2564EACCEF8CCB21"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "085EE0B155EB30FC"
@@ -548,6 +615,12 @@
 			hide_dependent_lines: true
 			id: "18ABBED37461A4A9"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "22DBAA00F30E543C"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -566,6 +639,12 @@
 			]
 			id: "177CA816D366B146"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5612CB3E39113D5A"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -665,6 +744,12 @@
 			hide_dependent_lines: true
 			id: "1CC74F23C61A5E0C"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "75F18108FA3D1EB7"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_req"
 			tasks: [{
 				id: "5E40D246967CAB25"
@@ -689,6 +774,12 @@
 			hide_dependent_lines: true
 			id: "532BD2C2B2815AC0"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "44275BC99CE26BBF"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -733,6 +824,12 @@
 			icon_scale: 0.7d
 			id: "5FDFB60B3DDCA8B7"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "2D9E800F4B8D77E7"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -746,10 +843,22 @@
 		{
 			dependencies: ["5FDFB60B3DDCA8B7"]
 			dependency_requirement: "one_completed"
-			description: ["前往末地，坠入虚空。"]
+			description: [
+				"{sdbf.quest.shared.void_warning}"
+				"{sdbf.quest.shared.void_source}"
+				"{sdbf.quest.shared.void_entry}"
+				""
+				"{\"translate\":\"sdbf.quest.star_slurry.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4239AD35803375DB\"}}"
+			]
 			hide_dependent_lines: true
 			id: "7441006B1C06F60E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "22CA7B428C4B58E8"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{

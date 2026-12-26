@@ -8,6 +8,7 @@
 	id: "22702047F4B6E264"
 	images: [
 		{
+			alpha: 233
 			height: 39.0d
 			image: "sdbf:textures/gui/quest/the_bumblezone/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -293,29 +294,35 @@
 		{
 			dependencies: ["0351BC9DA1C5B4F7"]
 			description: [
-				"使用活塞/末影珍珠等方式，将自身卡入任意的蜂巢。"
+				"{sdbf.quest.bumblezone.line1}"
 				""
-				"&c警告：虽然黄蜂领域大多区域的战斗频率不如其他维度，但是依旧建议将自身的数值提升到一定水平后再前往。"
+				"{sdbf.quest.bumblezone.line2}"
 				""
-				"&c警告：黄蜂领域的永恒圣所的战斗强度较高。"
+				"{sdbf.quest.bumblezone.line3}"
 				""
-				"{\"text\":\"思索指南 · 从蜂巢进入黄蜂领域\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade_sendims:the_nectar_quest\"}}"
-				"{\"text\":\"实操指南 · 进入黄蜂领域\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:enter_bumble\"}}"
+				"{\"translate\":\"sdbf.quest.bumblezone.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade_sendims:the_nectar_quest\"}}"
+				"{\"translate\":\"sdbf.quest.bumblezone.link2\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:enter_bumble\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "the_bumblezone:beehive_beeswax"
 			id: "220AEBF0A8A46F7C"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "65BFDC5F58CBAD8B"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
 				dimension: "the_bumblezone:the_bumblezone"
 				icon: "minecraft:bee_nest"
 				id: "670A7B9BE6DBB1FA"
-				title: "黄蜂领域"
+				title: "{sdbf.quest.bumblezone.title}"
 				type: "dimension"
 			}]
-			title: "黄蜂领域"
+			title: "{sdbf.quest.bumblezone.title}"
 			x: 5.8d
 			y: 0.0d
 		}
@@ -390,6 +397,12 @@
 			hide_dependent_lines: true
 			id: "05F34C96BF68DD64"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "715BB2EE5BBB8E1C"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -412,6 +425,12 @@
 			icon_scale: 0.7d
 			id: "1425849749F89FA6"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "6EC65D8DAC3FCEC2"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -768,6 +787,12 @@
 			hide_dependent_lines: true
 			id: "0351BC9DA1C5B4F7"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "77C0D91376DB6ABC"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -855,6 +880,12 @@
 			hide_dependent_lines: true
 			id: "19B4A795254F023B"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "3F30A97BD3EFC32E"
+				item: "confluence:super_healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{

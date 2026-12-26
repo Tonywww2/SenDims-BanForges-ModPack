@@ -6,7 +6,11 @@
     },
     {
       "structure": "sdbf:relics/culture",
-      "weight": 7
+      "weight": 6
+    },
+    {
+      "structure": "sdbf:mega/well",
+      "weight": 1
     },
     {
       "structure": "sdbf:relics/deep",

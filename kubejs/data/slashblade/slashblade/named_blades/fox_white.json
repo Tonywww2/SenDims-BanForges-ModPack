@@ -25,7 +25,8 @@
     "name": "slashblade:fox_white",
     "properties":
     {
-        "attack_base": 5.0,
+        "attack_base": 9.5,
+        "slash_art": "slashblade_sendims:fox_fire",
         "max_damage": 70,
         "special_effects":
         [

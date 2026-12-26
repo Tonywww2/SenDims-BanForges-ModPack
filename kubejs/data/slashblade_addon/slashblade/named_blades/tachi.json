@@ -1,7 +1,7 @@
 {
   "name": "slashblade_addon:tachi",
   "properties": {
-    "attack_base": 3.0,
+    "attack_base": 5.0,
     "max_damage": 457,
     "sword_type": [
       "none"

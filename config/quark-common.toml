@@ -1672,7 +1672,7 @@
 	#is added to 'Items to Change', then a predicate named 'quark_has_enchant_minecraft_silk_touch' will be available
 	#to the netherite_pickaxe.json item model, whose value will be the enchantment level.
 	"Enchantment Predicates" = false
-	"Enchantments Begone" = false
+	"Enchantments Begone" = true
 	"Game Nerfs" = false
 	"Narrator Readout" = false
 	"Overlay Shader" = false
@@ -1716,7 +1716,7 @@
 		"Enchantments To Register" = []
 
 	[experimental.enchantments_begone]
-		"Enchantments To Begone" = []
+		"Enchantments To Begone" = ["midnight:bog_strider", "confluence:vigorous", "confluence:void_strike", "confluence:flanking_strike", "confluence:stun", "confluence:death_bargain", "enderio:repellent", "enderio:withering", "confluence:critical_strike", "confluence:arcane_protection", "confluence:mana_regeneration", "confluence:mana_mending", "confluence:surprise_gift", "confluence:summoner_pact", "confluence:beast_lord", "confluence:beast_inspire", "confluence:soul_conduit", "confluence:soul_bind", "confluence:soul_haste", "confluence:soul_resonance", "confluence:soul_siphon", "confluence:artifact_cooldown", "confluence:speed_synergy", "apotheosis:endless_quiver", "confluence:burst_bowstring", "confluence:multi_charge", "confluence:rapid_charge", "confluence:super_charge", "apotheosis:crescendo", "species:capacity", "species:sparing", "species:quick_crank", "species:scattershot", "the_bumblezone:neurotoxins", "apotheosis:reflective", "apotheosis:shield_bash", "undergarden:ricochet", "undergarden:longevity", "undergarden:self_sling", "darkerdepths:swift_strike", "darkerdepths:quick_dash", "midnight:recall", "twilightforest:destruction", "tofucraft:drain", "confluence:efficient_magic", "confluence:celestial_absorption", "confluence:soothed_mana", "confluence:spell_desperation", "confluence:mystic_surge", "confluence:whip_sweep", "confluence:multi_boomerang", "confluence:flail_wind_burst", "confluence:flail_turbine", "the_bumblezone:hive_lifeline", "tofucraft:effect_protection"]
 
 	[experimental.game_nerfs]
 		#Makes Mending act like the Unmending mod

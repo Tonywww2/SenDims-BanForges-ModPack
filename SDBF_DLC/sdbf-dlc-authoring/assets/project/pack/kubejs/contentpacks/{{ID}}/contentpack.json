@@ -1,0 +1,9 @@
+{
+  "id": "{{ID}}",
+  "name": "{{NAME_ZH}}",
+  "version": "{{VERSION}}",
+  "authors": {{AUTHORS_LIST}},
+  "dependencies": [
+    { "type": "required", "source": "pack", "id": "kubejs", "ordering": "after" }
+  ]
+}

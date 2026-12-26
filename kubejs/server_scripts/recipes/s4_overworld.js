@@ -130,6 +130,25 @@ ServerEvents.recipes(event => {
     }, "slashblade_sendims:mizushi")
         .id("sdbf:mizushi_s4")
 
+    // 六眼刀「无下限」：苍、赫分居两侧，天云「无念」为刀心。与御厨子同阶。
+    let limitlessBlade = (name) => SlashBladeIngredient.of(
+        SlashBladeRequestDefinition.newInstance().name(name).refineCount(100).build()
+    )
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "CGC",
+        "WNF",
+        "ABA"
+    ], {
+        "C": "slashblade:proudsoul_crystal",
+        "G": "kubejs:galatic_cycle_component",
+        "W": limitlessBlade("slashblade_addon:kamuy_water"),
+        "N": limitlessBlade("last_smith:amagumo_munin"),
+        "F": limitlessBlade("slashblade_addon:kamuy_fire"),
+        "A": "kubejs:basepoint_alloy",
+        "B": "kubejs:celestial_filling_alloy_ingot"
+    }, "slashblade_sendims:limitless")
+        .id("sdbf:limitless_s4")
+
     // 无名系列：雷霆 → 天罚（主世界）
     event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
         "MQS",

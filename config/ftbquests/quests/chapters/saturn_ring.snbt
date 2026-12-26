@@ -8,6 +8,7 @@
 	id: "390334BC229FB9D8"
 	images: [
 		{
+			alpha: 220
 			height: 33.9167d
 			image: "sdbf:textures/gui/quest/saturn_ring/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -828,6 +829,44 @@
 				type: "item"
 			}]
 			x: 12.2d
+			y: 18.4d
+		}
+		{
+			dependencies: [
+				"4E419C4E4744B2C8"
+				"39FFBF8B4A64A561"
+				"2A648235D6DA1509"
+				"07A9736A3BDF80B1"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"{sdbf.quest.limitless.forge}"
+				""
+				"{sdbf.quest.limitless.route}"
+				"{\"translate\":\"item.slashblade_addon.kamuy_water\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"4E419C4E4744B2C8\"}}"
+				"{\"translate\":\"item.last_smith.amagumo_munin\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"39FFBF8B4A64A561\"}}"
+				"{\"translate\":\"item.slashblade_addon.kamuy_fire\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2A648235D6DA1509\"}}"
+				"{\"translate\":\"sdbf.quest.limitless.ingot\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"07A9736A3BDF80B1\"}}"
+			]
+			hide_dependent_lines: true
+			id: "536AFA9C9BFD810E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_blade"
+			tasks: [{
+				id: "1C4620DDC95A78B1"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						display: {
+							Name: "{\"translate\":\"item.slashblade_sendims.limitless\"}"
+						}
+						"ftbfiltersystem:filter": "nbt(fuzzy:{bladeState:{translationKey:\"item.slashblade_sendims.limitless\"}})"
+					}
+				}
+				type: "item"
+			}]
+			x: 15.8d
 			y: 18.4d
 		}
 		{

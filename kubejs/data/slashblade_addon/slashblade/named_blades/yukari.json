@@ -1,9 +1,9 @@
 {
   "name": "slashblade_addon:yukari",
   "properties": {
-    "attack_base": 6.0,
+    "attack_base": 7.0,
     "max_damage": 50,
-    "slash_art": "slashblade:drive_horizontal",
+    "slash_art": "slashblade_sendims:yuzuki_drive",
     "sword_type": [
       "none"
     ]

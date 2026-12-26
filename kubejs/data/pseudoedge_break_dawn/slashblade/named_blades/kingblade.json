@@ -16,7 +16,7 @@
   ],
   "name": "pseudoedge_break_dawn:kingblade",
   "properties": {
-    "attack_base": 7.0,
+    "attack_base": 11.0,
     "max_damage": 70,
     "slash_art": "pseudoedge_break_dawn:kingblade",
     "sword_type": [

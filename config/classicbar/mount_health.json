@@ -2,9 +2,9 @@
     "bar_settings": {
         "color_provider": {
             "colors": {
-                "0.25": "#ffff0000",
-                "0.5": "#ffffff00",
-                "0.75": "#ff00ff00"
+                "0.25": "#ffff4a55",
+                "0.5": "#ffff9257",
+                "0.75": "#ffffbb83"
             },
             "type": "transitioning"
         },

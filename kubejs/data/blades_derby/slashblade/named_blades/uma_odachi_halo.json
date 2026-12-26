@@ -11,7 +11,7 @@
     "name": "blades_derby:uma_odachi_halo",
     "properties":
     {
-        "attack_base": 7.0,
+        "attack_base": 8.5,
         "max_damage": 165,
         "slash_art": "slashblade:circle_slash",
         "special_effects":

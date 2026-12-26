@@ -63,6 +63,22 @@ ItemEvents.tooltip(event => {
     event.add('kubejs:difficulty_selector', Text.translatable('info.kubejs.difficulty_selector').color(Color.AQUA));
     event.add('kubejs:difficulty_locker', Text.translatable('info.kubejs.difficulty_locker').color(Color.RED));
 
+    // 混沌传送杖：[物品, 传送格数, 混沌秒数]，与模组各档参数一致；反噬比例读模组配置
+    let chaosBacklash = Math.round(Java.loadClass('com.tonywww.rodofdiscord.config.RodOfDiscordConfig').chaosDamageFraction() * 100);
+    [
+        ['chaos_rod_10', '12', '4'],
+        ['chaos_rod_25', '25', '6'],
+        ['chaos_rod_50', '50', '8'],
+        ['chaos_rod_100', '100', '15'],
+        ['chaos_rod_250', '250', '30'],
+        ['chaos_rod_500', '500', '60'],
+        ['chaos_rod_1500', '1500', '120']
+    ].forEach(rod => event.add(`rodofdiscord:${rod[0]}`, [
+        Text.translatable('info.kubejs.chaos_rod.range', rod[1]).color(Color.AQUA),
+        Text.translatable('info.kubejs.chaos_rod.safety').color(Color.AQUA),
+        Text.translatable('info.kubejs.chaos_rod.chaos', rod[2], `${chaosBacklash}`).color(Color.AQUA)
+    ]));
+
     event.add('tofucraft:blocktofugrilled', Text.translatable('info.kubejs.blocktofugrilled').color(Color.AQUA));
     event.add('ad_astra:moon_stone', Text.translatable('info.kubejs.moon_stone').color(Color.AQUA));
     event.add('ad_astra:moon_cobblestone', Text.translatable('info.kubejs.moon_cobblestone').color(Color.AQUA));

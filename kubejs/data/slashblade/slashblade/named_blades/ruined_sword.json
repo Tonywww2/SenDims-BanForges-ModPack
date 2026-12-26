@@ -13,7 +13,7 @@
     "name": "slashblade:ruined_sword",
     "properties":
     {
-        "attack_base": 13.0,
+        "attack_base": 18.0,
         "max_damage": 265,
         "slash_art": "slashblade:heavens_thirteen_slashes",
         "sword_type":

@@ -13,6 +13,7 @@
 	}
 	id: "7D57C3AFB4E77A3B"
 	images: [{
+		alpha: 233
 		height: 74.1667d
 		image: "sdbf:textures/gui/quest/slashblade/map.png"
 		quest_enhance_exclude_from_box_selection: true

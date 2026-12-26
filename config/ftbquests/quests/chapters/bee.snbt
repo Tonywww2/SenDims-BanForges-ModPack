@@ -7,6 +7,7 @@
 	icon: "minecraft:honeycomb"
 	id: "68C9AE33C87E79A6"
 	images: [{
+		alpha: 233
 		height: 42.9167d
 		image: "sdbf:textures/gui/quest/bee/map.png"
 		quest_enhance_exclude_from_box_selection: true

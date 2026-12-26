@@ -7,6 +7,7 @@
 	icon: "minecraft:barrel"
 	id: "6E8533DE5023FA36"
 	images: [{
+		alpha: 220
 		height: 68.8333d
 		image: "sdbf:textures/gui/quest/storage/map.png"
 		quest_enhance_exclude_from_box_selection: true
@@ -1304,6 +1305,8 @@
 				"福鲁伊克斯研究员会售卖许多AE相关的材料！"
 				""
 				"使用绿宝石从他这里购买一些材料在前期是不错的选择。"
+				""
+				"{\"text\":\"前往任务 · 村民能换什么\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5C7E20B9146DA38F\"}}"
 			]
 			icon: {
 				Count: 1

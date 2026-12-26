@@ -4,7 +4,7 @@
     {
         "attack_base": 7.5,
         "max_damage": 60,
-        "slash_art": "slashblade:judgement_cut",
+        "slash_art": "slashblade_sendims:faded_twofold",
         "special_effects":
         [
             "slashblade_sendims:nameless_se_faded"

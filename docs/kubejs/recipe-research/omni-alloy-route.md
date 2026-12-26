@@ -195,7 +195,7 @@ flowchart LR
 | thermal_01 有序工作台 | `minecraft:crafting_shaped` | 物品 | 独占配方 ID 和专用前驱；材料平衡以 1 件为基础。 |
 | thermal_02 无序工作台 | `minecraft:crafting_shapeless` | 物品 | 用于化合及容器桥接，不替代其他机台产物。 |
 | thermal_03 熔炉 | `minecraft:smelting` | 物品 | 不为专用产物另外添加烟熏炉或高炉替代配方。 |
-| thermal_04 高炉 | `minecraft:blasting` | 物品 | 专用输入和结果，只在该类型登记。 |
+| thermal_04 高炉 | `minecraft:blasting` | 物品 | 保留 03 → 04 的原配方。也可在感应炉中加入 8 个木炭，按本包倍率消耗 262,144 FE，由 `recipes/tech/thermal_blasting.js` 补充。 |
 | thermal_07 切石机 | `minecraft:stonecutting` | 物品 | 块材加工成专用衬片，产出数量限定为 1。 |
 | thermal_08 锻造台 | `minecraft:smithing_transform` | 物品 | 明确 template、base、addition；模板是否消耗按原版逻辑核算。 |
 | thermal_09 红石熔炉 | `thermal:furnace` | 物品 | 使用热力设备类型，不能只调用原版 smelting 冒充覆盖。 |

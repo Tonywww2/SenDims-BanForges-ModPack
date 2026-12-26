@@ -8,6 +8,7 @@
 	id: "33C0F33A1D4678D5"
 	images: [
 		{
+			alpha: 233
 			height: 34.5d
 			image: "sdbf:textures/gui/quest/twilightforest/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -508,6 +509,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "24D034570AA5EFAD"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_gate"
 			size: 2.0d
@@ -605,6 +612,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "4D0433CCA3785C26"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_mboss"
 			size: 1.5d
@@ -650,6 +663,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "65B5077C72F8611D"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_mboss"
 			size: 1.5d
@@ -687,6 +706,12 @@
 					count: 10
 					id: "2865759082255C7D"
 					item: "slashblade:proudsoul_tiny"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "21CC4C4256681FEF"
+					item: "confluence:healing_potion"
 					type: "item"
 				}
 			]
@@ -727,6 +752,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "7EB8F091BFE72111"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_mboss"
 			size: 1.5d
@@ -761,6 +792,12 @@
 					count: 10
 					id: "7A5D71DB024EEF7C"
 					item: "slashblade:proudsoul_tiny"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "718D684740316BEF"
+					item: "confluence:healing_potion"
 					type: "item"
 				}
 			]
@@ -799,6 +836,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "36AB48D43C27E167"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_mboss"
 			size: 1.5d
@@ -835,6 +878,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "6C527BAB0D09CD3D"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_mboss"
 			size: 1.5d
@@ -865,6 +914,12 @@
 					count: 5
 					id: "1E89D8F27442C622"
 					item: "slashblade:proudsoul_tiny"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1ADC09F2ED6626BA"
+					item: "confluence:healing_potion"
 					type: "item"
 				}
 			]
@@ -1073,6 +1128,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "1D8AEFB6665B8B35"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -1106,6 +1167,12 @@
 					count: 5
 					id: "7C2E9864B17A9500"
 					item: "slashblade:proudsoul_tiny"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7D85E2B13AA80383"
+					item: "confluence:healing_potion"
 					type: "item"
 				}
 			]
@@ -1145,6 +1212,12 @@
 					count: 5
 					id: "2E04CA6A0EEA3B8A"
 					item: "slashblade:proudsoul_tiny"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "34A2100B16FEF442"
+					item: "confluence:healing_potion"
 					type: "item"
 				}
 			]
@@ -1761,6 +1834,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "33C8EDBD69D5130C"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -1832,6 +1911,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "48CD53ABFD7F6D00"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_mboss"
 			size: 1.5d
@@ -1886,6 +1971,12 @@
 					item: "slashblade:proudsoul_tiny"
 					type: "item"
 				}
+				{
+					count: 2
+					id: "495DF96D846DC7D4"
+					item: "confluence:healing_potion"
+					type: "item"
+				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -1921,6 +2012,12 @@
 					count: 3
 					id: "3451E1F1AE7693A3"
 					item: "slashblade:proudsoul_tiny"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "60B96382DD187E9E"
+					item: "confluence:healing_potion"
 					type: "item"
 				}
 			]

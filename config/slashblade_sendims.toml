@@ -87,6 +87,10 @@
 		xaeroShadowBudget = true
 
 	[performance.hud]
+		#Client only. Use SenDims blade gauges for ClassicBar's seven vanilla bars. False keeps ClassicBar's renderer.
+		classicBarHud = true
+		#Animate damage trails, warning rims and food previews. False keeps the cues static.
+		classicBarMotion = true
 		#Batch UIQuest background slices; preserve the original stepped gradient and text/item ordering.
 		questBackgroundBatching = true
 		#Cache immutable trimmed quest text by font, resource generation and width. Quest progress is never cached.

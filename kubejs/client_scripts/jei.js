@@ -1,4 +1,5 @@
 JEIEvents.hideItems(event => {
+    event.hide('kubejs:linear_quest_book');
     global.confluenceRemovedItems.forEach(id => event.hide(id));
     event.hide("easy_villagers:farmer");
     event.hide("easy_villagers:iron_farm");

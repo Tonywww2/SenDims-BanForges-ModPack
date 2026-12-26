@@ -7,7 +7,7 @@
     ],
     "name": "slashblade_sendims:cf_nights_edge",
     "properties": {
-        "attack_base": 12.5,
+        "attack_base": 14.5,
         "max_damage": 150,
         "slash_art": "slashblade_sendims:cf_night_slash",
         "special_effects": [

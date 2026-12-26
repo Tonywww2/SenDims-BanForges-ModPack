@@ -28,6 +28,7 @@
 	}
 	id: "63B2149CE42058E3"
 	images: [{
+		alpha: 233
 		height: 31.0d
 		image: "sdbf:textures/gui/quest/forge/map.png"
 		quest_enhance_exclude_from_box_selection: true

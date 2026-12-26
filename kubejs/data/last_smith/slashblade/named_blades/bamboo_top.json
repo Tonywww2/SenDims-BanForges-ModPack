@@ -2,6 +2,8 @@
   "creativeGroup": "last_smith:slashblade",
   "name": "last_smith:bamboo_top",
   "properties": {
+    "attack_base": 7.0,
+    "slash_art": "slashblade:cross_slash",
     "max_damage": 70
   },
   "render": {

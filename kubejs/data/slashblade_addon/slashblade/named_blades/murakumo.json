@@ -8,9 +8,9 @@
     "name": "slashblade_addon:murakumo",
     "properties":
     {
-        "attack_base": 8.5,
+        "attack_base": 13.0,
         "max_damage": 80,
-        "slash_art": "slashblade:sakura_end",
+        "slash_art": "slashblade_sendims:gathering_clouds",
         "sword_type":
         [
             "bewitched"

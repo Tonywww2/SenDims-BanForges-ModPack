@@ -238,7 +238,7 @@
 	hurt_sound_cooldown_ticks = 20
 	#Incoming damage fraction prevented while enraged. 0.75 is 75%.
 	#Range: 0.0 ~ 1.0
-	tantrum_damage_reduction = 0.75
+	tantrum_damage_reduction = 0.5
 	#Maximum-health percentage lost between minion summon waves.
 	#Range: 0.1 ~ 100.0
 	minion_summon_health_interval_percent = 6.0

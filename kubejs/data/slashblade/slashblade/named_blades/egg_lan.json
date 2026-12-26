@@ -9,7 +9,7 @@
     "name": "slashblade:egg_lan",
     "properties":
     {
-        "attack_base": 5.0,
+        "attack_base": 10.0,
         "max_damage": 75,
         "slash_art": "slashblade:ground_pound",
         "special_effects":

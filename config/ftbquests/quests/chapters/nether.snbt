@@ -8,6 +8,7 @@
 	id: "21FDCDE620C842AA"
 	images: [
 		{
+			alpha: 233
 			height: 46.6667d
 			image: "sdbf:textures/gui/quest/nether/map.png"
 			quest_enhance_exclude_from_box_selection: true
@@ -341,6 +342,12 @@
 			hide_dependent_lines: true
 			id: "5251AFEDB9C97974"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "78498CFEAE10BC3E"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
@@ -500,6 +507,12 @@
 			hide_dependent_lines: true
 			id: "32F557E18C00B7A1"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "7736319147398186"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -515,6 +528,12 @@
 			hide_dependent_lines: true
 			id: "18E165437CBA9864"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "63B7D5A0BCC086C9"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -531,6 +550,12 @@
 			icon_scale: 0.7d
 			id: "59D5F0F6374C1433"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "3EA7DA51FFCC3F84"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -754,6 +779,12 @@
 			icon_scale: 0.7d
 			id: "1821196043044105"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "32D0C4CB90B24FAA"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -858,6 +889,12 @@
 			hide_dependent_lines: true
 			id: "0936AB2DCC0172A8"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "1C64818F0C778881"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -945,6 +982,12 @@
 			icon: "netherman:statue_stand"
 			id: "511247D5AA551013"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "56569A628C25EF79"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -961,6 +1004,12 @@
 			hide_dependent_lines: true
 			id: "04A8C9C6AA5E831A"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "38E76E2281095AD7"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -984,6 +1033,12 @@
 			icon_scale: 0.7d
 			id: "30737C99F940A46E"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "3BC1AB94612DCE24"
+				item: "confluence:healing_potion"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -1129,19 +1184,6 @@
 		}
 		{
 			dependencies: ["5251AFEDB9C97974"]
-			id: "50897B1B28885B1D"
-			quest_enhance_disable_scroll_paging: false
-			shape: "sdbf_slot"
-			tasks: [{
-				id: "118A7D50D3655DFB"
-				item: "minecraft:enchanting_table"
-				type: "item"
-			}]
-			x: -5.0d
-			y: -2.9d
-		}
-		{
-			dependencies: ["5251AFEDB9C97974"]
 			id: "3B3E6630BDF2B645"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_slot"
@@ -1150,7 +1192,7 @@
 				item: "minecraft:nether_star"
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.0d
 			y: -2.9d
 		}
 		{

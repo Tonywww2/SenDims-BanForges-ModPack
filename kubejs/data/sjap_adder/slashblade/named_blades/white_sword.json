@@ -1,0 +1,31 @@
+{
+  "creativeGroup": "sjap_adder:sjap_adder_slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 3
+    },
+    {
+      "id": "minecraft:power",
+      "lvl": 2
+    },
+    {
+      "id": "minecraft:thorns"
+    }
+  ],
+  "name": "sjap_adder:white_sword",
+  "properties": {
+    "attack_base": 16.0,
+    "max_damage": 60,
+    "slash_art": "sjap_adder:whirling_sword",
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "carry_type": "default",
+    "model": "slashblade:model/named/muramasa/muramasa.obj",
+    "summon_sword_color": -1,
+    "texture": "sjap_adder:model/master_sword/white.png"
+  }
+}

@@ -41,6 +41,17 @@ let jadeToMarrowModifyResult = (grid, result) => {
     return marrow;
 };
 
+// 合并多个同种物品：把格子里的计数相加写进产物，都没有记录时不出产物
+let mergeCountModifyResult = (itemId, nbtKey) => (grid, result) => {
+    let total = 0;
+    grid.findAll(itemId).forEach(stack => {
+        if (stack.nbt) total += stack.nbt.getInt(nbtKey);
+    });
+    if (total <= 0) return Item.of('minecraft:air');
+    result.getOrCreateTag().putInt(nbtKey, Math.min(2147483647, total));
+    return result;
+};
+
 let principleCopySasModifyResult = (grid, result) => {
     let principle = grid.find('slashblade_sendims:principle_of_sword_arts');
     if (principle && principle.nbt &&
@@ -81,14 +92,6 @@ ServerEvents.recipes(event => {
         C: 'midnight:crystalotus'
     }).id('sdbf:corrupted_crystalotus')
 
-    event.shapeless('kubejs:linear_quest_book',
-        'ftbquests:book')
-        .id('sdbf:linear_quest_book_from_quest_book')
-
-    event.shapeless('ftbquests:book',
-        'kubejs:linear_quest_book')
-        .id('sdbf:quest_book_from_linear_quest_book')
-
     event.shaped('kubejs:capacitor', [
         'R#R',
         '#D#',
@@ -119,6 +122,17 @@ ServerEvents.recipes(event => {
         ['slashblade_sendims:blood_jade', 'slashblade:proudsoul_tiny'])
         .modifyResult(jadeToMarrowModifyResult)
         .id("sdbf:jade_to_marrow")
+
+    // 血玉、血髓合并：2～9 个放进合成格，杀敌数 / 耀魂数相加
+    let addMergeRecipes = (itemId, nbtKey) => {
+        for (let count = 2; count <= 9; count++) {
+            event.shapeless(itemId, [`${count}x ${itemId}`])
+                .modifyResult(mergeCountModifyResult(itemId, nbtKey))
+                .id(`sdbf:merge/${itemId.split(':')[1]}_${count}`)
+        }
+    };
+    addMergeRecipes('slashblade_sendims:blood_jade', 'sbsd.bj.kill_count');
+    addMergeRecipes('slashblade_sendims:blood_marrow', 'sbsd.bm.proud_soul');
 
     event.shapeless('slashblade:proudsoul_sphere',
         ['slashblade_sendims:principle_of_sword_arts', 'slashblade:proudsoul_sphere'])
@@ -183,18 +197,6 @@ ServerEvents.recipes(event => {
         C: 'wormhole:advanced_target_cell',
         D: 'wormhole:advanced_energy_cell'
     }).id('sdbf:advanced_dislocator')
-
-    event.shaped('minecraft:enchanting_table', [
-        ' A ',
-        'BCB',
-        'DED'
-    ], {
-        A: 'apotheosis:hellshelf',
-        B: 'kubejs:scoria_ingot',
-        C: 'integrateddynamics:logic_programmer',
-        D: 'minecraft:obsidian',
-        E: 'minecraft:crying_obsidian'
-    }).id('sdbf:enchanting_table')
 
     event.shaped('slashblade_sendims:principle_of_sword_arts', [
         'ABE',

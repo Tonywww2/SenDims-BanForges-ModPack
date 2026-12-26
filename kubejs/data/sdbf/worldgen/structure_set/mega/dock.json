@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "sdbf:mega/dock",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 80,
+    "separation": 32,
+    "salt": 21122632,
+    "exclusion_zone": {
+      "other_set": "cataclysm:frosted_prison",
+      "chunk_count": 14
+    }
+  }
+}

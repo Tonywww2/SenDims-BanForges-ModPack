@@ -1,0 +1,93 @@
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
+import java.security.MessageDigest
+
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.parchmentmc.librarian.forgegradle' version '1.+'
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+}
+
+// 编译依赖取实例 mods/ 和本扩展包 pack/mods/ 里的 jar，与玩家实际运行的版本一致，只参与编译。
+// ForgeGradle 只给仓库依赖做反混淆，所以先复制到 build/instance-deps，再当作 flatDir 仓库引用。
+// 坐标带内容摘要：文件名没变、内容变了的 jar 也会重新反混淆，不会用到旧缓存。
+def instanceDir = file(findProperty('sdbf_instance_dir') ?: '../..')
+def jarDirs = [new File(instanceDir, 'mods'), file('../pack/mods')]
+def depsDir = layout.buildDirectory.dir('instance-deps').get().asFile
+def instanceDep = { String name, java.util.regex.Pattern pattern ->
+    def matches = jarDirs.collectMany { dir -> (dir.listFiles() ?: []).findAll { it.name ==~ pattern } as List }
+    if (matches.size() != 1) {
+        throw new GradleException("依赖 ${name} 要正好对应一个 jar，按 ${pattern} 找到 ${matches*.name}。" +
+                "检查 gradle.properties 的 sdbf_instance_dir 和实例的 mods/。")
+    }
+    def jar = matches.first()
+    def digest = MessageDigest.getInstance('SHA-1').digest(jar.bytes).encodeHex().toString().take(8)
+    def version = "${(jar.name =~ pattern)[0][1]}-${digest}"
+    depsDir.mkdirs()
+    def target = new File(depsDir, "${name}-${version}.jar")
+    if (!target.isFile()) {
+        Files.copy(jar.toPath(), target.toPath(), StandardCopyOption.REPLACE_EXISTING)
+    }
+    return "sdbf.local:${name}:${version}"
+}
+
+// 名称自定，正则匹配实例里的文件名，第一个括号取版本号。实例更新模组后不用改这里。用不到的删掉。
+def deps = [
+        instanceDep('slashblade', ~/SlashBladeResharped-1\.20\.1-([\d.]+)\.jar/),
+        instanceDep('slashblade_sendims', ~/slashblade_sendims-([\d.]+)\.jar/),
+        // instanceDep('tetra', ~/tetra-1\.20\.1-([\d.]+)\.jar/),
+        // instanceDep('mutil', ~/mutil-1\.20\.1-([\d.]+)\.jar/),
+        // instanceDep('curios', ~/curios-forge-([\d.]+)\+1\.20\.1\.jar/),
+]
+
+repositories {
+    flatDir { dirs depsDir }
+    maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+    deps.each { compileOnly fg.deobf(it) }
+}
+
+mixin {
+    add sourceSets.main, "${mod_id}.refmap.json"
+    config "${mod_id}.mixins.json"
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// 只换依赖 jar 时，增量编译一个类都不重编，Mixin 映射表会缺失，所以关掉增量，并把映射表登记为编译输出。
+tasks.named('compileJava', JavaCompile).configure {
+    options.incremental = false
+    outputs.file(new File(temporaryDir, "${name}-refmap.json")).withPropertyName('mixinRefmap')
+}
+
+// 生成脚本的输出目录，构建时并入资源，不手改。
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+tasks.named('processResources', ProcessResources).configure {
+    def values = [minecraft_version_range: minecraft_version_range, forge_version_range: forge_version_range,
+                  loader_version_range   : loader_version_range, mod_id: mod_id, mod_version: mod_version,
+                  mod_authors            : mod_authors, mod_license: mod_license]
+    inputs.properties values
+    filteringCharset = 'UTF-8'
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) { expand values }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest.attributes(['Specification-Title': mod_id, 'Specification-Vendor': mod_authors, 'Specification-Version': '1',
+                         'Implementation-Title': mod_id, 'Implementation-Vendor': mod_authors,
+                         'Implementation-Version': mod_version])
+    finalizedBy 'reobfJar'
+}

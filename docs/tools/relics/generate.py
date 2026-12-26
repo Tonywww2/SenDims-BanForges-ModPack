@@ -173,4 +173,9 @@ def generate(colonies_only=False):
     quarries()
     routes()
     install_equipment()
+    # Reapply the Jigsaw overlay last. The base pass writes shared structure sets and
+    # the historical moon_port identifier, both needed as inputs by the giant variants.
+    import subprocess
+    subprocess.run([sys.executable,'-B',str(PROJECT/'docs/tools/megastructures/assemble.py'),
+                    '--out',str(ROOT)],check=True)
 if __name__=='__main__':generate('--colonies' in sys.argv)

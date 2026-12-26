@@ -39,6 +39,7 @@
     "ysm"
   ],
   "exclude_paths": [
+    "SDBF_DLC/sdbf-dlc-authoring",
     "kubejs/startup_scripts/remove_keys.js",
     "kubejs/jsconfig.json",
     "config/ItemLocks",
@@ -46,6 +47,7 @@
     "config/tickaccelerate",
     "config/brandon3055/servers",
     "config/brandon3055/contributors.json*",
+    "config/dlc_manager/servers.dc",
     "config/jei_bookmark_group.json",
     "config/skyblockbuilder/data/*.txt",
     "config/yes_steve_model-client.toml",
