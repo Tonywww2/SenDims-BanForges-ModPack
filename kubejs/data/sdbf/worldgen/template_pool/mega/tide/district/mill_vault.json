@@ -1,0 +1,15 @@
+{
+  "name": "sdbf:mega/tide/district/mill_vault",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "sdbf:mega/tide/district/great_wheel",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

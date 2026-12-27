@@ -19,7 +19,7 @@
     ],
     "name": "slashblade_sendims:excalibur",
     "properties": {
-        "attack_base": 90.0,
+        "attack_base": 69.0,
         "max_damage": 160,
         "slash_art": "slashblade_sendims:excalibur",
         "special_effects": [

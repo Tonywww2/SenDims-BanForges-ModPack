@@ -46,16 +46,16 @@ LIT = 'ad_astra:glowing_iron_pillar'
 SPAR = 'ad_astra:steel_pillar'
 SKIN = 'light_gray_concrete'
 WHITE = 'white_concrete'
-GRAPHITE = 'gray_concrete'
+GRAPHITE = 'ad_astra:moon_deepslate'
 BLACK = 'black_concrete'
-BAND = 'cyan_terracotta'
+BAND = 'ad_astra:chiseled_moon_stone_bricks'
 TEAL = 'cyan_concrete'
 GLASS = 'gray_stained_glass'
 LENS = 'light_blue_stained_glass'
 LAMP = 'sea_lantern'
-TUG = 'orange_concrete'
+TUG = 'ad_astra:desh_plateblock'
 SLAB = 'smooth_stone_slab'
-DARK_SLAB = 'polished_deepslate_slab'
+DARK_SLAB = 'ad_astra:moon_stone_brick_slab'
 SIDES = (-1, 1)
 CORNERS = ((-1, -1), (1, -1), (1, 1), (-1, 1))
 
@@ -187,7 +187,7 @@ def _vault(m, shape, v):
                 if x % 4 == 0:
                     b.put(x, 10, z, JOINT)
                 elif x % 2:
-                    b.put(x, 10, z, 'polished_deepslate_stairs',
+                    b.put(x, 10, z, 'ad_astra:moon_stone_brick_stairs',
                           facing='west' if x % 4 == 1 else 'east', half='top')
             for x in (-7, 7):
                 b.put(x, 9, z, LIT, axis='x')
@@ -268,7 +268,7 @@ def _tractor(b, x, z, y=1, cab=True):
         for dx in SIDES:
             b.put(x+dx, y+2, z+2, TUG)
     else:
-        b.put(x, y+2, z+2, 'polished_deepslate_stairs', facing='south')
+        b.put(x, y+2, z+2, 'ad_astra:moon_stone_brick_stairs', facing='south')
 
 
 def _lunar_express(m, v):
@@ -703,7 +703,7 @@ def _gate_ambush(m, v):
                 b.box(x, 1, 8, x, 6, 8, GRAPHITE)
                 b.box(x, 5, 7, x, 6, 7, PANEL)
                 b.put(x, 4, 8, LAMP)
-                b.put(x, 1, 7, 'polished_deepslate_stairs', facing='south')
+                b.put(x, 1, 7, 'ad_astra:moon_stone_brick_stairs', facing='south')
             b.box(5, 6, 7, 10, 6, 8, WHITE)
             b.box(6, 5, 8, 9, 5, 8, BAND)
             b.box(6, 5, 7, 9, 5, 7, SLAB, type='top')
@@ -932,8 +932,8 @@ def _gear(b, z, wide):
     for w in ((z-1, z+1) if wide else (z,)):
         b.box(9, 1, w-1, 9, 3, w+1, BLACK)
         b.put(9, 2, w, JOINT)
-        b.put(9, 1, w-1, 'polished_deepslate_stairs', facing='south', half='top')
-        b.put(9, 1, w+1, 'polished_deepslate_stairs', facing='north', half='top')
+        b.put(9, 1, w-1, 'ad_astra:moon_stone_brick_stairs', facing='south', half='top')
+        b.put(9, 1, w+1, 'ad_astra:moon_stone_brick_stairs', facing='north', half='top')
     b.box(10, 2, z, 10, 7, z, SPAR, axis='y')
     b.box(9, 2, z, 10, 2, z, PIPE, axis='x')
     b.box(9, 4, z, 10, 4, z, JOINT)
@@ -955,7 +955,7 @@ def _tender(b, z, cab):
         b.box(9, 3, z+2, 10, 3, z+2, TUG)
         b.box(9, 4, z+1, 10, 4, z+2, SLAB, type='bottom')
     else:
-        b.put(9, 3, z+2, 'polished_deepslate_stairs', facing='south')
+        b.put(9, 3, z+2, 'ad_astra:moon_stone_brick_stairs', facing='south')
     b.put(9, 2, z+4, JOINT)
 
 
@@ -1239,8 +1239,8 @@ def _overhead(m):
             b = _Bay(m, 1, s)
             for z in (4, 8, 12, 16, 20):
                 b.put(x, 28, z, JOINT)
-                b.put(x, 28, z-1, 'polished_deepslate_stairs', facing='south')
-                b.put(x, 28, z+1, 'polished_deepslate_stairs', facing='north')
+                b.put(x, 28, z-1, 'ad_astra:moon_stone_brick_stairs', facing='south')
+                b.put(x, 28, z+1, 'ad_astra:moon_stone_brick_stairs', facing='north')
                 b.put(x, 27, z, LIT, axis='z')
             b.box(x, 26, 19, x, 28, 23, PLATE)
             b.put(x, 26, 19, LAMP)

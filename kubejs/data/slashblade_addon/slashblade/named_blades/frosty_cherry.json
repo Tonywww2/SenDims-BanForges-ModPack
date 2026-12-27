@@ -2,7 +2,7 @@
     "name": "slashblade_addon:frosty_cherry",
     "properties":
     {
-        "attack_base": 23.0,
+        "attack_base": 24.5,
         "max_damage": 100,
         "slash_art": "slashblade_addon:rapid_blistering_swords",
         "special_effects":

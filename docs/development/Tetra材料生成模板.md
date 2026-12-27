@@ -62,6 +62,8 @@ tetraMaterialBuilder(event, "material_id")
   - 使用完整的物品ID或者物品标签
   - 如果id由`#`开头，那么这个id是一个材料标签（注意，生成时需要去除`#`）
   - 如果没有提供来源的id，则填入一个注释：addItemMaterial(/** 材料ID */)
+- 阶段由 `withTetraMaterialStage` 或 `tetraMaterialBuilder` 的第三个参数决定，物品自动进入标签 `sdbf:tetra_material/stage_1`～`stage_5`，物品提示和全息球材料页的「过滤」都按它显示
+- Tetra 和其他模组自带的材料，阶段写在 `kubejs/data/sdbf/tags/items/tetra_material/filter_stage_1.json`～`filter_stage_5.json`，只用于全息球的过滤。彩蛋材料不归任何阶段
 
 ### 8. 工具要求
 - `setRequiredTool("hammer_dig", 1)` 指定起始要求。凡是设置了锤子要求的材料，无论能否用作锤头，都会按工具等级提高基础加工要求。单独指定的更高值会保留。只需要裁切或无需工具时，省略该调用。详见[锤子等级与加工要求](挖掘等级重设计-2026-12-09.md)。

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>六座巨构 · 外区建筑对照</title>
+<style>
+:root{--ink:#f1f1e9;--mute:#a3adb3;--accent:#91d6e9;--rule:#31393b;background:#0d1113;color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+*{box-sizing:border-box}
+body{max-width:1660px;padding:clamp(14px,2.6vw,47px);margin:auto}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(24px,2.3vw,38px);letter-spacing:.04em}h2{font-size:clamp(22px,2vw,32px);letter-spacing:.06em}
+a{color:var(--mute);text-underline-offset:4px;text-decoration-thickness:1px}
+button{cursor:pointer;color:inherit;background:none;font:inherit;border:0;padding:8px 12px}
+a:hover,button:hover,button[aria-pressed=true]{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header,.tools,.sidehead,footer,.source,.count{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{align-items:end}
+.note,footer,.source,.hint{font-size:13px;color:var(--mute)}
+.eyebrow,small,.count{font:12px/1.6 Consolas,monospace;letter-spacing:.1em;color:var(--accent)}
+.sites{display:grid;grid-template-columns:repeat(6,1fr);margin:22px 0 24px;border-block:1px solid var(--rule)}
+.sites button{text-align:left;position:relative;padding:12px 9px 13px;line-height:1.45}
+.sites button span{display:block;color:var(--mute);font-size:12px;margin-bottom:3px}
+.sites b{font-weight:600}
+.sites button[aria-pressed=true]{box-shadow:inset 0 -3px var(--accent);background:linear-gradient(transparent,#ffffff06)}
+.sites button[aria-pressed=true] span{color:inherit}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(285px,24%,370px);gap:clamp(20px,3vw,48px);align-items:start}
+#frame{position:relative;aspect-ratio:5/3;overflow:hidden;isolation:isolate;--split:50%;background:#111e26}
+#frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#divider{position:absolute;inset:0 auto 0 var(--split);border-left:2px solid #f3f3e2de;pointer-events:none}
+#divider::before{content:"‹  ›";white-space:pre;position:absolute;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:var(--ink);color:#17242a;font:bold 21px/40px 'Segoe UI',sans-serif;text-align:center;width:40px;box-shadow:0 1px 18px #0005}
+#scrub{position:absolute;inset:0;opacity:0;cursor:ew-resize;width:100%;height:100%;margin:0;touch-action:pan-y}
+#frame:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+.tag{position:absolute;top:15px;left:15px;color:#eef1ef;background:#101518c9;border:1px solid #ffffff24;font-size:12px;letter-spacing:.1em;padding:4px 10px}
+.tag.new{left:auto;right:15px}
+.tools{padding:12px 0 16px;border-bottom:1px solid var(--rule)}
+.switch{display:flex;gap:3px}.switch button{font-size:14px;border-bottom:1px solid var(--rule);padding:5px 12px}
+.switch button[aria-pressed=true]{border-color:var(--accent)}
+.source{padding:13px 0;justify-content:start;column-gap:18px}
+.sidehead button{font:24px/1 sans-serif;border:1px solid var(--rule);width:37px;height:36px;padding:0}
+#description{margin:8px 0 16px;color:#c8cfd1;min-height:3.4em}
+#districts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--rule);margin-bottom:20px}
+#districts button{text-align:left;padding:10px 1px;border-bottom:1px solid var(--rule);color:#b3bbbe;font-size:14px}
+#districts small{display:inline-block;width:28px;font-size:11px;color:#7f8c94}
+#districts button[aria-pressed=true],#districts button[aria-pressed=true] small,#districts button:hover{color:var(--accent)}
+#districts button[aria-pressed=true]{font-weight:bold}
+#metrics{font-size:22px;letter-spacing:.04em;color:var(--ink);font-variant-numeric:tabular-nums}
+.count{letter-spacing:.02em}
+footer{margin-top:20px;border-top:1px solid var(--rule);padding:16px 0}
+footer p{max-width:81ch}
+@media(max-width:1000px){
+ main{grid-template-columns:1fr;gap:4px}.sites{grid-template-columns:repeat(3,1fr);margin:14px 0}
+ .sites button{padding:9px}.sites button span{display:inline;margin-right:5px}
+ #districts{grid-template-columns:repeat(4,1fr)}#description{min-height:0}
+}
+@media(max-width:650px){
+ .sites button span{display:block;font-size:11px}.sites b{font-size:13px}
+ .sites button{padding:7px 3px}.note{font-size:12px}
+ #districts{grid-template-columns:repeat(2,1fr)}.tools{padding:8px 0;gap:5px}
+ .hint{display:none}.switch button{padding:5px 12px}.tag{top:6px;left:6px;padding:1px 5px;font-size:11px}.tag.new{right:6px}
+ #divider::before{width:30px;font-size:17px;line-height:30px}
+ .source{column-gap:10px}.sidehead button{width:43px;height:40px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div><div class="eyebrow">SEN DIMS &nbsp; / &nbsp; 06 SITES &nbsp; / &nbsp; 42 DISTRICTS</div><h1>六座巨构 · 外区建筑对照</h1></div>
+ <p class="note">上一轮 42 个片区的同机位对照　·　<a style="color:inherit;text-decoration:underline;text-underline-offset:4px" href="../ensemble/index.html">查看当前总平面与实地样本 →</a></p>
+</header>
+<nav class="sites" id="sites" aria-label="选择巨构"></nav>
+<main>
+ <figure>
+  <div id="frame">
+   <img id="after" width="1600" height="960" alt="改造后" src="well-3-after.jpg">
+   <img id="before" width="1600" height="960" alt="改造前" src="well-3-before.jpg">
+   <span id="divider"></span>
+   <span class="tag" id="oldTag">改造前</span><span class="tag new" id="newTag">改造后</span>
+   <input id="scrub" type="range" min="0" max="100" value="50" aria-label="左右拖动比较同一片区改造前后">
+  </div>
+  <div class="tools">
+   <div class="switch" id="switch" role="group" aria-label="切换对比方式">
+    <button data-split="100">改造前</button><button data-split="50">滑动对照</button><button data-split="0">改造后</button>
+   </div>
+   <span class="hint">拖动分界线对照，使用 ← → 切换片区</span>
+  </div>
+  <figcaption class="source"><span id="sample"></span><a target="_blank" rel="noopener" id="openBefore">改造前原图 ↗</a><a target="_blank" rel="noopener" id="openAfter">改造后原图 ↗</a></figcaption>
+ </figure>
+ <aside>
+  <div class="sidehead"><span class="count" id="count"></span>
+   <div><button id="prev" aria-label="上一片区">←</button> <button id="next" aria-label="下一片区">→</button></div>
+  </div>
+  <div aria-live="polite"><h2 id="label"></h2><p id="description"></p></div>
+  <nav id="districts" aria-label="选择片区"></nav>
+  <p class="note" id="metricName"></p><div id="metrics"></div>
+  <p class="note">比较每列方块的最高点，旋转后相同的轮廓只计一次。仅改材质不增加计数。</p>
+ </aside>
+</main>
+<footer>
+ <p>从每座的第一张基础布局中选取相邻房间。两版使用相同的模板名、朝向、落差和光照。画面省略周边地形、场外连廊以及依地形生成的支撑和吊索。实际游戏还会受地形与光影影响。</p>
+ <div><a href="../../../expanse-atlas.html">关卡图册</a>　<a href="../index.html">改造前的世界全景</a></div>
+</footer>
+<noscript>启用 JavaScript 可切换 42 个片区和拖动分界线。当前展示百齿碎岩场。</noscript>
+<script>
+const sites = [
+  {"key":"well","region":"深一","site":"回声晶井","tint":"#91d6e9","pick":3,"old":6,"now":80,"zones":[["垂日天车井","偏轴天轮和双塔井架隔着低矮的检修棚相望。",6,6],["折辙斜巷","看屋顶的轨道怎样爬升、偏转，再落回低跨。",6,6],["百齿碎岩场","齿辊、压锤和回转盘占据不同高度，红色横梁把它们连成一条生产线。",6,6],["雪笋母床","晶簇从低矮母床上长出，向一侧展开，给旁边的采光槽让位。",5,5],["千弦听矿台","一束束调音管形成高低音列，圆形共鸣台压低了旁边的屋脊。",6,5],["归砂沉井","沉砂斗的中心有意错开，管槽和环形池由此获得不同的落差。",6,5]]},
+  {"key":"tide","region":"深二","site":"门瑞欧寺·潮生院","tint":"#8cd6c5","pick":6,"old":50,"now":89,"zones":[["候潮丹墀","丹色屋脊从长廊转向重檐，亭阁之间保留低矮的采光院。",6,5],["折虹桥津","桥楼的飞檐从平缓的过廊上翻起，青色的脊饰标出檐角。",5,4],["穿云根院","成对的天井、错开的侧阁和树根状立柱围出不同的院落。",6,7],["隔扇迷汀","把扇骨铺成不同方向的斜脊，沿廊走能看到隔扇的开合。",5,5],["分影玄坛","黑白两片屋面有时并肩，有时互相错开，形成镜院的两半。",5,4],["悬钟风岫","从低檐的听风廊望向架空钟阁，金色枋头标出悬钟的位置。",5,4],["回澜曲水","顺着卷棚的弧线看过去，低处的水榭与高处的轮房交替出现。",6,6],["栖霞莲浦","粉色脊线沿屋面展开，有的张成整朵莲花，有的收成花苞。",5,5]]},
+  {"key":"rain","region":"深园","site":"雨幕隔离院","tint":"#acd2b3","pick":1,"old":20,"now":70,"zones":[["承雨伞庭","一侧的伞骨翻向集水口，另一侧把雨水导入狭长的槽道。",5,4],["赤泥旋池","螺旋沉淀池和分置的长罐交替，锈色箍带在不同高度收口。",5,5],["荒原切片库","切片仓有的抽出长条岩页，有的只露出一组错层的样品匣。",5,5],["断脐病苑","负压舱拆分成独立舱盖，外露的红管沿各自的检修口转折。",6,5],["逆生林圃","玻璃苗床向上聚成小穹顶，绿植与托架从舱底垂下。",5,4],["白鳃风肺","窄鳃片顺着抽风方向排列，风轮和回形风道之间有明显落差。",6,5],["分光蒸馏所","透镜、棱脊和冷凝管围绕不同的焦点排列。",5,5],["晴籽放归港","金色翼梁从中部展开，成对的配重舱在屋面两侧分开。",6,6]]},
+  {"key":"wax","region":"黄蜂领域","site":"六蜡育王宫","tint":"#f4bf77","pick":1,"old":17,"now":132,"zones":[["唤群花萼","从反卷的花萼、短芽和初开的花瓣之间，找出不同的生长方向。",6,6],["百轮炼蜡坊","压蜡滚筒横跨蜂房，低矮的蜡槽和齿形屋面露在滚筒之间。",6,7],["双谱择种院","青白两条谱系从同一根部分出，在不同的蜂房里并行、分叉和相交。",6,6],["悬乳王胎殿","大小不一的蛹室分节封蜡，穹盖的高点随育室的位置偏移。",5,5],["振翅试飞场","长翼向两边伸展，梭形细脊在转弯处合拢，露出下层的蜡房。",6,6],["蜕冕蜂后宫","莓红色的冠脊逐层抬高，外围小冠为蜂后的主冠让出高度。",5,5]]},
+  {"key":"ring","region":"土星环","site":"双环停堆站","tint":"#c1b6f6","pick":3,"old":28,"now":75,"zones":[["岁差换乘港","有的转接舱伸出对接叉，有的收成环状压力壳，吊梁不再全部居中。",4,3],["白箍装料线","白色装料筒旁露出蓝色导轨，单筒和并列双筒共用一条装料线。",5,4],["永夜散热帆","从桁架的留空处能看见下层压力壳，散热翅有平铺和半折叠两种姿态。",4,3],["琥珀备用线","橙色贮罐托架的横跨、朝向和管线回弯位置各不相同。",4,3],["落星卸芯井","深色井口嵌在粉色箍圈内，偏轴支臂把吊装区让给卸芯井。",5,4],["零转速机列","有的装配冠只保留半圈，旁边的交叉桁架露出停转的机组。",4,3]]},
+  {"key":"dock","region":"冰星","site":"冰封船坞","tint":"#a2c9fa","pick":6,"old":12,"now":91,"zones":[["北舷引航楼","观察台从白色舷窗后逐级抬起，驾驶楼与低层引航廊错开。",6,7],["系泊艇港","拱形艇棚和敞露的泊位交替，外侧肋架顺着艇身长度收束。",5,4],["双螺艉井","两根传动轴上方的检修罩高低不同，橙色肋骨折向艉井。",6,6],["退潮冰阶","冰壁从舱顶斜挑出去，冰槽、断面和冰齿在不同高度露出。",5,4],["赤脊总段","红色主梁沿船台连续铺设，左右肋架和分段舱板的间距各不相同。",5,5],["跨海龙门","完整双龙门集中在抬艏场。旁边的单侧吊架、卷扬轨和采光棚依次降低。",4,3],["百工舱街","工舱各自开出天窗和排风井，折顶、拱顶与短跨平顶沿街交错。",6,6],["撞冰舰艏","艏部保留一致的前进方向，用斜切挡浪板、锚机和舷侧挑檐区分各段。",6,6]]}
+]
+
+const byId = id => document.getElementById(id)
+const pad = n => String(n).padStart(2,'0')
+const pages = sites.flatMap(site => site.zones.map((zone,i) =>
+  ({site, zone, i, key: site.key + '-' + (i+1)})))
+const frame = byId('frame'), scrub = byId('scrub')
+let current = -1
+function split(val) {
+  const x = Number(val)
+  scrub.value = x
+  scrub.setAttribute('aria-valuetext', '改造前占 '+x+'%，改造后占 '+(100-x)+'%')
+  frame.style.setProperty('--split', x+'%')
+  byId('oldTag').hidden = x < 18
+  byId('newTag').hidden = x > 82
+  byId('divider').hidden = x===100 || x===0
+  const mode = x===100 || x===0 ? x : 50
+  for (const b of byId('switch').children) b.setAttribute('aria-pressed', Number(b.dataset.split)===mode)
+}
+scrub.oninput = () => split(scrub.value)
+for (const b of byId('switch').children) b.onclick = () => split(b.dataset.split)
+function button(parent, caption, key) {
+  const b = document.createElement('button')
+  b.innerHTML = caption
+  b.onclick = () => {location.hash = key}
+  parent.appendChild(b)
+}
+for (const s of sites) button(byId('sites'),'<span>'+s.region+'</span><b>'+s.site+'</b>',s.key+'-'+s.pick)
+
+function change() {
+  const found = pages.findIndex(p => p.key===location.hash.slice(1))
+  const index = found<0 ? 2 : found
+  if (current===index) return
+  const {site,zone,i,key} = pages[index]
+  const [name,note,total,links] = zone
+  const buttons = byId('districts')
+  if (pages[current]?.site!==site) {
+    document.documentElement.style.setProperty('--accent',site.tint)
+    Array.from(byId('sites').children).forEach((el,j) => el.setAttribute('aria-pressed',site===sites[j]))
+    buttons.replaceChildren()
+    site.zones.forEach(([title],j) => button(buttons,'<small>'+pad(j+1)+'</small>'+title,site.key+'-'+(j+1)))
+    byId('metricName').textContent = site.site+' · 全部模板的屋顶轮廓'
+    byId('metrics').textContent = site.old + ' → '+site.now+' 种'
+  }
+  current=index
+  Array.from(buttons.children).forEach((el,j) => el.setAttribute('aria-pressed',i===j))
+  byId('label').textContent = name
+  byId('count').textContent = site.region+'　/　'+pad(index+1)+'　·　'+pages.length
+  byId('description').textContent=note
+  byId('sample').textContent=total+' 间房　·　'+links+' 段连廊'
+  document.title = name+' · '+site.site+'｜外区建筑对照'
+  for (const type of ['before','after']) {
+    const picture = byId(type)
+    const file = key+'-'+type+'.jpg'
+    picture.src=file
+    picture.alt=name+' · '+(type==='before' ? '改造前' : '改造后')
+    byId(type==='before'?'openBefore':'openAfter').href=file
+  }
+}
+function move(step) {
+  location.hash=pages[(current+step+pages.length)%pages.length].key
+}
+byId('prev').onclick=() => move(-1)
+byId('next').onclick=() => move(1)
+addEventListener('hashchange',change)
+addEventListener('keydown',e => {
+  if (e.target===scrub || e.altKey || e.ctrlKey || e.metaKey) return
+  if (e.key==='ArrowLeft' || e.key==='ArrowRight') {
+    e.preventDefault()
+    move(e.key==='ArrowLeft' ? -1 : 1)
+  }
+})
+change()
+split(50)
+</script>
+</body>
+</html>

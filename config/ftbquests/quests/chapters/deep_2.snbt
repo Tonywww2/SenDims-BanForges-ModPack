@@ -1417,6 +1417,50 @@
 			x: -7.0d
 			y: 1.1d
 		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			hide_dependency_lines: true
+			id: "3BF2836484555323"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
+			size: 1.25d
+			tasks: [{
+				id: "575C56A2F394BD6C"
+				item: {
+					Count: 1
+					id: "slashblade_sendims:structure_quill"
+					tag: {
+						skipKnown: 1b
+						targetStructure: "sdbf:mega/tide"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "门瑞欧寺·潮生院 · 结构羽毛笔"
+			x: -2.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
+			description: ["水面上连着一排石拱，青蓝色的门瑞欧木柱从拱顶升起。层层黛瓦向上收拢，翘起的檐角掩映在树冠间。"]
+			hide_dependency_lines: true
+			icon: "integrateddynamics:crystalized_menril_block"
+			id: "2DCB3D2F3648A43D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_site2"
+			size: 1.5d
+			tasks: [{
+				id: "6BF770CA3F51A0A1"
+				structure: "sdbf:mega/tide"
+				type: "structure"
+			}]
+			title: "门瑞欧寺·潮生院"
+			x: -2.35d
+			y: -2.0d
+		}
 	]
 	title: "[VI] &e深境：巨树之海"
 }

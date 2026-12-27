@@ -17,6 +17,8 @@ let improvement = scrollKey => {
     builder.requiredTools = null;
     builder.experienceCost = null;
     builder.material = null;
+    builder.secondary = null;
+    builder.blueprint = scrollKey;
     builder.group = null;
     builder.build = (event) => {
         builder.buildImprovement(event);
@@ -42,7 +44,7 @@ let improvement = scrollKey => {
         let requirements = []
         requirements.push({
             "type": "tetra:locked",
-            "key": builder.key
+            "key": builder.blueprint
         });
         builder.antiImprovement.push(builder.improvementName);
         builder.antiImprovement.forEach((improvement) => {
@@ -86,7 +88,11 @@ let improvement = scrollKey => {
         if (builder.experienceCost != null) {
             outcome.experienceCost = builder.experienceCost;
         }
-        result.outcomes = [outcome]
+        result.outcomes = [outcome];
+        if (builder.secondary) {
+            result.materialSlotCount = 2;
+            result.outcomes.push({material: builder.secondary, materialSlot: 1, hidden: true});
+        }
         // Client.tell(outcome)
         event.addJson(`tetra:schematics/${someArgs.path}/${builder.key.replace(":", "_")}.json`, result)
     }
@@ -147,6 +153,14 @@ let improvement = scrollKey => {
     }
     builder.setExperienceCost = (experienceCost) => {
         builder.experienceCost = experienceCost;
+        return builder;
+    }
+    builder.setBlueprint = key => {
+        builder.blueprint = key;
+        return builder;
+    }
+    builder.setSecondary = (item, count) => {
+        builder.secondary = {items: [item], count: count};
         return builder;
     }
     builder.setMaterial = (item, count) => {
@@ -248,6 +262,34 @@ ServerEvents.highPriorityData(event => {
         .addGroup("slashblade_warforge")
         .addAttribute("attributeslib:armor_shred", "", 0.05)
         .setMaterial('slashblade:proudsoul_tiny', 16)
+        .setExperienceCost(20)
+        .build(event)
+
+    // 同一张风啸图纸。四级共用战锻组，后期可以直接换装，不要求逐级重做。
+    improvement("tetra:sword/howling_2")
+        .setBlueprint("tetra:sword/howling")
+        .addGroup("slashblade_warforge")
+        .addAttribute("attributeslib:armor_shred", "", 0.065)
+        .setMaterialTag("forge:ingots/extreme", 1)
+        .setSecondary("slashblade:proudsoul_ingot", 1)
+        .setExperienceCost(20)
+        .build(event)
+
+    improvement("tetra:sword/howling_3")
+        .setBlueprint("tetra:sword/howling")
+        .addGroup("slashblade_warforge")
+        .addAttribute("attributeslib:armor_shred", "", 0.08)
+        .setMaterial("kubejs:saturn_ring_alloy_ingot", 1)
+        .setSecondary("slashblade:proudsoul_sphere", 1)
+        .setExperienceCost(20)
+        .build(event)
+
+    improvement("tetra:sword/howling_4")
+        .setBlueprint("tetra:sword/howling")
+        .addGroup("slashblade_warforge")
+        .addAttribute("attributeslib:armor_shred", "", 0.1)
+        .setMaterial("kubejs:alter_netherite", 1)
+        .setSecondary("apotheosis:mythic_material", 1)
         .setExperienceCost(20)
         .build(event)
 

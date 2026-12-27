@@ -17,7 +17,7 @@
     "name": "sjap_adder:nihilulex",
     "properties":
     {
-        "attack_base": 63.0,
+        "attack_base": 78.0,
         "max_damage": 120,
         "slash_art": "slashblade:wave_edge",
         "special_effects":

@@ -54,6 +54,7 @@ let sdbfAchievementDefinitions = {
     {"id":"touch_the_zenith","title":"触及天顶","description":"亲手制作任意一把伪·天顶剑。","icon":"kubejs:zenith_scroll_magic","position":[6,5],"criteria":{"kind":"craft","outputs":["slashblade:slashblade"],"targets":["sdbf:zenith/blade/magic","sdbf:zenith/blade/black_crown","sdbf:zenith/blade/divine_might","sdbf:zenith/blade/kingship","sdbf:zenith/blade/dark_curse"]}},
     {"id":"true_zenith","title":"登峰造极","description":"亲手制作任意一把真天顶剑。","icon":"slashblade:slashblade","position":[8.5,5],"criteria":{"kind":"craft","outputs":["slashblade:slashblade"],"targets":["sdbf:zenith/blade/final"]}},
     {"id":"ignite_the_sun","title":"点燃太阳","description":"搭建完整的聚变反应堆并启动聚变发电。","icon":"nuclearcraft:fusion_core","position":[13.5,5],"criteria":{"kind":"signal","target":"fusion_running"}},
-    {"id":"light_the_black_hole","title":"点亮黑洞","description":"搭建完整的黑洞仓并成功生成黑洞。","icon":"nuclearcraft:chamber_terminal","position":[16,5],"criteria":{"kind":"signal","target":"black_hole_created"}}
+    {"id":"light_the_black_hole","title":"点亮黑洞","description":"搭建完整的黑洞仓并成功生成黑洞。","icon":"nuclearcraft:chamber_terminal","position":[16,5],"criteria":{"kind":"signal","target":"black_hole_created"}},
+    {"id":"perfect_convergence","title":"完美归墟","description":"在深境四层的「万流归墟」终战中造成伤害，达成两项继承挑战并通关。若继承食月围猎，需亲自完成月相挑战。首次达成获得星界勋章。","icon":"slashblade_sendims:astral_medal","position":[7.5,-18.2],"criteria":{"kind":"signal","target":"perfect_convergence"}}
   ]
 };

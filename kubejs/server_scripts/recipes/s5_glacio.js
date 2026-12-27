@@ -1,5 +1,7 @@
 ServerEvents.recipes(event => {
 
+    sqRecipe(event, "sdbf:mega/dock", "ad_astra:permafrost", 1, "s5");
+
     event.custom({
         "type": "ad_astra:nasa_workbench",
         "ingredients": [
@@ -110,8 +112,8 @@ ServerEvents.recipes(event => {
     ], {
         "U": bladeRequirement("sjap_adder:kamuy_death", 20000, 200000, 150),
         "T": bladeRequirement("slashblade_addon:tboen", 5000, 50000, 100),
-        "D": bladeRequirement("slashblade_addon:nihilbx", 10000, 100000, 150),
-        "X": bladeRequirement("sjap_adder:nihilulex", 10000, 100000, 150),
+        "D": bladeRequirement("slashblade_addon:nihilbx", 10000, 100000, 100),
+        "X": bladeRequirement("sjap_adder:nihilulex", 10000, 100000, 100),
         "I": "kubejs:unmelting_ice",
         "B": "last_smith:scroll_bewitched",
         "P": "slashblade:proudsoul_trapezohedron",
@@ -140,9 +142,9 @@ ServerEvents.recipes(event => {
         "IES"
     ], {
         "D": bladeRequirement("slashblade_addon:nihilbx", 30000, 300000, 150),
-        "C": bladeRequirement("sjap_adder:crimsoncherryex", 15000, 150000, 150),
-        "A": bladeRequirement("sjap_adder:nihilulex", 15000, 150000, 150),
-        "B": bladeRequirement("slashblade_addon:nihilul", 15000, 150000, 150),
+        "C": bladeRequirement("sjap_adder:crimsoncherryex", 15000, 150000, 100),
+        "A": bladeRequirement("sjap_adder:nihilulex", 15000, 150000, 100),
+        "B": bladeRequirement("slashblade_addon:nihilul", 15000, 150000, 100),
         "I": "kubejs:unmelting_ice",
         "E": "minecraft:diamond_block",
         "P": "slashblade:proudsoul_trapezohedron",

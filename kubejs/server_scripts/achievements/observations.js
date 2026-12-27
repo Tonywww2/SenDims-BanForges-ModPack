@@ -59,10 +59,25 @@ let achievementCheckIslandHistory = (player, state) => {
     });
 };
 
+// 按玩家 UUID 单独发放。背包已满、死亡待复活、结算时离线，均在下次登录或复活时补发。
+let achievementDeliverTrial = (player, state) => {
+    if (state.getBoolean('convergencePending') && $AchievementHooks.awardConvergence(player)) {
+        state.remove('convergencePending');
+    }
+    if (!state.getBoolean('astralMedalPending') || state.getBoolean('astralMedalClaimed') || !player.isAlive()) return;
+    if (!player.inventory.add(Item.of('slashblade_sendims:astral_medal'))) {
+        player.tell(Text.translatable('trial.slashblade_sendims.inventory_full'));
+        return;
+    }
+    state.putBoolean('astralMedalClaimed', true);
+    state.remove('astralMedalPending');
+};
+
 PlayerEvents.loggedIn(event => {
     let player = event.player;
     if (!achievementRealPlayer(player)) return;
     let state = achievementInitialize(player);
+    achievementDeliverTrial(player, state);
     achievementCheckIslandHistory(player, state);
     let dimension = achievementDimension(player);
     if (dimension === 'tofucraft:tofu_world') state.putBoolean('visitedTofu', true);
@@ -70,7 +85,10 @@ PlayerEvents.loggedIn(event => {
 });
 
 PlayerEvents.respawned(event => {
-    if (achievementRealPlayer(event.player)) achievementSync(event.player, achievementInitialize(event.player));
+    if (!achievementRealPlayer(event.player)) return;
+    let state = achievementInitialize(event.player);
+    achievementDeliverTrial(event.player, state);
+    achievementSync(event.player, state);
 });
 
 NativeEvents.onEvent($AchievementDimensionChange, event => {
@@ -150,6 +168,15 @@ NativeEvents.onEvent($AchievementModEvent, event => {
         if (achievementRealPlayer(player)) achievementInitialize(player).putBoolean('queenPrize', true);
     } else if (signal === 'anchor_unlocked') {
         achievementRecord(player, 'signal', signal);
+    } else if (signal === 'perfect_convergence' || signal === 'convergence_cleared') {
+        let state = achievementPlayerState(event.server, event.playerId);
+        state.putBoolean('convergencePending', true);
+        if (signal === 'perfect_convergence') {
+            if (!state.getBoolean('astralMedalClaimed')) state.putBoolean('astralMedalPending', true);
+            if (achievementRealPlayer(player)) achievementRecord(player, 'signal', signal);
+            else achievementRules.offlineSignal(state, signal);
+        }
+        if (achievementRealPlayer(player)) achievementDeliverTrial(player, state);
     } else if (achievementMachineSignals.includes(signal)) {
         if (achievementRealPlayer(player)) {
             achievementRecord(player, 'signal', signal);

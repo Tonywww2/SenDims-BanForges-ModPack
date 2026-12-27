@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>古文明遗址 · 六座巨构</title>
+<style>
+:root{color-scheme:dark;--floor:#0d151a;--paper:#eef2ee;--soft:#b2c3c5;--hair:#2c3a40;--muted:#8fa2a5;--ink:#121e24;--tone:#97d8cc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--floor);font:15px/1.64 "Segoe UI","PingFang SC","Microsoft YaHei UI",sans-serif;color:var(--paper)}
+button,a{font:inherit;color:inherit;text-decoration:none;cursor:pointer}button{border:0;background:none;padding:0}button,a,input{touch-action:manipulation}
+a:hover,button:hover{color:var(--tone)}:focus-visible{outline:2px solid var(--tone);outline-offset:4px}::selection{background:#395f68;color:white}
+[hidden]{display:none!important}p,h1,h2,h3,figure{margin:0}button,h1,h2,strong{font-weight:600}small,.serial,.metric b{font-variant-numeric:tabular-nums}
+main{width:min(96%,1710px);margin:auto;padding:0 clamp(3px,1.3vw,30px) 16px}.mast,.studies,.bar,.under,footer,.selects,.credit,.pinlist{display:flex;align-items:center;gap:18px;justify-content:space-between}
+.mast{height:63px;border-bottom:1px solid var(--hair);font-size:14px;color:var(--soft)}
+.mast b{display:flex;align-items:center;font-size:15px;color:var(--paper);letter-spacing:.08em;gap:12px}
+.mast svg{color:var(--tone)}.mast b span{font-weight:400;letter-spacing:.01em;color:var(--muted)}.mast a{font-weight:500}
+.studies{align-items:stretch;gap:0;display:grid;grid-template-columns:repeat(6,1fr);margin:0 0 18px;border-bottom:1px solid var(--hair)}
+.studies button{display:flex;gap:12px;align-items:center;padding:17px 8px 14px 0;text-align:left;color:var(--soft);border-bottom:2px solid transparent;font-size:clamp(14px,1.1vw,19px)}
+.studies small{font-size:11.5px;display:block;letter-spacing:.09em;font-weight:400;color:var(--muted)}
+.studies i{font:12px ui-monospace,Consolas,monospace;color:var(--muted)}
+.studies button[aria-pressed=true],.studies button:hover{border-color:var(--key);color:var(--paper)}.studies button[aria-pressed=true] i,.studies button[aria-pressed=true] small{color:var(--key)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(282px,23.5vw,390px);gap:clamp(20px,2.2vw,40px);align-items:start}
+.bar{min-height:45px;gap:15px;flex-wrap:wrap;margin-bottom:8px}
+.views{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.views button{padding:7px clamp(7px,.77vw,14px);font-weight:500;font-size:14px;color:var(--soft);border-radius:4px}
+.views button[aria-pressed=true]{background:var(--tone);color:#10181c;font-weight:650}
+.views button:hover:not([aria-pressed=true]){color:var(--tone);background:#ffffff07}
+.views i{display:block;height:17px;width:1px;background:var(--hair);margin:0 7px}
+.selects{gap:9px;font-size:13px;color:var(--soft)}.selects button{border:1px solid var(--hair);border-radius:4px;font-weight:400;display:grid;place-items:center;width:32px;height:31px;font-size:18px}
+#screen{position:relative;width:100%;isolation:isolate;overflow:hidden;background:#060e14;aspect-ratio:5/3;border-radius:4px;border:1px solid #36454a}
+.frame{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block}
+#screen.pair #old{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#divider{position:absolute;top:0;bottom:0;width:2px;left:var(--split);background:#f8faf4;pointer-events:none;box-shadow:0 0 5px #1119;transform:translateX(-1px)}
+#divider b{position:absolute;border-radius:50%;display:grid;place-items:center;height:37px;width:37px;background:#f4f7f2;top:50%;left:50%;transform:translate(-50%,-50%);color:#0f1519;box-shadow:0 2px 8px #0004}
+#split{opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;margin:0;appearance:none;touch-action:pan-y}
+#split::-webkit-slider-thumb{appearance:none;width:1px;height:1px}#split:focus-visible~#divider b{outline:4px solid var(--tone);outline-offset:3px}
+.tags{pointer-events:none;position:absolute;top:14px;left:14px;right:14px;display:flex;justify-content:space-between}
+.tags span{border:1px solid #ffffff35;background:#071117df;border-radius:3px;color:white;padding:4px 12px;font-size:12px;letter-spacing:.1em}
+#screen.multi{aspect-ratio:10/3}#screen.multi img{width:50%}#screen.multi #new{left:50%}#screen.multi #old{clip-path:none;border-right:1px solid #e0dddd6b}#screen.multi #divider,#screen.multi #split{display:none}
+#pins{position:absolute;inset:0;pointer-events:none}
+#pins button{position:absolute;width:clamp(22px,2.16vw,35px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);font:600 clamp(12px,.97vw,16px) Consolas,monospace;background:#0b151bec;color:#fcfffd;border:1.5px solid #eaf5f5d9;box-shadow:0 0 0 4px #0b161954,0 2px 8px #0b1619;pointer-events:auto}
+#pins button.on,#pins button:hover{background:var(--tone);border-color:var(--tone);color:#10181c;box-shadow:0 0 0 5px #0a121b83,0 0 0 6px var(--tone)}
+.under{margin:12px 0 16px;color:var(--soft);font-size:13px;flex-wrap:wrap;gap:9px 16px}
+.under p{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.under button{display:inline-flex;align-items:center;gap:7px;font-weight:500}
+.under a{color:var(--paper);border-bottom:1px solid #52646a}.under a:hover{color:var(--tone)}
+aside{padding-top:9px}aside .serial,.credit b{font:500 12px/1.5 Consolas,monospace;color:var(--tone);letter-spacing:.09em}
+h1{font-size:clamp(26px,2.1vw,37px);line-height:1.26;margin:12px 0 8px;letter-spacing:.02em}
+#tag{color:var(--tone);font-size:clamp(15px,1.1vw,18px);display:block;margin:0 0 13px;font-weight:500}
+.summary{font-size:clamp(14px,1vw,16px);color:#c6d4d5;line-height:1.9}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);align-items:start;margin:20px 0 18px;padding:14px 0 15px;border:solid var(--hair);border-width:1px 0}
+.metric{line-height:1.4;color:var(--muted);font-size:12px}.metric b{font-size:23px;color:#ecf5f5;display:block;font-weight:500}
+h2{font-size:19px;font-weight:600;margin:0 0 8px}h3{font-size:16px}#note{margin-top:12px;color:#c7d7da;font-size:14px;line-height:1.85}
+#route{display:inline-block;color:var(--tone);margin:16px 0 9px;border-bottom:1px solid;font-weight:500;font-size:14px}
+#anchorName{color:var(--soft);font-size:12px;display:block}
+.pinlist{display:grid;grid-template-columns:auto auto;column-gap:12px;row-gap:6px;justify-content:start;margin:12px 0 16px}
+.pinlist button{text-align:left;display:flex;gap:8px;align-items:center;color:var(--soft);font-weight:400;font-size:14px;padding-right:4px}
+.pinlist i{display:grid;place-items:center;font:12px Consolas,monospace;font-style:normal;width:22px;aspect-ratio:1;border-radius:50%;background:#22323a;color:var(--paper)}
+.pinlist button.on,.pinlist button:hover{color:var(--tone)}.pinlist button.on i{background:var(--tone);color:#11191b}
+.credit{border-top:1px solid var(--hair);padding:14px 0;gap:13px;align-items:flex-start;font-size:13px;color:var(--muted)}.credit b{white-space:nowrap}
+.credit p{flex:1}.credit span{white-space:nowrap}footer{border-top:1px solid var(--hair);padding:18px 0 8px;color:var(--soft);justify-content:start;gap:26px;flex-wrap:wrap;font-size:13px}
+@media(min-width:1081px) and (min-aspect-ratio:19/10){main{width:min(98%,216vh)}.studies button{padding-top:9px;padding-bottom:8px}.mast{height:45px}}
+@media(max-width:1080px){.layout{grid-template-columns:1fr;gap:4px}main{width:96%}.pinlist{display:flex;flex-wrap:wrap}.info{display:grid;grid-template-columns:1fr 1fr;gap:25px}.studies button{gap:7px}.views button{padding:7px 10px}.studies i{display:none}.credit{margin-top:10px}}
+@media(max-width:710px){.mast b span,.credit span,.views i,.selects{display:none}.mast{height:52px}.studies{grid-template-columns:repeat(3,1fr);margin-bottom:10px}.studies button{padding:8px 0;font-size:14px}.studies small{font-size:11px}.bar{margin-bottom:10px}.views button{font-size:13px;padding:6px 8px}.info{display:block}h1{margin-top:6px}#tag{margin-bottom:5px}.metrics{margin:13px 0;padding:10px 0}.pinlist{gap:10px}.pinlist button{font-size:13px}.credit{display:block}.credit p{margin-top:8px}.under{margin:9px 0}#screen.multi{aspect-ratio:5/6}#screen.multi img{width:100%;height:50%}#screen.multi #new{left:0;top:50%}#screen.multi #old{border-right:0;border-bottom:1px solid #eff8f5}.tags{top:7px;left:7px;right:7px}.tags span{font-size:11px;padding:1px 7px}#screen.multi .tags{inset:0}#screen.multi .tags span{position:absolute;top:7px;left:7px}#screen.multi .tags span+span{top:calc(50% + 7px)}#pins button{width:20px;box-shadow:0 1px 3px #000}#pins button.on{box-shadow:0 0 0 2px #0a121b83,0 0 0 3px var(--tone)}}
+</style>
+</head>
+<body>
+<main>
+<header class="mast"><b><svg width="26" height="27" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 9 12-7 12 7-12 7ZM2 9v10l12 7 12-7V9M14 16v10M8 12V6l12 7v9M8 22v-4l12-7V6"/></svg>古文明遗址 <span> / 六座巨构</span></b><a id="map" href="../../../expanse-atlas.html">打开路线图 ↗</a></header>
+<nav class="studies" id="sites" aria-label="切换巨构"></nav>
+<div class="layout">
+<section aria-label="建筑图像">
+<div class="bar"><nav class="views" id="views" aria-label="切换视角"></nav>
+<div class="selects"><button id="prev" aria-label="上个视角" title="上个视角（←）">←</button><span id="index"></span><button id="next" aria-label="下个视角" title="下个视角（→）">→</button></div></div>
+<figure id="screen" style="--split:50%">
+<img id="new" class="frame" alt="实地全景">
+<img id="old" class="frame" alt="改造前" hidden>
+<input id="split" aria-label="拖动查看改造前后，左侧为原方案" type="range" min="0" max="100" value="50" step="0.25" hidden>
+<div id="divider" hidden><b>↔</b></div>
+<div id="labels" class="tags" hidden><span>改造前</span><span>本轮</span></div>
+<div id="pins" aria-label="图上位置"></div>
+</figure>
+<div class="under"><p><button id="show">隐藏标记</button><button id="pair" hidden>并排看</button><span id="how"></span></p><p>
+<a href="well-plan-before.jpg" id="oldlink" hidden target="_blank" rel="noopener">改造前原图 ↗</a><a href="well-full.jpg" id="image" target="_blank" rel="noopener">打开原图 ↗</a></p></div>
+</section>
+<aside class="info" aria-live="polite">
+<div><span id="kicker" class="serial"></span><h1 id="name"></h1><p id="tag"></p><p class="summary" id="summary"></p><div id="metrics" class="metrics"></div></div>
+<div><h2 id="headline"></h2><div id="pinlist" class="pinlist"></div><h3 id="point"></h3><p id="note"></p><a href="../../../expanse-atlas.html" id="route">查看路线 ↗</a><span id="anchorName"></span></div>
+</aside>
+</div>
+<div class="credit"><b id="kind"></b><p id="method"></p><span>Forge 1.20.1 · Sendims 1.2.3</span></div>
+<footer><a id="read" href="../../../expanse-well.md">建筑设计</a><a href="../../../expanse.md">片区与奖励</a><a href="../facades/index.html">早期外立面对照</a><a id="side" href="well-side.jpg" target="_blank" rel="noopener">总图对照长图 ↗</a><a href="../../../index.md">遗址目录</a></footer>
+<noscript>请用支持 JavaScript 的浏览器打开这份离线图册。也可在同目录查看以 -side.jpg 结尾的六张总图对照。</noscript>
+</main>
+<script id="content" type="application/json">{"well":{"name":"回声晶井","realm":"深一","tag":"换班与运矿分线","color":"#dca572","summary":"矿斗在南井上提，重车从装车台西行后折向北，平进西北矿仓。回空线和换班道在内侧，返料台贴着初碎口。养晶床在北，听矿台隔着井筒避开压机。","detail":"找西边三道平行巷。最外侧的嵌轨绕开机关，车走外道，人走内道。井架另一侧有一对悬斗，索道只穿过露空的岩隙。","focus":["南井提升","西北初碎","东壁听矿"],"pins":[[35.61,74.61,"-2,5","南井装车","提升机把矿斗送到和主轨同高的卸载台。矿工从另一条坡道换班。","甩斗坪"],[16.74,67.94,"-6,5","重车转向","两条嵌轨在编组场折向北，沿平巷直通矿仓。空车从旁边的渡线折返。","斜推编组场"],[31.36,24.37,"-6,-4","初碎口","卸矿后先粗碎，再下行四格筛分。西侧返料台沿近路回送大块原矿。","页岩扇"],[72.51,10.74,"1,-9","母晶床","种床排列在采光槽两侧。北端的母晶高出相邻育种架，能从侧巷辨认。","六瓣倒生母晶"],[86.2,64.31,"7,0","听矿岩壁","样品从北端送到东侧。定音叉远离车队和碎岩压机，中间还隔着井筒。","定音巨叉"]],"shot":["弦幕之后","尽头止车器"],"link":["四向断栈","裂辙大转盘"],"district":["垂日天车井","归砂沉井"],"hub":"双日换乘台","data":[125,148,24,46,137],"sample":42,"templates":101,"zones":6,"facade":"井架的立柱沿侧墙落到围岩，附近的回填斗贴着井口展开。两边都用赭色圈梁，靠起重轮和落砂口区分用途。","tie":"看两边向外伸的桁架。下层接嵌轨，顶上接吊车梁或架空索。斜巷抬升时，外侧的弦杆仍贴住门框。"},"tide":{"name":"门瑞欧寺 · 潮生院","realm":"深二","tag":"两岸绕行，院中留水","color":"#90d7c0","summary":"山门、拜台与北岸玄坛落在一条轴线上。前庭分成双池，后苑把水面留给倒影。东岸的渡口和根院共用驳岸，西岸的水碓和钟坞共用上堤。","detail":"看山门外的双池与后苑空出的水面。礼仪轴线可以隔水相望，登坛须择一岸绕行。实际落位会避开世界树的根脚，再接回两岸的游廊。","focus":["前庭双池","两岸分流","隔水望坛"],"pins":[[42.32,79.16,"0,7","拜潮前庭","山门外的甬道把水面分成两池。两侧长廊沿岸折回，在拜台与中轴交会。","四方拜台"],[62.12,75.8,"4,5","东岸渡口","访客在短栈候渡，木料从根院下到侧面的驳岸，避开正门前庭。","半虹渡"],[60.97,11.48,"0,-10","北岸玄坛","正对山门的水面不设中桥。沿东岸或西岸绕行，穿过偏殿再合流登坛。","双鲤抱一坛"],[21.38,19.41,"-8,-6","悬钟风岫","钟架构件从水碓一侧的上堤运来，穿过风廊，再抬上钟阁。","破晓洪钟"],[8.21,66.99,"-8,6","西南莲浦","采莲栈沿浅滩回弯，水口朝外。沿岸能看到世界树与木柱各自落在水下。","八瓣凌空莲"]],"shot":["八灯合浦","旧桩年轮"],"link":["八瓣凌空莲","映霞小筑"],"district":["栖霞莲浦","候潮丹墀"],"hub":"初潮三阙","data":[129,151,23,48,145],"sample":0,"templates":97,"zones":8,"facade":"由丹墀望向莲浦，朱色门楼的挑头和莲台的外檐接在同一排柱线上。窗格朝水面展开，留出观看对岸的缝隙。","tie":"过水廊延伸到两端门楼的挑头下。屋脊随坡升降，两侧的窗扇和柱脚接回同一道重檐。"},"rain":{"name":"雨幕隔离院","realm":"深园","tag":"沿水流布置净污两线","color":"#96bada","summary":"病苑的运污廊独立下行，和承雨伞庭来水一起落入西南旋池。南侧最低处接蒸馏所，东侧逐层抬高至温室。北面留出四列空隙，隔开病苑与新风口。","detail":"从外侧追踪一排低悬的吊舱。病苑下方的污水线比人员通道低，北面开口始终没有横桥，能隔着缺口认出两种不同用途的塔。","focus":["西侧收样","南缘蒸馏","东侧培育"],"pins":[[31.26,9.48,"-5,-8","西北病苑","床列围着空井排开。工作人员走上层换班道，样品和污泥从西侧下行。","最后一根脐带"],[14.28,74.82,"-5,7","赤泥旋池","西侧的排泥廊与伞庭来水在低处汇合，沉积物留在鼓腹状的旋池。","赤色离心鼓"],[59.67,85.11,"5,7","分光蒸馏","南侧低悬的管廊把沉降后的水送进蒸馏所，再从东侧送到高处的温室。","第一滴晴水"],[84.61,62.6,"9,1","倒生温室","玻璃种植舱位于净水一侧。外墙折入吊舱底面，让植物朝下生长。","倒生母树"],[73.23,12.88,"4,-9","风肺进气","从这里向西望，通往病苑的四列空地没有横桥。进风口和隔离区各走一翼。","鲸肺风轮"]],"shot":["风簧廊","剥壳台"],"link":["剥壳台","展翼的种子"],"district":["断脐病苑","逆生林圃"],"hub":"八雨分水庭","data":[130,146,17,55,146],"sample":50,"templates":97,"zones":8,"facade":"从下方看，病苑的分舱扣件和种植舱的骨架都接在同一层管路上。青色导管可以从一栋楼追到下一栋。","tie":"气密廊外侧的吊架向两端延伸。接头藏在窗带上下，一处是中央吊架，另一种做法用两只夹箍分担。"},"wax":{"name":"六蜡育王宫","realm":"黄蜂领域","tag":"护住巢心的六座宫庭","color":"#efbf63","summary":"旅蜂从西南归巢，花粉送往南庭，东边低处炼蜡。北面的温床藏在背风处，西北的王台高出总门 20 格。十二座门厅由一圈免战回廊串起。","detail":"从总门沿浅色铺地走完内圈，再看外侧花盘、蜡锅和层层抬升的王台。六座宫庭都能从回廊进入，前往另一宫无需先穿过战场。","focus":["西南归巢","东低北高","内环免战"],"pins":[[34.29,77.92,"-6,4","归航风口","西南的旅蜂棚与南面粉囊库处在同一标高。归航的蜂群从这里卸下花粉。","息翅架深庭"],[53.95,84.47,"-2,7","采粉庭","花盘朝外展开，内侧门厅接免战回廊。空手探索也可以先绕旧宫一周。","万粉朝花"],[90.58,46.69,"9,1","炼蜡坊","蜡料沿坡道落到低处的熔锅。另一边经冷却夹道返回晾架，成品往北送。","六轴压蜡机"],[44.83,22.54,"0,-7","初生王台","暖床设在北面，备用温床和叠卵廊挡住外风。分卵与授浆沿两条通道汇入。","初生王台"],[27.29,36.66,"-5,-5","蜂后宫","加冕厅收在侍从和护卫之间。这里比总门高二十格，和低处的压机拉开高差。","蜂后加冕"]],"shot":["逆风鳍阵裂隙","温床库高架"],"link":["折冠室","返粉花萼"],"district":["蜕冕蜂后宫","唤群花萼"],"hub":"招蜂花唇","data":[128,157,30,48,146],"sample":11,"templates":132,"zones":6,"facade":"花萼敞开迎蜂，加冕处层层包住王台。两种轮廓沿下缘收成相近的曲面，暖色蜡带横穿各层。","tie":"两座巢室在门边收窄，形成一段细颈。下缘、门楣和窗湾伸出的蜡脉连回两侧巢壳。"},"ring":{"name":"双环停堆站","realm":"土星环","tag":"分开供料、返空和散热","color":"#9fbde9","summary":"内环 38 舱负责换班和新料，外环 58 舱回送空载具。两翼供料线一高一低。北侧机列接散热帆，东北的卸芯吊架与南港分居两端。","detail":"从南港分辨两条环路，再找北面三排伸出的热管。双管用青色和橙色区分供回方向，在中央外壳处封闭，不增加第二个入口。","focus":["南港换乘","双环分流","北端散热"],"pins":[[42.87,79.11,"0,4","南港换乘","从双环天球仪下沿内环去两翼，或从换轴闸到外环。泊位另走南侧紫轨。","双环天球仪"],[29.14,47.29,"-6,-2","白箍供料","西翼立筒的计量工位低于门厅。两条横向通道可分开检修，空载具走外环。","千针空芯冠"],[61.11,8.13,"-2,-14","散热帆","北方两组散热帆共用一列热管。沿帆根横穿能回到外环，长短翼在不同位置折返。","永夜开伞台"],[82.27,39.18,"6,-8","东北卸芯","龙门架设在远离南港的一端。吊架和空井沿同一方向展开，给卸芯留出垂直空间。","落星空井"],[66.59,83.65,"6,3","琥珀供料","东侧横罐从辊床送去试压，翻罐器比西侧计量线高十格。","琥珀虹膜隔离仓"]],"shot":["偏航扇台","供回管与中央外壳"],"link":["掠日热管廊","永夜开伞台"],"district":["白箍装料线","岁差换乘港","落星卸芯井"],"hub":"双环天球仪","data":[129,142,14,90,146],"sample":61,"templates":75,"zones":6,"facade":"两翼舱体沿同一条结构带排列。舷窗、腹板和对接环标高相互呼应，立筒外壳与卸芯吊架仍有不同轮廓。","tie":"两道外桁跨过舱缝，留出观察窗。观察段在两端设撑叉，检修段在中间加紧固箍。"},"dock":{"name":"冰封船坞","realm":"冰星","tag":"西面进料，东面放船","color":"#9cd3e0","summary":"西北艇港留出宽阔的进料水面。货走低栈，人走高栈，工场靠岸造段，龙门吊沿坞壁送往总装。南侧干坞向东敞开，出坞航道上方没有横桥。","detail":"先从西北的港池找两条通往工场的栈道，再沿吊轨看到南面的长坞。修造用的船台与拖艇泊位朝向相反，主船不用从卸货区穿过。","focus":["西港收料","沿岸造段","东口放船"],"pins":[[12.84,38.93,"-8,2","西侧艇港","拖艇从西侧靠岸。北堤和南码头之间留出三排水面，货上低栈，人走高栈。","环标锚地"],[15.81,48.0,"-8,4","造段工场","木料在岸上锯切、蒸弯和放样。两道出口通往北坞壁，成品不用折返港池。","张帆大工场"],[76.66,31.26,"5,5","双龙门","行车沿北壁等高的吊轨移动，两座龙门在东端合吊艏梁。","双龙门抬艏场"],[40.01,61.71,"-4,8","坞内合龙","分段沿长轴排开，在坞内对齐龙骨。南侧阶地承接排水，给主船留出连续空间。","赤脊合龙缝"],[91.73,46.79,"7,9","东向放船","破冰刀指向坞口。前方没有横桥，主船出坞也无需穿过进料艇的泊位。","舰艏破冰刀"]],"shot":["双滑道","长桌膳厅"],"link":["艉舵阶","叠楔阶"],"district":["百工舱街","赤脊总段","撞冰舰艏"],"hub":"悬空总装样船","data":[130,161,32,68,146],"sample":32,"templates":103,"zones":8,"facade":"上层的纵桁贯穿工场和船台，中层用连续的护舷线收边。下层暗红龙骨给几段尚未装完的船身标出共同轴线。","tie":"从下往上看船底、护舷、甲板和纵桁怎样跨过两道舱壁。两侧各有受力点，中间保留封闭的人行通道。"}}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const records=JSON.parse($('content').textContent),keys=Object.keys(records);
+const tabs={full:"全景",site:"地形",low:"近景",gate:"引桥",plan:"总图对照",district:"片区对照",link:"短廊对照"}, shots=Object.keys(tabs);
+const pairViews=new Set(['plan','link','district']);
+let key='well',view='full',choice=0,pins=true,together=false,active='';
+const two=n=>String(n).padStart(2,'0');
+const show=(id,yes)=>$(id).hidden=!yes, text=(id,s)=>$(id).textContent=s;
+const route=()=> '../../../expanse-atlas.html#'+key+'/live';
+const labelView=(s,k,v)=>({
+ full:'图上五处',site:s.shot[0]+'周边',low:s.shot[1],gate:'通往'+s.hub,
+ plan:'从总平面看分区',district:s.district.join(' · '),link:s.link.join(' 与 ')
+})[v];
+const siteNotes={
+ well:['听矿台沿洞壁展开。树藤和岩柱仍从岩顶垂下，拱架下方保留了天然洞隙。','在西侧主轨上向北看。两道锈铁板与短廊同宽，经过战斗中心时向两侧让开，再接回下一道门。','橙色边线引向换乘台。门边抬高的框架和两侧低窗把矿井廊道接进天车井。'],
+ tide:['从西南浅滩看莲浦。小筑沿花水转折，深处的门瑞欧树冠给岸线定出背景。','立柱从水下托起楼板，梁下的斜撑收向柱脚。柱间留有水面，远岸的院落从空隙中显露。','循着灯带望向山门。深木柱和上方朱梁逐步加密，穿过最后一重门便是拜潮前庭。'],
+ rain:['从深园水面仰望悬在洞顶下的风肺。进风房在北侧，能看到舱底管路与上方岩壁的落差。','在种子舱下方仰看拼接处。低处的管束沿楼板底面延伸，经过接缝再折入另一座舱室。','进入分水庭前，警戒用的黄线逐步让位给分水庭的青色。转折处能从玻璃观察两侧。'],
+ wax:['在归巢一侧隔着天然蜂壁看旅蜂棚。来路贴着蜡脊高处展开，外部空间随蜂洞收放。','北侧温床挤在暖色的蜂壁之间。房间在空隙里架高，连廊将相邻的蜡壳连起来。','总门外的窄窗透出蜂巢的暖色。过弯后先看见花唇，再进入围绕旧宫的回廊。'],
+ ring:['沿偏航扇台外缘向里望。近处的码头与远端装料舱通过内外两圈相连，空隙留给横移桥。','冷端与热端并列接入中央壳体。看两只阀轮、成对的支座和间隔出现的箍架。管内不通行。','黄色转角梁标出南港。从玻璃廊内可以看到不同标高的舱体，回程可沿灯线找回中央站。'],
+ dock:['在西侧的收料岸线上，低处的艇架和冰刺交错。码头接着工场，没有伸到主船的出坞方向。','沿工场外侧看架在雪坡上的生活舱。短廊与楼板等高，柱子的长度随下方冰面变化。','红白色带在直角处连续折返。靠近引航楼时，窗外能看见沿坞壁铺开的工舱。']
+};
+const pairNote={
+ plan:'两版都取第 1 张基础布局。固定中央建筑、相机和光照，分别按各自布局选房，让房间之间的位置、空隙和高差可以直接比较。省略地形、沿地形生成的支撑和附属管索。',
+ district:'取同一组相邻房间，锁定位置、房型、朝向、光照与相机。沿用改造前的局部排布，单独比较屋面、侧墙和承重结构。画面边缘的门连接取景范围外的房间。',
+ link:'固定两间房的高差、朝向和机位，比较同一处连接。七格间隔内的外梁、翼架或檐口向两边展开，中央保持五格宽、五格高的通路。'
+};
+function setHash(){
+ const h='#'+key+'/'+view+(view==='full'&&choice?'/'+(choice+1):'');
+ if(location.hash!==h)try{history.replaceState(null,'',h)}catch{location.hash=h}
+}
+function restore(){
+ const [k,v,num]=location.hash.slice(1).split('/');
+ key=keys.includes(k)?k:'well';view=shots.includes(v)?v:'full';
+ choice=/^[1-5]$/.test(num)?Number(num)-1:0;
+ render()
+}
+function mark(i){
+ const s=records[key],p=s.pins[i];
+ choice=i;
+ for(const el of document.querySelectorAll('[data-pin]')){
+  const on=+el.dataset.pin===choice;
+  el.classList.toggle('on',on);el.setAttribute('aria-pressed',String(on))
+ }
+ text('point',two(i+1)+'  '+p[3]+' · '+p[5]);text('note',p[4]);
+ text('route','在路线图中定位这间房 ↗');$('route').href=route()+'/'+p[2];
+ text('anchorName','样本房位  ('+p[2].replace(',',', ')+')  ·  中央起点为原点');setHash()
+}
+function configurePair(){
+ $('screen').classList.toggle('multi',together&&pairViews.has(view));
+ $('screen').style.setProperty('--split',$('split').value+'%');
+ text('pair',together?'拖动对照':'并排对照');
+ $('pair').setAttribute('aria-pressed',String(together));
+ text('how',together?'原方案在先，本轮在后':'拖动分界线，或点开原图')
+}
+function togglePins(){
+ show('pins',pins&&view==='full');text('show',pins?'隐藏标记':'显示标记');$('show').setAttribute('aria-pressed',String(pins))
+}
+function render(){
+ const s=records[key],idx=shots.indexOf(view),pair=pairViews.has(view),full=view==='full',base=key+'-'+view;
+ const sample=s.sample?'样本 · 布局 '+two(s.sample):'样本 · 避树后';
+ document.title=s.name+' · '+tabs[view]+' | 古文明遗址';
+ document.documentElement.style.setProperty('--tone',s.color);
+ $('sites').innerHTML=keys.map((k,i)=>'<button data-key="'+k+'" style="--key:'+records[k].color+'" aria-pressed="'+(key===k)+'"><i>'+two(i+1)+'</i><span><small>'+records[k].realm+'</small>'+records[k].name.split(' · ').at(-1)+'</span></button>').join('');
+ $('views').innerHTML=shots.map((v,i)=>(i===4?'<i aria-hidden="true"></i>':'')+'<button data-shot="'+v+'" aria-pressed="'+(view===v)+'">'+tabs[v]+'</button>').join('');
+ text('index',two(idx+1)+' / '+two(shots.length));text('kicker',two(keys.indexOf(key)+1)+'   /   '+s.realm+'   ·   '+(pair?'同机位对照':sample));
+ text('name',s.name);text('tag',s.tag);text('summary',s.summary);
+ let rows=pair?[['房间模板',s.templates],['基础布局',64],['片区',s.zones]]:[['外区房间',s.data[0]],['短廊',s.data[1]],['战斗房',s.data[3]]];
+ $('metrics').innerHTML=rows.map(([name,n])=>'<div class="metric"><b>'+n+'</b>'+name+'</div>').join('');
+ $('map').href=pair?'../../../expanse-atlas.html#'+key+'/1':route();
+ $('read').href='../../../expanse-'+key+'.md';$('side').href=key+'-side.jpg';
+ $('screen').classList.toggle('pair',pair);
+ ['old','divider','split','labels','oldlink','pair'].forEach(id=>show(id,pair));
+ ['show','pinlist','point'].forEach(id=>show(id,full));togglePins();
+ const image=base+(pair?'-after':'')+'.jpg';
+ if(active!==image){
+  active=image;$('new').src=image;
+  if(pair){$('old').src=base+'-before.jpg';$('oldlink').href=$('old').src;$('old').alt=s.name+tabs[view]+'，改造前'}
+  $('split').value=50
+ }
+ $('new').alt=s.name+' · '+tabs[view]+(pair?'，本轮':'');$('image').href=image;
+ text('image',pair?'本轮原图 ↗':'打开原图 ↗');
+ text('headline',labelView(s,key,view));
+ $('pins').innerHTML='';$('pinlist').innerHTML='';
+ configurePair();
+ if(!pair)text('how',full?'选择编号查看建筑用途':'实地样本 · '+tabs[view]);
+ if(full){
+  $('pins').innerHTML=s.pins.map(([x,y,p,n],i)=>'<button style="left:'+x+'%;top:'+y+'%" data-pin="'+i+'" title="'+n+'" aria-label="标记 '+(i+1)+'，'+n+'">'+(i+1)+'</button>').join('');
+  $('pinlist').innerHTML=s.pins.map((a,i)=>'<button data-pin="'+i+'"><i>'+(i+1)+'</i>'+a[3]+'</button>').join('');
+  mark(choice)
+ }else{
+  text('note',pair?({plan:s.detail,district:s.facade,link:s.tie})[view]:siteNotes[key][idx-1]);
+  text('route',pair?'查看第 1 张布局 ↗':'查看实地路线图 ↗');
+  $('route').href=$('map').href;
+  text('anchorName',pair?'每座有 64 张基础布局，实际选房随种子变化。':'中央入口通向「'+s.hub+'」。');
+ }
+ text('kind',pair?'模板对照':'区块回读');
+ text('method',pair?pairNote[view]:'取自同一种子下六个维度的实际生成区块，按方块和材质离线渲染。'+(full?'全景隐藏周围地形和部分地基，便于看清建筑关系。切换到「地形」可查看原生环境。':'保留当地地形。光照、雾气与部分模组材质为近似表现，游戏中的光影效果会有差异。'));
+ setHash()
+}
+function go(offset){view=shots[(shots.indexOf(view)+offset+shots.length)%shots.length];render()}
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('sites').onclick=e=>{const el=e.target.closest('[data-key]');if(el){key=el.dataset.key;choice=0;render();$('sites').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
+$('views').onclick=e=>{const el=e.target.closest('[data-shot]');if(el){view=el.dataset.shot;render();$('views').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
+$('pinlist').onclick=$('pins').onclick=e=>{const el=e.target.closest('[data-pin]');if(el){pins=true;togglePins();mark(+el.dataset.pin)}};
+$('split').oninput=configurePair;
+$('pair').onclick=()=>{together=!together;configurePair()};
+$('show').onclick=()=>{pins=!pins;togglePins()};
+window.addEventListener('hashchange',restore);
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target===$('split'))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(e.key==='ArrowLeft'?-1:1)}
+});
+restore();
+</script>
+</body>
+</html>

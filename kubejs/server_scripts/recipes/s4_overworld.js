@@ -160,7 +160,7 @@ ServerEvents.recipes(event => {
                 .name("slashblade:nameless_thunder")
                 .killCount(10000)
                 .proudSoul(100000)
-                .refineCount(75)
+                .refineCount(100)
                 .build()
         ),
         "M": 'kubejs:ml_computing_ingot',

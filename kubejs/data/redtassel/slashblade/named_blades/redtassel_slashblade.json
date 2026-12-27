@@ -20,7 +20,7 @@
     ],
     "name": "redtassel:redtassel_slashblade",
     "properties": {
-        "attack_base": 75.5,
+        "attack_base": 88.0,
         "max_damage": 140,
         "slash_art": "redtassel:that_go_go_go",
         "special_effects": [

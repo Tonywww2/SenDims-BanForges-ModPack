@@ -250,6 +250,13 @@
 	]
 	quest_links: [
 		{
+			id: "5DBF4D03A5700001"
+			linked_quest: "5DBFA001CD31E03F"
+			shape: "sdbf_medal2"
+			x: 11.4d
+			y: -7.6d
+		}
+		{
 			id: "08DF65FFE58E627E"
 			linked_quest: "606C920FEB477498"
 			shape: "sdbf_blade"
@@ -267,8 +274,6 @@
 	quests: [
 		{
 			dependencies: ["7441006B1C06F60E"]
-			hide_dependent_lines: true
-			icon: "deeprealm_4th:star_source"
 			description: [
 				"{sdbf.quest.shared.void_warning}"
 				"{sdbf.quest.shared.void_source}"
@@ -276,6 +281,8 @@
 				""
 				"{\"translate\":\"sdbf.quest.deep_4.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7441006B1C06F60E\"}}"
 			]
+			hide_dependent_lines: true
+			icon: "deeprealm_4th:star_source"
 			id: "4239AD35803375DB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -603,12 +610,12 @@
 				"25299C69CECB465C"
 			]
 			dependency_requirement: "one_completed"
-			hide_dependent_lines: true
-			icon: "elder_bosses:root_relief_stone"
 			description: [
 				"{sdbf.quest.arena.line1}"
 				"{sdbf.quest.arena.line2}"
 			]
+			hide_dependent_lines: true
+			icon: "elder_bosses:root_relief_stone"
 			id: "1E6A0DB3AB499680"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -633,13 +640,13 @@
 				"1E6A0DB3AB499680"
 				"03C8BC7ED8A17482"
 			]
-			hide_dependent_lines: true
-			icon: "elder_bosses:god_and_lord_remembrance"
-			icon_scale: 0.7d
 			description: [
 				"{sdbf.quest.radahn.line1}"
 				"{sdbf.quest.radahn.line2}"
 			]
+			hide_dependent_lines: true
+			icon: "elder_bosses:god_and_lord_remembrance"
+			icon_scale: 0.7d
 			id: "661386AB665E5CE7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -984,6 +991,240 @@
 			}]
 			x: -5.0d
 			y: -2.9d
+		}
+		{
+			dependencies: ["5BDE6A80B0A1AB53"]
+			description: [
+				"{sdbf.quest.dr4_trial.arid.1}"
+				"{sdbf.quest.dr4_trial.arid.2}"
+				"{sdbf.quest.dr4_trial.arid.3}"
+			]
+			icon: {
+				Count: 1
+				id: "gateways:gate_pearl"
+				tag: {
+					gateway: "gateways:sdbf_dr4_arid_trial"
+				}
+			}
+			id: "5DBF4D01A5700001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
+			size: 1.5d
+			subtitle: "{sdbf.quest.dr4_trial.arid.subtitle}"
+			tasks: [
+				{
+					consume_items: false
+					id: "5DBF4D04A5700001"
+					item: {
+						Count: 1
+						id: "gateways:gate_pearl"
+						tag: {
+							gateway: "gateways:sdbf_dr4_arid_trial"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "5DBF4D02A5700001"
+					item: "slashblade_sendims:arid_star_seal"
+					type: "item"
+				}
+			]
+			title: "{sdbf.quest.dr4_trial.arid.title}"
+			x: 2.4d
+			y: -3.8d
+		}
+		{
+			dependencies: ["5BDE6A80B0A1AB53"]
+			description: [
+				"{sdbf.quest.dr4_trial.infernal.1}"
+				"{sdbf.quest.dr4_trial.infernal.2}"
+				"{sdbf.quest.dr4_trial.infernal.3}"
+			]
+			icon: {
+				Count: 1
+				id: "gateways:gate_pearl"
+				tag: {
+					gateway: "gateways:sdbf_dr4_infernal_trial"
+				}
+			}
+			id: "5DBF4D01A5700002"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
+			size: 1.5d
+			subtitle: "{sdbf.quest.dr4_trial.infernal.subtitle}"
+			tasks: [
+				{
+					consume_items: false
+					id: "5DBF4D04A5700002"
+					item: {
+						Count: 1
+						id: "gateways:gate_pearl"
+						tag: {
+							gateway: "gateways:sdbf_dr4_infernal_trial"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "5DBF4D02A5700002"
+					item: "slashblade_sendims:infernal_star_seal"
+					type: "item"
+				}
+			]
+			title: "{sdbf.quest.dr4_trial.infernal.title}"
+			x: 4.8d
+			y: -3.8d
+		}
+		{
+			dependencies: ["5BDE6A80B0A1AB53"]
+			description: [
+				"{sdbf.quest.dr4_trial.woodland.1}"
+				"{sdbf.quest.dr4_trial.woodland.2}"
+				"{sdbf.quest.dr4_trial.woodland.3}"
+			]
+			icon: {
+				Count: 1
+				id: "gateways:gate_pearl"
+				tag: {
+					gateway: "gateways:sdbf_dr4_woodland_trial"
+				}
+			}
+			id: "5DBF4D01A5700003"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
+			size: 1.5d
+			subtitle: "{sdbf.quest.dr4_trial.woodland.subtitle}"
+			tasks: [
+				{
+					consume_items: false
+					id: "5DBF4D04A5700003"
+					item: {
+						Count: 1
+						id: "gateways:gate_pearl"
+						tag: {
+							gateway: "gateways:sdbf_dr4_woodland_trial"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "5DBF4D02A5700003"
+					item: "slashblade_sendims:woodland_star_seal"
+					type: "item"
+				}
+			]
+			title: "{sdbf.quest.dr4_trial.woodland.title}"
+			x: 7.2d
+			y: -3.8d
+		}
+		{
+			dependencies: ["5BDE6A80B0A1AB53"]
+			description: [
+				"{sdbf.quest.dr4_trial.oceanic.1}"
+				"{sdbf.quest.dr4_trial.oceanic.2}"
+				"{sdbf.quest.dr4_trial.oceanic.3}"
+			]
+			icon: {
+				Count: 1
+				id: "gateways:gate_pearl"
+				tag: {
+					gateway: "gateways:sdbf_dr4_oceanic_trial"
+				}
+			}
+			id: "5DBF4D01A5700004"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
+			size: 1.5d
+			subtitle: "{sdbf.quest.dr4_trial.oceanic.subtitle}"
+			tasks: [
+				{
+					consume_items: false
+					id: "5DBF4D04A5700004"
+					item: {
+						Count: 1
+						id: "gateways:gate_pearl"
+						tag: {
+							gateway: "gateways:sdbf_dr4_oceanic_trial"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "5DBF4D02A5700004"
+					item: "slashblade_sendims:oceanic_star_seal"
+					type: "item"
+				}
+			]
+			title: "{sdbf.quest.dr4_trial.oceanic.title}"
+			x: 9.6d
+			y: -3.8d
+		}
+		{
+			dependencies: [
+				"5DBF4D01A5700001"
+				"5DBF4D01A5700002"
+				"5DBF4D01A5700003"
+				"5DBF4D01A5700004"
+			]
+			description: [
+				"{sdbf.quest.dr4_trial.convergence.1}"
+				"{sdbf.quest.dr4_trial.convergence.2}"
+				"{sdbf.quest.dr4_trial.convergence.3}"
+				"{sdbf.quest.dr4_trial.convergence.4}"
+				"{sdbf.quest.dr4_trial.convergence.5}"
+			]
+			icon: {
+				Count: 1
+				id: "gateways:gate_pearl"
+				tag: {
+					gateway: "gateways:sdbf_dr4_convergence_trial"
+				}
+			}
+			id: "5DBF4D01A5700005"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_gate"
+			size: 2.0d
+			subtitle: "{sdbf.quest.dr4_trial.convergence.subtitle}"
+			tasks: [
+				{
+					consume_items: false
+					id: "5DBF4D04A5700005"
+					item: {
+						Count: 1
+						id: "gateways:gate_pearl"
+						tag: {
+							gateway: "gateways:sdbf_dr4_convergence_trial"
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					advancement: "sdbf:challenges/convergence"
+					criterion: ""
+					id: "5DBF4D02A5700005"
+					title: "{sdbf.quest.dr4_trial.convergence.title}"
+					type: "advancement"
+				}
+			]
+			title: "{sdbf.quest.dr4_trial.convergence.title}"
+			x: 6.0d
+			y: -7.6d
 		}
 	]
 	title: "[XIII] &e深境：第四层"

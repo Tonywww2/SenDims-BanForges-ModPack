@@ -5,7 +5,8 @@ let buildMobScaling = () => {
     let templates = [type0];
     let data = {
         order: stageOrder, attack: atkFloat, health: hpFloat, armor: armorFloat,
-        scale: additionalStageScale, templates: templates,
+        eliteMagic: eliteMagic, magicOverrides: enemyMagicOverrides,
+        scale: additionalStageScale, templates: templates, encounters: buildEnemyEncounters(),
         mobs: [], excluded: [], dimensions: {}, special: {}
     };
     let add = (id, template, offset, twilight) => {

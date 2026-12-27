@@ -9,7 +9,7 @@
     "name": "slashblade:moonveil",
     "properties":
     {
-        "attack_base": 19.0,
+        "attack_base": 18.0,
         "max_damage": 85,
         "slash_art": "slashblade:transient_moonlight",
         "sword_type":

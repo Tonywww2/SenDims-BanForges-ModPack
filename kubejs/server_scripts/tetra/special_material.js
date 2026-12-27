@@ -94,7 +94,7 @@ ServerEvents.highPriorityData(event => {
         .setPrimary(76).setSecondary(66).setTertiary(36)
         .setDurability(42).setIntegrityCost(1).setIntegrityGain(1)
         .setMagicCapacity(260).setToolLevel("sdbf:luminite").setToolEfficiency(8.5)
-        .addAttributes("slashblade_sendims:magic_penetration", 6)
+        .addEdgeAttribute("slashblade_sendims:magic_penetration", 2, 6)
         .addEffects("sdbf_loan", 1)
         .setTints("3f8af0", "d43a56")
         .addTexture("shiny").addTexture("default")

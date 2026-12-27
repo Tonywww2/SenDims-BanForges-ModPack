@@ -408,6 +408,26 @@
 			x: 11.8d
 			y: -11.6d
 		}
+		{
+			description: [
+				"正在读取个人成就…"
+				"在深境四层的「万流归墟」终战中造成伤害，达成两项继承挑战并通关。若继承食月围猎，需亲自完成月相挑战。首次达成获得星界勋章。"
+			]
+			icon: "slashblade_sendims:astral_medal"
+			id: "5DBFA001CD31E03F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_medal2"
+			size: 2.0d
+			tasks: [{
+				id: "5DBFA002CD31E03F"
+				title: "个人成就"
+				type: "custom"
+			}]
+			title: "完美归墟"
+			x: 7.5d
+			y: -18.2d
+		}
 	]
 	title: "成就"
 }

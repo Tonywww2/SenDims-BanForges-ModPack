@@ -16,7 +16,7 @@
     "name": "last_smith:amagumo_kumo",
     "properties":
     {
-        "attack_base": 72.0,
+        "attack_base": 64.0,
         "max_damage": 70,
         "slash_art": "slashblade:wave_edge",
         "special_effects":

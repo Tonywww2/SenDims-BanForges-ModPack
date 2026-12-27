@@ -17,7 +17,7 @@
     "name": "sjap_adder:black_soul",
     "properties":
     {
-        "attack_base": 29.5,
+        "attack_base": 34.0,
         "max_damage": 90,
         "slash_art": "sjap_adder:explosive_dawn",
         "special_effects":

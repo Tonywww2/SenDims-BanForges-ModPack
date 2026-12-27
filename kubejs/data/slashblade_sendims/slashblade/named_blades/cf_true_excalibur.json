@@ -7,7 +7,7 @@
     ],
     "name": "slashblade_sendims:cf_true_excalibur",
     "properties": {
-        "attack_base": 30.0,
+        "attack_base": 26.5,
         "max_damage": 250,
         "slash_art": "slashblade_sendims:cf_holy_rend",
         "special_effects": [

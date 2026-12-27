@@ -332,6 +332,12 @@ sdbf:deep_realm_1/knuckle_trap
 sdbf:deep_realm_1/sulfide_huts
 sdbf:illager_corsair
 sdbf:illager_galley
+sdbf:mega/dock
+sdbf:mega/rain
+sdbf:mega/ring
+sdbf:mega/tide
+sdbf:mega/wax
+sdbf:mega/well
 sdbf:relics/acid
 sdbf:relics/assay
 sdbf:relics/brine

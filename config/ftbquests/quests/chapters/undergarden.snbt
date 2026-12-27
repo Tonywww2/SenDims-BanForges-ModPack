@@ -1250,6 +1250,50 @@
 			x: -7.0d
 			y: -2.9d
 		}
+		{
+			dependencies: ["35A8F36675442F8B"]
+			hide_dependency_lines: true
+			id: "601B129DA8259C33"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
+			size: 1.25d
+			tasks: [{
+				id: "36890218805F57CC"
+				item: {
+					Count: 1
+					id: "slashblade_sendims:structure_quill"
+					tag: {
+						skipKnown: 1b
+						targetStructure: "sdbf:mega/rain"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "雨幕隔离院 · 结构羽毛笔"
+			x: -2.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35A8F36675442F8B"]
+			description: ["两排狭长的病房悬在岩顶下，玻璃窗间夹着几处缺口。中央垂下一座圆形玻璃井，井壁后透出大片绿叶。"]
+			hide_dependency_lines: true
+			icon: "nuclearcraft:geiger_counter"
+			id: "0EA01E70B91F31BC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_site2"
+			size: 1.5d
+			tasks: [{
+				id: "113A38F9BB44EE4F"
+				structure: "sdbf:mega/rain"
+				type: "structure"
+			}]
+			title: "雨幕隔离院"
+			x: -2.35d
+			y: -2.0d
+		}
 	]
 	title: "[VII] &e深园与废土"
 }

@@ -13,6 +13,7 @@
     "variants":
     [
         {
+            "contexts": ["default", "sdbf_edge"],
             "materials":
             [
                 "tetra:gem/",

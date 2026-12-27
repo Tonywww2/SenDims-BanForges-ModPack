@@ -7,12 +7,14 @@
 | 分支 | 阶段 | 直接研究刀数 | 基础攻击 | 耐久 | 本体与沿用 SA |
 |---|---:|---:|---:|---:|---|
 | 魔剑 | 4 | 5 | 62.0 | 300 | `sjap_adder:dragon_steel_lightning` → `slashblade:wave_edge` |
-| 黑冠 | 5 | 5 | 81.25 | 600 | `slashblade:red_blade_black_soul` → `slashblade_sendims:explosive_dawn_ammo` |
+| 黑冠 | 5 | 5 | 94.0 | 600 | `slashblade:red_blade_black_soul` → `slashblade_sendims:explosive_dawn_ammo` |
 | 神威 | 5 | 6 | 102.0 | 300 | `sjap_adder:kamuyex_water` → `sjap_adder:terrifyingwaves` |
 | 王权 | 5 | 6 | 107.0 | 160 | `slashblade:nameless_king` → `slashblade_sendims:nameless_threefold` |
 | 暗咒 | 5 | 5 | 102.0 | 300 | `slashblade_sendims:mizushi` → `slashblade_sendims:malevolent_shrine` |
 
 攻击、耐久取全部直接前置的最大值；附魔逐项取最高等级；SE 去重后显式写入命名刀 JSON；天顶系列统一排除“二天一流·主／辅”（`slashblade:dual_blade_main`、`slashblade:dual_blade_off`）。王权补齐大四喜的四风巡行与借风。
+
+2026-12-26 研究刀的基础攻击按阶段和造价调整，黑冠随「绝念」从 81.25 升到 94。神威、暗咒是例外，保留 102：三把极神威（乌卡、坎那、诺克特）因造价偏低降到 85，按最大值算会掉到 92 和 90，天顶不跟着降。
 
 2026-11-13 按上述规则重新同步：研究刀后来的调整没有跟到天顶上。王权补上天云「无光」速子新增的鸦、风（`slashblade_sendims:amagumo_crow`、`amagumo_wind`）和誓约胜利之剑新增的阿瓦隆（`slashblade_sendims:avalon`），耐久随誓约胜利之剑提高到 160；黑冠的研究刀 11-06 换成「大黑天·福」后，补上祸福相依（`slashblade_sendims:blessing_and_bane`）和时运 VII。已经合成的王权、黑冠由特供模组 1.1.3 的 `BladeDefinitionMigration` 在玩家背包里补齐。以后改研究刀的 SE、耐久或附魔时，要同步对应天顶的命名刀 JSON；已有的天顶剑要补，需在该迁移里加规则。魔剑使用原始 `sjap_adder:model/icf/icfex/model.obj` 与 `icfex/ice.png`；黑冠、神威、王权、暗咒共用天顶剑几何模型，各自使用专属贴图。
 

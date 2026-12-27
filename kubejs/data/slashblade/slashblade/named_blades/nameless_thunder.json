@@ -13,7 +13,7 @@
     "name": "slashblade:nameless_thunder",
     "properties":
     {
-        "attack_base": 25.0,
+        "attack_base": 36.0,
         "max_damage": 90,
         "slash_art": "slashblade_addon:lighting_swords",
         "special_effects":

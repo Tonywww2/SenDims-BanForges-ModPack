@@ -278,11 +278,13 @@ def icon(broken):
     band(body, [oval(*p) for p in [(-6.61, .38, .25), (-6.19, .83, .58), (-5.55, .77, .57)]],
          ['glint', 'brass'])
     # Tilt the small wheel to reveal the circle and its round tips at GUI scale.
-    ring = Mesh()
+    # Its near side leans over the grip, so the blade always lies on top of the far side.
+    ring, shine = Mesh(), Mesh()
     add_guard(ring, small=True)
-    add_wheel(ring, small=True)
-    body.add(ring, lambda p: ((.855*(p[0]-CENTER) + .519*p[2]) * .108,
-                              p[1]*.108, (-.519*(p[0]-CENTER) + .855*p[2]) * .108 + .33))
+    add_wheel(ring, shine, small=True)
+    for mesh, part in ((body, ring), (glow, shine)):
+        mesh.add(part, lambda p: ((-.855*(p[0]-CENTER) + .519*p[2]) * .108,
+                                  p[1]*.108, (-.519*(p[0]-CENTER) - .855*p[2]) * .108 + .33))
     origin = 0.5 if broken else 2.5
     for part in (body, glow):
         part.vertices = [(((x+y)/math.sqrt(2) - origin)/.128,

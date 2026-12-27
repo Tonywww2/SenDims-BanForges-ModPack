@@ -20,7 +20,7 @@
     "name": "last_smith:hakurouken_nether",
     "properties":
     {
-        "attack_base": 57.5,
+        "attack_base": 62.0,
         "max_damage": 70,
         "slash_art": "slashblade:drive_vertical",
         "special_effects":

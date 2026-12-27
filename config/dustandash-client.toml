@@ -1,3 +1,5 @@
+#Play the vanilla sounds that the mod used before it had sounds of its own. Changes only what you hear yourself. Default: false
+useLegacySounds = false
 
 #Client display settings
 ["Cooldown Overlay"]
@@ -9,4 +11,18 @@
 	#Cooldown overlay Y position in GUI pixels from the top edge. Default: 8
 	#Range: 0 ~ 10000
 	cooldownOverlayY = 8
+
+#How the final boss is shown
+[Boss]
+	#
+	#How many pieces, cracks and shadows there are, in percent. What warns of a blow is always shown. Range[0, 100] Default: 100
+	#Range: 0 ~ 100
+	effects = 100
+	#
+	#How much the view shakes when it strikes, in percent. Range[0, 200] Default: 100
+	#Range: 0 ~ 200
+	cameraShake = 100
+	#
+	#Whether the sky, the fog and the surroundings change during the fight. Default: true
+	changesSky = true
 

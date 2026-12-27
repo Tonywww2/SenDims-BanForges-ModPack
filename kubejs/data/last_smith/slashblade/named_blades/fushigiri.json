@@ -22,7 +22,7 @@
     "name": "last_smith:fushigiri",
     "properties":
     {
-        "attack_base": 25.5,
+        "attack_base": 22.0,
         "slash_art": "last_smith:fushigiri",
         "special_effects":
         [

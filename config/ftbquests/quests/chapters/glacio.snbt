@@ -485,6 +485,50 @@
 			x: -5.0d
 			y: -3.9d
 		}
+		{
+			dependencies: ["2E150AF7AD2E748B"]
+			hide_dependency_lines: true
+			id: "524CBB195E55241A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.25d
+			tasks: [{
+				id: "7AEBB94F49FC8902"
+				item: {
+					Count: 1
+					id: "slashblade_sendims:structure_quill"
+					tag: {
+						skipKnown: 1b
+						targetStructure: "sdbf:mega/dock"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "冰封船坞 · 结构羽毛笔"
+			x: -2.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E150AF7AD2E748B"]
+			description: ["一艘断裂的巨船横在冰原上，船尾架在坞台上，另一侧船舷深陷冰层。青蓝色的浮冰之间，暗红的船肋从断口探出。"]
+			hide_dependency_lines: true
+			icon: "ad_astra:ice_shard"
+			id: "22BBFF8BAB292520"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_site2"
+			size: 1.5d
+			tasks: [{
+				id: "65E00175AE662090"
+				structure: "sdbf:mega/dock"
+				type: "structure"
+			}]
+			title: "冰封船坞"
+			x: -2.35d
+			y: -2.0d
+		}
 	]
 	title: "[XII] 霜原星"
 }

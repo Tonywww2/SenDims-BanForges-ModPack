@@ -4,7 +4,7 @@ from blocks import Model,span,STEEL,TILE,GLASS,WOOD,RUST,LAMP
 # structural masonry, walking surface, trim, guide, light, windows
 MATERIALS={
     'well':('deepslate_bricks','stone_bricks',RUST,'calcite','sea_lantern','light_blue_stained_glass'),
-    'port':('smooth_stone','polished_andesite','gray_concrete','orange_terracotta',LAMP,'gray_stained_glass'),
+    'port':('smooth_stone','polished_andesite','ad_astra:moon_deepslate','ad_astra:desh_plating',LAMP,'gray_stained_glass'),
     'tide':('dark_oak_planks',WOOD,'deepslate_tiles','stripped_spruce_log',LAMP,'light_blue_stained_glass'),
     'rain':('deepslate_tiles','gray_concrete',STEEL,'yellow_terracotta',LAMP,'green_stained_glass'),
     'wax':('mud_bricks','smooth_sandstone','orange_terracotta','yellow_terracotta',LAMP,'orange_stained_glass'),

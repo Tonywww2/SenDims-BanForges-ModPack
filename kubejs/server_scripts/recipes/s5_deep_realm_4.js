@@ -70,7 +70,7 @@ ServerEvents.recipes(event => {
                 .name("slashblade:nameless_judgement")
                 .killCount(20000)
                 .proudSoul(200000)
-                .refineCount(115)
+                .refineCount(175)
                 .build()
         ),
         "A": 'deeprealm_4th:star_slurry_blank',

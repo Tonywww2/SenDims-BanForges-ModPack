@@ -1,12 +1,16 @@
+#Cache standard item model geometry and instance matching render submissions.
 enabled = true
+#Batch dropped items on the GPU. Disable to keep standard model-submission instancing.
 optimizeDroppedItems = true
-physicalDroppedItems = false
-skipVisibilityChecks = true
-#CPU cache update budget per frame in milliseconds. 0 updates immediately; a single item can exceed the budget.
+#Time budget for creating dropped-item meshes per frame in milliseconds. 0 is unlimited.
 #Range: 0.0 ~ 20.0
 cacheUpdateBudgetMs = 2.0
 #Optimize GUI items. Disabled by default because gains are usually small. Keep per-item draw boundaries; custom buffers and shader packs retain native GUI rendering.
 optimizeGuiItems = false
-#Skip EntityCulling for dropped items batched by Carbon.
-skipEntityCullingForBatchedItems = true
+#High-priority takeover ahead of entity count caps, frustum culling, and occlusion culling to reuse GPU scenes across frames. Disable to let upstream culling and limits run first.
+fullDroppedItemBatching = true
+#Use destructive specialized hooks for ItemPhysic Lite, ItemPhysic, and Physics Mod to move their transforms onto the GPU while preserving their original rendering. Disable to use generic pose capture.
+dedicatedItemPhysics = true
+#Items using the standard model path, for example minecraft:stick or examplemod:*.
+genericDroppedItems = []
 

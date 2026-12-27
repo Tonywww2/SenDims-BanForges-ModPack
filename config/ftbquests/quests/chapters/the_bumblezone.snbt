@@ -1024,6 +1024,50 @@
 			x: -7.0d
 			y: 1.4d
 		}
+		{
+			dependencies: ["220AEBF0A8A46F7C"]
+			hide_dependency_lines: true
+			id: "5E6C2B4928428248"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_side"
+			size: 1.25d
+			tasks: [{
+				id: "098766753BE2909B"
+				item: {
+					Count: 1
+					id: "slashblade_sendims:structure_quill"
+					tag: {
+						skipKnown: 1b
+						targetStructure: "sdbf:mega/wax"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "六蜡育王宫 · 结构羽毛笔"
+			x: -2.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["220AEBF0A8A46F7C"]
+			description: ["六道弧形拱肋向上合拢，托起一顶镂空的花冠。琥珀色的蜂脾从拱肩垂下，断面上露出一层层六角巢室。"]
+			hide_dependency_lines: true
+			icon: "the_bumblezone:glistering_honey_crystal"
+			id: "1737F61EA090C18F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_site2"
+			size: 1.5d
+			tasks: [{
+				id: "6D3AD32C2D3114E1"
+				structure: "sdbf:mega/wax"
+				type: "structure"
+			}]
+			title: "六蜡育王宫"
+			x: -2.35d
+			y: -2.0d
+		}
 	]
 	title: "[X] &e黄蜂领域"
 }

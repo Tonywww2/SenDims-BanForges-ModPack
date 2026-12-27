@@ -76,7 +76,8 @@
     return Component.translatable('name.sdbf_astral.badge', Component.literal(parsed.rule.name), Component.literal(parsed.rule.letter));
   };
   FillerPresentations.registerName(A.badgeId, name);
-  A.species.forEach(species => FillerPresentations.registerFoil(species.item, stack => !!A.read(stack).payload));
+  // 每帧都会调用，只看有没有宝石数据，不做完整解析
+  A.species.forEach(species => FillerPresentations.registerFoil(species.item, stack => A.hasGemData(stack)));
   // Catalog/rules run at higher startup priorities than this 1700 bridge.
   let attributeNames = [];
   // Call after any supported catalog extension before evaluating scores again.

@@ -14,7 +14,7 @@
     "name": "slashblade:ssa_roze",
     "properties":
     {
-        "attack_base": 18.5,
+        "attack_base": 24.0,
         "max_damage": 465,
         "slash_art": "slashblade:ice_thunder_sword",
         "sword_type":

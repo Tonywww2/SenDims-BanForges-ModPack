@@ -679,7 +679,7 @@
     "terra_curio:stinger_necklace": {
       "terra_curio:attributes": {
         "attributeslib:armor_pierce": {
-          "amount": 5.0,
+          "amount": 8.0,
           "id": "8273cc57-45db-327b-a48a-44463f2025fa",
           "name": "stinger_necklace",
           "operation": "add_value"

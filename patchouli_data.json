@@ -50,6 +50,13 @@
       "bookmarks": [],
       "completedManualQuests": []
     },
+    "dustandash:unwritten_book": {
+      "viewedEntries": [
+        "dustandash:dust/dust_source"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
     "nuclearcraft:nuclearcraft": {
       "viewedEntries": [
         "nuclearcraft:particle_chambers/general",

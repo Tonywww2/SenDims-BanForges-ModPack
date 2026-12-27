@@ -47,7 +47,7 @@ def four(m,site,radius,y=1):
 # Footing, short pier and coping. The four corners are invariant under room rotation.
 BEARINGS={
     'well':('polished_deepslate','deepslate_bricks','chiseled_deepslate'),
-    'port':('ad_astra:moon_stone_bricks','smooth_stone','gray_concrete'),
+    'port':('ad_astra:moon_stone_bricks','smooth_stone','ad_astra:moon_deepslate'),
     'tide':('stone_bricks','dark_oak_log','chiseled_stone_bricks'),
     'rain':('undergarden:depthrock_tiles','polished_basalt','polished_deepslate'),
     'wax':('brown_terracotta','mud_bricks','cut_sandstone'),
@@ -284,6 +284,9 @@ def main():
             frames=export(data,s,emit)
             print(k,structures(data,s,frames),'layouts',len(frames),'facade parts',flush=True)
             names['structure.sdbf.'+sid(s)]=TITLES[k]
+        if k!='port':
+            from expanse import export as districts
+            districts(data,k,geometry=args.only!='plans')
     if args.only!='rooms':
         lang.parent.mkdir(parents=True,exist_ok=True)
         lang.write_text(json.dumps(names,ensure_ascii=False,indent=4)+'\n',encoding='utf8')

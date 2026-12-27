@@ -92,10 +92,10 @@
                     "operation": "MULTIPLY_TOTAL",
                     "values":
                     {
-                        "rare": 0.20,
-                        "epic": 0.30,
-                        "mythic": 0.40,
-                        "ancient": 0.50
+                        "rare": 0.15,
+                        "epic": 0.20,
+                        "mythic": 0.275,
+                        "ancient": 0.35
                     }
                 },
                 {
@@ -105,8 +105,8 @@
                     {
                         "rare": -0.20,
                         "epic": -0.30,
-                        "mythic": -0.50,
-                        "ancient": -0.70
+                        "mythic": -0.40,
+                        "ancient": -0.50
                     }
                 },
                 {
@@ -116,8 +116,8 @@
                     {
                         "rare": -0.20,
                         "epic": -0.30,
-                        "mythic": -0.50,
-                        "ancient": -0.70
+                        "mythic": -0.40,
+                        "ancient": -0.50
                     }
                 }
             ]

@@ -37,7 +37,7 @@ let coinMultiplier = entity => {
     if (template && template.isBoss && !elite) return COIN_DROPS.boss;
     if (!entity.isMonster()) return 0;
     let counted = COIN_DROPS.spawnTypes.includes(String(entity.getSpawnType()))
-        || entity.forgePersistentData.contains('gateways.owner');
+        || entity.forgePersistentData.hasUUID('gateways.owner');
     return counted ? (elite ? COIN_DROPS.elite : 1) : 0;
 };
 

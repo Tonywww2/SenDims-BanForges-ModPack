@@ -1,0 +1,5 @@
+{
+  "criteria": {
+    "clear": { "trigger": "minecraft:impossible" }
+  }
+}

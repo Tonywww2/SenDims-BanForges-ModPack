@@ -30,7 +30,7 @@
     "name": "foxextra:foxex_white",
     "properties":
     {
-        "attack_base": 19.0,
+        "attack_base": 23.0,
         "max_damage": 90,
         "slash_art": "foxextra:void_slash_plus",
         "special_effects":

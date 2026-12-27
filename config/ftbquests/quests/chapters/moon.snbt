@@ -844,6 +844,50 @@
 			x: -5.0d
 			y: -0.7d
 		}
+		{
+			dependencies: ["5D5BA71C5348297D"]
+			hide_dependency_lines: true
+			id: "5DE3167BA5215B40"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.25d
+			tasks: [{
+				id: "78A555295958C95D"
+				item: {
+					Count: 1
+					id: "slashblade_sendims:structure_quill"
+					tag: {
+						skipKnown: 1b
+						targetStructure: "sdbf:relics/moon_port"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "望舒空港 · 结构羽毛笔"
+			x: -2.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D5BA71C5348297D"]
+			description: ["灰白的月面上，两座航站楼伸出细长的指廊，与卫星厅遥遥相对。五条跑道分列两侧，停机坪上散落着几艘覆满月尘的飞船。"]
+			hide_dependency_lines: true
+			icon: "ad_astra:tier_1_rocket"
+			id: "1618C50BF8546FBD"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_site2"
+			size: 1.5d
+			tasks: [{
+				id: "1A0CF9410DB21F50"
+				structure: "sdbf:relics/moon_port"
+				type: "structure"
+			}]
+			title: "望舒空港"
+			x: -2.35d
+			y: -2.0d
+		}
 	]
 	title: "[III] 月球"
 }

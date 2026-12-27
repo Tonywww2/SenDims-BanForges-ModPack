@@ -18,7 +18,7 @@
 	#Outline alpha.
 	#Range: 0 ~ 255
 	alpha = 210
-	#Requested line width; graphics hardware may clamp it.
+	#Outline width, in pixels.
 	#Range: 1.0 ~ 12.0
 	line_width = 5.0
 	#Fill marked attack areas.
@@ -61,10 +61,12 @@
 		#Minimum horizontal player distance for non-possessed knights.
 		#Range: 0.0 ~ 64.0
 		player_avoidance_distance = 10.0
-		#Highest point Knight Phantoms fly to, measured from the ground under their target
-		#(or from their home point when they have no target).
+		#Highest point Knight Phantoms fly to, measured from the arena floor
+		#or from the ground under a target inside the arena, whichever is higher.
+		#The stronghold boss room is 5 blocks high and a charging knight is 4 blocks tall,
+		#so values above 1.0 let charging knights clip into the ceiling.
 		#Range: 0.0 ~ 64.0
-		maximum_height_above_ground = 3.0
+		maximum_flight_height = 1.0
 
 	#Sequential Knight Charge.
 	[knight_phantom.charge]
@@ -220,9 +222,9 @@
 
 	#Optional SlashBlade parry integration.
 	[alpha_yeti.parry]
-		#Allow SlashBlade parries to add pursuit imbalance.
+		#Allow SlashBlade parries to break the pursuit.
 		slashblade_enabled = true
-		#Feedback duration returned to the parry integration, in ticks.
+		#How long a parry stops the yeti, in ticks.
 		#Range: 30 ~ 100
 		feedback_ticks = 30
 
@@ -242,6 +244,10 @@
 	#Maximum-health percentage lost between minion summon waves.
 	#Range: 0.1 ~ 100.0
 	minion_summon_health_interval_percent = 6.0
+	#Incoming damage multiplier while an active Ghast Trap holds the boss.
+	#3.0 is triple damage, 1.0 disables the bonus.
+	#Range: 0.0 ~ 100.0
+	trapped_damage_multiplier = 3.0
 
 	#Patrol and offensive mode switching.
 	[ur_ghast.modes]
@@ -278,6 +284,10 @@
 		#Client-side visual scale of Ur-Ghast fireballs. Vanilla is 3.0.
 		#Range: 0.1 ~ 64.0
 		visual_scale = 9.0
+		#Damage a fireball deals to the boss after a player reflects it.
+		#1.5 is 150% of that player's attack damage.
+		#Range: 0.0 ~ 100.0
+		reflected_damage_multiplier = 1.5
 
 	#Arsenic-Lead Mist.
 	[ur_ghast.mist]
@@ -446,7 +456,8 @@
 	#Stun duration after a successful defensive reaction.
 	#Range: 1 ~ 12000
 	stun_duration_ticks = 60
-	#Feedback duration returned to SenDimS.
+	#Naga stun duration after a SlashBlade parry, in ticks. Never shorter than stun_duration_ticks.
+	#Parries ignore the phase-two stun immunity.
 	#Range: 30 ~ 100
 	parry_feedback_ticks = 60
 	#Warning particles emitted per windup tick.
@@ -697,10 +708,10 @@
 		#Minimum upward velocity applied by a shield bash.
 		#Range: 0.0 ~ 16.0
 		vertical_velocity = 0.5
-		#Lich stun duration after a shield bash is blocked or parried, in ticks.
+		#Lich stun duration after a shield bash is blocked, in ticks.
 		#Range: 1 ~ 1200
 		stun_ticks = 40
-		#Feedback duration returned after parrying a shield bash, in ticks.
+		#Lich stun duration after a shield bash is parried, in ticks. Never shorter than stun_ticks.
 		#Range: 30 ~ 100
 		parry_feedback_ticks = 60
 
@@ -725,6 +736,18 @@
 		#Range: 0.0 ~ 20.0
 		melee_speed = 0.75
 
+	#Teleporting.
+	[lich.teleport]
+		#Fraction of maximum health the Lich loses between teleports. 0.2 is 20%.
+		#Range: 0.01 ~ 1.0
+		damage_threshold = 0.2
+		#Minimum distance between a teleport destination and any player, in blocks.
+		#Range: 0.0 ~ 16.0
+		minimum_distance = 6.0
+		#Delay after a shield bash before the Lich can teleport again, in ticks.
+		#Range: 0 ~ 1200
+		shield_bash_delay_ticks = 20
+
 #Hydra combat takeover settings.
 [hydra]
 	#Enable the complete Hydra combat takeover.
@@ -747,7 +770,7 @@
 	#Shield cooldown after blocking an ordinary melee attack.
 	#Range: 0 ~ 12000
 	shield_cooldown_ticks = 100
-	#Feedback duration returned to SenDimS after a valid parry; the parried head also recovers for this long.
+	#How long parrying one head stops the whole Hydra, in ticks.
 	#Range: 30 ~ 100
 	parry_feedback_ticks = 40
 	#Vertical range of ordinary melee damage checks.
@@ -941,7 +964,7 @@
 		shield_cooldown_ticks = 60
 		#Allow optional SlashBlade parries against ice shields.
 		slashblade_parry_enabled = true
-		#Feedback duration returned after parrying an ice shield, in ticks.
+		#How long parrying an ice shield stops the Snow Queen, in ticks.
 		#Range: 30 ~ 100
 		parry_feedback_ticks = 40
 		#Distance around the orbiting ice shields at which the parry window opens.

@@ -15,7 +15,7 @@
     "name": "slashblade_addon:terra_blade",
     "properties":
     {
-        "attack_base": 45.0,
+        "attack_base": 48.0,
         "max_damage": 60,
         "slash_art": "slashblade_addon:blistering_terra_swords",
         "special_effects":

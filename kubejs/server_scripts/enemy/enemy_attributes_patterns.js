@@ -14,78 +14,80 @@ let typeA = {
     isBoss: false,
     "0_1": [4, 20, 2, 0],
 
-    "1_1": [8, 45, 2, 0],
-    "1_2": [15.5, 140, 2, 10],
-    "1_3": [32, 210, 6, 10],
-    "1_4": [47, 300, 10, 20],
+    "1_1": [8, 42, 3, 0],
+    "1_2": [15.5, 120, 4, 10],
+    "1_3": [32, 200, 7, 10],
+    "1_4": [47, 285, 12, 15],
 
-    "2_1": [87, 800, 20, 35],
-    "2_2": [145, 1100, 40, 35],
-    "2_3": [215, 4000, 60, 40],
+    "2_1": [87, 780, 22, 20],
+    "2_2": [145, 1100, 40, 22],
+    "2_3": [215, 3750, 68, 24],
 
-    "3_1": [325, 4500, 80, 45],
-    "3_2": [460, 8000, 110, 45],
-    "3_3": [700, 13000, 145, 50],
+    "3_1": [325, 4250, 98, 25],
+    "3_2": [460, 7300, 145, 26],
+    "3_3": [700, 12000, 205, 27],
 
-    "4_1": [945, 19000, 180, 50],
-    "4_2": [1200, 38000, 220, 55]
+    "4_1": [945, 16400, 305, 28],
+    "4_2": [1200, 32300, 450, 30]
 };
 /**
  * 均衡模板 EX1
  */
 let typeAEX1 = {
     isBoss: false,
-    "0_1": [8, 45, 2, 0],
+    "0_1": [8, 42, 3, 0],
 
-    "1_1": [15.5, 140, 2, 10],
-    "1_2": [32, 210, 6, 10],
-    "1_3": [47, 300, 10, 20],
-    "1_4": [87, 800, 20, 35],
+    "1_1": [15.5, 120, 4, 10],
+    "1_2": [32, 200, 7, 10],
+    "1_3": [47, 285, 12, 15],
+    "1_4": [87, 780, 22, 20],
 
-    "2_1": [145, 1100, 40, 35],
-    "2_2": [215, 4000, 60, 40],
-    "2_3": [325, 4500, 80, 45],
+    "2_1": [145, 1100, 40, 22],
+    "2_2": [215, 3750, 68, 24],
+    "2_3": [325, 4250, 98, 25],
 
-    "3_1": [460, 8000, 110, 45],
-    "3_2": [700, 13000, 145, 50],
-    "3_3": [945, 19000, 180, 50],
+    "3_1": [460, 7300, 145, 26],
+    "3_2": [700, 12000, 205, 27],
+    "3_3": [945, 16400, 305, 28],
 
-    "4_1": [1200, 38000, 220, 55],
-    "4_2": [1600, 74000, 260, 55]
+    "4_1": [1200, 32300, 450, 30],
+    "4_2": [1600, 63000, 530, 32]
 };
 /**
  * 均衡模板 EX2
  */
 let typeAEX2 = {
     isBoss: false,
-    "0_1": [12, 140, 2, 5],
+    "0_1": [12, 120, 4, 5],
 
-    "1_1": [24, 210, 4, 10],
-    "1_2": [36, 300, 8, 15],
-    "1_3": [65, 800, 15, 25],
-    "1_4": [116, 1100, 30, 35],
+    "1_1": [24, 200, 6, 10],
+    "1_2": [36, 285, 10, 15],
+    "1_3": [65, 780, 19, 18],
+    "1_4": [116, 1100, 34, 22],
 
-    "2_1": [180, 4000, 50, 35],
-    "2_2": [270, 4500, 70, 45],
-    "2_3": [393, 8000, 95, 45],
+    "2_1": [180, 3750, 58, 24],
+    "2_2": [270, 4250, 86, 25],
+    "2_3": [393, 7300, 126, 26],
 
-    "3_1": [580, 13000, 128, 50],
-    "3_2": [823, 19000, 163, 50],
-    "3_3": [1073, 38500, 200, 55],
+    "3_1": [580, 12000, 181, 27],
+    "3_2": [823, 16400, 268, 28],
+    "3_3": [1073, 32700, 405, 30],
 
-    "4_1": [1400, 74000, 240, 55],
-    "4_2": [1750, 108000, 280, 60]
+    "4_1": [1400, 63000, 500, 32],
+    "4_2": [1750, 92000, 580, 35]
 };
 
+// 每个职业保留单独的甲值曲线；低档位避免四舍五入后轻甲与均衡甲完全相同。
 let deriveTemplate = (baseTemplate, isBoss, mults, adds) => {
     let result = { isBoss: isBoss };
     for (let key in baseTemplate) {
         if (key !== "isBoss") {
             let v = baseTemplate[key];
+            let armorRatio = Array.isArray(mults[2]) ? mults[2][Number(key.charAt(0))] : mults[2];
             result[key] = [
                 Math.round(v[0] * mults[0] + adds[0]),
                 Math.round(v[1] * mults[1] + adds[1]),
-                Math.round(v[2] * mults[2] + adds[2]),
+                Math.round(v[2] * armorRatio + adds[2]),
                 Math.round(v[3] * mults[3] + adds[3])
             ];
         }
@@ -98,7 +100,7 @@ let deriveTemplate = (baseTemplate, isBoss, mults, adds) => {
  */
 let typeB = deriveTemplate(typeA,
     false,
-    [1.2, 0.5, 0.5, 1],
+    [1.2, 0.5, [0.5, 0.5, 0.5, 0.55, 0.55], 1],
     [0, 0, 0, 10]
 );
 
@@ -107,7 +109,7 @@ let typeB = deriveTemplate(typeA,
  */
 let typeC = deriveTemplate(typeA,
     false,
-    [0.8, 1.8, 0.8, 1],
+    [0.8, 1.8, [0.8, 0.8, 0.8, 0.85, 0.85], 1],
     [0, 0, 0, 10]
 );
 
@@ -116,7 +118,7 @@ let typeC = deriveTemplate(typeA,
  */
 let typeD = deriveTemplate(typeA,
     false,
-    [0.9, 0.9, 1.75, 1],
+    [0.9, 0.9, [1.5, 1.5, 1.4, 1.3, 1.25], 1],
     [0, 0, 0, -10]
 );
 
@@ -143,7 +145,7 @@ let type0 = deriveTemplate(typeA,
  */
 let typeCEX2 = deriveTemplate(typeAEX2,
     false,
-    [0.8, 1.8, 0.8, 1],
+    [0.8, 1.8, [0.8, 0.8, 0.8, 0.85, 0.85], 1],
     [0, 0, 0, 10]
 );
 
@@ -368,6 +370,44 @@ let dimensionStages = new Map([
  * 阶段顺序：档位偏移按这个顺序插值
  */
 let stageOrder = ["0_1", "1_1", "1_2", "1_3", "1_4", "2_1", "2_2", "2_3", "3_1", "3_2", "3_3", "4_1", "4_2"];
+
+// 按 stageOrder 排列。普通怪的魔抗在模板中定义，首领和精英的魔抗、癫火抗性独立计算。
+// 第五列保留旧版癫火抵抗的计算基准，避免魔抗调整同时改动癫火。
+let eliteMagic = [15, 20, 30, 35, 40, 50, 55, 60, 65, 70, 75, 80, 85];
+let bossMagic =  [20, 25, 35, 40, 45, 55, 60, 65, 70, 75, 80, 85, 90];
+let majorMagic = [25, 30, 40, 45, 50, 60, 65, 70, 75, 80, 85, 90, 90];
+let frenzyBase = [0, 0, 10, 10, 20, 35, 35, 40, 45, 45, 50, 50, 55];
+let frenzyEX1 =  [0, 10, 10, 20, 35, 35, 40, 45, 45, 50, 50, 55, 55];
+let frenzyEX2 =  [5, 10, 15, 25, 35, 35, 45, 45, 50, 50, 55, 55, 60];
+let setBossDefense = (template, curve, frenzy, extra) => {
+    stageOrder.forEach((stage, i) => {
+        template[stage][3] = curve[i];
+        template[stage][4] = frenzy[i] + extra;
+    });
+};
+setBossDefense(typeAE, eliteMagic, frenzyBase, 20);
+setBossDefense(bossType1W, eliteMagic, frenzyBase, 10);
+setBossDefense(bossType1, bossMagic, frenzyBase, 20);
+setBossDefense(bossType2, majorMagic, frenzyBase, 25);
+setBossDefense(bossType3, majorMagic, frenzyBase, 30);
+setBossDefense(bossType4, majorMagic, frenzyBase, 35);
+setBossDefense(bossType1EX1, bossMagic, frenzyEX1, 20);
+setBossDefense(bossType2EX2, majorMagic, frenzyEX2, 25);
+setBossDefense(bossTypeHydra, majorMagic, frenzyEX2, 5);
+setBossDefense(bossTypeHydraA, majorMagic, frenzyBase, 10);
+setBossDefense(bossTypeAlphaYeti, majorMagic, frenzyEX2, 25);
+setBossDefense(bossTypeDragon, majorMagic, frenzyBase, 25);
+setBossDefense(bossTypeGaia, majorMagic, frenzyBase, 35);
+// 终战专用模板。深四的普通怪上调到 450 甲，终战群体和分身按 390 甲处理。
+bossType4["4_2"][2] = 390;
+let enemyMagicOverrides = {
+    'cataclysm:the_leviathan': 60, 'block_factorys_bosses:kraken': 55,
+    'elder_bosses:malenia': 65, 'minecraft:ender_dragon': 70, 'cataclysm:ender_guardian': 70,
+    'cataclysm:scylla': 75, 'block_factorys_bosses:sandworm': 85,
+    'dog:devourer_head': 90, 'dog:devourer_segment': 90, 'dog:devourer_tail': 90,
+    'titan_moon:native_ice_worm': 85, 'elder_bosses:mounted_trial': 90,
+    'elder_bosses:promised_consort': 90, 'elder_bosses:promised_consort_clone': 90
+};
 
 /**
  * 维度特殊规则：

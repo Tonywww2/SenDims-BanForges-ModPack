@@ -25,7 +25,7 @@
     "name": "slashblade_addon:nihilbx",
     "properties":
     {
-        "attack_base": 67.0,
+        "attack_base": 74.0,
         "max_damage": 240,
         "slash_art": "slashblade:sakura_end",
         "special_effects":

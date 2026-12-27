@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>千界万锻 · 护甲与魔抗复算</title>
+<style>
+:root{color-scheme:dark;--ink:#eef5f1;--weak:#aec2bd;--teal:#7de6c7;--gold:#ffcf83;--line:#344745;--plate:#14201f}
+*{box-sizing:border-box}body{margin:0;background:#0b1315;color:var(--ink);font:15px/1.6 "Microsoft YaHei UI",sans-serif}
+main{max-width:1150px;margin:auto;padding:28px 20px 56px}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,36px);letter-spacing:.04em}h2{font-size:18px;margin-bottom:13px}
+small,p,summary,label{color:var(--weak)}small{letter-spacing:.11em;color:var(--gold)}b,strong{color:var(--teal)}
+section,aside,details{background:var(--plate);border:1px solid var(--line);border-radius:9px;padding:18px;margin-top:16px}
+form{margin:0}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(143px,1fr));gap:13px}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px}input,select,button{font:inherit;font-size:15px;min-width:0;background:#0b1515;border:1px solid #465e5c;border-radius:5px;color:var(--ink);padding:8px}
+button{cursor:pointer;border-color:var(--teal);color:var(--teal);align-self:end}button:hover{background:#24403a}
+input:focus,select:focus,button:focus{outline:2px solid var(--gold)}.top label:first-child{grid-column:span 2}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(174px,1fr));gap:12px;margin:17px 0}
+.out>div{background:#0c1616;padding:12px 14px;border-left:3px solid var(--teal);color:var(--weak)}
+strong{display:block;font-size:25px;line-height:1.5;font-weight:600}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{padding:8px 12px;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+th{color:var(--weak);font-weight:500;font-size:13px}td,.out,input{font-variant-numeric:tabular-nums}
+tr:last-child td{color:var(--teal)}.scroll{overflow:auto}p{margin:10px 0 0;font-size:14px}
+summary{cursor:pointer;color:var(--gold)}.bar{background:#324344;height:8px;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal)}
+#elem{background:var(--gold)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}.alert{color:var(--gold)}
+@media(max-width:530px){main{padding:16px 10px 40px}.fields,.pair{grid-template-columns:1fr 1fr;gap:10px}section,aside{padding:14px}.out{grid-template-columns:1fr 1fr}strong{font-size:21px}label{font-size:12px}td,th{padding:6px 9px}}
+</style></head>
+<body><main>
+<small>SDBF　 /　 2026.12.27</small>
+<h1>护甲、穿透与评价</h1>
+<p>比较同一把刀在开战和维持高评价时的输出。先选敌人和难度，再输入装备属性。阶段预设是估算样本。起始示例为深二入口的花岗精，攻击底数 32。</p>
+<form id="calc">
+<section><h2>敌人与装备</h2>
+<div class="fields top">
+<label>阶段与目标<select id="target"></select></label>
+<label>主轴难度<select id="axis"></select></label>
+<label>敌人韧性<input id="tough" type="number" value="0" min="0" step="any"></label>
+<label>魔法穿透<input id="mp" type="number" value="0" min="0" max="100" step="any"></label>
+<button id="reset" type="button">恢复样本</button></div>
+<div class="fields" style="margin-top:13px">
+<label>无评价攻击底数<input type="number" id="power" min="1" step="any"></label>
+<label>刀伤系数<input type="number" id="mult" min="0.01" step="any"></label>
+<label>精炼次数<input type="number" id="refine" min="0"></label>
+<label>当前经验等级<input type="number" id="xp" min="0"></label>
+<label>评价<select id="rank"><option value="0">无</option><option value="1">D</option><option value="2">C</option><option value="3">B</option><option value="4">A</option><option value="5">S</option><option value="6">SS</option><option value="7" selected>SSS</option></select></label>
+</div>
+<p>底数已含面板精炼收益和共同倍率。若以面板攻击力为起点，请先乘刀伤系数。这里的系数只用来放大新增的评价攻击。</p></section>
+<section><h2>穿甲与宝石</h2><div class="fields">
+<label>固定穿甲<input type="number" id="flat" min="0" max="1000" step="any"></label>
+<label>盔甲撕裂（%）<input type="number" id="shred" min="0" max="200" step="any"></label>
+<label>暮色森林 · 胸甲<select id="forest"><option value="0">未镶嵌</option><option value="15">珍贵　+15%</option><option value="20">史诗　+20%</option><option value="27.5">神话　+27.5%</option><option value="35">远古　+35%</option></select></label>
+<label>王室 · 头盔<select id="royal"><option value="0">未镶嵌</option><option value="2.5">珍贵　+2.5%</option><option value="4">史诗　+4%</option><option value="6">神话　+6%</option><option value="8">远古　+8%</option></select></label>
+</div>
+<p>穿甲与撕裂输入全身合计。若使用游戏最终面板值，两颗宝石都选未镶嵌，避免重复乘算。18 部件陨铁样本实测为 110 固穿，其中防具 45、小圆盾 25、刀 40。王室对面板攻击的影响由底数体现。目标按无保护附魔计算，森林宝石对两项保护穿透能力的代价未折入表内。</p>
+</section></form>
+<aside aria-live="polite"><h2>九段物理连击</h2>
+<div id="stats" class="out"></div>
+<div class="scroll"><table><thead><tr><th>对照</th><th>每段扣甲</th><th>轻击</th><th>整套输出</th><th>击杀套数</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="note"></p><p class="alert" id="warn"></p>
+</aside>
+<section><h2>魔法与元素</h2>
+<div class="pair"><div>魔法　<b id="magtext"></b><div class="bar"><i id="mag"></i></div></div><div>装备元素　<b id="elemtext"></b><div class="bar"><i id="elem"></i></div></div></div>
+<p id="mr"></p><p>显示每 100 点原始伤害经魔抗结算后的数值，条形满格为 100。真伤沿用原有规则。幻影剑和破魔矢没有本页的评价加伤。</p>
+</section>
+<details><summary>计算口径与边界</summary>
+<p>生命和护甲都取随机中点，先乘阶段系数与浮动并向下取整，再乘主轴难度。护甲参与结算时再取整。未考虑额外装备、次级难度、首领专属机制、暴击、附魔追伤、伤害上限、攻速或无敌帧。</p>
+<p>评价低于 S 时加等级序号的一半。S 以上改取该值与 0.75 × min(经验等级，精炼次数) 的较大者。九段倍率为 0.69 × 4、0.494 × 4、1.25 × 1。每次命中单独计算护甲。套数允许小数，只用来对照输出。</p>
+<p>穿透效率为 1 − min(0.6，0.02 × 韧性)。剩余护甲为 max(0，取整后的护甲 × (1 − 撕裂 × 效率) − 固穿 × 效率)。每段扣甲为剩余护甲 × (1 + 0.02 × 韧性)。魔法系数为 max(0，1 − (魔抗 − 魔穿) / 100)，装备元素分母为 200。</p>
+</details>
+</main><script>
+let axes=[{"level": -7, "hp": 0.2, "armor": 0.2}, {"level": -6, "hp": 0.4, "armor": 0.4}, {"level": -5, "hp": 0.4, "armor": 0.4}, {"level": -4, "hp": 0.6, "armor": 0.6}, {"level": -3, "hp": 0.6, "armor": 0.6}, {"level": -2, "hp": 0.75, "armor": 0.75}, {"level": -1, "hp": 0.75, "armor": 0.75}, {"level": 0, "hp": 0.85, "armor": 0.85}, {"level": 1, "hp": 1.0, "armor": 1.0}, {"level": 2, "hp": 1.2, "armor": 1.05}, {"level": 3, "hp": 1.4, "armor": 1.1}, {"level": 4, "hp": 1.6, "armor": 1.15}, {"level": 5, "hp": 1.8, "armor": 1.25}, {"level": 6, "hp": 1.8, "armor": 1.25}, {"level": 7, "hp": 1.8, "armor": 1.25}, {"level": 8, "hp": 1.8, "armor": 1.25}, {"level": 9, "hp": 1.8, "armor": 1.25}, {"level": 10, "hp": 2.0, "armor": 1.3}, {"level": 11, "hp": 2.0, "armor": 1.3}, {"level": 12, "hp": 2.2, "armor": 1.3}, {"level": 13, "hp": 2.2, "armor": 1.3}, {"level": 14, "hp": 2.4, "armor": 1.3}, {"level": 15, "hp": 2.4, "armor": 1.3}, {"level": 16, "hp": 2.6, "armor": 1.35}, {"level": 17, "hp": 2.8, "armor": 1.4}, {"level": 18, "hp": 3.0, "armor": 1.5}];
+let targets=[{"name": "豆腐 · 均衡", "hp": 20, "scale": 1, "armor": 2, "magic": 0, "power": 5.03, "mult": 1.01, "refine": 0, "flat": 0, "shred": 0, "tough": 0}, {"name": "深一 · 均衡", "hp": 42, "scale": 1, "armor": 3, "magic": 0, "power": 10.42, "mult": 1.04, "refine": 5, "flat": 1, "shred": 0, "tough": 0}, {"name": "暮色 · 天境 · 月球 · 均衡", "hp": 120, "scale": 1, "armor": 4, "magic": 10, "power": 18.71, "mult": 1.04, "refine": 10, "flat": 2, "shred": 0, "tough": 0}, {"name": "下界 · 均衡", "hp": 200, "scale": 1, "armor": 7, "magic": 10, "power": 32.42, "mult": 1.13, "refine": 10, "flat": 3, "shred": 0, "tough": 0}, {"name": "火星 · 均衡", "hp": 285, "scale": 1, "armor": 12, "magic": 15, "power": 55.04, "mult": 1.13, "refine": 25, "flat": 4, "shred": 5, "tough": 0}, {"name": "深二 · 均衡", "hp": 780, "scale": 1.0, "armor": 22, "magic": 20, "power": 102.81, "mult": 1.13, "refine": 25, "flat": 6, "shred": 5, "tough": 0}, {"name": "午夜 · 深园 · 均衡", "hp": 1100, "scale": 0.95, "armor": 40, "magic": 22, "power": 167.75, "mult": 1.28, "refine": 25, "flat": 12, "shred": 8, "tough": 0}, {"name": "末地 · 均衡", "hp": 3750, "scale": 0.85, "armor": 68, "magic": 24, "power": 339.11, "mult": 1.28, "refine": 50, "flat": 14, "shred": 10, "tough": 0}, {"name": "小行星带 · 均衡", "hp": 4250, "scale": 0.95, "armor": 98, "magic": 25, "power": 467.32, "mult": 1.49, "refine": 50, "flat": 20, "shred": 12, "tough": 0}, {"name": "黄蜂领域 · 均衡", "hp": 7300, "scale": 1.0, "armor": 145, "magic": 26, "power": 705.83, "mult": 1.49, "refine": 100, "flat": 25, "shred": 15, "tough": 0}, {"name": "土星环 · 里末地 · 均衡", "hp": 12000, "scale": 1.1, "armor": 205, "magic": 27, "power": 1011.52, "mult": 1.49, "refine": 100, "flat": 36, "shred": 15, "tough": 0}, {"name": "土卫六 · 霜原星 · 均衡", "hp": 16400, "scale": 1.25, "armor": 305, "magic": 28, "power": 1504.28, "mult": 1.76, "refine": 100, "flat": 56, "shred": 20, "tough": 0}, {"name": "深四 · 均衡", "hp": 32300, "scale": 1.4, "armor": 450, "magic": 30, "power": 2231.36, "mult": 2.09, "refine": 200, "flat": 90, "shred": 20, "tough": 0}, {"name": "深二树根 · 孢子僵尸", "hp": 350, "scale": 1.0, "armor": 8, "magic": 15, "power": 32, "mult": 1.04, "refine": 10, "flat": 3, "shred": 5, "tough": 2}, {"name": "深二树根 · 花岗精", "hp": 315, "scale": 1.0, "armor": 13, "magic": 5, "power": 32, "mult": 1.04, "refine": 10, "flat": 3, "shred": 5, "tough": 1}, {"name": "深四 · 温带与热带入口", "hp": 24300, "scale": 1.4, "armor": 315, "magic": 28, "power": 1504.28, "mult": 1.76, "refine": 100, "flat": 60, "shred": 20, "tough": 0}, {"name": "深四 · 重甲", "hp": 29070, "scale": 1.4, "armor": 563, "magic": 20, "power": 2231.36, "mult": 2.09, "refine": 200, "flat": 90, "shred": 20, "tough": 0}, {"name": "深四 · 精英", "hp": 129200, "scale": 1.4, "armor": 450, "magic": 85, "power": 2231.36, "mult": 2.09, "refine": 200, "flat": 90, "shred": 20, "tough": 0}, {"name": "深四 · 终战模板", "hp": 969000, "scale": 1.4, "armor": 390, "magic": 90, "power": 2231.36, "mult": 2.09, "refine": 200, "flat": 90, "shred": 20, "tough": 8}];
+let el=id=>document.getElementById(id);
+let num=id=>Number(el(id).value);
+let fmt=v=>Number.isFinite(v)?v.toLocaleString("zh-CN",{maximumFractionDigits:2}):"—";
+let preset=()=>{
+    let row=targets[num('target')];
+    for(let k of ['tough','power','mult','refine','flat','shred']) el(k).value=row[k];
+    el('xp').value=row.refine;
+    el('rank').value=7;
+    for(let k of ['mp','forest','royal']) el(k).value=0;
+    update();
+};
+let update=()=>{
+    let mob=targets[num('target')],axis=axes[num('axis')];
+    let hp=Math.floor(mob.hp*1.075*mob.scale)*axis.hp;
+    let armor=Math.floor(Math.floor(mob.armor*1.025)*axis.armor);
+    let t=Math.max(0,num('tough')),k=1-Math.min(0.6,t*0.02);
+    let r=num('rank'),bonus=Math.max(r/2,r>=5?0.75*Math.min(Math.max(0,num('refine')),Math.max(0,num('xp'))):0);
+    let p=Math.max(1,num('power')),q=p+bonus*Math.max(.01,num('mult'));
+    let flat=Math.max(0,Math.min(1000,num('flat')*(1+num('royal')/100)));
+    let shred=Math.max(0,Math.min(2,num('shred')/100*(1+num('forest')/100)*(1+num('royal')/100)));
+    let left=Math.max(0,armor*(1-(shred>.001?shred:0)*k)-(flat>.001?flat:0)*k);
+    let hit=(d,a)=>a<=0?d:d*Math.max(Math.min(.5,d),d-a*(1+.02*t))/Math.max(1,d);
+    let combo=(v,a)=>4*hit(.69*v,a)+4*hit(.494*v,a)+hit(1.25*v,a);
+    let line=(name,v,a)=>'<tr><td>'+name+'</td>'+[a*(1+.02*t),hit(.494*v,a),combo(v,a),hp/combo(v,a)].map(x=>'<td>'+fmt(x)+'</td>').join('')+'</tr>';
+    el('stats').innerHTML=[['敌人生命',hp],['参与结算的护甲',armor],['评价攻击加值',bonus],['穿甲后连击增伤',100*(combo(q,left)/combo(q,armor)-1),'%']].map(a=>'<div>'+a[0]+'<strong>'+fmt(a[1])+(a[2]||'')+'</strong></div>').join('');
+    el('rows').innerHTML=line('无评价 · 无穿甲',p,armor)+line('所选评价 · 无穿甲',q,armor)+line('无评价 · 当前穿甲',p,left)+line('所选评价 · 当前穿甲',q,left);
+    el('note').textContent='最终固定穿甲 '+fmt(flat)+'，盔甲撕裂 '+fmt(shred*100)+'%，穿透效率 '+fmt(k*100)+'%。评价加成后攻击底数为 '+fmt(q)+'。';
+    el('warn').textContent=left<=0?'该目标的护甲已完全穿透，继续堆叠穿甲对它没有收益。':hit(.494*p,left)<=.5?'开场轻击触及伤害下限，适合先用重击或补穿甲。':'';
+    let resist=mob.magic-Math.max(0,Math.min(100,num('mp')));
+    for(let [key,v] of [['mag',100-resist],['elem',100-resist/2]]){
+        el(key+'text').textContent=fmt(Math.max(0,v));
+        el(key).style.width=Math.min(100,Math.max(0,v))+'%';
+    }
+    el('mr').textContent='该目标魔抗 '+fmt(mob.magic)+'%，扣除魔法穿透后为 '+fmt(resist)+'%。';
+};
+targets.forEach((a,i)=>el('target').add(new Option(a.name,i)));
+axes.forEach((a,i)=>el('axis').add(new Option('N'+(a.level>0?'+':'')+a.level,i)));
+el('axis').value=axes.findIndex(a=>a.level===0);
+el('target').value=targets.findIndex(a=>a.name.includes('花岗精'));
+el('calc').oninput=update;el('target').onchange=preset;el('reset').onclick=preset;
+el('calc').onsubmit=e=>e.preventDefault();preset();
+</script></body></html>

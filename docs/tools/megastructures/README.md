@@ -1,5 +1,9 @@
 # 巨构资源与 Sendims 接口
 
+[六座巨构外区、地形与套件](../../relics/expanse.md) · [离线图册](../../relics/expanse-atlas.html)
+
+下文普通房尺寸为中央拼图。外区使用 48 格中心距，按[外区制作约定](EXPANSE.md)导出。
+
 七个 site 为 well、port、tide、rain、wax、ring、dock，依次对应晶井、空港、门瑞欧寺、隔离院、育王宫、停堆站、冰封船坞。设计稿见 [关卡](../../relics/megastructures-v1.md)和[保护方案 A](../../relics/mega-protection-review.md)。
 
 ## 构件
@@ -36,12 +40,12 @@ python -B docs/tools/megastructures/assemble.py --out .codex-tmp/mega-export --o
 | `MegaRoom`、`MegaIndex`、`MegaRun` | 记录有效房间边界，按区块查找，按实例保存机关、准入与结算状态 |
 | `MegaProtection*` | 处理入场、非法传送、破坏、流体与容器交互，不加载远处入口 |
 | `MegaEvents`、`MegaFittings` | 触发机关与近场反馈，按房间和实例区分主目标、捷径、终场与可选目标 |
-| `MegaCombat*`、`MegaBoss` | 交战、首领与离场处理，避免远程激活敌群 |
+| `MegaCombat*`、`MegaBoss` | 一次性战斗点、首领与守卫名单，避免远程激活敌群 |
 | `MegaReward*` | 对照可用材料及现有任务进度发奖，同一实例结算去重 |
 | `airport` | 按相对坐标建设月球场区，使用与换乘枢纽相同的种子与候选网格 |
 | `airport.MoonWeathering` | 通过 64 格索引画撞击坑、射纹、划痕和尘堆，避让室内、交通及目标周边 |
 | `airport.FlightRoute`、`airport.Missions*` | 定义 12 个分区的 68 条支线，按邻近目标绘制地灯和嵌地标记 |
-| `Airfield`、`AirfieldWaves`、`FlightSignals` | 玩家接近时检查楼层、视线和交战状态，调用公共战斗队列并给出无文字反馈 |
+| `Airfield`、`AirfieldWaves`、`FlightSignals` | 玩家接近时检查楼层、视线和交战状态，调用公共战斗点并给出无文字反馈 |
 
 地图、定位与客户端资源均使用数据包已有标识。详见[实现与测试记录](../../relics/mega-implementation.md)。
 

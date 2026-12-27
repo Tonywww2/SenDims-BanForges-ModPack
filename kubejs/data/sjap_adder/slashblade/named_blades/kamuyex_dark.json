@@ -13,7 +13,7 @@
     "name": "sjap_adder:kamuyex_dark",
     "properties":
     {
-        "attack_base": 102.0,
+        "attack_base": 85.0,
         "max_damage": 300,
         "slash_art": "sjap_adder:dark_cuts_ex",
         "special_effects":

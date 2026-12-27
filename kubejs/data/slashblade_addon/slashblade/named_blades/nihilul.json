@@ -29,7 +29,7 @@
     "name": "slashblade_addon:nihilul",
     "properties":
     {
-        "attack_base": 55.0,
+        "attack_base": 68.0,
         "max_damage": 70,
         "slash_art": "slashblade:wave_edge",
         "special_effects":

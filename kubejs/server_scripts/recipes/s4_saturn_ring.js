@@ -8,6 +8,8 @@
 // ============================================================================
 ServerEvents.recipes(event => {
 
+    sqRecipe(event, "sdbf:mega/ring", "kubejs:saturn_regolith", 1, "s4");
+
     // ---- 便捷别名 / shortcuts -------------------------------------------------
     let REGOLITH = 'kubejs:saturn_regolith'               // 土星风化砂 (新增)
     let IRRAD = 'kubejs:irradiated_saturn_dust'        // 辐照土星砂 (新增)

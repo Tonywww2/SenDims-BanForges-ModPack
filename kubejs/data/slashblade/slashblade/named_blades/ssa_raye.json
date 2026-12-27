@@ -13,7 +13,7 @@
     "name": "slashblade:ssa_raye",
     "properties":
     {
-        "attack_base": 22.5,
+        "attack_base": 24.0,
         "max_damage": 465,
         "slash_art": "slashblade:heavens_thirteen_slashes",
         "sword_type":

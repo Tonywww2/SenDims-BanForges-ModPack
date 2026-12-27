@@ -1,4 +1,5 @@
 ServerEvents.recipes(event => {
+    sqRecipe(event, "sdbf:mega/tide", "integrateddynamics:menril_log", 1, "s3");
     
     sqRecipe(event,
         "block_factorys_bosses:kraken_ship",
@@ -309,7 +310,7 @@ ServerEvents.recipes(event => {
                 .name("slashblade_sendims:cf_phaseblade")
                 .killCount(1000)
                 .proudSoul(10000)
-                .refineCount(15)
+                .refineCount(25)
                 .build()
         )
     }, "slashblade_sendims:cf_phasesaber")
@@ -327,7 +328,7 @@ ServerEvents.recipes(event => {
             SlashBladeRequestDefinition.newInstance()
                 .killCount(1000)
                 .proudSoul(15000)
-                .refineCount(15)
+                .refineCount(25)
                 .build()
         )
     }, "slashblade_sendims:cf_excalibur")
@@ -347,7 +348,7 @@ ServerEvents.recipes(event => {
                 .name("slashblade_sendims:cf_nights_edge")
                 .killCount(1500)
                 .proudSoul(20000)
-                .refineCount(20)
+                .refineCount(25)
                 .build()
         )
     }, "slashblade_sendims:cf_true_nights_edge")

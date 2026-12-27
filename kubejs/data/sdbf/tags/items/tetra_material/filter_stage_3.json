@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#sdbf:tetra_material/stage_3",
+    "minecraft:end_rod",
+    "minecraft:shulker_shell",
+    "tetra:dragon_sinew",
+    "botania:livingwood_planks",
+    "botania:mana_string"
+  ]
+}

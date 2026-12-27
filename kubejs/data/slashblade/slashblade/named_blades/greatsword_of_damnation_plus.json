@@ -10,7 +10,7 @@
     "name": "slashblade:greatsword_of_damnation_plus",
     "properties":
     {
-        "attack_base": 31.0,
+        "attack_base": 33.0,
         "max_damage": 70,
         "slash_art": "slashblade_sendims:golden_crux",
         "special_effects":

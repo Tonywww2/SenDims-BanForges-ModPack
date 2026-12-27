@@ -24,7 +24,7 @@
   ],
   "name": "pseudoedge_break_dawn:dragonblade",
   "properties": {
-    "attack_base": 34.0,
+    "attack_base": 38.0,
     "max_damage": 300,
     "slash_art": "pseudoedge_break_dawn:dragon_boost",
     "sword_type": [

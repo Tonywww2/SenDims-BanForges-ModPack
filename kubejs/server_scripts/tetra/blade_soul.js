@@ -66,7 +66,7 @@ let tetraSlashBladeSABuilder = (event) => {
 
 let saSoulOverride = Utils.newMap();
 
-saSoulOverride.put("slashblade_sendims:explosive_dawn_ammo", (builer) => { return builer.addAttributes("forge:entity_reach", 0.5).addAttributes("attributeslib:armor_pierce", 12) })
+saSoulOverride.put("slashblade_sendims:explosive_dawn_ammo", (builer) => { return builer.addAttributes("forge:entity_reach", 0.5).addAttributes("attributeslib:armor_pierce", 30) })
 
 ServerEvents.highPriorityData(event => {
     let builder = tetraSlashBladeSABuilder(event);

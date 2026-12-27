@@ -13,7 +13,7 @@
     "name": "sjap_adder:kamuy_dark",
     "properties":
     {
-        "attack_base": 49.0,
+        "attack_base": 64.0,
         "max_damage": 150,
         "slash_art": "sjap_adder:dark_cuts",
         "special_effects":

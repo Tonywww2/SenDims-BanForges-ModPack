@@ -1,4 +1,5 @@
 ServerEvents.recipes(event => {
+    sqRecipe(event, "sdbf:mega/rain", "undergarden:depthrock", 1, "s3");
     event.shaped('kubejs:coil_of_sorrow', [
         'CBA',
         'B B',

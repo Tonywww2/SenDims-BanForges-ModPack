@@ -17,7 +17,7 @@
     "name": "sjap_adder:agito_true_ex",
     "properties":
     {
-        "attack_base": 21.0,
+        "attack_base": 24.5,
         "max_damage": 110,
         "slash_art": "sjap_adder:wave_edge_supers",
         "special_effects":

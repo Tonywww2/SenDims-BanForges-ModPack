@@ -12,7 +12,7 @@
     "name": "slashblade_addon:moonlight_cherry",
     "properties":
     {
-        "attack_base": 21.0,
+        "attack_base": 25.5,
         "max_damage": 60,
         "slash_art": "slashblade_addon:gale_swords",
         "sword_type":

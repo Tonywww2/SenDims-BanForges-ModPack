@@ -564,7 +564,7 @@
 							0.0d
 							0.0d
 						]
-						baseAttackModifier: 9.0f
+						baseAttackModifier: 5.0f
 						currentCombo: "slashblade:none"
 						defaultSwordTypes: [ ]
 						destructable: 0b

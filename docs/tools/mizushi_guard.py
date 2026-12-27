@@ -103,9 +103,9 @@ def add_wheel(mesh, light=None, small=False):
     angles = [2*pi*i/size for i in range(size)]
     _cast(mesh, [[_point(a, x, r) for x, r in section] for a in angles], colors, loop=True)
     if light is not None:
-        # A narrow warm reflection pulses on the outer edge with every turn.
-        rim = [[_point(a, x, r) for x, r in [(-.71, 21.77), (-.31, 21.93), (.26, 21.77)]]
-               for a in angles]
+        # A narrow warm reflection pulses on the outer edge with every turn. The icon wears it on its shaded face.
+        edge = [(-1.98, 18.7), (-2.02, 20.6), (-1.98, 22.45)] if small else [(-.71, 21.77), (-.31, 21.93), (.26, 21.77)]
+        rim = [[_point(a, x, r) for x, r in edge] for a in angles]
         _cast(light, rim, ['sheen'] * 3, loop=True)
     for i in range(8):
         a = pi * i / 4

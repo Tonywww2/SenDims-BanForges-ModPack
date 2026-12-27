@@ -4,17 +4,6 @@ let tetraMaterialStageTooltips = [1, 2, 3, 4, 5].map(stage => ({
 }));
 
 ItemEvents.tooltip(event => {
-    [
-        '#forge:obsidian',
-        'integrateddynamics:crystalized_chorus_chunk',
-        'enderio:end_steel_ingot',
-        'kubejs:anchor_shard',
-        'sdbf:chaos_anchor',
-    ].forEach(item => event.add(item, Text.translatable('info.kubejs.tetra_material.enderference').lightPurple()));
-    event.add('sdbf:azure_crimson_gem', Text.translatable('info.kubejs.tetra_material.loan').lightPurple());
-    event.add('sdbf:uma_gem', Text.translatable('info.kubejs.tetra_material.uma_power').lightPurple());
-    event.add('sdbf:endless_chronicle', Text.translatable('info.kubejs.tetra_material.knowledge').lightPurple());
-
     // Item inputs declared in server_scripts/tetra/special_material.js.
     [
         'sdbf:fantasy_bubble',

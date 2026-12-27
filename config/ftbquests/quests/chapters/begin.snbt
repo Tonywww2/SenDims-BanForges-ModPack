@@ -218,7 +218,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.setup"
 			color: 16768928
 			height: 0.66d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -240,7 +240,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.blade"
 			color: 16768928
 			height: 0.66d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -262,7 +262,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.storage"
 			color: 16768928
 			height: 0.66d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -284,7 +284,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.adventure"
 			color: 16768928
 			height: 0.66d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -306,7 +306,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.industry"
 			color: 16768928
 			height: 0.66d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

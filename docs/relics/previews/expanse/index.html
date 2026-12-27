@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>六座巨构 · 空间图册</title>
+<style>
+:root{--bg:#0e1115;--ink:#f5f3e9;--sub:#aeb5bd;--rule:#30353a;--gold:#ecc782;--pad:clamp(16px,4.3vw,86px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif}
+a{color:inherit;text-decoration:none}button{color:inherit;font:inherit;border:0;cursor:pointer;background:none;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+img{display:block;width:100%;height:auto}
+.wrap{max-width:2120px;margin:auto;padding-inline:var(--pad)}
+header{padding-top:clamp(26px,3vw,56px);padding-bottom:23px}
+.kicker,.realm,.stat,.serial,.pos,.caps{font-family:"Cascadia Mono",Consolas,"Microsoft YaHei UI",monospace;font-variant-numeric:tabular-nums}
+.kicker{font-size:12px;letter-spacing:.18em;color:var(--gold);display:flex;align-items:center;gap:12px}
+.kicker:before{content:"";display:block;background:currentColor;width:27px;height:2px}
+.head{display:flex;align-items:center;gap:30px;justify-content:space-between;margin:13px 0 21px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,3.9vw,66px);font-weight:650;letter-spacing:.028em;line-height:1.22}
+h1 small{font-size:.5em;letter-spacing:.1em;font-weight:400;color:var(--sub);margin-inline-start:19px}
+.head p{color:var(--sub);font-size:14px;max-width:35em;line-height:1.8}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+nav a{border-top:2px solid var(--tone);background:#171c21;padding:10px 14px;display:flex;align-items:center;gap:12px;justify-content:space-between;transition:background .2s}
+nav a:hover{background:#21282e}
+nav small{font:12px Consolas,monospace;color:var(--tone)}
+nav strong{font-size:clamp(13px,1vw,17px);font-weight:550;line-height:1.4;margin-right:auto}
+nav span{color:#838f99;font-size:14px}
+.strip{border-block:1px solid var(--rule);background:#0e1115f5;position:sticky;top:0;z-index:3;backdrop-filter:blur(10px)}
+.strip .wrap{display:flex;align-items:center;gap:6px;min-height:56px;overflow:auto;white-space:nowrap;scrollbar-width:thin}
+.strip button{color:#aeb7c1;font-size:14px;padding:6px 14px;border-radius:4px;transition:background .2s}
+.strip button[aria-pressed=true]{color:#121518;background:#eee5ce}
+.strip button:hover:not([aria-pressed=true]){background:#252a2f}
+.strip a{margin-left:auto;font-size:13px;padding:6px 0 6px 20px;color:#c3c7ca}
+.strip .stat{font-size:12px;color:var(--sub);margin-inline-start:12px}
+section{margin-top:clamp(30px,3.2vw,58px);padding-bottom:clamp(32px,3.6vw,64px);border-bottom:1px solid var(--rule);scroll-margin-top:0}
+.title{display:flex;gap:16px;align-items:center;margin-bottom:19px}
+.serial{font-size:42px;font-weight:300;letter-spacing:-.05em;margin-right:2px;line-height:1.13;color:var(--tone)}
+.realm{font-size:12px;color:var(--tone);letter-spacing:.08em}
+h2{font-size:clamp(22px,1.86vw,34px);line-height:1.3;letter-spacing:.03em;font-weight:600}
+.stats{margin-left:auto;text-align:right;display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:flex-end}
+.stat{font-size:13px;color:var(--sub)}
+.group{font-size:13px;color:var(--tone);border:1px solid var(--rule);padding:6px 14px;border-radius:4px}
+.group:hover{border-color:currentColor}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2vw,40px) clamp(14px,1.5vw,29px)}
+.shot{display:block}.shot[hidden],section[hidden]{display:none}
+.frame{aspect-ratio:16/9;overflow:hidden;background:#171a20;position:relative;outline:1px solid #ffffff0c;outline-offset:-1px;border-radius:3px}
+.frame img{transition:transform .38s ease-out;object-fit:cover;height:100%}
+.shot:hover img{transform:scale(1.026)}
+.frame::after{content:'⛶';opacity:0;position:absolute;bottom:11px;right:11px;color:white;font-size:23px;line-height:34px;text-align:center;width:36px;border-radius:4px;background:#0b0b0bd9;transition:opacity .18s}
+.shot:hover .frame::after,.shot:focus-visible .frame::after{opacity:1}
+.label{display:flex;align-items:center;gap:10px;margin-top:11px}
+.badge{color:var(--tone);font-size:12px;line-height:1.3;letter-spacing:.03em;padding-right:10px;border-right:1px solid #42474a;white-space:nowrap}
+h3{font-size:clamp(16px,1.08vw,20px);font-weight:580;line-height:1.4}
+.shot p{margin-top:5px;font-size:13.5px;line-height:1.72;color:var(--sub)}
+body[data-type="overview"] .grid,body[data-type="core"] .grid,body[data-type="terrain"] .grid,body[data-type="section"] .grid{display:block}
+body:not([data-type="all"]):not([data-type="combat"]) main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2.6vw;align-items:start}
+body:not([data-type="all"]):not([data-type="combat"]) .stats .stat{display:none}
+footer{color:var(--sub);padding-top:26px;padding-bottom:48px;font-size:13px}
+footer strong{color:var(--ink);font-weight:500}
+footer p{max-width:82em;margin-top:8px}
+dialog{background:#07090c;border:none;color:inherit;margin:0;width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;padding:0;overscroll-behavior:contain}
+dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#07090c}
+.tools,.caption{display:flex;gap:14px;align-items:center;padding:12px max(16px,2vw);flex:none;background:#111419;z-index:1}
+.tools{height:58px;border-bottom:1px solid #303438}
+.pos{color:#bec5cf;font-size:13px;white-space:nowrap}
+#heading{color:var(--gold);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;font-weight:550}
+.tools button,.tools a,.step{font-size:14px;border:1px solid #41474e;padding:4px 13px;border-radius:4px;white-space:nowrap}
+.tools a:hover,.tools button:hover,.step:hover{background:#262e35}
+.tools #exit{font:26px/1 "Segoe UI",sans-serif;border:0;padding:2px 9px}
+.stage{flex:1;position:relative;min-height:0;display:grid;place-items:center;overflow:hidden}
+#viewer{width:100%;height:100%;min-height:0;overflow:auto;position:absolute;inset:0;scrollbar-color:#768089 #14181b}
+#photo{height:100%;width:100%;object-fit:contain;cursor:zoom-in}
+#viewer.zoom #photo{width:auto;height:auto;min-width:100%;cursor:zoom-out}
+.step{position:absolute;top:50%;transform:translateY(-50%);font:30px/1.45 "Segoe UI",sans-serif;background:#0a0f14bb;border-color:#ffffff47;color:white;opacity:.8}
+#prev{left:15px}#next{right:15px}
+.caption{padding-block:15px;border-top:1px solid #303438}
+#desc{color:var(--sub);font-size:14px;flex:1}#desc strong{color:#eee8d8;font-size:17px;font-weight:600;margin-right:16px}
+.caps{font-size:13px;color:var(--sub)}
+html:has(dialog[open]){overflow:hidden}
+@media(max-width:1250px){nav{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{font-size:12px}}
+@media(max-width:870px){.head{display:block}.head p{margin-top:12px}.strip .stat,nav span{display:none}.strip button{padding:6px 10px}.stats{gap:6px}.stats .stat{display:none}body:not([data-type="all"]):not([data-type="combat"]) main{display:block}.tools{gap:8px}.tools a,.tools button{padding:3px 7px;font-size:13px}.caps{display:none}}
+@media(max-width:640px){nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}nav a{padding:9px 10px;gap:8px}nav small{font-size:11px}.grid{grid-template-columns:1fr}.title{gap:9px}.serial{font-size:30px}.group{padding:4px 8px;font-size:12px}.frame:after{display:none}.label{margin-top:9px}.tools #open,.pos{display:none}.caption{padding-block:10px}#desc{font-size:13px}#desc strong{font-size:16px;display:block;margin-bottom:4px}.step{padding:0 8px;font-size:24px;top:auto;bottom:5px;transform:none}#prev{left:9px}#next{right:9px}h1 small{margin-inline-start:10px}.stats{margin-left:auto}.strip .wrap{min-height:51px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body data-type="all" id="top">
+<header class="wrap">
+<div class="kicker">SEN DIMS &nbsp; / &nbsp; 结构图册 &nbsp; 01 — 06</div>
+<div class="head"><h1>六座巨构<small>从外环到战场</small></h1>
+<p>这里保留早期外区的总览、中央建筑、地形衔接和战斗房。<br><a href="ensemble/index.html" style="color:var(--gold);text-decoration:underline;text-underline-offset:4px">查看当前总平面与实地样本 →</a><br><a href="facades/index.html" style="color:var(--sub);text-decoration:underline;text-underline-offset:4px">上一轮 42 个片区的外观对照 →</a></p></div>
+<nav aria-label="跳至巨构"><a href="#well" style="--tone:#93d8f2"><small>01</small><strong>回声晶井</strong><span aria-hidden="true">↓</span></a>
+<a href="#tide" style="--tone:#87d6c6"><small>02</small><strong>门瑞欧寺·潮生院</strong><span aria-hidden="true">↓</span></a>
+<a href="#rain" style="--tone:#b5d4a9"><small>03</small><strong>雨幕隔离院</strong><span aria-hidden="true">↓</span></a>
+<a href="#wax" style="--tone:#efb765"><small>04</small><strong>六蜡育王宫</strong><span aria-hidden="true">↓</span></a>
+<a href="#ring" style="--tone:#bba9ee"><small>05</small><strong>双环停堆站</strong><span aria-hidden="true">↓</span></a>
+<a href="#dock" style="--tone:#a6c5f6"><small>06</small><strong>冰封船坞</strong><span aria-hidden="true">↓</span></a></nav>
+</header>
+<div class="strip"><div class="wrap" role="group" aria-label="按视角筛选">
+<button data-filter="all" aria-pressed="true">全部</button>
+<button data-filter="overview" aria-pressed="false">总览</button>
+<button data-filter="core" aria-pressed="false">中央建筑</button>
+<button data-filter="terrain" aria-pressed="false">地形衔接</button>
+<button data-filter="combat" aria-pressed="false">战斗房</button>
+<button data-filter="section" aria-pressed="false">房间剖面</button>
+<span id="count" class="stat" aria-live="polite">36 张</span>
+<a href="#top">回到目录 ↑</a>
+</div></div>
+<main class="wrap"><section id="well" style="--tone:#93d8f2"><div class="title"><div class="serial">01</div><div><div class="realm">深一</div><h2>回声晶井</h2></div><div class="stats"><div class="stat">6 个片区　125 间外区房间　46 间战斗房</div><a class="group" href="well.jpg" target="_blank" rel="noopener" aria-label="单独查看回声晶井六图合页">六图合页 ↗</a></div></div><div class="grid">
+<a class="shot" data-room="false" data-view="overview" data-size="3840 × 2160" href="well/overview.jpg"><div class="frame"><img src="preview/well-overview.jpg" alt="回声晶井 · 六条采线" loading="eager" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">整体总览 · 剖视</span><h3>六条采线</h3></div><p>剖开深一的洞顶，蓝白色晶床和赭色天车井从两侧围住中央矿井。</p></a>
+<a class="shot" data-room="false" data-view="core" data-size="3200 × 1800" href="well/core.jpg"><div class="frame"><img src="preview/well-core.jpg" alt="回声晶井 · 晶井与引桥" loading="eager" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">中央建筑 · 剖视</span><h3>晶井与引桥</h3></div><p>剖开前侧岩层，能看到十字形桁架下的晶簇和从井口伸出的浅蓝引桥。</p></a>
+<a class="shot" data-room="false" data-view="terrain" data-size="2560 × 1440" href="well/terrain.jpg"><div class="frame"><img src="preview/well-terrain.jpg" alt="回声晶井 · 藤蔓下的承重墩" loading="eager" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">地形衔接</span><h3>藤蔓下的承重墩</h3></div><p>矿房从洞壁探出，粗梁在下沿收窄，沿着竖井一直落到洞底。</p></a>
+<a class="shot" data-room="true" data-view="chamber" data-size="2560 × 1440" href="well/chamber.jpg"><div class="frame"><img src="preview/well-chamber.jpg" alt="回声晶井 · 六瓣倒生母晶" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>六瓣倒生母晶</h3></div><p>雪笋母床 · 六片晶体从拱顶向下收拢。斜生晶礁隔开视线，中央圆盘留出回旋空间。</p></a>
+<a class="shot" data-room="true" data-view="arena" data-size="2560 × 1440" href="well/arena.jpg"><div class="frame"><img src="preview/well-arena.jpg" alt="回声晶井 · 落日大绞盘" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>落日大绞盘</h3></div><p>垂日天车井 · 大轮悬在主轴线上，吊斗分列两侧。轮下能直穿，转身可以登上后桥。</p></a>
+<a class="shot" data-room="true" data-view="section" data-size="2560 × 1440" href="well/section.jpg"><div class="frame"><img src="preview/well-section.jpg" alt="回声晶井 · 越顶复线" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">剖面 · 交叉火力</span><h3>越顶复线</h3></div><p>折辙斜巷 · 两条高低不同的线路共用一处交点，两侧都有台阶通往上层。</p></a>
+</div></section>
+<section id="tide" style="--tone:#87d6c6"><div class="title"><div class="serial">02</div><div><div class="realm">深二</div><h2>门瑞欧寺·潮生院</h2></div><div class="stats"><div class="stat">8 个片区　127 间外区房间　48 间战斗房</div><a class="group" href="tide.jpg" target="_blank" rel="noopener" aria-label="单独查看门瑞欧寺·潮生院六图合页">六图合页 ↗</a></div></div><div class="grid">
+<a class="shot" data-room="false" data-view="overview" data-size="3840 × 2160" href="tide/overview.jpg"><div class="frame"><img src="preview/tide-overview.jpg" alt="门瑞欧寺·潮生院 · 水上八院" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">整体总览 · 剖视</span><h3>水上八院</h3></div><p>从树冠上方俯看，外院沿水面绕行，朱檐和浅色桥顶标出各处分岔。</p></a>
+<a class="shot" data-room="false" data-view="core" data-size="3200 × 1800" href="tide/core.jpg"><div class="frame"><img src="preview/tide-core.jpg" alt="门瑞欧寺·潮生院 · 蓝木层檐" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">中央建筑</span><h3>蓝木层檐</h3></div><p>从侧面看中央塔院，连续的挑檐逐层收尖，廊桥从塔身两侧伸出。</p></a>
+<a class="shot" data-room="false" data-view="terrain" data-size="2560 × 1440" href="tide/terrain.jpg"><div class="frame"><img src="preview/tide-terrain.jpg" alt="门瑞欧寺·潮生院 · 莲塘与木桩" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">地形衔接</span><h3>莲塘与木桩</h3></div><p>贴着水面看木桩穿过浮叶。不同高度的庭院通过短廊相连，远处能看见世界树。</p></a>
+<a class="shot" data-room="true" data-view="chamber" data-size="2560 × 1440" href="tide/chamber.jpg"><div class="frame"><img src="preview/tide-chamber.jpg" alt="门瑞欧寺·潮生院 · 破晓洪钟" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>破晓洪钟</h3></div><p>悬钟风岫 · 铜色巨钟压在庭心上方。钟下开阔，绕到外圈可以借四根木柱遮挡。</p></a>
+<a class="shot" data-room="true" data-view="arena" data-size="2560 × 1440" href="tide/arena.jpg"><div class="frame"><img src="preview/tide-arena.jpg" alt="门瑞欧寺·潮生院 · 八瓣凌空莲" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>八瓣凌空莲</h3></div><p>栖霞莲浦 · 粉白花瓣聚在梁下，四片绿叶台错开高度，斜穿庭心和沿边跳跃各有一条路。</p></a>
+<a class="shot" data-room="true" data-view="section" data-size="2560 × 1440" href="tide/section.jpg"><div class="frame"><img src="preview/tide-section.jpg" alt="门瑞欧寺·潮生院 · 两桥剪水" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">剖面 · 精英战</span><h3>两桥剪水</h3></div><p>折虹桥津 · 前后两座桥斜向错开，台阶把桥面与下面的通道接在一起。</p></a>
+</div></section>
+<section id="rain" style="--tone:#b5d4a9"><div class="title"><div class="serial">03</div><div><div class="realm">深园</div><h2>雨幕隔离院</h2></div><div class="stats"><div class="stat">8 个片区　128 间外区房间　55 间战斗房</div><a class="group" href="rain.jpg" target="_blank" rel="noopener" aria-label="单独查看雨幕隔离院六图合页">六图合页 ↗</a></div></div><div class="grid">
+<a class="shot" data-room="false" data-view="overview" data-size="3840 × 2160" href="rain/overview.jpg"><div class="frame"><img src="preview/rain-overview.jpg" alt="雨幕隔离院 · 八组悬吊舱" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">整体总览 · 剖视</span><h3>八组悬吊舱</h3></div><p>移去上方岩盖，能看到青色与黄色舱列如何绕着旧院展开。</p></a>
+<a class="shot" data-room="false" data-view="core" data-size="3200 × 1800" href="rain/core.jpg"><div class="frame"><img src="preview/rain-core.jpg" alt="雨幕隔离院 · 水面上的旧院" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">中央建筑</span><h3>水面上的旧院</h3></div><p>从低于底舱的位置仰看，发亮的玻璃窗映在水中，右侧引桥向远处延伸。</p></a>
+<a class="shot" data-room="false" data-view="terrain" data-size="2560 × 1440" href="rain/terrain.jpg"><div class="frame"><img src="preview/rain-terrain.jpg" alt="雨幕隔离院 · 岩顶吊索" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">地形衔接</span><h3>岩顶吊索</h3></div><p>抬高视角后，能沿着舱顶的黑色吊索看到洞顶，远处还有倒垂的岩柱。</p></a>
+<a class="shot" data-room="true" data-view="chamber" data-size="2560 × 1440" href="rain/chamber.jpg"><div class="frame"><img src="preview/rain-chamber.jpg" alt="雨幕隔离院 · 倒生母树" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>倒生母树</h3></div><p>逆生林圃 · 树根从天花板落下，青绿色枝干在地面分开，腐化的一侧已呈暗红色。</p></a>
+<a class="shot" data-room="true" data-view="arena" data-size="2560 × 1440" href="rain/arena.jpg"><div class="frame"><img src="preview/rain-arena.jpg" alt="雨幕隔离院 · 鲸肺风轮" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>鲸肺风轮</h3></div><p>白鳃风肺 · 白色弧肋包住一对反向立轮。正中通道贯穿风室，两侧叶片形成遮挡。</p></a>
+<a class="shot" data-room="true" data-view="section" data-size="2560 × 1440" href="rain/section.jpg"><div class="frame"><img src="preview/rain-section.jpg" alt="雨幕隔离院 · 越风梁" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">剖面 · 交叉火力</span><h3>越风梁</h3></div><p>白鳃风肺 · 两边斜坡抬起横梁，外侧留有窄道，能在高处与梁下之间换位。</p></a>
+</div></section>
+<section id="wax" style="--tone:#efb765"><div class="title"><div class="serial">04</div><div><div class="realm">黄蜂领域</div><h2>六蜡育王宫</h2></div><div class="stats"><div class="stat">6 个片区　128 间外区房间　48 间战斗房</div><a class="group" href="wax.jpg" target="_blank" rel="noopener" aria-label="单独查看六蜡育王宫六图合页">六图合页 ↗</a></div></div><div class="grid">
+<a class="shot" data-room="false" data-view="overview" data-size="3840 × 2160" href="wax/overview.jpg"><div class="frame"><img src="preview/wax-overview.jpg" alt="六蜡育王宫 · 蜂宫与六条支路" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">整体总览 · 剖视</span><h3>蜂宫与六条支路</h3></div><p>剖开外层蜂巢，花冠外的巢室沿六条支路铺开，下方还能看到成排支柱。</p></a>
+<a class="shot" data-room="false" data-view="core" data-size="3200 × 1800" href="wax/core.jpg"><div class="frame"><img src="preview/wax-core.jpg" alt="六蜡育王宫 · 花冠与王庭" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">中央建筑 · 剖视</span><h3>花冠与王庭</h3></div><p>剖去前方蜂巢，从高处看白金色花脉如何从中央发散，包住下方的多层王庭。</p></a>
+<a class="shot" data-room="false" data-view="terrain" data-size="2560 × 1440" href="wax/terrain.jpg"><div class="frame"><img src="preview/wax-terrain.jpg" alt="六蜡育王宫 · 巢壁间的支柱" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">地形衔接</span><h3>巢壁间的支柱</h3></div><p>从蜂蜡斜坡旁仰看，深色巢室由橙褐色立柱托起，亮窗顺着巢壁延伸。</p></a>
+<a class="shot" data-room="true" data-view="chamber" data-size="2560 × 1440" href="wax/chamber.jpg"><div class="frame"><img src="preview/wax-chamber.jpg" alt="六蜡育王宫 · 合翅种树" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>合翅种树</h3></div><p>双谱择种院 · 红、蓝两组枝条在上方交会，地面的彩色嵌线从两侧汇入中央。</p></a>
+<a class="shot" data-room="true" data-view="arena" data-size="2560 × 1440" href="wax/arena.jpg"><div class="frame"><img src="preview/wax-arena.jpg" alt="六蜡育王宫 · 初生王台" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>初生王台</h3></div><p>悬乳王胎殿 · 宽大的王台从顶板垂下，桥面正对半透明的巢囊，底部留出穿行的空间。</p></a>
+<a class="shot" data-room="true" data-view="section" data-size="2560 × 1440" href="wax/section.jpg"><div class="frame"><img src="preview/wax-section.jpg" alt="六蜡育王宫 · 重瓣金阶偏弦" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">剖面 · 交叉火力</span><h3>重瓣金阶偏弦</h3></div><p>双谱择种院 · 一条金色横桥连接左右台阶，下方是交错的双色短路。</p></a>
+</div></section>
+<section id="ring" style="--tone:#bba9ee"><div class="title"><div class="serial">05</div><div><div class="realm">土星环</div><h2>双环停堆站</h2></div><div class="stats"><div class="stat">6 个片区　130 间外区房间　92 间战斗房</div><a class="group" href="ring.jpg" target="_blank" rel="noopener" aria-label="单独查看双环停堆站六图合页">六图合页 ↗</a></div></div><div class="grid">
+<a class="shot" data-room="false" data-view="overview" data-size="3840 × 2160" href="ring/overview.jpg"><div class="frame"><img src="preview/ring-overview.jpg" alt="双环停堆站 · 双环舱列" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">整体总览 · 剖视</span><h3>双环舱列</h3></div><p>移开遮挡视线的碎石带，能看清橙蓝两翼、外伸的白色舱列和中央站体。</p></a>
+<a class="shot" data-room="false" data-view="core" data-size="3200 × 1800" href="ring/core.jpg"><div class="frame"><img src="preview/ring-core.jpg" alt="双环停堆站 · 停堆主站" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">中央建筑 · 剖视</span><h3>停堆主站</h3></div><p>剖去近处碎石，蓝橙管架跨过主舱，余下的框架露出通往外区的长桥。</p></a>
+<a class="shot" data-room="false" data-view="terrain" data-size="2560 × 1440" href="ring/terrain.jpg"><div class="frame"><img src="preview/ring-terrain.jpg" alt="双环停堆站 · 碎石带下方" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">地形衔接</span><h3>碎石带下方</h3></div><p>从站体下方仰看，褐色碎石层在上方延展，外舱和中央环架之间留出空隙。</p></a>
+<a class="shot" data-room="true" data-view="chamber" data-size="2560 × 1440" href="ring/chamber.jpg"><div class="frame"><img src="preview/ring-chamber.jpg" alt="双环停堆站 · 琥珀虹膜隔离仓" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>琥珀虹膜隔离仓</h3></div><p>琥珀备用线 · 沿橙色轨道看向圆形隔离口，顶板压低视线，弧形通道在两侧绕回。</p></a>
+<a class="shot" data-room="true" data-view="arena" data-size="2560 × 1440" href="ring/arena.jpg"><div class="frame"><img src="preview/ring-arena.jpg" alt="双环停堆站 · 落星空井" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>落星空井</h3></div><p>落星卸芯井 · 井口的刻度圈上下相对，吊爪停在接收槽上方，外侧的立柱提供掩体。</p></a>
+<a class="shot" data-room="true" data-view="section" data-size="2560 × 1440" href="ring/section.jpg"><div class="frame"><img src="preview/ring-section.jpg" alt="双环停堆站 · 翻舵机座" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">剖面 · 精英战</span><h3>翻舵机座</h3></div><p>岁差换乘港 · 两端的楼梯接上架空平台，中间保留一圈低位的黄色分度轨。</p></a>
+</div></section>
+<section id="dock" style="--tone:#a6c5f6"><div class="title"><div class="serial">06</div><div><div class="realm">冰星</div><h2>冰封船坞</h2></div><div class="stats"><div class="stat">8 个片区　129 间外区房间　68 间战斗房</div><a class="group" href="dock.jpg" target="_blank" rel="noopener" aria-label="单独查看冰封船坞六图合页">六图合页 ↗</a></div></div><div class="grid">
+<a class="shot" data-room="false" data-view="overview" data-size="3840 × 2160" href="dock/overview.jpg"><div class="frame"><img src="preview/dock-overview.jpg" alt="冰封船坞 · 冰原上的长船坞" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">整体总览</span><h3>冰原上的长船坞</h3></div><p>暗红龙骨贯穿整条总装线。旧船坞位于画面下方，一条引桥把两边连在一起。</p></a>
+<a class="shot" data-room="false" data-view="core" data-size="3200 × 1800" href="dock/core.jpg"><div class="frame"><img src="preview/dock-core.jpg" alt="冰封船坞 · 雪顶龙门吊" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">中央建筑</span><h3>雪顶龙门吊</h3></div><p>从驾驶楼一侧看向大跨吊架，积雪落在烟囱、操作台和坞壁上。</p></a>
+<a class="shot" data-room="false" data-view="terrain" data-size="2560 × 1440" href="dock/terrain.jpg"><div class="frame"><img src="preview/dock-terrain.jpg" alt="冰封船坞 · 冰刺与外舷" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">地形衔接</span><h3>冰刺与外舷</h3></div><p>冰刺沿着外舷向上生长，甲板边缘与高低不一的雪坡相接。</p></a>
+<a class="shot" data-room="true" data-view="chamber" data-size="2560 × 1440" href="dock/chamber.jpg"><div class="frame"><img src="preview/dock-chamber.jpg" alt="冰封船坞 · 逆转双螺井" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>逆转双螺井</h3></div><p>双螺艉井 · 两副螺旋桨的叶片朝向相反，长轴之间是交战区域，边台能遮挡侧翼。</p></a>
+<a class="shot" data-room="true" data-view="arena" data-size="2560 × 1440" href="dock/arena.jpg"><div class="frame"><img src="preview/dock-arena.jpg" alt="冰封船坞 · 退潮四阶峡" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">片区终场</span><h3>退潮四阶峡</h3></div><p>退潮冰阶 · 冰层沿峡谷两侧错开，低处的雪岛与高处的冰台之间有多条折返路线。</p></a>
+<a class="shot" data-room="true" data-view="section" data-size="2560 × 1440" href="dock/section.jpg"><div class="frame"><img src="preview/dock-section.jpg" alt="冰封船坞 · 双龙门抬艏场" loading="lazy" decoding="async" width="1040" height="585"></div><div class="label"><span class="badge">剖面 · 片区终场</span><h3>双龙门抬艏场</h3></div><p>跨海龙门 · 两座黄色龙门吊托起一根红色艏梁。登上侧台，能俯看整条梁下通道。</p></a>
+</div></section></main>
+<footer class="wrap">
+<strong>关于这组图</strong>
+<p>从临时世界的区块存档读取实际方块与拼图布局，使用整合包贴图离线渲染。世界种子为 2026122712。房间数只统计这次生成的外区，其他种子的走向、房型和地貌会有变化。</p>
+<p>总览适当淡化地表，并剖开部分遮挡。地形衔接保留现场地貌。房间剖面移除了顶板与靠镜头的一部分墙体。灯光、雾、水面和星空由离线渲染器绘制，部分模组模型经过简化。战斗房呈现触发前的静态场地。</p>
+</footer>
+<dialog id="lightbox" aria-labelledby="heading" aria-describedby="desc">
+<div class="tools"><span class="pos" id="position"></span><span id="heading"></span><button id="zoom" title="按 Z 切换缩放">原尺寸</button><a id="open" target="_blank" rel="noopener">单独打开</a><a id="download" download>保存</a><button id="exit" aria-label="关闭大图" title="关闭 Esc" autofocus>×</button></div>
+<div class="stage"><div id="viewer"><img id="photo" alt="" draggable="false"></div><button class="step" id="prev" aria-label="上一张">‹</button><button class="step" id="next" aria-label="下一张">›</button></div>
+<div class="caption"><div id="desc" aria-live="polite"></div><span class="caps" id="resolution"></span></div>
+</dialog>
+<script>'use strict';
+const $=id=>document.getElementById(id);
+const cards=Array.from(document.querySelectorAll('.shot'));
+const filters=Array.from(document.querySelectorAll('[data-filter]'));
+const dialog=$('lightbox'),viewer=$('viewer'),photo=$('photo');
+let shown=cards.slice(),at=0,origin=null;
+function filter(mode){
+  document.body.dataset.type=mode;
+  for (const b of filters) b.setAttribute('aria-pressed',String(b.dataset.filter===mode));
+  for(const a of cards) a.hidden=mode!=='all' && !(mode==='combat'&&a.dataset.room==='true') && a.dataset.view!==mode;
+  shown=cards.filter(a=>!a.hidden);
+  $('count').textContent=shown.length+' 张';
+}
+for(const btn of filters)btn.addEventListener('click',()=>{
+   const pos=Array.from(document.querySelectorAll('main section')).find(node=>node.getBoundingClientRect().bottom>123);
+   const stay=window.scrollY>document.querySelector('header').offsetHeight-14;
+   filter(btn.dataset.filter);
+   if(stay&&pos)pos.scrollIntoView({block:'start',behavior:'instant'});
+});
+function fit(){
+  viewer.classList.remove('zoom');
+  viewer.scrollLeft=0;viewer.scrollTop=0;
+  $('zoom').textContent='原尺寸';
+}
+function zoom(x=.5,y=.5){
+  if(viewer.classList.contains('zoom')){fit();return;}
+  viewer.classList.add('zoom');
+  viewer.scrollLeft=photo.clientWidth*x-viewer.clientWidth*.5;
+  viewer.scrollTop=photo.clientHeight*y-viewer.clientHeight*.5;
+  $('zoom').textContent='适应窗口';
+}
+function display(index){
+  at=(index+shown.length)%shown.length;
+  const current=shown[at],section=current.closest('section');
+  const label=current.querySelector('h3').textContent;
+  const sub=current.querySelector('p').textContent;
+  const url=current.getAttribute('href');
+  const prefix=section.querySelector('h2').textContent;
+  const text=current.querySelector('.badge').textContent;
+  fit();photo.src=url;photo.alt=prefix+' · '+label;
+  $('position').textContent=String(at+1).padStart(2,'0')+' / '+String(shown.length).padStart(2,'0');
+  $('heading').textContent=prefix+'  ·  '+text;
+  const title=document.createElement('strong');title.textContent=label;
+  $('desc').replaceChildren(title,document.createTextNode(sub));
+  $('resolution').textContent=current.dataset.size;
+  $('open').href=url;
+  $('download').href=url;
+  $('download').download=prefix+' - '+label+'.jpg';
+}
+for (const a of cards) a.addEventListener('click',ev=>{
+ if(ev.metaKey||ev.ctrlKey||ev.altKey||ev.shiftKey||typeof dialog.showModal!=='function')return;
+ ev.preventDefault();origin=a;display(shown.indexOf(a));dialog.showModal();
+});
+let touch=null,dragged=false;
+viewer.addEventListener('touchstart',ev=>{
+ touch=ev.touches.length===1&&!viewer.classList.contains('zoom')?ev.touches[0]:null;
+},{passive:true});
+viewer.addEventListener('touchend',ev=>{
+ if(!touch||!ev.changedTouches.length)return;
+ const end=ev.changedTouches[0],dx=end.clientX-touch.clientX,dy=end.clientY-touch.clientY;touch=null;
+ if(Math.abs(dx)>64&&Math.abs(dx)>1.6*Math.abs(dy)){display(at+(dx<0?1:-1));}
+},{passive:true});
+let hand=null;
+photo.addEventListener('pointerdown',ev=>{
+ dragged=false;
+ if(!viewer.classList.contains('zoom')||ev.pointerType!=='mouse'||ev.button!==0)return;
+ hand=[ev.clientX,ev.clientY,viewer.scrollLeft,viewer.scrollTop];photo.setPointerCapture(ev.pointerId);
+});
+photo.addEventListener('pointermove',ev=>{
+ if(!hand)return;
+ const x=hand[0]-ev.clientX,y=hand[1]-ev.clientY;
+ dragged=dragged||Math.abs(x)+Math.abs(y)>4;
+ viewer.scrollLeft=hand[2]+x;viewer.scrollTop=hand[3]+y;
+});
+photo.addEventListener('pointerup',()=>{hand=null});
+photo.addEventListener('pointercancel',()=>{hand=null});
+photo.addEventListener('click',e=>{
+ if(dragged){dragged=false;return;}
+ const rect=photo.getBoundingClientRect(),s=Math.min(rect.width/photo.naturalWidth,rect.height/photo.naturalHeight);
+ const x=(e.clientX-rect.x-rect.width*.5)/(photo.naturalWidth*s)+.5;
+ const y=(e.clientY-rect.y-rect.height*.5)/(photo.naturalHeight*s)+.5;
+ zoom(x,y);
+});
+$('zoom').onclick=()=>zoom();
+$('prev').onclick=()=>display(at-1);
+$('next').onclick=()=>display(at+1);
+$('exit').onclick=()=>dialog.close();
+dialog.addEventListener('close',()=>{photo.removeAttribute('src');fit();if(origin)origin.focus({preventScroll:true});});
+document.addEventListener('keydown',e=>{
+ if(!dialog.open)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();display(at+(e.key==='ArrowLeft'?-1:1));}
+ if(e.key.toLowerCase()==='z'&&!e.metaKey&&!e.ctrlKey){e.preventDefault();zoom();}
+});
+</script>
+</body></html>

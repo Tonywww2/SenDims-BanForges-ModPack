@@ -23,10 +23,10 @@
 | 「晶光刃」 | `cf_phasesaber` | 2.1 | 合成 | 20 | 200 | 锋利 IV | 十文字斩 | 晶光 |
 | 「断钢剑」 | `cf_excalibur` | 2.1 | 合成 | 21 | 200 | 锋利 IV | 圣光裂斩 | 圣光 |
 | 「真永夜刃」 | `cf_true_nights_edge` | 2.1 | 合成 | 24 | 250 | 锋利 V | 真·永夜斩 | 永夜光束 |
-| 「真断钢剑」 | `cf_true_excalibur` | 2.2 | 合成 | 30 | 250 | 锋利 V | 圣光裂斩 | 真·圣光 |
+| 「真断钢剑」 | `cf_true_excalibur` | 2.2 | 合成 | 26.5 | 250 | 锋利 V | 圣光裂斩 | 真·圣光 |
 | 「泰拉刃」 | `cf_terra_blade` | 2.3 | 合成 | 40 | 300 | 锋利 V、抢夺 III | 泰拉光刃 | 泰拉之光 |
 
-全部为妖刀。0.x、1.x 的攻击和 SA 按 2026-12-25 的早期刀曲线调过，见 [拔刀剑清单](slashblade-list.md) 末尾；其余攻击、耐久是初值。
+全部为妖刀。0.x、1.x 的攻击和 SA 按 2026-12-25 的早期刀曲线调过，见 [拔刀剑清单](slashblade-list.md) 末尾；真断钢剑的攻击和三把 2.1 刀的锻造要求按 2026-12-26 的 [阶段与造价规则](../development/拔刀剑基础攻击-阶段与造价-2026-12-26.md) 调过；其余攻击、耐久是初值。
 
 ## 升级树
 
@@ -60,9 +60,9 @@ flowchart LR
 | 陨石光剑 | `s2_moon.js` | `sdbf:cf_phaseblade_s2` | `MJM` `MBM` `MMM` | M 陨铁锭 ×7，J 翡翠 ×1 | B：200／10000／10 |
 | 火山 | `s2_nether.js` | `sdbf:cf_volcano_s2` | `HHH` `HBH` `HHH` | H 狱石矿锭 ×8 | B：300／10000／10 |
 | 永夜刃 | `s2_nether.js` | `sdbf:cf_nights_edge_lights_bane_s2`、`…_blood_butcherer_s2` | `ALA` `GPM` `AVA` | A 狱石矿锭 ×4，P 耀魂铁锭 | L 魔光剑或血腥屠刀、G 草剑、M 村正、V 火山，各 300／10000／10 |
-| 晶光刃 | `s3_deep_realm_2.js` | `sdbf:cf_phasesaber_s3` | `CCC` `CBC` `CCC` | C 水晶碎块 ×8 | B 陨石光剑：1000／10000／15 |
-| 断钢剑 | `s3_deep_realm_2.js` | `sdbf:cf_excalibur_s3` | `HSH` `HBH` `HSH` | H 神圣锭 ×6，S 耀魂宝珠 ×2 | B：1000／15000／15 |
-| 真永夜刃 | `s3_deep_realm_2.js` | `sdbf:cf_true_nights_edge_s3` | `MSM` `NBN` `MSM` | M 力量之魂 ×4，S 视域之魂 ×2，N 暗影之魂 ×2（代替恐惧之魂） | B 永夜刃：1500／20000／20 |
+| 晶光刃 | `s3_deep_realm_2.js` | `sdbf:cf_phasesaber_s3` | `CCC` `CBC` `CCC` | C 水晶碎块 ×8 | B 陨石光剑：1000／10000／25 |
+| 断钢剑 | `s3_deep_realm_2.js` | `sdbf:cf_excalibur_s3` | `HSH` `HBH` `HSH` | H 神圣锭 ×6，S 耀魂宝珠 ×2 | B：1000／15000／25 |
+| 真永夜刃 | `s3_deep_realm_2.js` | `sdbf:cf_true_nights_edge_s3` | `MSM` `NBN` `MSM` | M 力量之魂 ×4，S 视域之魂 ×2，N 暗影之魂 ×2（代替恐惧之魂） | B 永夜刃：1500／20000／25 |
 | 真断钢剑 | `s3_undergarden.js` | `sdbf:cf_true_excalibur_s3` | `CSC` `CBC` `CSC` | C 叶绿锭 ×6，S 耀魂宝珠 ×2 | B 断钢剑：2000／30000／25 |
 | 泰拉刃 | `s3_the_end.js` | `sdbf:cf_terra_blade_s3` | `DSD` `NPE` `DSD` | D 龙鳞 ×4（代替断裂英雄剑），S 耀魂宝珠 ×4 | N 真永夜刃、E 真断钢剑，各 3000／30000／35；P 任意拔刀剑，锻造 10 |
 

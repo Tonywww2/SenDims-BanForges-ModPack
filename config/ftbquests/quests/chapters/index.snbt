@@ -307,7 +307,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.begin"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -329,7 +329,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.tofu"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -351,7 +351,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.deep_1"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -373,7 +373,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.twilightforest"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -395,7 +395,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.aether"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -417,7 +417,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.moon"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -439,7 +439,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.nether"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -461,7 +461,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.mars"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -483,7 +483,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.deep_2"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -505,7 +505,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.deep_3"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -527,7 +527,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.venus"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -549,7 +549,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.mercury"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -571,7 +571,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.end_2"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -593,7 +593,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.undergarden"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -615,7 +615,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.asteroid_belt"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -637,7 +637,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.titan"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -659,7 +659,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.saturn_ring"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -681,7 +681,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.the_bumblezone"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -703,7 +703,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.overworld"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -725,7 +725,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.end_1"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -747,7 +747,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.deep_4"
 			color: 16768928
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -769,7 +769,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.glacio"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

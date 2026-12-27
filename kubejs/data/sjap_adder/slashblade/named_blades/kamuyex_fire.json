@@ -23,7 +23,7 @@
     ],
     "name": "sjap_adder:kamuyex_fire",
     "properties": {
-        "attack_base": 79.0,
+        "attack_base": 85.0,
         "max_damage": 200,
         "slash_art": "sjap_adder:burning_dances",
         "special_effects": [

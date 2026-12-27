@@ -23,10 +23,11 @@ dimensionLimitMap.put("gateways:sdbf_titan_g2", "titan_moon:titan");
 dimensionLimitMap.put("gateways:sdbf_titan_g3", "titan_moon:titan");
 
 ["arid", "infernal", "woodland", "oceanic"].forEach(branch => {
-    ["g1", "g2"].forEach(tier => {
+    ["g1", "g2", "trial"].forEach(tier => {
         dimensionLimitMap.put(`gateways:sdbf_dr4_${branch}_${tier}`, "deeprealm_4th:fourth_layer");
     });
 });
+dimensionLimitMap.put("gateways:sdbf_dr4_convergence_trial", "deeprealm_4th:fourth_layer");
 
 dimensionLimitMap.put("gateways:sdbf_sr_ayeti", "slashblade_sendims:saturn_ring");
 dimensionLimitMap.put("gateways:sdbf_sr_kp", "slashblade_sendims:saturn_ring");
@@ -48,9 +49,9 @@ dimensionLimitMap.put("gateways:sdbf_sgj_unitas_g2", "sgjourney:unitas");
 
 BlockEvents.rightClicked(event => {
     let item = event.getItem();
-    if (item == 'gateways:gate_pearl') {
+    if (String(item.id) === 'gateways:gate_pearl') {
         let tag = item.getNbt();
-        if (!tag.contains("gateway")) return;
+        if (!tag || !tag.contains("gateway")) return;
 
         let gateWayId = tag.getString("gateway");
 
@@ -58,7 +59,7 @@ BlockEvents.rightClicked(event => {
             let targetDim = dimensionLimitMap.get(gateWayId);
             let player = event.player;
 
-            if (player.getLevel().dimensionKey != targetDim) {
+            if (String(event.level.dimension) !== String(targetDim)) {
                 player.addItemCooldown(item, 20);
                 player.tell(
                     Text.translatable("info.kubejs.dimension_limit").append(

@@ -13,7 +13,7 @@
     "name": "slashblade:ssa_hayate",
     "properties":
     {
-        "attack_base": 24.5,
+        "attack_base": 26.0,
         "max_damage": 130,
         "slash_art": "slashblade:storm_bias",
         "special_effects":

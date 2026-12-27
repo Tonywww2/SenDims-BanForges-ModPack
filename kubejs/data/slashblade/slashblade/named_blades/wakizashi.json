@@ -9,7 +9,7 @@
     "name": "slashblade:wakizashi",
     "properties":
     {
-        "attack_base": 42.5,
+        "attack_base": 52.0,
         "max_damage": 25,
         "slash_art": "slashblade:seppuku",
         "special_effects":

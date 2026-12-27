@@ -1,5 +1,6 @@
 ServerEvents.recipes(event => {
 
+    sqRecipe(event, "sdbf:mega/wax", "the_bumblezone:honey_crystal_shards", 1, "s4");
     sqRecipe(event, "the_bumblezone:throne_pillar", 'the_bumblezone:honey_compass', 0, "s4");
 
     let sanctumColors = ['blue', 'green', 'purple', 'red', 'white', 'yellow'];

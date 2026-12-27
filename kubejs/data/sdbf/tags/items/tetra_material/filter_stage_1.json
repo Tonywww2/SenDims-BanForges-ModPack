@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#sdbf:tetra_material/stage_1",
+    "minecraft:oak_planks",
+    "minecraft:cobblestone",
+    "minecraft:flint",
+    "minecraft:string",
+    "minecraft:white_wool",
+    "minecraft:stick",
+    "minecraft:lightning_rod",
+    "minecraft:phantom_membrane",
+    "thermal:electrum_ingot",
+    "dustandash:osmium_ingot"
+  ]
+}

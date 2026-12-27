@@ -87,8 +87,11 @@ def render_existing_chapter(source, definitions, route):
         ids.add(quest_id)
         old = generated.get(quest_id)
         nodes.append(quest_node(definition, route, old[0] if old else None))
-    focus = ftb_id(definitions[0]['id'], '5DBFA001')
-    trimmed = re.sub(r'(?m)^(\tautofocus_id: )"[0-9A-F]+"$', rf'\g<1>"{focus}"', trimmed, count=1)
+    # Keep a hand-placed chapter introduction or any other valid editor focus.
+    focus = re.search(r'(?m)^\tautofocus_id: "([0-9A-F]+)"$', trimmed)
+    if focus and focus[1] not in existing_ids | ids:
+        fallback = ftb_id(definitions[0]['id'], '5DBFA001')
+        trimmed = trimmed[:focus.start(1)] + fallback + trimmed[focus.end(1):]
     return trimmed + '\n' + '\n'.join(nodes) + source[closing:]
 
 

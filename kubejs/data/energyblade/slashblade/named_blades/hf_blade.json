@@ -3,7 +3,7 @@
     "name": "energyblade:hf_blade",
     "properties":
     {
-        "attack_base": 19.5,
+        "attack_base": 23.5,
         "max_damage": 50,
         "slash_art": "slashblade:circle_slash",
         "sword_type":

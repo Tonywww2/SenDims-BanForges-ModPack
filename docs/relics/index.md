@@ -1,5 +1,7 @@
 # 千界万锻 · 古文明遗址
 
+[六座巨构全景与改造对照](previews/expanse/ensemble/index.html) · [房间与路线图](expanse-atlas.html) · [外区、地形与套件](expanse.md)
+
 遗址 1.1.0 · 2026-12-12 · Minecraft 1.20.1 / Forge 47.4.28
 
 [七座拼图巨构](megastructures-v1.md) · [望舒空港全场图](wangshu.md) · [空港支线](wangshu-adventures.md) · [生成与通路验证](mega-implementation.md)

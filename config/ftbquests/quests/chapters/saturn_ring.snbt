@@ -1006,6 +1006,50 @@
 			x: -5.0d
 			y: 0.3d
 		}
+		{
+			dependencies: ["6035D1A1774B2FAF"]
+			hide_dependency_lines: true
+			id: "7CC47AE2374507A7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_tech"
+			size: 1.25d
+			tasks: [{
+				id: "59A796472F2F9912"
+				item: {
+					Count: 1
+					id: "slashblade_sendims:structure_quill"
+					tag: {
+						skipKnown: 1b
+						targetStructure: "sdbf:mega/ring"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			title: "双环停堆站 · 结构羽毛笔"
+			x: -2.35d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6035D1A1774B2FAF"]
+			description: ["两道巨大的金属圆环垂直交错，中央留着一个贯穿上下的圆孔。成排的散热翼向外展开，一侧覆着白霜，另一侧遍布焦痕。"]
+			hide_dependency_lines: true
+			icon: "nuclearcraft:fission_reactor_casing"
+			id: "0BDEEA1D36A2C9D8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_site2"
+			size: 1.5d
+			tasks: [{
+				id: "1CD185FE7511F400"
+				structure: "sdbf:mega/ring"
+				type: "structure"
+			}]
+			title: "双环停堆站"
+			x: -2.35d
+			y: -2.0d
+		}
 	]
 	title: "[XI] 土星环"
 }

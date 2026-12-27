@@ -43,7 +43,7 @@
     }
   ],
   "properties": {
-    "attack_base": 81.25,
+    "attack_base": 94.0,
     "max_damage": 600,
     "slash_art": "slashblade_sendims:explosive_dawn_ammo",
     "special_effects": [

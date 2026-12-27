@@ -106,6 +106,7 @@ let tetraMaterialBuilder = (event, id, stage) => {
     let requiredTools = {};
     let effects = {};
     let attributes = {};
+    let edgeAttributes = {};
     let improvements = {};
     let tags = undefined;
     let features = undefined;
@@ -134,6 +135,12 @@ let tetraMaterialBuilder = (event, id, stage) => {
         setHiddenOutcomes(bool) { hiddenOutcomes = bool; return builder; },
         addEffects(eff, lst) { effects[eff] = lst; return builder; },
         addAttributes(att, num) { attributes[att] = num; return builder; },
+        // 第二个数是刀条或刀镡上该部件的合计。TMO 按上下文相加，只写差值。
+        addEdgeAttribute(att, base, edge) {
+            attributes[att] = base;
+            edgeAttributes[att] = Math.round((edge - base) * 10000) / 10000;
+            return builder;
+        },
         addImprovements(str, any) { improvements[str] = any; return builder; },
         setExperienceCost(num) { experienceCost = num; return builder; },
         setTags(lst) { tags = lst; return builder; },
@@ -169,6 +176,9 @@ let tetraMaterialBuilder = (event, id, stage) => {
                 attributes: attributes,
                 countFactor: countFactor,
             };
+            if (Object.keys(edgeAttributes).length > 0) {
+                json.contexts = {sdbf_edge: {attributes: edgeAttributes, effects: {}}};
+            }
             if (features) json["features"] = features;
             if (enchantments) json["enchantments"] = enchantments;
             if (materialItems.length > 0) json["material"]["items"] = materialItems;

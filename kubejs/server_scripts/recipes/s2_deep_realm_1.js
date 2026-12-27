@@ -1,5 +1,6 @@
 ServerEvents.recipes(event => {
 
+    sqRecipe(event, "sdbf:mega/well", "ae2:certus_quartz_crystal", 0, "s2");
     sqRecipe(event, "sdbf:ae_lab", '#forge:ingots/iron', 0, "s2");
     sqRecipe(event, "cavernous:lush_village", '#minecraft:dirt', 0, "s2");
     sqRecipe(event, "cavernous:stone_village", '#forge:cobblestone', 0, "s2");

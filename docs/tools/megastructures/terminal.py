@@ -16,11 +16,11 @@ FLUTE = 'ad_astra:moon_pillar'
 JOINT = 'ad_astra:chiseled_moon_stone_bricks'
 STONE = 'polished_andesite'
 SILVER = 'smooth_stone'
-RIB = 'polished_deepslate'
-TILE = 'deepslate_tiles'
-DARK = 'gray_concrete'
+RIB = 'ad_astra:iron_panel'
+TILE = 'ad_astra:steel_plating'
+DARK = 'ad_astra:moon_deepslate'
 BLACK = 'black_concrete'
-BAND = 'cyan_terracotta'
+BAND = 'ad_astra:chiseled_moon_stone_bricks'
 TEAL = 'cyan_concrete'
 SKIN = 'light_gray_concrete'
 WHITE = 'white_concrete'
@@ -28,7 +28,7 @@ GLASS = 'gray_stained_glass'
 LENS = 'light_blue_stained_glass'
 LAMP = 'sea_lantern'
 SLAB = 'smooth_stone_slab'
-TRIM = 'polished_deepslate_slab'
+TRIM = 'ad_astra:moon_stone_brick_slab'
 SIDES = (-1, 1)
 PADS = ((19, -80), (7, -80), (14, -68), (18, -51), (8, -46))
 
@@ -581,7 +581,7 @@ def _train(m):
             m.put(x, 29, -80, SLAB, type='bottom')
 
     # 驾驶席与两列不齐的靠窗座。连通处保留一条穿过风挡的走道。
-    m.put(-18, 25, -80, 'polished_deepslate_stairs', facing='east')
+    m.put(-18, 25, -80, 'ad_astra:moon_stone_brick_stairs', facing='east')
     for start, end in ((-16, -14), (-11, -9), (-7, -6), (2, 5), (8, 9)):
         m.box(start, 25, -81, end, 25, -81, 'dark_oak_stairs', facing='north')
     _case(m, -12, 25, -81, 'blue')

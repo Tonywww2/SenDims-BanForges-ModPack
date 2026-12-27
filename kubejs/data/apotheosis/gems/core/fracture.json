@@ -1,0 +1,50 @@
+{
+  "weight": 5,
+  "quality": 1,
+  "min_rarity": "rare",
+  "unique": true,
+  "dimensions": [
+    "sdbf:deep_realm_level_2",
+    "ad_astra:venus",
+    "ad_astra:mercury",
+    "midnight:the_midnight",
+    "undergarden:undergarden",
+    "minecraft:the_end",
+    "sdbf:asteroid_belt",
+    "the_bumblezone:the_bumblezone",
+    "slashblade_sendims:saturn_ring",
+    "sdbf:inside_the_end",
+    "sgjourney:abydos",
+    "sgjourney:athos",
+    "sgjourney:cavum_tenebrae",
+    "sgjourney:chulak",
+    "sgjourney:destiny",
+    "sgjourney:lantea",
+    "sgjourney:rima",
+    "sgjourney:tollan",
+    "sgjourney:unitas",
+    "titan_moon:titan",
+    "ad_astra:glacio",
+    "deeprealm_4th:fourth_layer"
+  ],
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": {
+        "key": "light_weapon",
+        "types": [
+          "sword",
+          "trident"
+        ]
+      },
+      "attribute": "attributeslib:armor_shred",
+      "operation": "ADDITION",
+      "values": {
+        "rare": 0.02,
+        "epic": 0.03,
+        "mythic": 0.045,
+        "ancient": 0.06
+      }
+    }
+  ]
+}

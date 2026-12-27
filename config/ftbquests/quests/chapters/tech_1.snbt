@@ -658,7 +658,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_1"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -680,7 +680,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_2"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -702,7 +702,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_3"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -724,7 +724,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_4"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -746,7 +746,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_5"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -768,7 +768,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.rocket_6"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -790,7 +790,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.omni_route"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -812,7 +812,7 @@
 			click: "quest_enhance:text_v3:1.0:17:minecraft:defaultsdbf.quest.map.omni_alloy"
 			color: 12971775
 			height: 0.91d
-			image: "none"
+			image: ""
 			order: 3
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

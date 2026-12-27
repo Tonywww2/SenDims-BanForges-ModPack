@@ -30,7 +30,7 @@
     "name": "foxextra:foxexfinal",
     "properties":
     {
-        "attack_base": 25.0,
+        "attack_base": 66.0,
         "max_damage": 2000,
         "slash_art": "foxextra:sakura_endex",
         "special_effects":

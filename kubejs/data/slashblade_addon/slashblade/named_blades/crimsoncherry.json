@@ -21,7 +21,7 @@
     "name": "slashblade_addon:crimsoncherry",
     "properties":
     {
-        "attack_base": 50.0,
+        "attack_base": 55.0,
         "max_damage": 65,
         "slash_art": "slashblade:sakura_end",
         "special_effects":

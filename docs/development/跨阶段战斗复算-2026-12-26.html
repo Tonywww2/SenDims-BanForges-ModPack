@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>千界万锻 · 跨阶段战斗复算</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4f0;color:#173037;font:15px/1.65 "Microsoft YaHei UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header div{width:min(1130px,94vw);margin:auto}header{background:#13383c;color:#fbf8ee;padding:32px 0 26px;border-bottom:4px solid #deb167}
+h1{font-size:clamp(24px,4vw,37px);letter-spacing:.04em;margin:6px 0}header span{color:#92dfca;font-weight:700;letter-spacing:.1em}header p{margin:0;color:#d3e0dd}
+section{margin:18px 0;background:white;border-radius:12px;padding:22px;border:1px solid #dce2dd}
+h2{font-size:20px;margin:0 0 10px}h3{font-size:16px;margin:18px 0 8px}p{margin:.5em 0}.hint,small{font-size:13px;color:#53676a}
+.controls,.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}select,input,button{font:inherit;padding:8px;border:1px solid #b7c8c8;border-radius:6px;background:#f8fbfa;color:#143534;width:100%}
+label{font-size:13px;color:#47595e}button{background:#175f59;color:white;cursor:pointer;align-self:end;border-color:#175f59;font-size:14px}
+.stats{margin:19px 0 12px}.stats div{border-left:3px solid #2e8c78;background:#eef6f4;padding:11px 14px}.stats b{font-size:25px;display:block;color:#13685a}
+.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;font-size:14px}th,td{text-align:right;border-bottom:1px solid #e8edeb;padding:8px}th{font-size:13px;color:#4c666a;background:#f2f5f3}
+td:first-child,th:first-child{text-align:left}tr:hover{background:#fbf7ec}em{font-style:normal;color:#106458;font-weight:700}i{display:block;height:6px;background:#bed3cf;border-radius:2px;margin-top:4px}i.hot{background:#d6854b}i.new{background:#228575}
+details{margin-top:14px}summary{cursor:pointer;color:#106457}footer{padding:2px 12px 26px}code{overflow-wrap:anywhere}a{color:#15645c}
+@media(max-width:800px){.controls,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding:14px}}@media print{section{break-inside:avoid}header{background:white;color:#163a41}header span,header p{color:#53676a}}
+</style>
+<header><div><span>SDBF　/　战斗数值　·　2026.12.26</span><h1>带着上一阶段的装备，能打过下一站吗？</h1><p>以深境二层为例，对比调整前后每段能否破防、需要几套连段、玩家第几次受击倒下。</p></div></header>
+<main>
+<section><h2>01　入场对打</h2><div class="controls">
+<label>敌人所在区域<select id="mob"></select></label><label>装备参照<select id="preset"><option>云母钢 · 一阶证章</option><option>云母钢 · 证章 96 份</option><option>火星后 · 证章 128 份</option><option>深二成型 · 旧表均值</option></select></label>
+<label>个人难度<select id="axis"></select></label>
+<label>世界难度<select id="world"><option value="1">困难</option><option value="0">普通</option></select></label>
+<label>等效招式底数 P<input id="power" type="number" min="1" step="1"></label>
+<label>玩家生命<input id="hp" type="number" min="1"></label><label>玩家护甲<input id="armor" type="number" min="0" step=".1"></label>
+<label>玩家韧性<input id="tough" type="number" min="0" step=".1"></label>
+<label>玩家固定穿甲<input id="pierce" type="number" min="0" value="0" step=".1"></label>
+<label>玩家保护点数<input id="prot" type="number" min="0" value="0"></label>
+<label>敌人三项随机取值<select id="roll"><option value="0.5">浮动中点</option><option value="0">最低</option><option value="0.999999">接近最高</option></select></label><button id="reset">还原装备参照</button>
+</div>
+<div class="stats" id="cards" aria-live="polite"></div>
+<div class="scroll"><table><thead><tr><th>同一套装备</th><th>怪物攻击</th><th>怪物生命</th><th>护甲 / 韧性</th><th>每段轻击</th><th>整套输出</th><th>击杀套数</th><th>每次受伤</th><th>致死击数</th></tr></thead><tbody id="outputs"></tbody></table></div>
+<p id="info" class="hint"></p>
+<p class="hint">P 为所有共同乘区折算后的单次攻击底数。默认用 32 做模拟样本，可按实测改写。护甲、证章与 P 独立，切换预设后可逐项调整。轻击只打 0.5 说明这一段触及保底伤害。</p>
+<details><summary>计算口径与限制</summary>
+<p>固定同一名玩家的主轴，不含副修正。怪物攻、血、甲各自先乘原阶段系数与随机浮动，再向下取整。主轴分别修正生命、护甲、玩家受到的伤害。取防御时先对护甲向下取整，固定穿甲按 1 − min(韧性 × 2%, 60%) 生效。剩余护甲乘 1 + 韧性 × 2%，逐击减去。保护在减甲后计算，每点 1%，最高 50%。</p>
+<p>采用 4 × 0.69、4 × 0.494 和 1 × 1.25 九段物理参照，末段以原表 1.0 加一次 SenDims 刀光修正。套数等于怪物生命除以整套伤害，允许小数。致死击数向上取整。只描述命中伤害，不计攻速、走位、判定丢失、无敌帧、招架、暴击、幻影剑、特殊攻击、元素、额外防御效果和回血。花岗岩元素的阶段性免伤会拉长实际战斗。</p>
+<p>这里选用汇流的普通近战或接触攻击。旧困难世界按攻血 ×1.5、韧性 +2、实际固定穿甲 1 估算。改后按原属性。整合包已阻止原版困难二次增伤。调整前，MesdagPortLib 会在护甲前取回旧伤害，因此对照组玩家承伤按 ×1、调整后按实际主轴。普通世界沿用原有穿甲最低 1 的限制。特殊种子与非汇流怪物不适用这栏。</p>
+</details></section>
+<section><h2>02　原有战斗档位的增长速率</h2>
+<p>固定上一档的攻击力，分别打上一档和下一档的均衡怪。橙色表示同一身装备的耗时参照增加到三倍以上。这里用旧设计表的均值作为统一标尺，方便横向筛查。</p>
+<div class="scroll"><table><thead><tr><th>旧表档位与目的地</th><th>攻 / 血 / 甲</th><th>攻增长</th><th>血增长</th><th>上一档 P</th><th>击杀套数变化</th><th>同装倍率</th></tr></thead><tbody id="growth"></tbody></table></div>
+<p class="hint">固定 N+1 和浮动中点，计入脚本的阶段修正，不叠加模组独立倍率、职业模板和怪物韧性。各行从上一档重新取 P，不能把相邻两行的套数直接相除。深二能跳过下界与火星，单独列出的直达路线采用 P = 32，代表晚期暮色与天境装备。</p></section>
+<section><h2>03　各入口的调节幅度</h2>
+<p>表内是均衡怪等效基准，单位依次为攻击、生命、护甲和魔抗。只有脚本列出的普通怪会套用。实际模板会保留脆皮、重甲、坦克等差别。</p>
+<div class="scroll"><table><thead><tr><th>区域</th><th>档位</th><th>旧基准</th><th>新基准</th><th>攻击变化</th><th>生命变化</th><th>名单数</th></tr></thead><tbody id="bands"></tbody></table></div>
+<p class="hint">此处为乘区、浮动与汇流修正前的基础值。名单数统计该行匹配的实体类型，跨区可能重复。末地外岛一行是主岛末影人和末影螨规则之后的兜底，包含潜影贝。深四只覆盖温带与热带标签的群系。</p></section>
+<section><h2>04　材料与证章的成长</h2>
+<p>按脚本直接登记的材料统计。每格依次显示最小值、中位数和最大值。材料阶段 S1–S5 与战斗档位 0_1–4_2 的粒度不同，同一脚本内也有先后解锁顺序。</p>
+<div class="scroll"><table><thead><tr><th>来源</th><th>登记数</th><th>硬度</th><th>密度</th><th>韧性</th></tr></thead><tbody id="materials"></tbody></table></div>
+<p>云母钢三项为 7.3 / 7 / 3.2，下界合金为 8.1 / 6 / 3.3。常规甲按全套 6.25 倍材料韧性、1.5 倍材料韧性分别估算护甲和韧性。两套的有效防御约为 21.92 与 21.98。升级材料并不能抵消原先数倍的攻击跃升。</p>
+<p>佩戴深境证章且无其他加成，累计生命投入 h 的生命参照为 21 + 80 × (h / 64)²。投入 64、80、96、112、128 份对应 101、146、201、266、341 点生命。攻击投入 a 对应的刀伤倍率为 1.01 + 0.03 × (a / 64)²。将证章视作已满会高估刚入场的承伤能力。</p>
+</section><footer class="hint">离线快照 · 数据来自 KubeJS 敌人表、难度主轴、五份 Tetra 材料脚本、SenDims 与两份 7 月设计表。后续修改脚本不会自动改变本页。</footer></main>
+<script>
+let data={"rows":[["twilightforest:twilight_forest","*","1_2",{},20],["aether:the_aether","*","1_2",{},7],["ad_astra:moon","*","1_2",{},2],["minecraft:the_nether","*","1_3",{},6],["sdbf:deep_realm_level_2","sdbf:world_tree_roots","2_1",{"confluence:spore_zombie":[[87,800,20,35],[48,350,8,15]],"confluence:granite_elemental":[[78,720,35,25],[43,315,14,5]],"confluence:piranha":[[104,400,10,45],[57,175,4,25]]},30],["sdbf:deep_realm_level_2","sdbf:world_tree_shallows","2_1",{"confluence:spore_zombie":[[87,800,20,35],[56,425,11,20]],"confluence:granite_elemental":[[78,720,35,25],[50,383,19,10]],"confluence:piranha":[[104,400,10,45],[67,213,6,30]]},30],["sdbf:deep_realm_level_2","sdbf:world_tree_depths","2_1",{"confluence:spore_zombie":[[87,800,20,35],[70,565,15,25]],"confluence:granite_elemental":[[78,720,35,25],[63,509,26,15]],"confluence:piranha":[[104,400,10,45],[84,283,8,35]]},30],["sdbf:deep_realm_level_2","sdbf:world_tree_hallow_roots","2_1",{"confluence:spore_zombie":[[87,800,20,35],[58,445,11,20]],"confluence:granite_elemental":[[78,720,35,25],[52,401,19,10]],"confluence:piranha":[[104,400,10,45],[69,223,6,30]]},30],["sdbf:deep_realm_level_2","sdbf:world_tree_hallow_shallows","2_1",{"confluence:spore_zombie":[[87,800,20,35],[68,535,14,25]],"confluence:granite_elemental":[[78,720,35,25],[61,482,25,15]],"confluence:piranha":[[104,400,10,45],[81,268,7,35]]},30],["sdbf:deep_realm_level_2","sdbf:world_tree_hallow_depths","2_1",{"confluence:spore_zombie":[[87,800,20,35],[83,745,18,30]],"confluence:granite_elemental":[[78,720,35,25],[74,671,32,20]],"confluence:piranha":[[104,400,10,45],[99,373,9,40]]},30],["ad_astra:venus","*","2_1",{},5],["ad_astra:mercury","*","2_1",{},5],["midnight:the_midnight","*","2_2",{},7],["minecraft:the_end","minecraft:the_end","2_3",{},2],["minecraft:the_end","*","2_3",{},3],["deeprealm_4th:fourth_layer","#deeprealm_4th:region/temperate_tropical","4_2",{},11]],"stages":[["0_1",[4,20,2,0],[1,1,1,1]],["1_1",[8,45,2,0],[1,1,1,1]],["1_2",[15.5,140,2,10],[1,1,1,1]],["1_3",[32,210,6,10],[1,1,1,1]],["1_4",[47,300,10,20],[1,1,1,1]],["2_1",[87,800,20,35],[1,1,1,1]],["2_2",[145,1100,40,35],[1,0.95,1,1]],["2_3",[215,4000,60,40],[0.9,0.85,1,1]],["3_1",[325,4500,80,45],[1,0.95,1,1]],["3_2",[460,8000,110,45],[1,1,1,1]],["3_3",[700,13000,145,50],[1,1.1,1,1]],["4_1",[945,19000,180,50],[0.9,1.25,1,1]],["4_2",[1200,38000,220,55],[0.9,1.4,1,1]]],"spreads":[0.025,0.15,0.05],"axes":{"-7":[0.2,0.2,0.2],"-6":[0.4,0.4,0.4],"-5":[0.4,0.4,0.4],"-4":[0.6,0.6,0.6],"-3":[0.6,0.6,0.6],"-2":[0.75,0.75,0.75],"-1":[0.75,0.75,0.75],"0":[0.85,0.85,0.85],"1":[1.0,1.0,1.0],"2":[1.2,1.1,1.05],"3":[1.4,1.15,1.1],"4":[1.6,1.15,1.15],"5":[1.8,1.25,1.25],"6":[1.8,1.25,1.25],"7":[1.8,1.25,1.25],"8":[1.8,1.25,1.25],"9":[1.8,1.25,1.25],"10":[2.0,1.3,1.3],"11":[2.0,1.3,1.3],"12":[2.2,1.3,1.3],"13":[2.2,1.3,1.3],"14":[2.4,1.35,1.3],"15":[2.4,1.35,1.3],"16":[2.6,1.35,1.35],"17":[2.8,1.4,1.4],"18":[3.0,1.5,1.5]},"mat":[["s1_tetras",27,[[0.9,1.9,4.8],[0.6,1.7,5.5],[0.8,1.2,2.9]],27],["s2_tetras",32,[[2.5,4.15,23.0],[1.1,3.85,22.0],[1.8,2.25,10.0]],32],["s3_tetras",33,[[8.7,16.0,28.0],[0.0,10.0,39.0],[3.5,9.0,13.0]],33],["s4_tetras",36,[[27.0,63.0,86.0],[13.0,51.0,119.0],[15.0,33.0,36.0]],36],["s5_tetras",12,[[64.0,71.5,97.0],[18.0,65.5,103.0],[32.0,33.75,36.0]],12]],"means":[[5.03,21,2.5],[10.42,32.5,5.66],[18.71,70,10.48],[32.42,150,14.96],[55.04,230,20.1],[102.81,420,34],[167.75,620,59.4],[339.11,850,89.4],[467.32,1150,131.1],[705.83,1450,195.1],[1011.52,1750,271.4],[1504.28,1960,369.2],[2231.36,2450,424.2]],"targets":[[13,105,2,10],[13,105,2,10],[13,105,2,10],[27,180,5,10],[48,350,8,15],[56,425,11,20],[70,565,15,25],[58,445,11,20],[68,535,14,25],[83,745,18,30],[71,570,16,30],[71,570,16,30],[119,990,30,35],[180,2150,50,40],[200,3050,54,40],[1050,26400,198,55]]};
+let by=id=>document.getElementById(id), num=id=>Math.max(+by(id).min||0,Number(by(id).value)||0), f=(n,k=2)=>Number(n.toFixed(k)).toLocaleString('zh-CN',{maximumFractionDigits:k});
+let zones=['暮色 · 初段','天境 · 野外','月球','下界 · 野外','深二 · 普通树根','深二 · 普通浅水','深二 · 普通深水','深二 · 神圣树根','深二 · 神圣浅水','深二 · 神圣深水','金星','水星','午夜','末地 · 主岛','末地 · 外岛等','深四 · 温带与热带'];
+let stages=['豆腐','深一','暮色 / 天境 / 月球','下界','火星','深二 / 金星 / 水星','午夜 / 深园','末地','小行星带','黄蜂领域','土星环等','土卫六 / 霜原星','深四'];
+let opts=[[4,'spore_zombie','孢子僵尸',2],[4,'granite_elemental','花岗岩元素',1],[5,'piranha','食人鱼',0],[6,'piranha','食人鱼',0],[8,'piranha','食人鱼',0],[9,'piranha','食人鱼',0]];
+let option=(a,b)=>'<option value="'+a+'">'+b+'</option>';
+by('mob').innerHTML=opts.map(([i,,s],n)=>option(n,zones[i]+' · '+s)).join('');
+by('axis').innerHTML=Object.keys(data.axes).map(Number).sort((a,b)=>a-b).map(n=>option(n,'N'+(n>0?'+':'')+n)).join('');by('axis').value='0';
+let row=a=>'<tr>'+a.map(t=>'<td>'+t+'</td>').join('')+'</tr>';
+let card=(s,a,b)=>'<div><small>'+s+'</small><b>'+f(b)+'</b>原先 '+f(a)+'</div>';
+let hit=(d,a,t,p=0)=>{
+ let left=Math.max(0,Math.floor(a)-p*(1-Math.min(.6,.02*t)));
+ return left?d*Math.max(Math.min(.5,d),d-left*(1+.02*t))/Math.max(1,d):d;
+};
+let combo=(P,a,t,pen=0)=>[.69,.494,1.25].reduce((s,m,i)=>s+(i===2?1:4)*hit(P*m,a,t,pen),0);
+let rollStat=(v,i,roll=0.5,scale=1)=>Math.floor(v*(1+roll*data.spreads[i])*scale);
+let model=(before)=>{
+ let [i,id,,t]=opts[num('mob')],stats=data.rows[i][3]['confluence:'+id][before?0:1];
+ let [mh,md,ma]=data.axes[by('axis').value],hard=num('world'),q=before&&hard?1.5:1;
+ let [at,h,a]=stats.map((v,i)=>rollStat(v,i,num('roll'))); at*=q; h*=mh*q; a*=ma; t+=before&&hard?2:0;
+ let dmg=hit(at*(before?1:md),num('armor'),num('tough'),before||!hard?1:0)*(1-Math.min(.5,num('prot')*.01));
+ let sum=combo(num('power'),a,t,num('pierce')), light=hit(.494*num('power'),a,t,num('pierce'));
+ return {at,h,a,t,dmg,light,sum,cycles:h/sum,death:Math.ceil(num('hp')/dmg)};
+};
+let render=()=>{
+ let l=model(true),r=model(false);
+ by('cards').innerHTML=card('敌人满血',l.h,r.h)+card('击杀所需套数',l.cycles,r.cycles)+card('玩家每次受伤',l.dmg,r.dmg)+card('第几次受击致死',l.death,r.death);
+ by('outputs').innerHTML=[l,r].map((v,i)=>row([i?'<em>调整后</em>':'调整前',f(v.at),f(v.h),f(v.a)+' / '+f(v.t),f(v.light),f(v.sum),f(v.cycles),f(v.dmg),f(v.death)])).join('');
+ let [mh,md,ma]=data.axes[by('axis').value];
+ by('info').textContent='主轴倍率　敌人生命 ×'+mh+'　护甲 ×'+ma+'　玩家受伤 ×'+md+'（旧版实扣按 ×1）'+'　｜　当前轻击伤害 '+f(l.light)+' → '+f(r.light);
+};
+let reset=()=>{
+ let v=[[32,101,20,4.8],[40,201,20,4.8],[55,341,20,4.95],[102.81,420,30,6.67]][num('preset')];
+ ['power','hp','armor','tough','pierce','prot'].forEach((id,i)=>by(id).value=v[i]||0);
+ render();
+};
+document.querySelectorAll('input,select').forEach(el=>el.oninput=render);
+by('preset').onchange=reset;by('reset').onclick=reset;reset();
+let base=i=>data.stages[i][1].slice(0,3).map((v,k)=>rollStat(v,k,.5,data.stages[i][2][k]));
+let fmt=(v)=>v.map(n=>f(n)).join(' / ');
+let bar=(v,x=5)=>'<i class="'+(v>=3?'hot':'')+'" style="width:'+Math.min(100,100*v/x)+'%"></i>';
+let transition=(i,k)=>{
+ let [a,h,m]=base(i), [b,g,n]=base(k), P=i-k>1?32:data.means[k][0],old=g/combo(P,n,0),now=h/combo(P,m,0),v=now/old;
+ return row([i-k>1?'暮色 / 天境直达深二':data.stages[i][0]+'　'+stages[i],fmt([a,h,m]),f(a/b)+'×',f(h/g)+'×',f(P),f(old)+' → '+f(now),f(v)+'×'+bar(v)]);
+};
+by('growth').innerHTML=row(['0_1　豆腐',fmt(base(0)),'—','—','—','—','—'])+data.stages.slice(1).map((_,i)=>transition(i+1,i)+(i===4?transition(5,2):'')).join('');
+let pct=(v,old)=>f(100*(v/old-1),1)+'%';
+by('bands').innerHTML=data.rows.map((r,i)=>{
+ let v=data.targets[i],old=data.stages.find(s=>s[0]===r[2])[1];
+ return row([zones[i],r[2],fmt(old),'<em>'+fmt(v)+'</em>',pct(v[0],old[0]),pct(v[1],old[1]),r[4]]);
+}).join('');
+by('materials').innerHTML=data.mat.map(([file,count,vals])=>row([file+'.js',count,...vals.map(fmt)])).join('');
+</script></html>

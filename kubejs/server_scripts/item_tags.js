@@ -125,7 +125,7 @@ ServerEvents.tags("item", event => {
         "midnight:nagrilite_ingot",                 // 夜冥锭
         "#forge:ingots/calorite",                   // 耐热金属
         "midnight:dark_pearl",                      // 黑暗珍珠
-        "forge:ingots/ostrum"
+        "#forge:ingots/ostrum"
       ])
 
     // 阶段2

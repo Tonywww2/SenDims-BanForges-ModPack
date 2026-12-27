@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "productivebees:bee_cage",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{entity:\"productivebees:configurable_bee\",type:\"productivebees:gold\",name:\"entity.productivebees.gold_bee\",is_localized_name:1b,isProductiveBee:1b,mod:\"productivebees\",bee_type:\"hive\",Age:0,Health:10.0f,MaxHealth:10.0f,bee_productivity:0,bee_endurance:1,bee_temper:1,bee_behavior:0,bee_weather_tolerance:0}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "productivebees:bee_cage",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "productivebees:upgrade_breeding",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -429,14 +429,6 @@
 		#English: Damage conversion ratio. Multiplier converting effective damage into stagger buildup; does not alter health damage taken by the boss.
 		#Range: 0.0 ~ 1.0
 		damage_conversion_ratio = 1.0
-		#中文：架势容量占生命上限的比例。架势上限相对于Boss生命上限的比例。
-		#English: Capacity health ratio. Stagger capacity as a fraction of the boss's maximum health.
-		#Range: 0.001 ~ 1.0
-		capacity_health_ratio = 0.5
-		#中文：快速失衡保护统计窗口 · tick。统计近期架势增长的时间窗口，用于快速失衡保护。
-		#English: Rapid window ticks · ticks. Window for tracking recent stagger growth for rapid stagger protection.
-		#Range: 1 ~ 1000000
-		rapid_window_ticks = 240
 		#中文：快速失衡保护分档比例。快速增长触发的分档比例；0.25表示按25%容量档位保护。
 		#English: Rapid fraction. Capacity fraction for rapid growth protection tiers; 0.25 means 25% capacity tiers.
 		#Range: 0.001 ~ 0.999
@@ -464,6 +456,14 @@
 		#中文：转阶段时重置架势。
 		#English: Reset on phase change. 
 		reset_on_phase_change = true
+		#中文：架势容量占生命上限的比例。架势上限相对于Boss生命上限的比例。
+		#English: Capacity ratio. Stagger capacity as a fraction of the boss's maximum health.
+		#Range: 0.001 ~ 1.0
+		capacity_ratio = 0.25
+		#中文：快速失衡保护统计窗口 · tick。统计近期架势增长的时间窗口，用于快速失衡保护。
+		#English: Rapid stagger protection window · ticks. Window for tracking recent stagger growth for rapid stagger protection.
+		#Range: 1 ~ 1000000
+		rapid_protection_window_ticks = 40
 
 		#中文：距离分档规则。最后一档距离为-1时不限距离。
 		#English: Distance bands. A final distance of -1 has no limit.
@@ -2204,10 +2204,6 @@
 		#English: Capacity health ratio. Stagger capacity as a fraction of the boss's maximum health.
 		#Range: 0.001 ~ 1.0
 		capacity_health_ratio = 0.125
-		#中文：快速失衡保护统计窗口 · tick。统计近期架势增长的时间窗口，用于快速失衡保护。
-		#English: Rapid window ticks · ticks. Window for tracking recent stagger growth for rapid stagger protection.
-		#Range: 1 ~ 1000000
-		rapid_window_ticks = 240
 		#中文：快速失衡保护分档比例。快速增长触发的分档比例；0.25表示按25%容量档位保护。
 		#English: Rapid fraction. Capacity fraction for rapid growth protection tiers; 0.25 means 25% capacity tiers.
 		#Range: 0.001 ~ 0.999
@@ -2241,6 +2237,10 @@
 		#中文：硬直时待生成的攻击区域处理。cancel: 取消；persist: 保留。
 		#English: Pending hazards on stun. cancel; persist
 		pending_hazards_on_stun = "cancel"
+		#中文：快速失衡保护统计窗口 · tick。统计近期架势增长的时间窗口，用于快速失衡保护。
+		#English: Rapid stagger protection window · ticks. Window for tracking recent stagger growth for rapid stagger protection.
+		#Range: 1 ~ 1000000
+		rapid_protection_window_ticks = 40
 
 		#中文：距离分档规则。最后一档距离为-1时不限距离。
 		#English: Distance bands. A final distance of -1 has no limit.
@@ -9658,10 +9658,6 @@
 	#中文：区块卸载时重置战斗。重新加载石棺大洞时重置存活骑士的战斗状态，关闭时保留生命值和阶段。
 	#English: Reset fight on chunk unload. Reset the living knight when the fissure reloads, or disable to retain health and phase.
 	unload_resets_fight = true
-	#中文：韧性容量占最大生命比例。最大生命乘以此比例得到韧性容量，数值越小越容易失衡。
-	#English: Stagger threshold as a fraction of maximum health. Maximum health times this fraction sets the stagger threshold, with lower values making the Putrescent Knight easier to stagger.
-	#Range: 0.01 ~ 1.0
-	stagger_capacity_ratio = 0.16
 	#中文：失衡持续时间 · tick。失衡后留给玩家反击的时间，包含最后10 tick的起身动作。
 	#English: Stagger duration · ticks. Time available to counterattack, including the final 10 ticks of the recovery motion.
 	#Range: 11 ~ 1000000
@@ -9785,6 +9781,18 @@
 	#English: Frost buildup immunity · ticks. Time after frost triggers when further buildup is blocked but attacks still deal damage.
 	#Range: 1 ~ 1000000
 	frost_immunity_ticks = 100
+	#中文：韧性容量占最大生命比例。最大生命乘以此比例得到韧性容量，数值越小越容易失衡。
+	#English: Stagger threshold as a fraction of maximum health. Maximum health times this fraction sets the stagger threshold, with lower values making the Putrescent Knight easier to stagger.
+	#Range: 0.01 ~ 1.0
+	stagger_capacity_health_ratio = 0.2
+	#中文：快速失衡保护统计窗口 · tick。韧性涨满一档所用的时间短于此值时开始限速，数值越小越容易失衡。
+	#English: Rapid stagger protection window · ticks. Stagger buildup slows down once a tier fills faster than this, with lower values making the Putrescent Knight easier to stagger.
+	#Range: 1 ~ 1000000
+	stagger_rapid_window_ticks = 40
+	#中文：快速失衡保护分档比例。每档占韧性容量的比例，限速后每个统计窗口最多积累一档。
+	#English: Rapid stagger protection tier. Share of the stagger threshold in each tier, with at most one tier gained per window once buildup slows down.
+	#Range: 0.001 ~ 0.999
+	stagger_rapid_fraction = 0.25
 
 	#中文：基础属性 · 重启生效。仅在注册实体时读取，重启游戏或服务器后对新生成的骑士生效。
 	#English: Base attributes · Restart required. Read at entity registration. Restart the game or server to apply changes to newly spawned knights.
@@ -10357,4 +10365,52 @@
 			#English: Attack ratio. 1 uses 100% of the knight's current attack damage.
 			#Range: 0.0 ~ 10.0
 			attack_ratio = 1.05
+
+	#中文：多人血量加成。按本场同时参战的最高人数增加最大生命，有人离场或阵亡时不回落，脱战后重置。
+	#English: Multiplayer health scaling. Maximum health follows the most players fighting at once, never drops mid-fight and resets after disengagement.
+	[mounted_trial.multiplayer]
+		#中文：每增加一名玩家的生命加成。0.45 表示每多一名玩家增加基础最大生命的 45%，中途加入时当前生命同步增加，设为 0 关闭。
+		#English: Health per extra player. 0.45 adds 45% of base maximum health per extra player, raises current health by the same amount for late arrivals, and 0 disables scaling.
+		#Range: 0.0 ~ 10.0
+		health_per_extra_player = 0.45
+		#中文：计入血量加成的人数上限。超出的玩家仍可参战，但不再增加生命。
+		#English: Players counted for health scaling. Extra players can still join the fight without adding more health.
+		#Range: 1 ~ 16
+		max_scaled_players = 4
+
+	#中文：入伤抗性。各类伤害先乘对应倍率再计算护甲，1 为正常，0 为免疫，大于 1 为弱点。
+	#English: Incoming damage resistance. Each damage type is multiplied before armor, where 1 is normal, 0 is immune and above 1 is a weakness.
+	[mounted_trial.resistance]
+		#中文：物理伤害抗性。近战等普通物理和未归类伤害的入伤倍率，1 为正常，0 为免疫。
+		#English: Physical. Multiplier for melee, other ordinary physical and uncategorized damage, where 1 is normal and 0 is immune.
+		#Range: 0.0 ~ 100.0
+		physical = 0.8
+		#中文：穿刺伤害抗性。箭矢、三叉戟等穿刺伤害的入伤倍率，1 为正常，0 为免疫。
+		#English: Pierce. Multiplier for arrows, tridents and other piercing damage, where 1 is normal and 0 is immune.
+		#Range: 0.0 ~ 100.0
+		pierce = 0.6
+		#中文：魔法伤害抗性。药水等魔法伤害的入伤倍率，此类伤害无视护甲，1 为正常，0 为免疫。
+		#English: Magic. Multiplier for potions and other magic damage, which ignores armor, where 1 is normal and 0 is immune.
+		#Range: 0.0 ~ 100.0
+		magic = 0.8
+		#中文：火焰伤害抗性。火焰、岩浆和燃烧伤害的入伤倍率，1 为正常，0 为免疫。
+		#English: Fire. Multiplier for fire, lava and burning damage, where 1 is normal and 0 is immune.
+		#Range: 0.0 ~ 100.0
+		fire = 1.0
+		#中文：雷电伤害抗性。雷电伤害的入伤倍率，1 为正常，0 为免疫。
+		#English: Lightning. Multiplier for lightning damage, where 1 is normal and 0 is immune.
+		#Range: 0.0 ~ 100.0
+		lightning = 1.0
+		#中文：圣属性伤害抗性。圣属性伤害的入伤倍率，大于 1 为弱点，1 为正常，0 为免疫。
+		#English: Holy. Multiplier for holy damage, where above 1 is a weakness, 1 is normal and 0 is immune.
+		#Range: 0.0 ~ 100.0
+		holy = 1.2
+		#中文：出血触发伤害抗性。出血触发伤害的入伤倍率，默认免疫，1 为正常。
+		#English: Bleed trigger. Multiplier for bleed damage, immune by default, where 1 is normal.
+		#Range: 0.0 ~ 100.0
+		bleed_trigger = 0.0
+		#中文：冻伤触发伤害抗性。细雪等冻伤触发伤害的入伤倍率，默认免疫，1 为正常。
+		#English: Frost trigger. Multiplier for powder snow and other frost damage, immune by default, where 1 is normal.
+		#Range: 0.0 ~ 100.0
+		frost_trigger = 0.0
 

@@ -14,7 +14,7 @@
     "name": "slashblade:dissociator",
     "properties":
     {
-        "attack_base": 22.5,
+        "attack_base": 24.5,
         "max_damage": 265,
         "slash_art": "slashblade:cross_wave_slash",
         "sword_type":

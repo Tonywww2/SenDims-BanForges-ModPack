@@ -240,4 +240,130 @@ imbaMode = false
 	#
 	#Allow Void Ring to bypass both forged halo brightness conditions.
 	voidRingBypassesHaloBrightness = true
+	#
+	#Part of a target's maximum health its wearer has to take from it before the Rift to the Outside opens. Default: 0.15
+	#Range: 0.0 ~ 100.0
+	outsideRiftThreshold = 0.15
+	#
+	#Range of the outside around the target in blocks. Default: 4
+	#Range: 1.0 ~ 16.0
+	outsideRiftRange = 4.0
+	#
+	#The outside reaches at least so many blocks beyond the body of a large target. Default: 2
+	#Range: 0.0 ~ 16.0
+	outsideRiftRangeBeyondTarget = 2.0
+	#
+	#Maximum blocks covered by the outside of one target; those it has left longest ago go first. Default: 2048
+	#Range: 64 ~ 8192
+	outsideRiftMostBlocks = 2048
+	#
+	#Movement speed lost in the outside. Default: 0.2
+	#Range: 0.0 ~ 1.0
+	outsideRiftSlowness = 0.2
+	#
+	#Ticks between two strikes of the outside. Default: 100
+	#Range: 1 ~ 72000
+	outsideRiftIntervalTicks = 100
+	#
+	#Part of the damage taken in the outside since its last strike that everyone in it takes. Default: 0.25
+	#Range: 0.0 ~ 100.0
+	outsideRiftDamageShare = 0.25
+
+#The final boss, the Avatar of Azathoth
+[Boss]
+	#
+	#The health of all four phases together. The game shows no more than 1024; beyond that, blows take as much less. Default: 300
+	#Range: 4.0 ~ 1000000.0
+	health = 300.0
+	#
+	#How much of that is added for each player after the first who fights it. 0.55 is 55%. Range[0, 100] Default: 0.55
+	#Range: 0.0 ~ 100.0
+	healthPerExtraPlayer = 0.55
+	#
+	#The attack damage that the damage of the moves refers to. Default: 20
+	#Range: 0.0 ~ 1000000.0
+	attackDamage = 20.0
+
+	#How and where it can be summoned. One that is there already stays
+	[Boss.Summoning]
+		#
+		#Whether it can only be summoned in the dimensions listed below. Default: false
+		limitDimensions = false
+		#
+		#The dimensions it can be summoned in if limitDimensions is true. Default: ["minecraft:overworld"]
+		dimensions = ["minecraft:overworld"]
+		#
+		#Whether those who call it have to build something, which it becomes in the end. If not, it is a small house. Default: true
+		usesWork = true
+		#
+		#For how many minutes the arena stays after a lost fight when nobody is there. Range[0, 1440] Default: 10
+		#Range: 0 ~ 1440
+		minutesToTryAgain = 10
+
+	#It watches how its opponents fight, and changes
+	[Boss.Adaptation]
+		#
+		#Whether it gets quicker against those it never hits, and slower against those it always hits. Default: true
+		changesTempo = true
+		#
+		#Whether it grows another kind of body against those who keep away, stay close, run, fly or are hit a lot. Default: true
+		changesBody = true
+		#
+		#After how many moves it draws its conclusions. Range[1, 100] Default: 4
+		#Range: 1 ~ 100
+		movesPerLesson = 4
+
+	#Damage of each move before armor: a fixed amount and a share of the attack damage. "5+35%" is 5 and 35% of the attack damage
+	[Boss.Damage]
+		#
+		#Before it comes: the ring of blocks that closes. Default: 2+50%
+		ring = "2+50%"
+		#
+		#Line: rolls over a strip of the ground. Default: 2+50%
+		roll = "2+50%"
+		#
+		#Line: drops flat onto the ground. Default: 4+100%
+		loop = "4+100%"
+		#
+		#Line: sweeps once around. Default: 2+50%
+		sweep = "2+50%"
+		#
+		#Line: stabs at the ground. Default: 3+75%
+		spike = "3+75%"
+		#
+		#Surface: cuts along a line. Default: 3+75%
+		cut = "3+75%"
+		#
+		#Surface: falls on its face. Default: 4+100%
+		slam = "4+100%"
+		#
+		#Surface: swings around its foot. Default: 3+75%
+		flip = "3+75%"
+		#
+		#Solid: the ring of blocks after it has jumped. Default: 3+75%
+		press = "3+75%"
+		#
+		#Solid: the ground that rises. Default: 3+75%
+		sink = "3+75%"
+		#
+		#Solid: walks where its opponent has just been. Default: 2+50%
+		echo = "2+50%"
+		#
+		#Solid: cuts along a curve. Default: 3+75%
+		arc = "3+75%"
+		#
+		#Hypercube: turns itself inside out. Default: 3+75%
+		evert = "3+75%"
+		#
+		#Hypercube: comes from a direction nobody can see. Default: 4+100%
+		pass = "4+100%"
+		#
+		#Hypercube: unfolds into its net. Default: 4+100%
+		unfold = "4+100%"
+		#
+		#Hypercube: leaves the arena on one side and comes back on the other. Default: 4+100%
+		wrap = "4+100%"
+		#
+		#Before the last phase: for everyone outside of the ground that is left. Default: 6+150%
+		nullify = "6+150%"
 

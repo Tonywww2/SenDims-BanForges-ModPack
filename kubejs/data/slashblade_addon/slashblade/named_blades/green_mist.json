@@ -13,7 +13,7 @@
     "name": "slashblade_addon:green_mist",
     "properties":
     {
-        "attack_base": 25.0,
+        "attack_base": 26.5,
         "max_damage": 60,
         "slash_art": "slashblade_addon:rapid_blistering_swords",
         "sword_type":

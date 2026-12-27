@@ -4,7 +4,7 @@
     "name": "slashblade_addon:hf_murasama",
     "properties":
     {
-        "attack_base": 49.0,
+        "attack_base": 47.0,
         "max_damage": 150,
         "slash_art": "slashblade_addon:spiral_edge",
         "special_effects":

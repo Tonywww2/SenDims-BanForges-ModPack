@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#sdbf:tetra_material/stage_4",
+    "botania:elementium_ingot",
+    "botania:dreamwood_planks"
+  ]
+}

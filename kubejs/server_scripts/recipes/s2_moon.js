@@ -1,5 +1,6 @@
 ServerEvents.recipes(event => {
 
+    sqRecipe(event, "sdbf:relics/moon_port", "ad_astra:moon_sand", 1, "s2");
     event.shapeless('2x slashblade:proudsoul', [
         'confluence:king_slime_spawn_egg'
     ]).id("sdbf:king_slime_spawn_egg_to_proudsoul_s2")

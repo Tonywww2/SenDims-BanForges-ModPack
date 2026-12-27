@@ -17,7 +17,7 @@
     "name": "sjap_adder:blue_dream",
     "properties":
     {
-        "attack_base": 47.5,
+        "attack_base": 57.0,
         "max_damage": 300,
         "slash_art": "sjap_adder:xross_thunder",
         "special_effects":

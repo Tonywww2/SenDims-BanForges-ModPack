@@ -28,7 +28,7 @@
     ],
     "name": "sjap_adder:kamuyex_death",
     "properties": {
-        "attack_base": 85.0,
+        "attack_base": 92.0,
         "max_damage": 300,
         "slash_art": "sjap_adder:dead_ball_ex",
         "special_effects": [
