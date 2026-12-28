@@ -1051,5 +1051,6 @@
 			y: -2.0d
 		}
 	]
-	title: "[XI] 土星环"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XI]"]
+	title: "{sdbf.quest.chapter.saturn_ring}"
 }

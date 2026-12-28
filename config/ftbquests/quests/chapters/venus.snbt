@@ -1084,5 +1084,6 @@
 			y: -1.5d
 		}
 	]
-	title: "[VI] 金星与水星"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[VI]"]
+	title: "{sdbf.quest.chapter.venus}"
 }

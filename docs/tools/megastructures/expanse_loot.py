@@ -1,5 +1,5 @@
 """One-time district finds. All resources remain obtainable through normal play.
-Only the two original /supply tables participate in the rare LootJS draw.
+All rare accessory and mystery rolls belong to credited fixed guard kills.
 """
 from blocks import write
 from loot import item, pool, rewards
@@ -144,7 +144,7 @@ def export_loot(data, site, zones):
     if sorted(zones) != list(range(1, len(KITS[site]) + 1)):
         raise ValueError((site, 'a vault has no kit'))
     tier = SITES[site].tier
-    local, aid, blade, charm = (p['entries'] for p in supplies(site)['pools'])
+    local, aid, blade = (p['entries'] for p in supplies(site)['pools'])
     parts = [crop(*x) for x in PARTS[site]]
     forge = [crop(*x) for x in FORGE[site]]
     soul, salvage, gem = rewards(tier)
@@ -159,9 +159,9 @@ def export_loot(data, site, zones):
     save('crossfire', pool(*parts), pool(*blade), salvage)
     save('hold', pool(*parts, rolls=2), pool(*aid), soul, gem)
     save('ambush', pool(*parts), pool(*blade), chance(forge, .20))
-    save('elite', pool(*parts), soul, salvage, gem, chance(charm, .10))
-    for name, probability, bonus in [('vault', .25, []), ('debut', 1., MILESTONES[site][0]),
-                                      ('breakthrough', .5, MILESTONES[site][1])]:
-        save(name, soul, salvage, gem, pool(*forge), chance(charm, probability), *fixed(bonus))
+    save('elite', pool(*parts), soul, salvage, gem)
+    for name, bonus in [('vault', []), ('debut', MILESTONES[site][0]),
+                        ('breakthrough', MILESTONES[site][1])]:
+        save(name, soul, salvage, gem, pool(*forge), *fixed(bonus))
     for i, kit in enumerate(KITS[site], 1):
         save('kit_' + str(i), *fixed(kit))

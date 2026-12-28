@@ -1635,5 +1635,6 @@
 			y: 9.2d
 		}
 	]
-	title: "[III] &e天境"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[III]"]
+	title: "{sdbf.quest.chapter.aether}"
 }

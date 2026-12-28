@@ -1,0 +1,44 @@
+#Enable GPU terrain in singleplayer.
+enabled = true
+#Prediction radius in chunks. Clipped to the world border.
+#Range: 16 ~ 1875000
+distance = 900000
+#1 for speed, 2 balanced, 3 finer nearby cells.
+#Range: 1 ~ 3
+quality = 2
+#Target projected size of a finest-ring cell in tenths of a pixel. 0 uses automatic distance. Subject to GPU budget.
+#Range: 0 ~ 160
+detailPixelTenths = 0
+#Colour cells by level of detail.
+debug = false
+#Extend the normal air fog when distant terrain is visible.
+extendFog = true
+#Use received client sections near the real terrain boundary.
+observedSections = true
+#Draw approximate tree crowns on unknown grassland. Never place blocks in the world.
+vegetation = true
+smallPlants = true
+#Estimated exterior silhouettes at plausible structure starts.
+structurePreviews = true
+#Predict near tree anchors from active feature placement streams. Does not alter world generation.
+featurePlacement = true
+waterFeatures = true
+caves = true
+surfaceOcclusion = true
+fancyLeaves = true
+blockTextures = true
+#Display only client-received terrain for this session.
+visitedOnly = false
+#Range: 16 ~ 512
+historyMiB = 128
+#Range: 25 ~ 800
+hazePercent = 140
+#Downward displacement in blocks at 1024 blocks beyond the near view.
+#Range: 0 ~ 256
+curvature = 0
+#Range: 1 ~ 64
+edgeBlend = 12
+zoomRefinement = true
+#Range: 2 ~ 20
+magnification = 5
+

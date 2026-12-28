@@ -156,7 +156,7 @@ ServerEvents.tags("item", event => {
     // 阶段3
     event.add("slashblade_sendims:drc_health_material_3", [
         "kubejs:multifaceted_ambrosia",                 // 多面蜜酒
-        "kubejs:ml_computing_ingot",               // ML计算锭
+        "kubejs:saturn_ring_alloy_ingot",          // 土星环合金锭
         "kubejs:chaotic_truth",                    // 混沌真理
         "kubejs:alpha_dust",                       // alpha
         "enderio:end_steel_block",

@@ -1412,5 +1412,6 @@
 			y: -2.0d
 		}
 	]
-	title: "[VI] &e深境：巨树之海"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[VI]"]
+	title: "{sdbf.quest.chapter.deep_2}"
 }

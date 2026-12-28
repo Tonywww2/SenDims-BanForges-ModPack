@@ -1,5 +1,5 @@
 // priority: 10
-// 与望舒空港共用满级马娘因子生成规则。两类箱子的概率和奖池分别维护。
+// 望舒空港与其他六座巨构共用守卫战利品抽取和马娘因子生成逻辑。
 let MEGA_BLUE_FACTORS = ['speed', 'stamina', 'strength', 'guts', 'wisdom'];
 let MEGA_RED_FACTORS = ['physique', 'telent', 'memory', 'actions'];
 let MEGA_WHITE_FACTORS = ['speed', 'stamina', 'strength', 'guts', 'wisdom', 'telent', 'actions'];
@@ -21,7 +21,7 @@ let megaUmaWill = stack => stack.withNBT({
         .map(name => ({ factor: `umapyoi:white_${name}_factor`, level: NBT.i(5) })))
 });
 
-// 六座巨构的大厅补给。只认表名，不读取玩家、任务、装备或开箱方式。
+// 六座巨构的中央守卫。SenDims 在有效击杀后先核销固定名单，再发放战利品。
 // 同一行的数量是一份。每个常规候选权重 4，役满之证整组和船坞限定各占 1。
 let MEGA_HALL_STOCK = {
     well: [
@@ -56,27 +56,68 @@ let MEGA_HALL_STOCK = {
     ]
 };
 
-LootJS.modifiers(event => {
-    Object.keys(MEGA_HALL_STOCK).forEach(site => {
-        let tickets = [];
-        MEGA_HALL_STOCK[site].concat(['apotheosis:mythic_material', 'umapyoi:uma_factor_item'])
-            .forEach(id => tickets.push(id, id, id, id));
-        if (['wax', 'ring', 'dock'].includes(site)) tickets.push('#kubejs:yakuman_certificates');
-        if (site == 'dock') tickets.push('slashblade:proudsoul_trapezohedron');
+// 旧大厅与片区宝箱中的四选一饰品，按巨构单独维护。
+let MEGA_GUARD_CHARMS = {
+    well: ['artifacts:night_vision_goggles', 'artifacts:lucky_scarf', 'confluence:hunting_totem', 'terra_curio:ancient_chisel'],
+    tide: ['artifacts:aqua_dashers', 'artifacts:snorkel', 'confluence:nazar', 'terra_curio:frog_leg'],
+    rain: ['artifacts:antidote_vessel', 'artifacts:cross_necklace', 'confluence:adhesive_bandage', 'terra_curio:bezoar'],
+    wax: ['artifacts:antidote_vessel', 'artifacts:thorn_pendant', 'confluence:medicated_bandage', 'terra_curio:life_form_analyzer'],
+    ring: ['artifacts:flame_pendant', 'artifacts:shock_pendant', 'confluence:armor_bracing', 'terra_curio:lava_charm'],
+    dock: ['artifacts:snowshoes', 'artifacts:steadfast_spikes', 'confluence:reflective_shades', 'terra_curio:hand_warmer']
+};
 
-        event.addLootTableModifier(`sdbf:chests/mega/${site}/supply`)
-            .randomChance(0.02)
-            .apply(ctx => {
-                let random = ctx.getRandom();
-                let draws = 1 + random.nextInt(2);
-                let pool = tickets;
-                for (let i = 0; i < draws; i++) {
-                    let pick = pool[random.nextInt(pool.length)];
-                    ctx.addLoot(LootEntry.of(pick == 'umapyoi:uma_factor_item'
-                        ? megaUmaWill(Item.of(pick)) : pick));
-                    // 删去本项的全部权重再抽第二份，不修改共享数组。
-                    if (i + 1 < draws) pool = pool.filter(id => id != pick);
-                }
-            });
-    });
+// 单个证书标签只占一张票。命中标签后再从当前数据包的所有证书中抽一张。
+let megaGuardStack = (event, entry) => {
+    if (entry == 'umapyoi:uma_factor_item') return megaUmaWill(Item.of(entry));
+    if (entry.startsWith('#')) {
+        let items = [];
+        for (let id of Ingredient.of(entry).itemIds) items.push(String(id));
+        return items.length > 0 ? Item.of(items[event.nextInt(items.length)]) : null;
+    }
+    let parts = entry.split('x ');
+    return parts.length == 2 ? Item.of(parts[1], Number(parts[0])) : Item.of(entry);
+};
+
+let megaGuardTickets = entries => {
+    let tickets = [];
+    entries.forEach(id => tickets.push(id, id, id, id));
+    return tickets;
+};
+
+let megaGuardDraw = (event, tickets) => {
+    let draws = 1 + event.nextInt(2);
+    let pool = tickets;
+    for (let i = 0; i < draws && pool.length > 0; i++) {
+        let pick = pool[event.nextInt(pool.length)];
+        let stack = megaGuardStack(event, pick);
+        if (stack) event.addLoot(stack);
+        if (i + 1 < draws) pool = pool.filter(id => id != pick);
+    }
+};
+
+let MEGA_HALL_TICKETS = {};
+Object.keys(MEGA_HALL_STOCK).forEach(site => {
+    let tickets = megaGuardTickets(MEGA_HALL_STOCK[site].concat(['apotheosis:mythic_material', 'umapyoi:uma_factor_item']));
+    if (['wax', 'ring', 'dock'].includes(site)) tickets.push('#kubejs:yakuman_certificates');
+    if (site == 'dock') tickets.push('slashblade:proudsoul_trapezohedron');
+    MEGA_HALL_TICKETS[site] = tickets;
+});
+
+SBSDEvents.megaGuardLoot(event => {
+    let site = String(event.site);
+    let charms = MEGA_GUARD_CHARMS[site];
+    if (!charms) return;
+    let encounter = String(event.encounter);
+    let chance;
+    if (encounter == 'hall') {
+        // 每座中央区前两次正式精英或首领击杀，独立抽取神秘奖励和饰品。
+        if (event.nextInt(100) < 2) megaGuardDraw(event, MEGA_HALL_TICKETS[site]);
+        chance = 20;
+    } else if (encounter == 'elite') {
+        chance = 10;
+    } else if (encounter == 'vault') {
+        // 只计片区终场第二波的队长，按本座实际击杀顺序计算。
+        chance = event.rank == 1 ? 100 : event.rank == 3 ? 50 : 25;
+    } else return;
+    if (event.nextInt(100) < chance) event.addLoot(Item.of(charms[event.nextInt(charms.length)]));
 });

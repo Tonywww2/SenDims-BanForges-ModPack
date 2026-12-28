@@ -1217,5 +1217,6 @@
 			y: -2.0d
 		}
 	]
-	title: "[VII] &e深园与废土"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[VII]"]
+	title: "{sdbf.quest.chapter.undergarden}"
 }

@@ -116,31 +116,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "artifacts:snowshoes",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "artifacts:steadfast_spikes",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "confluence:reflective_shades",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "terra_curio:hand_warmer",
-          "weight": 1
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
           "name": "thermal:machine_crystallizer",
           "weight": 1
         }

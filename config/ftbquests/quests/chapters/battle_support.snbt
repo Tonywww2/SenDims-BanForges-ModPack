@@ -1202,7 +1202,7 @@
 		{
 			dependencies: ["2C6FA7648669E74E"]
 			description: ["提示：你可以点击任务的需求查看所有可用的材料。"]
-			icon: "kubejs:ml_computing_ingot"
+			icon: "kubejs:saturn_ring_alloy_ingot"
 			id: "561C1F6FDFB493F8"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_side"

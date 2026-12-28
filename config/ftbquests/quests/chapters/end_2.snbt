@@ -1272,5 +1272,6 @@
 			y: 1.9d
 		}
 	]
-	title: "[VIII] &e末地"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[VIII]"]
+	title: "{sdbf.quest.chapter.end_2}"
 }

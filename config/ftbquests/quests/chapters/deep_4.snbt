@@ -1167,5 +1167,6 @@
 			y: -7.6d
 		}
 	]
-	title: "[XIII] &e深境：第四层"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XIII]"]
+	title: "{sdbf.quest.chapter.deep_4}"
 }

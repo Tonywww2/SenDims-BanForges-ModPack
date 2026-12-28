@@ -1176,5 +1176,6 @@
 			y: -3.9d
 		}
 	]
-	title: "[IV] &e下界"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[IV]"]
+	title: "{sdbf.quest.chapter.nether}"
 }

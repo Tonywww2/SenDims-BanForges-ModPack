@@ -728,5 +728,6 @@
 			y: -1.5d
 		}
 	]
-	title: "[IX] 小行星带"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[IX]"]
+	title: "{sdbf.quest.chapter.asteroid_belt}"
 }

@@ -125,31 +125,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "artifacts:antidote_vessel",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "artifacts:cross_necklace",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "confluence:adhesive_bandage",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "terra_curio:bezoar",
-          "weight": 1
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
           "name": "thermal:machine_pulverizer",
           "weight": 1
         }

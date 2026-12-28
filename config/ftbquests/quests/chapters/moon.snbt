@@ -889,5 +889,6 @@
 			y: -2.0d
 		}
 	]
-	title: "[III] 月球"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[III]"]
+	title: "{sdbf.quest.chapter.moon}"
 }

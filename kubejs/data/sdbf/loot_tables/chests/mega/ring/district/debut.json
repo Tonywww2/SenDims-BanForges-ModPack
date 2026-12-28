@@ -125,31 +125,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "artifacts:flame_pendant",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "artifacts:shock_pendant",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "confluence:armor_bracing",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "terra_curio:lava_charm",
-          "weight": 1
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
           "name": "nuclearcraft:irradiator",
           "weight": 1
         }

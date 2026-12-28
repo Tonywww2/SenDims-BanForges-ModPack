@@ -1294,5 +1294,6 @@
 			y: -0.9d
 		}
 	]
-	title: "[XI] 里末地"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XI]"]
+	title: "{sdbf.quest.chapter.end_1}"
 }

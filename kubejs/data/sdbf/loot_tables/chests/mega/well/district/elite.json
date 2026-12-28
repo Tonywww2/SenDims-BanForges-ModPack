@@ -147,37 +147,6 @@
         }
       ],
       "name": "sdbf:relics/gem"
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "artifacts:night_vision_goggles",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "artifacts:lucky_scarf",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "confluence:hunting_totem",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "terra_curio:ancient_chisel",
-          "weight": 1
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.1
-        }
-      ]
     }
   ]
 }

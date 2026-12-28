@@ -530,5 +530,6 @@
 			y: -2.0d
 		}
 	]
-	title: "[XII] 霜原星"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XII]"]
+	title: "{sdbf.quest.chapter.glacio}"
 }

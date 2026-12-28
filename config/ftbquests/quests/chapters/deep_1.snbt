@@ -661,10 +661,7 @@
 			y: 9.7d
 		}
 		{
-			dependencies: [
-				"5BB642BD0BE40541"
-				"6D59E62FF5432802"
-			]
+			dependencies: ["5BB642BD0BE40541"]
 			description: ["可以制作古代实验室的结构羽毛笔。"]
 			hide_dependent_lines: true
 			id: "1DE54DDD04540738"
@@ -1348,7 +1345,7 @@
 			y: 2.1d
 		}
 		{
-			dependencies: ["5BB642BD0BE40541"]
+			dependencies: ["1DE54DDD04540738"]
 			description: [
 				"在加工台上粉碎铁锭和木炭，将其混合得到"
 				""
@@ -2084,5 +2081,6 @@
 			y: -2.0d
 		}
 	]
-	title: "[II] &e深境：深邃洞穴"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[II]"]
+	title: "{sdbf.quest.chapter.deep_1}"
 }

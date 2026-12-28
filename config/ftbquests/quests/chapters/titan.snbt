@@ -966,5 +966,6 @@
 			y: -1.5d
 		}
 	]
-	title: "[XII] &e土卫六"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XII]"]
+	title: "{sdbf.quest.chapter.titan}"
 }

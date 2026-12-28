@@ -1039,5 +1039,6 @@
 			y: -2.0d
 		}
 	]
-	title: "[X] &e黄蜂领域"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[X]"]
+	title: "{sdbf.quest.chapter.the_bumblezone}"
 }

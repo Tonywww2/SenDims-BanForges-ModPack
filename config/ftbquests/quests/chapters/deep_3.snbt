@@ -1045,5 +1045,6 @@
 			y: -1.9d
 		}
 	]
-	title: "[VII] &e深境：午夜"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[VII]"]
+	title: "{sdbf.quest.chapter.deep_3}"
 }

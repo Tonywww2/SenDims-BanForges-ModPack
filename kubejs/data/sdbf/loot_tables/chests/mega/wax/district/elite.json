@@ -150,37 +150,6 @@
         }
       ],
       "name": "sdbf:relics/gem"
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "artifacts:antidote_vessel",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "artifacts:thorn_pendant",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "confluence:medicated_bandage",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "terra_curio:life_form_analyzer",
-          "weight": 1
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.1
-        }
-      ]
     }
   ]
 }

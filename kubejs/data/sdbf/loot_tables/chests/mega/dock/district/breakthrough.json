@@ -116,37 +116,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "artifacts:snowshoes",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "artifacts:steadfast_spikes",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "confluence:reflective_shades",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "terra_curio:hand_warmer",
-          "weight": 1
-        }
-      ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.5
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
           "name": "kubejs:frost_crystal_embryo",
           "weight": 1,
           "functions": [

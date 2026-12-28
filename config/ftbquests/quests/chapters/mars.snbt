@@ -406,6 +406,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			title: "灵魂瓶：火星迅猛龙"
 			x: 3.2d
@@ -691,5 +692,6 @@
 			y: -3.5d
 		}
 	]
-	title: "[V] 火星"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[V]"]
+	title: "{sdbf.quest.chapter.mars}"
 }

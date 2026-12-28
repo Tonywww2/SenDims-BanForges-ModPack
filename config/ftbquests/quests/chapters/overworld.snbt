@@ -1221,5 +1221,6 @@
 			y: 28.4d
 		}
 	]
-	title: "[XI] &e空岛之下"
+	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XI]"]
+	title: "{sdbf.quest.chapter.overworld}"
 }
