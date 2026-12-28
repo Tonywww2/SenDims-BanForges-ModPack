@@ -101,21 +101,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "confluence:super_healing_potion",
-          "weight": 2,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "the_bumblezone:glistering_honey_crystal",
           "weight": 4,
           "functions": [

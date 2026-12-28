@@ -49,7 +49,7 @@
         "key": "hammer_quartz_ore_action",
         "requirement":
         {
-            "tag": "forge:ores/quartz"
+            "tag": "forge:ingots/tin"
         },
         "requiredTools":
         {

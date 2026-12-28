@@ -1,0 +1,550 @@
+{
+	autofocus_id: "E545E4EF0B72567E"
+	default_hide_dependency_lines: true
+	default_quest_shape: "sdbf_side"
+	filename: "sdbf_dlc3_tetra"
+	group: "09172E2BE2B038C0"
+	icon: "sdbf_dlc3_tetra:scarlet_neodymium_ingot"
+	id: "202402D9E16B004A"
+	images: [{
+		alpha: 233
+		height: 25.0d
+		image: "sdbf_dlc3_tetra:textures/gui/quest/map.png"
+		quest_enhance_exclude_from_box_selection: true
+		rotation: 0.0d
+		width: 32.6667d
+		x: 5.4286d
+		y: 3.8571d
+	}]
+	order_index: 2
+	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Tetra 拔刀剑的部件材料附带 DLC 词条，按住 Shift 可查看物品提示。多个部件带有同名词条时数值相加，档位由材料所处阶段决定。"]
+			icon: "minecraft:book"
+			id: "6EEF6D3FF862924D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info2"
+			size: 1.5d
+			tasks: [{
+				id: "4F6F01842CC39122"
+				type: "checkmark"
+			}]
+			title: "DLC 词条"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["除拔刀剑部件外，DLC 还新增了刃形、鞘芯、血槽、鞘符与打磨等改造位，护甲的纹饰、甲片强化、护甲镶嵌与证印，以及锻核、咒戒两个饰品栏位。"]
+			icon: "minecraft:armor_stand"
+			id: "4F302B5E45625792"
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
+			tasks: [{
+				id: "506E79BAB7395061"
+				type: "checkmark"
+			}]
+			title: "配装位"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F302B5E45625792"]
+			description: [
+				"将无名部件替换为正式刀条、刀柄、刀鞘和刀镡，每件提供 1 点完整度。刃形消耗 2 点，血槽与鞘芯各消耗 1 点，四件配齐即可同时安装这三项。"
+				"Tetra 加工台仅显示同一部位该项改造的下一档。例如刀条已有重甲杀手 III，才会显示并允许安装重甲杀手 IV；没有 I 档的改造从最低可用档起始，切换路线也须从新路线的起始档做起。"
+				"支持 III 阶升格的材料，须先在该部位将同种材料升格至 III 阶，再升至 IV 阶；仅支持 IV 阶的材料可直接升格。"
+				"每把刀只能选择一条 DLC 打磨线，打磨与注魂共用打磨次数。施工还须满足用料与锻锤等级要求。"
+			]
+			icon: "minecraft:grindstone"
+			id: "5D1949BFE569C17F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
+			tasks: [{
+				id: "66CA1147A4A62303"
+				type: "checkmark"
+			}]
+			title: "施工与打磨"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["B 系中段的炙烤可点燃目标并积攒熔火，焰形刃或融骸刃在 B 系收尾时兑现熔火。焰势提高每次命中的火焰伤害，锻核位可佩戴熔火之心。"]
+			icon: "minecraft:blaze_powder"
+			id: "16D58954B3D62144"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6CE3F756894D8C64"
+				type: "checkmark"
+			}]
+			title: "火焰"
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["普攻与幻影剑可为目标叠加寒意，叠满后转为冻态；A 系 EX 收尾的碎冰或幻影剑的冰棱可兑现冻态。霜势提高冰霜伤害。"]
+			icon: "minecraft:packed_ice"
+			id: "70E9F528E871CB4B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "407F642ED5019839"
+				type: "checkmark"
+			}]
+			title: "冰霜"
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["A 系收尾可召来落雷（唤雷），幻影剑可触发导雷，雷鸣部件可加强唤雷。渡劫施工存在失败风险。"]
+			icon: "minecraft:lightning_rod"
+			id: "2682B219AE4B50A2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6C495E59BFF8AB80"
+				type: "checkmark"
+			}]
+			title: "雷霆"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["绯赤磁钕锭附带北极的磁吸，蔚蓝磁钕锭附带南极的放电，SA 或幻影剑命中时可触发放电。同时装备两极部件时，磁流核等改造才会生效。"]
+			icon: "sdbf_dlc3_tetra:scarlet_neodymium_ingot"
+			id: "2CC790DB4E9A4344"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "44EEE4C38EB8D330"
+				type: "checkmark"
+			}]
+			title: "磁场"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["上斩可为目标施加风标，空中连段收尾放出凝风刃；凝风刃触发后不久，B 系中段可放出小凝风刃。疾风提高移动速度。"]
+			icon: "minecraft:feather"
+			id: "70E5825C8FE8439F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "21A16D70867244BE"
+				type: "checkmark"
+			}]
+			title: "风之力"
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["SA 首次命中后的后续命中伤害提高（贯虹），超 SA 可触发稳蓄。蓄势提高拔刀剑伤害系数。"]
+			icon: "slashblade:proudsoul"
+			id: "64D63E71A429AF27"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "64F18BF809001B0D"
+				type: "checkmark"
+			}]
+			title: "贯虹蓄力"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["A 系起手可为目标施加疫痕，空坠斩落地或幻影剑可引发疫爆。迷失按目标身上的有害状态种数提高伤害，锻核位可佩戴毒素瓶。"]
+			icon: "minecraft:spider_eye"
+			id: "3AD799B783D83696"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "734A9B85FE0B9599"
+				type: "checkmark"
+			}]
+			title: "瘟疫与迷失"
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["每次命中叠加狂痕，叠满时触发癫火爆发并为目标叠加发狂值。燃心消耗当前生命值，追加真实伤害。"]
+			icon: "minecraft:magma_cream"
+			id: "1EBA1DE0577C573B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "374B92BFFE58C0B8"
+				type: "checkmark"
+			}]
+			title: "癫火"
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["A 系收尾放出剑气，空中连段收尾放出空中剑气，均为独立的物理伤害；SS 评分时可触发多重剑气。剑匣可在一轮幻影剑首中时追加剑气。"]
+			icon: "minecraft:phantom_membrane"
+			id: "2AA316D470B30F9C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4BC182414C483A27"
+				type: "checkmark"
+			}]
+			title: "幻影刃与剑气"
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["迅冲斩的猛刺、B 系中段的裂甲与升龙斩的重甲杀手专攻高护甲目标。锐势与重击提高护甲穿透。"]
+			icon: "minecraft:anvil"
+			id: "7229FC26E3E441F8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "468FBB2540696939"
+				type: "checkmark"
+			}]
+			title: "物理破甲与猛刺"
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["暴击率与暴击伤害直接作用于角色暴击属性。横扫在 A 系收尾时波及周围敌人，会心按暴击率额外判定一次，评分达到 S 时触发赌徒加成。"]
+			icon: "minecraft:rabbit_foot"
+			id: "54647E3BDE5AAEC8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4310BE70EA3ADAFA"
+				type: "checkmark"
+			}]
+			title: "暴击、幸运与横扫"
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["普攻积攒动力，C 系消耗动力驱动链锯打出三段伤害；闪避后推进器加强下一击，SA 命中可触发电驱。锻核位可佩戴动力核心。"]
+			icon: "minecraft:piston"
+			id: "11CA28866ACCF3CB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19EAD0877DA7FEFA"
+				type: "checkmark"
+			}]
+			title: "机械"
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["击杀与进食可积攒营养，A 系 EX 收尾的撕咬消耗营养；孔腔与原初温床在营养充足时生效。锻核位可佩戴活体核心。"]
+			icon: "minecraft:beef"
+			id: "2F2599646E1A9345"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "05759060692081BB"
+				type: "checkmark"
+			}]
+			title: "活体与血肉重铸"
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["A 系起手积攒援击储备，追击、掠空、突袭、咒术、守护五组核心在不同招式召出援击或提供防护。招魂需要消耗击杀获得的招魂凭证。"]
+			icon: "minecraft:skeleton_skull"
+			id: "3171EC01ADE25CF2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B553A2FC2F7683C"
+				type: "checkmark"
+			}]
+			title: "召唤援击"
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["凶器刀式可在 Tetra 加工台四选一，击杀后不久的 A 系收尾伤害提高（猎首）。闪避后的 A 系起手触发刺击，空中连段收尾触发龙血旋斩，击杀时触发战意。"]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "17DCAF64729FC4AA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4B14817B2938E435"
+				type: "checkmark"
+			}]
+			title: "猎首与战斗姿态"
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["上斩的水柱使目标湿润，空坠斩落地以潮汐兑现，SA 命中可触发深海仪式。海之子在水中或雨中强化伤害。"]
+			icon: "minecraft:heart_of_the_sea"
+			id: "48423671BC06B31C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "32C6EA51BE436314"
+				type: "checkmark"
+			}]
+			title: "渊海与潮汐"
+			x: 11.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["A 系收尾的游侠与 A 系 EX 收尾的奢侈打击（消耗金粒）位于刀条；坚锋与护持分布于刀柄、刀鞘与刀镡。鞘芯可施工沉锋、重护或红石护心。"]
+			icon: "minecraft:gold_ingot"
+			id: "3508095841274A92"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3B241D3563B02F88"
+				type: "checkmark"
+			}]
+			title: "金属刀身与刀鞘重芯"
+			x: -2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["刃缘与混沌在 A 系收尾增伤，晶态在升龙斩增伤；汲养与时之沙偏向防守。拾遗可将击杀掉落物直接收入背包。"]
+			icon: "minecraft:diamond"
+			id: "0F968F75BB62DB48"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7CC09172058E4B4F"
+				type: "checkmark"
+			}]
+			title: "通用刀镡镶嵌"
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["A 系收尾可触发碎岩，易碎刀条同样具备；空中连段收尾召出晶柱。掠夺可概率提高击杀时的抢夺等级，延锋提高攻击触及距离。"]
+			icon: "minecraft:amethyst_shard"
+			id: "1C62A59E6B0D70E2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01144863A2692229"
+				type: "checkmark"
+			}]
+			title: "石骨易碎刃与矿晶镶嵌"
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["轻锋提高行动力恢复，护绒偏向防守；牵步与进身提供减速与触及增益。"]
+			icon: "minecraft:string"
+			id: "3851B13800E2D5BD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "64EF38B6979DA42F"
+				type: "checkmark"
+			}]
+			title: "木柄刀鞘与裹柄"
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["鞘符位可安装书页，各自提供不同效果。纸芯杆是轻便的刀柄材料。"]
+			icon: "sdbf_dlc3_tetra:paper_core_rod"
+			id: "7D25849483439ECA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3936645B232A05B9"
+				type: "checkmark"
+			}]
+			title: "刀鞘书页"
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["C 系的咒蚀造成魔法伤害，咒刻提高魔法穿透；暴怒、咒影与玉璋各有触发时机。"]
+			icon: "minecraft:enchanted_book"
+			id: "63DEFC396948B13D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "762FF8393B70693E"
+				type: "checkmark"
+			}]
+			title: "咒印与特殊部件"
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["鞘符位可安装战术卷轴。法术石安装在护甲镶嵌位，护甲镶嵌的输出效果全身仅一枚生效。"]
+			icon: "minecraft:paper"
+			id: "28EB7074EB62F161"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7EC35494F6ED3851"
+				type: "checkmark"
+			}]
+			title: "战术卷轴与法术石"
+			x: 9.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["受到敌对伤害后可反震攻击者，坚壁降低受到的伤害。甲片强化可选重甲片或轻甲衬，护甲镶嵌可安装生命结晶或反震镶件。"]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5BE04FCB052EF016"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "319DDD171AF7BD4F"
+				type: "checkmark"
+			}]
+			title: "轻重护甲与反击"
+			x: 11.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["纹饰由纹饰模板与着色材料施工而成，着色决定档位；同一纹样穿齐 2 件、4 件各有套装奖励。锻甲每隔一段时间提供吸收护盾。"]
+			icon: "minecraft:wild_armor_trim_smithing_template"
+			id: "350863C1866738CA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2AF01EFD137EAFA3"
+				type: "checkmark"
+			}]
+			title: "护甲纹饰"
+			x: -2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["头盔可安装一枚证印：体系证印加强对应体系的主效果并兼顾防御，护佑证印专注于防御。证印须以首领战利品施工。"]
+			icon: {
+				Count: 1
+				id: "minecraft:golden_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4B422ED365412C94"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2AE10E45213EC174"
+				type: "checkmark"
+			}]
+			title: "荣耀之证头盔"
+			x: -0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["锻锤决定 Tetra 加工台的施工门槛。刃形可施工精锻或调质，甲片强化可施工外层板。"]
+			icon: "minecraft:smithing_table"
+			id: "544969E2AE4AA190"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5D618324FFA9CEFE"
+				type: "checkmark"
+			}]
+			title: "模块化锻锤与装甲板"
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["鞘符位新增回响衬、末影衬、祛魔衬与翼衬，胸甲可装护心镜，护甲镶嵌位提供以代价换取输出的嗜血、堕落与白垩胸针。"]
+			icon: "minecraft:crafting_table"
+			id: "4C8E9C0A353421F0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "64212927122B0D3C"
+				type: "checkmark"
+			}]
+			title: "工坊部件与护心行装"
+			x: 3.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["咒戒位的炼金戒指拥有一个输出试剂位与一个防御试剂位。血槽可施工灵蚀或狂暴血槽。"]
+			icon: "minecraft:glass_bottle"
+			id: "34CB993B30A1FB0B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1A4261A909DF1447"
+				type: "checkmark"
+			}]
+			title: "炼金戒指与强化血槽"
+			x: 5.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["咒戒位的诅咒戒指由咒魂决定输出去向；每叠加一层诅咒，以承受更多伤害或降低最大生命值为代价换取更高输出。咒魂重芯、诅咒纸符与咒魂纹样可与之配合。"]
+			icon: "minecraft:wither_rose"
+			id: "1A950E1794DA2075"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2EB163B0A25EE6C5"
+				type: "checkmark"
+			}]
+			title: "诅咒戒指与咒魂"
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["锻核位还可佩戴灾变之心，配备输出插件与防御插件。项链、手镯、模块化手套、阻力靴与皇冠为独立饰品，佩戴在对应的饰品栏位。"]
+			icon: "minecraft:totem_of_undying"
+			id: "526BA40B207F84EE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "37A191B5D4B2CCA7"
+				type: "checkmark"
+			}]
+			title: "灾变之心与独立饰品"
+			x: 9.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["可换头工具可装入多把采集工具，潜行右键即可切换。磨刀石可为工具与护甲补充打磨进度，溢出磨石可将已满的进度转移给另一件装备。"]
+			icon: "sdbf_dlc3_tetra:swap_tool"
+			id: "40DC850254B826F9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "10DBC1D96D1C9992"
+				type: "checkmark"
+			}]
+			title: "可换采集工具"
+			x: 11.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5D1949BFE569C17F"]
+			description: ["手持裂隙珍珠右键地面开启裂隙，清完各波后奖励将掉落于起点处。核心、稳定器、探针、超频与坚冰之炬均在 Tetra 加工台施工，能量供应可为核心充能。"]
+			icon: "sdbf_dlc3_tetra:rift_shard"
+			id: "6A3E0F1B2C4D5E7F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7B4F1A2C3D5E6F80"
+				type: "checkmark"
+			}]
+			title: "裂隙挑战"
+			x: 13.5d
+			y: 8.5d
+		}
+	]
+	title: "千界万锻：千机重构"
+}

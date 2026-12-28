@@ -767,12 +767,6 @@
 					item: "minecraft:bone_meal"
 					type: "item"
 				}
-				{
-					count: 2
-					id: "24DEC5E5FB2A1194"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -822,12 +816,6 @@
 					item: "minecraft:bone_meal"
 					type: "item"
 				}
-				{
-					count: 2
-					id: "5A7291F71DCB539C"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -852,20 +840,12 @@
 			icon: "minecraft:furnace"
 			id: "02003846DA642A0D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					count: 4
-					id: "5B3F235A628D9A3B"
-					item: "minecraft:bread"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "46D70D88688E2B93"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				count: 4
+				id: "5B3F235A628D9A3B"
+				item: "minecraft:bread"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -893,12 +873,6 @@
 					item: "rehooked:iron_hook"
 					type: "item"
 				}
-				{
-					count: 2
-					id: "758D442D529E0EDB"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -916,19 +890,11 @@
 			hide_dependent_lines: true
 			id: "13B6F6AC7608F794"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					id: "5CD6027E55A1A4C2"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 2
-					id: "2ED3E04ACCAAE5FC"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "5CD6027E55A1A4C2"
+				type: "xp"
+				xp: 100
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -988,12 +954,6 @@
 					id: "346A4919C5BB4841"
 					table_id: 7269548285138339695L
 					type: "choice"
-				}
-				{
-					count: 2
-					id: "2C7CE6B3D7468D5F"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
 				}
 			]
 			shape: "sdbf_main"
@@ -1102,12 +1062,6 @@
 					id: "3D6585D9C8DC3764"
 					table_id: 2163174655912441002L
 					type: "choice"
-				}
-				{
-					count: 2
-					id: "2CB5CDE5F5C6A13F"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
 				}
 			]
 			shape: "sdbf_main"
@@ -1506,20 +1460,12 @@
 			]
 			id: "1CABE32AC23C7BDE"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					count: 4
-					id: "4CD05CD6F711C62A"
-					item: "dustandash:cobblestone_with_moss"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "35D6D3D48187F146"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				count: 4
+				id: "4CD05CD6F711C62A"
+				item: "dustandash:cobblestone_with_moss"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			subtitle: "烧制！"
@@ -1579,20 +1525,12 @@
 			hide_dependent_lines: true
 			id: "032BDE012A2E0222"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					count: 4
-					id: "2E9436023EA5D02C"
-					item: "dustandash:cobblestone_with_moss"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7322C72E6CFC7EF8"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				count: 4
+				id: "2E9436023EA5D02C"
+				item: "dustandash:cobblestone_with_moss"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			subtitle: "这还能吃吗？"
@@ -1784,12 +1722,6 @@
 					}
 					type: "item"
 				}
-				{
-					count: 2
-					id: "7140A2FBE11C3DC8"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
 			]
 			shape: "sdbf_gate"
 			size: 2.0d
@@ -1817,20 +1749,12 @@
 			icon: "minecraft:flowering_azalea"
 			id: "36DD50AE28ECF216"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					count: 8
-					id: "27EA9C0E2F394549"
-					item: "minecraft:bone_meal"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "6DA50127B021775A"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				count: 8
+				id: "27EA9C0E2F394549"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [
@@ -1868,12 +1792,6 @@
 					count: 4
 					id: "612E4326BA1F4BCE"
 					item: "minecraft:bone_meal"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "380A965176F66288"
-					item: "confluence:lesser_healing_potion"
 					type: "item"
 				}
 			]

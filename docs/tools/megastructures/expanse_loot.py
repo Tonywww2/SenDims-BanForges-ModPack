@@ -46,7 +46,7 @@ KITS = {
         [('pipez:fluid_pipe', 18), ('pneumaticcraft:small_tank', 2), ('nuclearcraft:radaway', 3)],
         [('productivebees:centrifuge', 1), ('pipez:item_pipe', 8), ('hopper', 2)],
         [('undergarden:cloggrum_ingot', 12), ('undergarden:froststeel_ingot', 6), ('undergarden:regalium_crystal', 2)],
-        [('nuclearcraft:rad_x', 5), ('nuclearcraft:radaway', 5), ('confluence:greater_healing_potion', 6)],
+        [('nuclearcraft:rad_x', 5), ('nuclearcraft:radaway', 5)],
         [('undergarden:gloomgourd_seeds', 6), ('undergarden:ditchbulb', 10), ('productivebees:honey_treat', 6)],
         [('nuclearcraft:coil_copper', 3), ('thermal:rf_coil', 2), ('pipez:energy_pipe', 12)],
         [('thermal:machine_frame', 1), ('nuclearcraft:basic_electric_circuit', 3), ('ad_astra:steel_plate', 8)],

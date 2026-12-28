@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一栋楼里的关卡 · 六座巨构</title>
+<style>
+:root{color-scheme:dark;--bg:#101518;--panel:#191f23;--line:#334046;--ink:#eef1ee;--sub:#aebcbf;--accent:#efac66}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Microsoft YaHei UI","Noto Sans SC",sans-serif}
+main{width:min(1550px,94%);margin:auto;padding:clamp(16px,3vw,44px) 0 30px}header,.heading,nav,.top,.tools,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}h1,h2,h3,p,figure{margin:0}a{color:var(--sub);text-decoration:none}a:hover{color:white;text-decoration:underline}button{font:inherit;cursor:pointer;border:none;background:none;color:var(--sub);padding:9px 13px}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button:hover{color:#fff}.eyebrow,small,.number,.serial{font:12px/1.6 Consolas,monospace;letter-spacing:.09em;color:var(--sub)}
+.eyebrow{color:var(--accent)}h1{font-size:clamp(23px,2.1vw,36px);font-weight:650;letter-spacing:.024em}header div:last-child{display:flex;gap:22px}nav{margin:24px 0 16px;gap:0;display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav button{padding:14px 6px;display:flex;align-items:center;justify-content:center;gap:.7em;box-shadow:inset 0 -2px transparent}nav button[aria-pressed=true]{box-shadow:inset 0 -2px var(--accent);color:var(--ink);background:#ffffff06}button[aria-pressed=true] .number{color:var(--accent)}
+article{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,22vw,340px);gap:17px}
+figure,aside{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.tools{padding:12px 16px;gap:8px}.tools div{display:flex;background:#101518;border-radius:5px;overflow:hidden}.tools button{padding:7px clamp(6px,1.1vw,17px);font-size:14px}.tools button[aria-pressed=true]{color:#15191a;background:var(--accent);font-weight:bold}.tools a{font-size:13px}
+.image{display:block;background:#20292f}.image img{display:block;width:100%;height:auto;aspect-ratio:16/9}figcaption{padding:14px 18px;color:var(--sub);font-size:14px}
+aside{padding:clamp(16px,1.6vw,25px);display:flex;flex-direction:column;gap:18px}.serial{color:var(--accent);display:block;letter-spacing:.05em}h2{font-weight:600;font-size:26px}h3{font-size:15px;font-weight:500}.note{font-size:14px;line-height:1.78;color:#d1d9d8}
+.bloc{border-top:1px solid var(--line);padding-top:16px}.key{display:flex;gap:15px;flex-wrap:wrap;color:var(--sub);font-size:12px;justify-content:center}.key i{display:inline-block;width:9px;height:9px;vertical-align:1px;margin-right:5px}.key i:first-child{background:#5e737d}.key span:first-child i{background:var(--accent)}.key span:last-child i{background:#e48678}
+#mini{width:100%;height:auto;max-height:137px;margin:16px 0 8px}#readout{margin:0;color:var(--sub);font-size:13px;text-align:center;min-height:1.75em}#mini [data-i]{cursor:pointer;stroke:transparent;stroke-width:1.5}#mini [data-i]:hover,#mini [data-i]:focus{stroke:white;outline:0}
+#badge{font-size:12px;color:var(--sub)}.more{margin-top:auto;color:var(--accent)}footer{margin-top:18px;align-items:flex-start;font-size:13px;color:var(--sub);gap:10px}footer p{max-width:83ch}kbd{font:13px Consolas,monospace;border:1px solid var(--line);padding:1px 5px;border-radius:3px}
+@media(max-width:1100px){nav{grid-template-columns:repeat(3,1fr)}nav button{padding:9px 8px}article{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}.bloc{padding-top:0;border:0}.more{display:none}}
+@media(max-width:635px){main{width:94%}nav{grid-template-columns:repeat(2,1fr)}nav button{font-size:13px;padding:8px 3px}.tools{padding:10px;gap:7px}.tools button{font-size:13px;padding:6px 9px}.tools a,figcaption{font-size:12px}aside{display:flex}footer span{display:none}header div:last-child{font-size:14px}}
+</style></head>
+<body>
+<main>
+<header><div><div class="eyebrow">SDBF &nbsp; / &nbsp; FIELD ATLAS &nbsp; · &nbsp; 01 – 06</div><h1>同一栋楼里的关卡</h1></div>
+<div><a id="atlas" href="../../../expanse-atlas.html">查看关卡图册 ↗</a><a href="../../../expanse.md">战斗与奖励 ↗</a></div></header>
+<nav id="sites" aria-label="地点"></nav>
+<article>
+<figure><div class="tools"><div id="modes" role="group" aria-label="视图"></div><a id="open" href="well-shell.jpg" target="_blank" rel="noopener">查看原图 ↗</a></div>
+<a class="image" id="zoom" href="well-shell.jpg" target="_blank" rel="noopener"><img id="shot" src="well-shell.jpg" width="1536" height="864" alt="回声晶井合楼后的屋面"></a>
+<figcaption id="caption" aria-live="polite"></figcaption></figure>
+<aside><div><span id="area" class="serial"></span><h2 id="name"></h2><p id="intro" class="note"></p></div>
+<div class="bloc"><div class="heading"><h3>取景范围</h3><span id="badge"></span></div>
+<svg id="mini" role="group" aria-label="以北为上的房间示意图"></svg>
+<div class="key"><span><i></i>门厅</span><span><i></i>普通房</span><span><i></i>作战房</span></div>
+<p id="readout"></p></div>
+<div class="bloc"><h3>沿途守卫</h3><p id="patrol" class="note"></p></div>
+<a id="sheet" class="more" href="../../../expanse-well.md">打开地点记录 ↗</a></aside>
+</article>
+<footer><p>基于隔离服实际生成的方块绘制，种子 <code>−4089801731702571782</code>。外观和剖面仅展示选中的相邻房间，取景边界截断续接部分。室内图保留相邻区块。材质、玻璃和光照为示意，图中省略实体。小图以北为上，悬停或点击可查房间。</p><span><kbd>←</kbd> <kbd>→</kbd> 切换地点　<kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 切换视图</span></footer>
+</main>
+<script>
+"use strict";
+const sites=[["well","深一","回声晶井","垂日天车井",[24,246,120],[[-48,0,"hall","braid",1214],[0,-48,"hall","braid",1201],[0,0,"hub","two_suns",1198],[48,0,"cache","empty_cages",1181]],[[24,0,1],[-24,0,1],[0,-24,0]]],["tide","深二","门瑞欧寺·潮生院","候潮丹墀",[456,72,2408],[[-96,0,"hall","foam_bank",1232],[-96,48,"skirmish","sandbars",1262],[-48,0,"hall","tide_rule",1234],[0,0,"hub","first_tide",1237],[0,48,"hall","red_ingress",1264],[48,0,"hall","painted_piers",1239],[96,0,"hall","red_ingress",1242],[96,48,"ambush","split_stand",1266]],[[-72,0,1],[-96,24,0],[-24,0,1],[24,0,1],[0,24,0],[72,0,1],[96,24,0]]],["rain","深园","雨幕隔离院","承雨伞庭",[-1368,70,-8],[[-48,0,"hall","storm_plumb",1160],[0,0,"hub","rain_divide",1149],[48,0,"cache","storm_sponge",1142]],[[24,0,1],[-24,0,1]]],["wax","黄蜂领域","六蜡育王宫","唤群花萼",[-1800,54,152],[[-96,-96,"ambush","calyx_hide_1",1214],[-96,-48,"cache","calyx_store_2",1212],[-96,0,"hall","calyx_fork",1209],[-48,0,"hall","calyx_rest",1200],[0,-48,"skirmish","calyx_rush",1181],[0,0,"hub","calyx_lip",1179],[48,0,"hall","calyx_rest_2",1159]],[[24,0,1],[-24,0,1],[0,-24,0],[-72,0,1],[-96,-24,0],[-96,-72,0]]],["ring","土星环","双环停堆站","岁差换乘港",[-8824,35,-8232],[[0,-48,"hall","transit_clock",1187],[0,0,"hub","armillary",1175],[0,48,"hall","transit_clock",1153],[48,0,"cache","docking_net",1177],[96,-48,"crossfire","overpass",1189],[96,0,"hall","folded_tube",1180],[96,48,"skirmish","clutch",1155]],[[0,24,0],[96,24,0],[0,-24,0],[24,0,1],[72,0,1],[96,-24,0]]],["dock","冰星","冰封船坞","北舷引航楼",[5512,111,-3336],[[-48,-48,"skirmish","rudder_race",1214],[-48,0,"hall","signal_lockers",1230],[0,-48,"hall","sightline",1212],[0,0,"hub","shipwrights_model",1227]],[[0,-24,0],[-24,-48,1],[-48,-24,0],[-24,0,1]]]];
+const notes=[
+ ["#f6ac54","井架的橙色吊装梁跨过装卸地面。两侧轨道在井心会合，北翼的楼梯仍能通向原来的上层。"],
+ ["#70d0b8","朱色屋脊沿候潮台延伸，向水面分出三座挑檐。殿内的柱列和采光窗连在一起，中央留出登坛的直线。"],
+ ["#67d1de","长条雨棚覆盖分水阀和备料间。沿蓝绿色管线经过玻璃隔断，抬头能看到跨过两道旧墙的管梁。"],
+ ["#efaf77","花萼从卸粉处向两翼展开。扇形拱架上方交叠着花瓣和吊灯，下方保留横穿花心的通路。"],
+ ["#97b9ff","两条平行的换乘舱由横向作业面连通。环肋包住两侧舱壁，屋面的供回管连续穿过换乘节点。"],
+ ["#aad6ed","引航、信号与舵机房围绕一处露天内院。白色屋面围成一圈，沿木质作业带可以从两侧绕回门厅。"]
+];
+const views=[["shell","外观","同一楼体的屋顶轮廓。可切换到剖面，对照同一视角下的楼内连接。"],["cut","剖面","在地面以上保留七格，移除上层和屋顶。房间之间的接缝已铺成可通过的作业面。"],["inside","室内","从外区门厅望向旁边的厅室。地面色带和天花梁架穿过过去的分隔墙。"]];
+const labels={hall:"廊厅",hub:"外区门厅",cache:"备料间",skirmish:"遭遇战",crossfire:"交叉火力",ambush:"伏击",elite:"精英战",vault:"片区终场",hold:"两波坚守"};
+const $=id=>document.getElementById(id), isFight=r=>!["hub","hall","cache"].includes(r[2]);
+function select(k,v){location.hash=sites[(k+6)%6][0]+"/"+views[v][0]}
+let n=0,m=0;
+$("sites").innerHTML=sites.map(([key,d,label],i)=>'<button type="button" data-site="'+i+'"><span class="number">0'+(i+1)+'</span>'+label.replace("门瑞欧寺·","")+'</button>').join("");
+$("modes").innerHTML=views.map(([,label],i)=>'<button data-mode="'+i+'">'+label+'</button>').join("");
+function paint(){
+ const [s,v]=location.hash.slice(1).split("/");
+ n=Math.max(0,sites.findIndex(x=>x[0]===s));m=Math.max(0,views.findIndex(x=>x[0]===v));
+ const [key,region,title,area,origin,rooms,joins]=sites[n], [mode,name,caption]=views[m];
+ const [accent,desc]=notes[n], file=key+"-"+mode+".jpg";
+ document.title=title+" · "+name+" | 六座巨构";document.documentElement.style.setProperty("--accent",accent);
+ [...$("sites").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===n)));
+ [...$("modes").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===m)));
+ $("area").textContent="0"+(n+1)+"  /  "+region+"  ·  "+area;$("name").textContent=title;$("intro").textContent=desc;
+ $("shot").alt=title+" · "+area+name;$("shot").src=file;$("zoom").href=$("open").href=file;
+ $("caption").textContent=caption;$("sheet").href="../../../expanse-"+key+".md";$("atlas").href="../../../expanse-atlas.html#"+key+"/live";
+ const fights=rooms.filter(isFight).length;
+ $("patrol").textContent="每间普通房有 6–9 名普通敌人，另有 75% 概率出现小精英。"+(fights?"图中 "+fights+" 间作战房均有正式精英和小精英。":"取景范围均为普通房。")+"进入各厅后分别接战。";
+ $("badge").textContent=rooms.length+" 间房  ·  "+joins.length+" 处贯通";
+ const xs=rooms.map(t=>t[0]),zs=rooms.map(t=>t[1]),x=Math.min(...xs),z=Math.min(...zs);
+ const svg=$("mini");
+ svg.setAttribute("viewBox",[x-25,z-25,Math.max(...xs)-x+50,Math.max(...zs)-z+50].join(" "));
+ svg.innerHTML=joins.map(([x,z,side])=>'<path d="M'+(x-(side?21:0))+' '+(z-(side?0:21))+' l'+(side?'42 0':'0 42')+'" stroke="#93a5a9" stroke-width="27"/>').join("")+
+ rooms.map(([x,z,role],i)=>'<rect data-i="'+i+'" x="'+(x-20.5)+'" y="'+(z-20.5)+'" width="41" height="41" rx="4" fill="'+(role==="hub"?accent:isFight(rooms[i])?"#e48678":"#5e737d")+'" tabindex="0" aria-label="'+labels[role]+'"/>').join("");
+ function show(r){$("readout").textContent=labels[r[2]]+"　"+[origin[0]+r[0],origin[1]+1,origin[2]+r[1]].join(" / ")}
+ svg.onmouseover=svg.onfocusin=svg.onclick=e=>{if(e.target.dataset.i!=null)show(rooms[+e.target.dataset.i])};
+ show(rooms.find(r=>r[2]==="hub"));
+}
+$("sites").onclick=e=>{let b=e.target.closest("button");if(b)select(+b.dataset.site,m)};
+$("modes").onclick=e=>{let b=e.target.closest("button");if(b)select(n,+b.dataset.mode)};
+document.addEventListener("keydown",e=>{if(e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==="ArrowRight")select(n+1,m);else if(e.key==="ArrowLeft")select(n-1,m);else if(["1","2","3"].includes(e.key))select(n,+e.key-1)});
+window.addEventListener("hashchange",paint);paint();
+</script></body></html>

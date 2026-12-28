@@ -338,12 +338,6 @@
 			icon: "minecraft:grass_block"
 			id: "713CA11C25A8A2E2"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 3
-				id: "494F2EF6F6360E06"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
@@ -360,20 +354,12 @@
 			hide_dependent_lines: true
 			id: "07AEFF9468658A0C"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "368CBA3AE8333B18"
-					table_id: 2163174655912441002L
-					type: "loot"
-				}
-				{
-					count: 3
-					id: "601EF5A439CE554F"
-					item: "confluence:super_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "368CBA3AE8333B18"
+				table_id: 2163174655912441002L
+				type: "loot"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -559,12 +545,6 @@
 			hide_dependent_lines: true
 			id: "02E6CE202E6EF60E"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 3
-				id: "588985BAAD558324"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -580,12 +560,6 @@
 			hide_dependent_lines: true
 			id: "0964978805C0D606"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 3
-				id: "4A05B8A0EA7038FD"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -647,12 +621,6 @@
 					item: "ad_astra:oxygen_loader"
 					type: "item"
 				}
-				{
-					count: 3
-					id: "71CE267E02A01035"
-					item: "confluence:super_healing_potion"
-					type: "item"
-				}
 			]
 			shape: "sdbf_main"
 			size: 1.5d
@@ -683,12 +651,6 @@
 			hide_dependent_lines: true
 			id: "6925E412FDC9E153"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 3
-				id: "42AFEC85821DC0AC"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{

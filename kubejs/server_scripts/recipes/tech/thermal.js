@@ -1,5 +1,17 @@
 ServerEvents.recipes(event => {
 
+    // 热能离心升级：沿用资源蜜蜂热能离心机的龙蛋、速度升级和铜块，热力的辅助处理筛作为基底。
+    event.shaped('slashblade_sendims:heated_comb_augment', [
+        ' S ',
+        'UDU',
+        'C C'
+    ], {
+        S: 'thermal:machine_output_augment',
+        U: 'productivebees:upgrade_time',
+        D: 'productivebees:inactive_dragon_egg',
+        C: '#forge:storage_blocks/copper'
+    }).id('sdbf:heated_comb_augment')
+
     event.shaped('#forge:gears/copper', [
         ' A ',
         'ABA',

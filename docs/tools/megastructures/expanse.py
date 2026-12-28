@@ -115,6 +115,59 @@ def joint(m, site, p, direction, wing, data=None):
     m.put(*p, 'jigsaw', tag, orientation=direction + '_up')
 
 
+def patrol_posts(m, cargo, posts):
+    """Walk the authored floor once at export. Keep sniper decks in Posts, and give
+    every room a second set of spread-out, reachable positions for ordinary guards.
+    No runtime flood fill, light checks or natural-spawn rules."""
+    def solid(x, y, z):
+        return m.blocks.get((x, y, z), ('air', ()))[0] not in AIR
+
+    taken = {(x, z) for x, y, z in cargo if y < 4}
+    walk = {(x, z) for z in range(-15, 16) for x in range(-15, 16)
+            if (x, z) not in taken and solid(x, 0, z)
+            and not solid(x, 1, z) and not solid(x, 2, z)}
+    queue = deque([(0, 0)])
+    reachable = {(0, 0)}
+    while queue:
+        x, z = queue.popleft()
+        for dx, dz in STEP:
+            p = (x + dx, z + dz)
+            if p in walk and p not in reachable:
+                reachable.add(p)
+                queue.append(p)
+
+    # Keep a wide guard's whole body on the deck when possible. An unobstructed
+    # 1x1 footing is still useful for infantry in narrow workshops.
+    occupied = {(x, z) for x, y, z in posts if y <= 2}
+    candidates = {}
+    for x, z in sorted(reachable):
+        r = x*x + z*z
+        if r < 25 or r > 225 or (x, z) in occupied or solid(x, 3, z):
+            continue
+        width = sum((x+i, z+j) in walk for i in (-1, 0, 1) for j in (-1, 0, 1))
+        if width >= 5:
+            candidates[x, z] = (22 if width == 9 else width) - abs(r-104) // 12
+    # Farthest-point sampling avoids a single dense spawn cluster or coincident front ranks.
+    chosen = []
+    for dx, dz in STEP:
+        if not candidates:
+            break
+        p = max(candidates, key=lambda q: candidates[q] + 3*(dx*q[0]+dz*q[1]) - abs(dx*q[1]-dz*q[0]))
+        chosen.append(p)
+        candidates.pop(p)
+    scores = {q: min((x-q[0])**2 + (z-q[1])**2 for x, z in chosen) for q in candidates}
+    while candidates and len(chosen) < 16:
+        q = max(candidates, key=lambda p: scores[p] + candidates[p])
+        x, z = q
+        if scores[q] < 9 and len(chosen) >= 10:
+            break
+        chosen.append(q)
+        del candidates[q]
+        for p in candidates:
+            scores[p] = min(scores[p], (p[0]-x)**2 + (p[1]-z)**2)
+    return [(x, 0, z) for x, z in chosen]
+
+
 def room_model(site, mod, name, combat=False, rich=False):
     m = Model()
     markers = mod.build(m, name)
@@ -141,6 +194,9 @@ def room_model(site, mod, name, combat=False, rich=False):
     if any(not solid((x, 0, z)) or solid((x, 1, z)) or solid((x, 2, z))
            for x in (-1, 0, 1) for z in (-1, 0, 1)):
         raise ValueError((site, name, 'blocked control'))
+    patrol = patrol_posts(m, cases, posts)
+    if len(patrol) < 8:
+        raise ValueError((site, name, 'inaccessible patrol floor', len(patrol)))
     bays = window_bays(site, name, SKINS[site])
     for side, (dx, dz), bay in zip(DIRS, STEP, bays, strict=True):
         for w in range(-2, 3):
@@ -156,7 +212,7 @@ def room_model(site, mod, name, combat=False, rich=False):
                     elif not solid((x, y, z)):
                         m.put(x, y, z, SKINS[site][2])
         joint(m, site, (20 * dx, 1, 20 * dz), side, True,
-              {'Posts': posts, 'Cargo': cases} if side == 'north' else None)
+              {'Posts': posts, 'Patrol': patrol, 'Cargo': cases} if side == 'north' else None)
     return m
 
 
@@ -260,6 +316,8 @@ def export(data, site, geometry=True):
                      (-SPAN_HALF, -SPAN_UNDER, -3), (SPAN_HALF, rise + SPAN_CROWN, 3))
                 ramps.append((key, 1))
             pool(data, site_dir, f'ramp_{rise}', ramps)
+        from expanse_halls import export_halls
+        export_halls(directory, site, mod.ZONES, joint)
         # Fallback mouths for datapack tools. The assembler knows the correct group and grade at each socket.
         pool(data, site_dir, 'link', [('ramp_0_0', 1)])
         pool(data, site_dir, 'room', [(next(k for k in sorted(modes) if 'hub' in modes[k]), 1)])

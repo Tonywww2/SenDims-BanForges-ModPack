@@ -60,21 +60,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "confluence:greater_healing_potion",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "nuclearcraft:rad_x",
           "weight": 2,
           "functions": [

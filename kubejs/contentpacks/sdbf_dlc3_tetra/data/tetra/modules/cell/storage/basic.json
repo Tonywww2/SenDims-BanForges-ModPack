@@ -1,0 +1,68 @@
+{
+  "replace": true,
+  "type": "tetra:basic_module",
+  "slots": [
+    "cell/storage"
+  ],
+  "variants": [
+    {
+      "materials": [
+        "tetra:wood/",
+        "tetra:gem/",
+        "tetra:metal/",
+        "tetra:bone/",
+        "tetra:fabric/",
+        "tetra:fibre/",
+        "tetra:skin/",
+        "tetra:scale/"
+      ],
+      "key": "cell_storage/",
+      "integrity": 1,
+      "effects": {
+        "ae:types": 24,
+        "ae:idle_drain": 3
+      },
+      "extract": {
+        "primaryEffects": {
+          "ae:types": 0.3,
+          "ae:idle_drain": 0.03
+        },
+        "secondaryEffects": {
+          "ae:types": 0.3,
+          "ae:idle_drain": 0.03
+        },
+        "integrity": -2,
+        "glyph": {
+          "textureLocation": "ae_tetra:textures/gui/glyphs.png",
+          "textureX": 0.5,
+          "textureY": 1
+        },
+        "availableTextures": [
+          "storage"
+        ],
+        "models": [
+          {
+            "location": "ae_tetra:item/modular/cell/"
+          }
+        ]
+      }
+    },
+    {
+      "key": "cell_storage/empty",
+      "integrity": 1,
+      "effects": {
+        "ae:types": 1
+      },
+      "glyph": {
+        "textureLocation": "ae_tetra:textures/gui/glyphs.png",
+        "textureX": 0.5,
+        "textureY": 1
+      },
+      "models": [
+        {
+          "location": "ae_tetra:item/modular/cell/storage"
+        }
+      ]
+    }
+  ]
+}

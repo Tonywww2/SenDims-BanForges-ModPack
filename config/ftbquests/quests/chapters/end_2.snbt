@@ -389,12 +389,6 @@
 			hide_dependent_lines: true
 			id: "0A68F5EE8F25F036"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "76753880D4D563E4"
-				item: "confluence:greater_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
@@ -413,19 +407,11 @@
 			icon_scale: 0.7d
 			id: "5EEA2C8F11FB0470"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					id: "3143DC5D3328F1DA"
-					item: "minecraft:dragon_head"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "500FEC50DCB282B9"
-					item: "confluence:greater_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "3143DC5D3328F1DA"
+				item: "minecraft:dragon_head"
+				type: "item"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -566,12 +552,6 @@
 			icon_scale: 0.7d
 			id: "0D69B0100D962B3B"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "69A5BF3C1F8627FF"
-				item: "confluence:greater_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -588,12 +568,6 @@
 			hide_dependent_lines: true
 			id: "7174346AD8DCFBEC"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "78F7EDE1F6CF8C7F"
-				item: "confluence:greater_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -955,12 +929,6 @@
 			hide_dependent_lines: true
 			id: "28CAD1DD57B60440"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "1634E61241C0FD3C"
-				item: "confluence:greater_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -985,12 +953,6 @@
 			hide_dependent_lines: true
 			id: "0DA99D68D7FA3B01"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "22D064F30AB4FCD8"
-				item: "confluence:greater_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{

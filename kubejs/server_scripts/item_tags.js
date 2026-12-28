@@ -1,4 +1,6 @@
 ServerEvents.tags("item", event => {
+    global.confluenceHealingPotions.forEach(id => event.remove('c:potions', id));
+
     // 展开嵌套标签后过滤，确保通过 #forge:ores_in_ground/stone 引入的矿石也被移除。
     let excludedBoonDrops = new Set([
         'sgjourney:naquadah_ore',

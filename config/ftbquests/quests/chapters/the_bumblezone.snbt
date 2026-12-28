@@ -307,12 +307,6 @@
 			icon: "the_bumblezone:beehive_beeswax"
 			id: "220AEBF0A8A46F7C"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "65BFDC5F58CBAD8B"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_gate"
 			size: 2.0d
 			tasks: [{
@@ -397,12 +391,6 @@
 			hide_dependent_lines: true
 			id: "05F34C96BF68DD64"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "715BB2EE5BBB8E1C"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -425,12 +413,6 @@
 			icon_scale: 0.7d
 			id: "1425849749F89FA6"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "6EC65D8DAC3FCEC2"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -787,12 +769,6 @@
 			hide_dependent_lines: true
 			id: "0351BC9DA1C5B4F7"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "77C0D91376DB6ABC"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -880,12 +856,6 @@
 			hide_dependent_lines: true
 			id: "19B4A795254F023B"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "3F30A97BD3EFC32E"
-				item: "confluence:super_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{

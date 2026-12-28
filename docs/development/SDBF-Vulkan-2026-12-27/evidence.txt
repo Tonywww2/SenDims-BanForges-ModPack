@@ -1,0 +1,158 @@
+A / crash-2026-12-27_16.47.04-client.txt
+Original file SHA-256  b8b6806c2e024f2f4336d46810f5e769948fcfe6c088a58c18ed08e0ea001e5b
+
+4  Time: 2026-12-27 16:47:06
+5  Description: Unexpected error
+7  java.lang.ClassCastException: class com.mojang.blaze3d.vertex.BufferBuilder cannot be cast to class com.github.argon4w.acceleratedrendering.core.buffers.accelerated.builders.IAcceleratedVertexConsumer
+8  	at com.github.argon4w.acceleratedrendering.core.buffers.accelerated.builders.VertexConsumerExtension.getAccelerated(VertexConsumerExtension.java:9)
+9  	at mods.flammpfeil.slashblade.client.renderer.model.obj.GroupObject.handler$zla000$renderFaces(GroupObject.java:541)
+10  	at mods.flammpfeil.slashblade.client.renderer.model.obj.GroupObject.render(GroupObject.java)
+11  	at mods.flammpfeil.slashblade.client.renderer.model.obj.WavefrontObject.sdbf$drawGroup(WavefrontObject.java:664)
+12  	at mods.flammpfeil.slashblade.client.renderer.model.obj.WavefrontObject.redirect$edj000$sdbf$draw(WavefrontObject.java:620)
+13  	at mods.flammpfeil.slashblade.client.renderer.model.obj.WavefrontObject.tessellateOnly(WavefrontObject.java:148)
+14  	at mods.flammpfeil.slashblade.client.renderer.util.BladeRenderState.renderOverrided(BladeRenderState.java:112)
+15  	at mods.flammpfeil.slashblade.client.renderer.util.BladeRenderState.renderOverrided(BladeRenderState.java:56)
+16  	at mods.flammpfeil.slashblade.client.renderer.layers.LayerMainBlade.renderMainBlade(LayerMainBlade.java:154)
+17  	at mods.flammpfeil.slashblade.client.renderer.layers.LayerSlashBlade.render(LayerSlashBlade.java:267)
+18  	at mods.flammpfeil.slashblade.client.renderer.model.BladeFirstPersonRender.render(BladeFirstPersonRender.java:118)
+19  	at mods.flammpfeil.slashblade.client.renderer.SlashBladeTEISR.renderBlade(SlashBladeTEISR.java:93)
+20  	at mods.flammpfeil.slashblade.client.renderer.SlashBladeTEISR.m_108829_(SlashBladeTEISR.java:54)
+21  	at net.minecraft.client.renderer.entity.ItemRenderer.m_115143_$mixinextras$wrapped$63(ItemRenderer.java:151)
+22  	at net.minecraft.client.renderer.entity.ItemRenderer.mixinextras$bridge$m_115143_$mixinextras$wrapped$63$64(ItemRenderer.java)
+23  	at net.minecraft.client.renderer.entity.ItemRenderer.wrapMethod$lcc000$vulkanmod$scopeGuiItem(ItemRenderer.java:523)
+24  	at net.minecraft.client.renderer.entity.ItemRenderer.m_115143_(ItemRenderer.java)
+25  	at net.minecraft.client.renderer.entity.ItemRenderer.m_269491_(ItemRenderer.java:226)
+26  	at net.minecraft.client.renderer.ItemInHandRenderer.m_269530_(ItemInHandRenderer.java:123)
+27  	at net.minecraft.client.renderer.ItemInHandRenderer.m_109371_(ItemInHandRenderer.java:497)
+28  	at net.minecraft.client.renderer.ItemInHandRenderer.m_109314_(ItemInHandRenderer.java:317)
+29  	at net.minecraft.client.renderer.GameRenderer.m_109120_(GameRenderer.java:852)
+30  	at net.minecraft.client.renderer.GameRenderer.m_109089_(GameRenderer.java:1132)
+31  	at net.minecraft.client.renderer.GameRenderer.m_109093_(GameRenderer.java:909)
+32  	at net.minecraft.client.Minecraft.m_91383_(Minecraft.java:1146)
+33  	at net.minecraft.client.Minecraft.m_91374_(Minecraft.java:718)
+34  	at java.lang.Thread.run(Thread.java:1583)
+176  	Level dimension: sdbf:deep_realm_level_2
+288  	Minecraft Version: 1.20.1
+291  	Java Version: 21.0.5, Oracle Corporation
+816  	Forge: net.minecraftforge:47.4.28
+
+
+B / crash-2026-12-27_16.32.56-client.txt
+Original file SHA-256  8b41b1d59ca4ff81ac0f6b85df1ff765550dd43fcd86a091252e972329b07a8b
+
+4  Time: 2026-12-27 16:32:59
+5  Description: Rendering entity in world
+7  java.lang.ClassCastException: class net.minecraft.client.renderer.texture.SpriteContents cannot be cast to class me.jellysquid.mods.sodium.client.render.texture.SpriteContentsExtended
+8  	at me.jellysquid.mods.sodium.client.render.texture.SpriteUtil.markSpriteActive(SpriteUtil.java:15)
+9  	at vazkii.botania.forge.integration.rubidium.RubidiumHelper.markSpriteActive(RubidiumHelper.java:11)
+10  	at vazkii.botania.forge.client.ForgeClientXplatImpl.markSpriteActive(ForgeClientXplatImpl.java:89)
+11  	at vazkii.botania.client.render.entity.BaseSparkRenderer.render(BaseSparkRenderer.java:56)
+12  	at vazkii.botania.client.render.entity.BaseSparkRenderer.m_7392_(BaseSparkRenderer.java:37)
+13  	at net.minecraft.client.renderer.entity.EntityRenderDispatcher.mixinextras$bridge$m_7392_$66(EntityRenderDispatcher.java)
+14  	at net.minecraft.client.renderer.entity.EntityRenderDispatcher.wrapOperation$foh000$species$isolateSurfingPose(EntityRenderDispatcher.java:3530)
+15  	at net.minecraft.client.renderer.entity.EntityRenderDispatcher.mixinextras$bridge$wrapOperation$foh000$species$isolateSurfingPose$67(EntityRenderDispatcher.java)
+16  	at net.minecraft.client.renderer.entity.EntityRenderDispatcher.wrapOperation$kkd000$carbon$render(EntityRenderDispatcher.java:7550)
+17  	at net.minecraft.client.renderer.entity.EntityRenderDispatcher.m_114384_(EntityRenderDispatcher.java:140)
+18  	at net.minecraft.client.renderer.LevelRenderer.m_109517_(LevelRenderer.java:1440)
+19  	at net.minecraft.client.renderer.LevelRenderer.mixinextras$bridge$m_109517_$290(LevelRenderer.java)
+20  	at net.minecraft.client.renderer.LevelRenderer.wrapOperation$lbf000$vulkanmod$renderVisibleEntity(LevelRenderer.java:22104)
+21  	at net.minecraft.client.renderer.LevelRenderer.m_109599_(LevelRenderer.java:1223)
+22  	at net.minecraft.client.renderer.GameRenderer.m_109089_(GameRenderer.java:1126)
+23  	at net.minecraft.client.renderer.GameRenderer.m_109093_(GameRenderer.java:909)
+24  	at net.minecraft.client.Minecraft.m_91383_(Minecraft.java:1146)
+25  	at net.minecraft.client.Minecraft.m_91374_(Minecraft.java:718)
+26  	at java.lang.Thread.run(Thread.java:1583)
+210  	Entity Type: botania:spark (vazkii.botania.common.entity.ManaSparkEntity)
+652  	Level dimension: minecraft:overworld
+764  	Minecraft Version: 1.20.1
+767  	Java Version: 21.0.5, Oracle Corporation
+1292  	Forge: net.minecraftforge:47.4.28
+
+
+A / Forge debug excerpts, local time on 2026-12-27
+
+[27Dec2026 16:41:53.754] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT state=resolved client=true vulkanBackend=true
+[27Dec2026 16:41:53.669] [main/INFO] [VulkanMod/]: Rendering backend: vulkan (from backend.properties)
+[27Dec2026 16:41:56.318] [main/WARN] [Emberbium/]: Force-disabling mixin 'features.textures.animations.tracking.SpriteContentsMixin' as rule 'mixin.features.textures' (added by user configuration) disables it and children
+[27Dec2026 16:41:56.326] [main/WARN] [Emberbium/]: Force-disabling mixin 'core.render.MinecraftAccessor' as rule 'mixin.core' (added by user configuration) disables it and children
+[27Dec2026 16:41:56.880] [main/WARN] [mixinsquared-canceller/]: Cancelled mixin com.github.argon4w.acceleratedrendering.core.mixins.buffers.VertexConsumerMixin. Check debug logs for more information.
+[27Dec2026 16:42:04.200] [Render thread/WARN] [mixinsquared-canceller/]: Cancelled mixin com.github.argon4w.acceleratedrendering.core.mixins.buffers.BufferBuilderMixin. Check debug logs for more information.
+[27Dec2026 16:42:38.322] [Lightspeed-Startup-19/DEBUG] [mixin/]: Mixing AcceleratedGroupObject from slashblade.ar.mixins.json into mods.flammpfeil.slashblade.client.renderer.model.obj.GroupObject
+[27Dec2026 16:42:07.191] [modloading-worker-0/DEBUG] [mixin/]: Mixing compatibility.oculus.OculusMixin from vulkanmod.mixins.json into net.irisshaders.iris.Iris
+[27Dec2026 16:42:55.372] [Render thread/DEBUG] [mixin/]: Mixing compatibility.acceleratedrendering.AcceleratedRenderingAvailabilityMixin from vulkanmod.mixins.json into com.github.argon4w.acceleratedrendering.core.utils.AvailabilityUtils
+[27Dec2026 16:47:02.660] [Render thread/ERROR] [VulkanMod/]: VULKANMOD_CRASH_CAUSE Unexpected error (logged before emergency save, which can deadlock)
+[27Dec2026 16:47:01.600] [Render thread/ERROR] [net.minecraftforge.client.gui.overlay.ForgeGui/]: Error rendering overlay 'minecraft:hotbar'
+Caused by: java.lang.ClassCastException: class com.mojang.blaze3d.vertex.BufferBuilder cannot be cast to class com.github.argon4w.acceleratedrendering.core.buffers.accelerated.builders.IAcceleratedVertexConsumer
+[27Dec2026 16:42:04.138] [main/WARN] [mixinsquared-canceller/]: Cancelled mixin net.irisshaders.iris.mixin.vertices.MixinVertexFormatElement. Check debug logs for more information.
+[27Dec2026 16:42:45.346] [Render thread/ERROR] [yes_steve_model/]: Failed to setup oculus compat
+[27Dec2026 16:47:04.503] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[27Dec2026 16:47:00.637] [Render thread/INFO] [VulkanMod/]: VULKANMOD_FLYWHEEL_BACKEND backend=flywheel:instancing
+[27Dec2026 16:42:50.217] [Render thread/WARN] [mixinsquared-canceller/]: Cancelled mixin org.mesdag.thr_dim_particle.mixin.sodium.SpriteContentsMixin$TickerMixin. Check debug logs for more information.
+[27Dec2026 16:42:04.151] [main/WARN] [mixinsquared-canceller/]: Cancelled mixin com.moepus.flerovium.mixins.Item.ItemRendererMixin. Check debug logs for more information.
+[27Dec2026 16:42:07.393] [modloading-worker-0/WARN] [mixinsquared-canceller/]: Cancelled mixin com.moepus.flerovium.mixins.Block.CrumblingRendererMixin. Check debug logs for more information.
+[27Dec2026 16:42:33.502] [Render thread/WARN] [mixinsquared-canceller/]: Cancelled mixin com.github.exopandora.shouldersurfing.compat.mixin.iris.SheetsMixin_1_7_0. Check debug logs for more information.
+[27Dec2026 16:42:07.368] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.ParticleEngineMixin from watut.mixins.json into net.minecraft.client.particle.ParticleEngine
+
+
+B / Forge debug excerpts, local time on 2026-12-27
+
+[27Dec2026 16:30:10.223] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT state=resolved client=true vulkanBackend=true
+[27Dec2026 16:30:10.139] [main/INFO] [VulkanMod/]: Rendering backend: vulkan (from backend.properties)
+[27Dec2026 16:30:13.029] [main/WARN] [Emberbium/]: Force-disabling mixin 'features.textures.animations.tracking.SpriteContentsMixin' as rule 'mixin.features.textures' (added by user configuration) disables it and children
+[27Dec2026 16:30:13.045] [main/WARN] [Emberbium/]: Force-disabling mixin 'core.render.MinecraftAccessor' as rule 'mixin.core' (added by user configuration) disables it and children
+[27Dec2026 16:30:13.639] [main/WARN] [mixinsquared-canceller/]: Cancelled mixin com.github.argon4w.acceleratedrendering.core.mixins.buffers.VertexConsumerMixin. Check debug logs for more information.
+[27Dec2026 16:30:21.866] [Render thread/WARN] [mixinsquared-canceller/]: Cancelled mixin com.github.argon4w.acceleratedrendering.core.mixins.buffers.BufferBuilderMixin. Check debug logs for more information.
+[27Dec2026 16:31:04.992] [Lightspeed-Startup-7/DEBUG] [mixin/]: Mixing AcceleratedGroupObject from slashblade.ar.mixins.json into mods.flammpfeil.slashblade.client.renderer.model.obj.GroupObject
+[27Dec2026 16:30:25.882] [modloading-worker-0/DEBUG] [mixin/]: Mixing compatibility.oculus.OculusMixin from vulkanmod.mixins.json into net.irisshaders.iris.Iris
+[27Dec2026 16:31:22.670] [Render thread/DEBUG] [mixin/]: Mixing compatibility.acceleratedrendering.AcceleratedRenderingAvailabilityMixin from vulkanmod.mixins.json into com.github.argon4w.acceleratedrendering.core.utils.AvailabilityUtils
+[27Dec2026 16:32:51.349] [Render thread/ERROR] [VulkanMod/]: VULKANMOD_CRASH_CAUSE Rendering entity in world (logged before emergency save, which can deadlock)
+Caused by: java.lang.ClassCastException: class com.mojang.blaze3d.vertex.BufferBuilder cannot be cast to class com.github.argon4w.acceleratedrendering.core.buffers.accelerated.builders.IAcceleratedVertexConsumer
+[27Dec2026 16:30:21.800] [main/WARN] [mixinsquared-canceller/]: Cancelled mixin net.irisshaders.iris.mixin.vertices.MixinVertexFormatElement. Check debug logs for more information.
+[27Dec2026 16:32:47.146] [Render thread/INFO] [VulkanMod/]: VULKANMOD_FLYWHEEL_BACKEND backend=flywheel:instancing
+[27Dec2026 16:31:17.920] [Render thread/WARN] [mixinsquared-canceller/]: Cancelled mixin org.mesdag.thr_dim_particle.mixin.sodium.SpriteContentsMixin$TickerMixin. Check debug logs for more information.
+[27Dec2026 16:30:21.811] [main/WARN] [mixinsquared-canceller/]: Cancelled mixin com.moepus.flerovium.mixins.Item.ItemRendererMixin. Check debug logs for more information.
+[27Dec2026 16:30:26.025] [modloading-worker-0/WARN] [mixinsquared-canceller/]: Cancelled mixin com.moepus.flerovium.mixins.Block.CrumblingRendererMixin. Check debug logs for more information.
+[27Dec2026 16:31:00.833] [Render thread/WARN] [mixinsquared-canceller/]: Cancelled mixin com.github.exopandora.shouldersurfing.compat.mixin.iris.SheetsMixin_1_7_0. Check debug logs for more information.
+[27Dec2026 16:30:26.168] [modloading-worker-0/DEBUG] [mixin/]: Mixing client.ParticleEngineMixin from watut.mixins.json into net.minecraft.client.particle.ParticleEngine
+
+
+B / Forge GUI and save log
+
+[27Dec2026 16:32:48.000] [Render thread/ERROR] [net.minecraftforge.client.gui.overlay.ForgeGui/]: Error rendering overlay 'minecraft:hotbar'
+[27Dec2026 16:32:55.831] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+C / Both sessions recorded this same error during YSM setup.
+
+[27Dec2026 16:42:45.346] [Render thread/ERROR] [yes_steve_model/]: Failed to setup oculus compat
+java.lang.ExceptionInInitializerError: null
+Caused by: java.lang.IllegalStateException: Multiple vertex elements of the same type other than UVs are not supported
+	at com.mojang.blaze3d.vertex.VertexFormatElement.<init>(VertexFormatElement.java:23)
+	at net.irisshaders.iris.vertices.IrisVertexFormats.<clinit>(IrisVertexFormats.java:23)
+
+A / Additional evidence for the hotbar before the hand crash
+
+[27Dec2026 16:47:01.600] [Render thread/ERROR] [net.minecraftforge.client.gui.overlay.ForgeGui/]: Error rendering overlay 'minecraft:hotbar'
+net.minecraft.ReportedException: Rendering item
+Caused by: java.lang.ClassCastException: class com.mojang.blaze3d.vertex.BufferBuilder cannot be cast to class com.github.argon4w.acceleratedrendering.core.buffers.accelerated.builders.IAcceleratedVertexConsumer
+	at com.github.argon4w.acceleratedrendering.core.buffers.accelerated.builders.VertexConsumerExtension.getAccelerated(VertexConsumerExtension.java:9)
+	at mods.flammpfeil.slashblade.client.renderer.model.obj.GroupObject.handler$zla000$renderFaces(GroupObject.java:541)
+	at mods.flammpfeil.slashblade.client.renderer.SlashBladeTEISR.renderIcon(SlashBladeTEISR.java:162)
+	at mods.flammpfeil.slashblade.client.renderer.SlashBladeTEISR.renderBlade(SlashBladeTEISR.java:117)
+
+A / Selected config values at audit time
+
+config/vulkanmod/backend.properties#3   backend=vulkan
+config/embeddium-mixins.properties#8   mixin.core=false
+config/embeddium-mixins.properties#15   mixin.features.render=false
+config/embeddium-mixins.properties#17   mixin.features.textures=false
+config/computercraft-client.toml#5   monitor_renderer = "BEST"
+config/watut-client.toml#27   showPlayerActiveNonChatGui = true
+config/watut-client.toml#58   dontSendDetailedGUIInfo = false
+config/watut-server.toml#7   dynamicGuiUseOldSimpleGUIVisual = false
+config/watut-server.toml#27   distanceRequiredToShowGUIInfo = 10
+config/watut-server.toml#41   showPlayerActiveNonChatGui = true
+
+Previous OpenGL fallback session, before either failure
+
+[27Dec2026 16:24:30.072] [main/WARN] [VulkanMod/]: Vulkan selected but Embeddium's renderer is still enabled; using OpenGL for this launch, Vulkan from the next one
+[27Dec2026 16:25:20.988] [Render thread/DEBUG] [mixin/]: Mixing features.textures.animations.tracking.SpriteContentsMixin from embeddium.mixins.json into net.minecraft.client.renderer.texture.SpriteContents

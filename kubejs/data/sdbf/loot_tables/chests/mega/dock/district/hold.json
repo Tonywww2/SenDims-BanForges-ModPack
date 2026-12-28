@@ -113,21 +113,6 @@
               }
             }
           ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "confluence:super_healing_potion",
-          "weight": 3,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
         }
       ]
     },

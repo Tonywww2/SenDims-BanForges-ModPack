@@ -1,0 +1,60 @@
+VulkanModForge 0.8.5-alpha   /   2026-12-27 16:47 session
+Coverage notes only. A missing redirect is not proof that the code is active or that it crashes.
+[27Dec2026 16:41:49.746] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_SCAN files=418 sources={cache=375, nested=42, zip=1} classes=115410 candidates=235 incomplete=8 mixin_excluded=20 excluded={embeddium=33, oculus=36, flerovium=1, immediatelyfast=3, chloride=2, builtin=15} mappings=2148 ms=197
+
+ForgeGGTU-1.2.6-mc1.20.1.jar
+[27Dec2026 16:41:49.730] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_MISSING class=com.maxim.resolutionscaler.render.GenDump signatures=[org/lwjgl/opengl/GL45C.glGetTextureImage(IIIILjava/nio/ByteBuffer;)V]
+
+lightspeed-1.20.1-2.0.16.jar
+[27Dec2026 16:41:49.730] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_MISSING class=com.ccr4ft3r.lightspeed.client.cache.assets.ShaderProgramSnapshot signatures=[org/lwjgl/opengl/GL41.glProgramParameteri(III)V, org/lwjgl/opengl/GL41.glProgramBinary(IILjava/nio/ByteBuffer;)V, org/lwjgl/opengl/GL41.glGetProgramBinary(ILjava/nio/IntBuffer;Ljava/nio/IntBuffer;Ljava/nio/ByteBuffer;)V]
+
+NuclearCraft-1.20.1-1.2.42.jar!META-INF/jarjar/flywheel-forge-1.20.1-1.0.0-215.jar
+NuclearCraft-1.20.1-1.2.42.jar!META-INF/jarjar/flywheel-forge-1.20.1-1.0.5.jar
+vanillin-forge-1.20.1-1.1.3.jar!META-INF/jars/flywheel-forge-1.20.1-1.0.4.jar
+[27Dec2026 16:41:49.730] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_MISSING class=dev.engine_room.flywheel.backend.engine.indirect.IndirectBuffers signatures=[org/lwjgl/opengl/GL44.nglBindBuffersRange(IIIJJJ)V]
+
+NuclearCraft-1.20.1-1.2.42.jar!META-INF/jarjar/flywheel-forge-1.20.1-1.0.0-215.jar
+NuclearCraft-1.20.1-1.2.42.jar!META-INF/jarjar/flywheel-forge-1.20.1-1.0.5.jar
+vanillin-forge-1.20.1-1.1.3.jar!META-INF/jars/flywheel-forge-1.20.1-1.0.4.jar
+[27Dec2026 16:41:49.730] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_MISSING class=dev.engine_room.flywheel.backend.engine.indirect.OitFramebuffer signatures=[org/lwjgl/opengl/GL46.glNamedFramebufferDrawBuffers(I[I)V, org/lwjgl/opengl/GL46.glClearNamedFramebufferfv(III[F)V, org/lwjgl/opengl/GL46.glCreateFramebuffers()I, org/lwjgl/opengl/GL46.glTextureStorage3D(IIIIII)V, org/lwjgl/opengl/GL46.glNamedFramebufferTexture(IIII)V, org/lwjgl/opengl/GL46.glNamedFramebufferTextureLayer(IIIII)V]
+
+Ixeris-4.7.1-1.20.1-forge.jar
+[27Dec2026 16:41:49.730] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_MISSING class=me.decce.ixeris.IxerisMinecraftAccessorImpl signatures=[org/lwjgl/opengl/CGL.CGLLockContext(J)I, org/lwjgl/opengl/CGL.CGLUnlockContext(J)I]
+
+CodeChickenLib-1.20.1-4.4.0.538-universal.jar
+[27Dec2026 16:41:49.730] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_MISSING class=codechicken.lib.render.shader.BinaryShaderObject signatures=[org/lwjgl/opengl/GL46.glShaderBinary([IILjava/nio/ByteBuffer;)V, org/lwjgl/opengl/GL46.glSpecializeShader(ILjava/lang/CharSequence;[I[I)V]
+
+acceleratedrendering-1.0.17-1.20.1-alpha.jar
+[27Dec2026 16:41:49.731] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_MISSING class=com.github.argon4w.acceleratedrendering.core.backends.programs.Uniform signatures=[org/lwjgl/opengl/GL46.glProgramUniformMatrix4fv(IIZLjava/nio/FloatBuffer;)V, org/lwjgl/opengl/GL41.glProgramUniform1ui(III)V]
+
+carbon-1.20.1.13.jar
+[27Dec2026 16:41:49.731] [main/INFO] [VulkanModGLRedirect/]: VULKANMOD_GL_REDIRECT_MISSING class=first.carbon.compat.IrisCompatibility$Program signatures=[org/lwjgl/opengl/GL43.glGetProgramResourceIndex(IILjava/lang/CharSequence;)I]
+
+[27Dec2026 16:47:00.637] [Render thread/INFO] [VulkanMod/]: VULKANMOD_FLYWHEEL_BACKEND backend=flywheel:instancing
+
+From logs/vulkanmod-mixin-compat.json, 16:47:06
+{
+  "written": "2026-12-28T00:47:06.485475600Z",
+  "summary": {
+    "VERIFIED": 218,
+    "UNMATCHED": 1,
+    "repairs": 0,
+    "unhandledChanges": 0,
+    "errors": 0
+  },
+  "entries": [
+    {
+      "outcome": "UNMATCHED",
+      "owner": "net.minecraft.client.renderer.ShaderInstance",
+      "mod": "derenderpatcher",
+      "mixin": "com.derenderpatcher.mixins.MixinShaderInstance",
+      "handler": "handler$mka000$derenderpatcher$allowCodeChickenShaderOutput",
+      "annotation": "Inject",
+      "overlapsVulkanMod": true,
+      "events": [
+        "MERGED method=net.minecraft.client.renderer.ShaderInstance::apply points=[INVOKE Lnet/irisshaders/iris/gl/blending/DepthColorStorage;disableDepthColor()V]",
+        "MERGED anchor-missing point=INVOKE Lnet/irisshaders/iris/gl/blending/DepthColorStorage;disableDepthColor()V reason=method overwritten by VulkanMod and the overwrite does not contain this anchor"
+      ]
+    }
+  ]
+}

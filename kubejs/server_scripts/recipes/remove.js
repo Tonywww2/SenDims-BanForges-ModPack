@@ -302,10 +302,13 @@ let toRemoveID = new Set([
     "bonsaitrees3:sapling/quark/pink_blossom_sapling",
     "aether_redux:genesis_dark_gummy_swet",
 
-    // Confluence 接入 P2：产出主包移除物品的配方（506）
+    // Confluence 接入 P2：产出主包移除物品的配方（509）
     "confluence:alchemy_table/ammo_reservation_potion",
     "confluence:alchemy_table/archery_potion",
     "confluence:alchemy_table/endurance_potion",
+    "confluence:alchemy_table/greater_healing_potion",
+    "confluence:alchemy_table/healing_potion",
+    "confluence:alchemy_table/lesser_healing_potion",
     "confluence:alchemy_table/inferno_potion",
     "confluence:alchemy_table/iron_skin_potion",
     "confluence:alchemy_table/lifeforce_potion",

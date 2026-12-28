@@ -1583,13 +1583,11 @@
 		{
 			dependencies: ["0B0F1D8BE89F8980"]
 			description: [
-				"&b原素瓶&r是一系列的治疗道具，使用之后，可以恢复一定的血量。"
+				"{sdbf.quest.estus.use}"
 				""
-				"高级的&b原素瓶&r拥有更高的基础治疗量，更高的已损失生命值百分比治疗量，更快的冷却时间。"
+				"{sdbf.quest.estus.upgrade}"
 				""
-				"可以通过合成升级&b原素瓶&r。"
-				""
-				"{\"text\":\"实操指南 · 使用与升级原素瓶\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:estus\"}}"
+				"{\"translate\":\"sdbf.quest.estus.guide\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:estus\"}}"
 			]
 			hide_dependent_lines: true
 			id: "4C56CFEEBC74DE9A"
@@ -1601,7 +1599,7 @@
 			}]
 			shape: "sdbf_info2"
 			size: 1.5d
-			subtitle: "重要|治疗道具"
+			subtitle: "{sdbf.quest.estus.subtitle}"
 			tasks: [{
 				id: "10EC5CAE71EAD313"
 				item: "slashblade_sendims:estus_flask_0"
@@ -1613,23 +1611,22 @@
 		{
 			dependencies: ["4C56CFEEBC74DE9A"]
 			description: [
-				"·喝下后立刻回复生命"
-				"·喝过后有一分钟的&b耐药性&r，期间不能再喝治疗药水"
-				"·在&b炼药桌&r用玻璃瓶、生命蘑菇和凝胶制作，配方见 JEI"
-				"·弱效、治疗、强效、超级，品质越高回复越多"
-				"·主线任务也会送"
+				"{sdbf.quest.estus.quick.use}"
+				""
+				"{sdbf.quest.estus.quick.controls}"
+				""
+				"{sdbf.quest.estus.quick.cooldown}"
 			]
-			icon: "confluence:healing_potion"
+			icon: "slashblade_sendims:estus_flask_0"
 			id: "38070C581A5B291E"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_side"
-			subtitle: "应急回血"
+			subtitle: "{sdbf.quest.estus.quick.subtitle}"
 			tasks: [{
 				id: "64CDB4897C707077"
-				item: "confluence:lesser_healing_potion"
-				type: "item"
+				type: "checkmark"
 			}]
-			title: "治疗药水"
+			title: "{sdbf.quest.estus.quick.title}"
 			x: 0.0d
 			y: 14.0d
 		}

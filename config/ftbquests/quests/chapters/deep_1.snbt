@@ -629,20 +629,12 @@
 			hide_dependent_lines: true
 			id: "6AE2EFEC0F3BE4BE"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					count: 2
-					id: "6D8F9FA127D484A8"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "2E3FD308175260EF"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				count: 2
+				id: "6D8F9FA127D484A8"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -811,12 +803,6 @@
 			icon_scale: 0.7d
 			id: "6005126CA254EC52"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "7D1051FAFFD2C0BC"
-				item: "confluence:lesser_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -995,12 +981,6 @@
 					item: "minecraft:map"
 					type: "item"
 				}
-				{
-					count: 4
-					id: "21629A032AFDE68B"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
 			]
 			shape: "sdbf_gate"
 			size: 2.0d
@@ -1034,12 +1014,6 @@
 			hide_dependent_lines: true
 			id: "4A7A22C5F8893EB8"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "69713BBB5BA96791"
-				item: "confluence:lesser_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1104,20 +1078,12 @@
 			icon_scale: 0.7d
 			id: "5CCEAB83DF5ACE81"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "2B49BF624FB4A8EE"
-					table_id: 7214542327696130213L
-					type: "loot"
-				}
-				{
-					count: 4
-					id: "409C63E1F2EF4F1B"
-					item: "confluence:lesser_healing_potion"
-					type: "item"
-				}
-			]
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B49BF624FB4A8EE"
+				table_id: 7214542327696130213L
+				type: "loot"
+			}]
 			shape: "sdbf_mboss"
 			size: 1.5d
 			tasks: [{
@@ -1140,12 +1106,6 @@
 			hide_dependent_lines: true
 			id: "7267904F019CEFD6"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "39250A2610091764"
-				item: "confluence:lesser_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1798,12 +1758,6 @@
 			hide_dependent_lines: true
 			id: "5C6643AD302B9CFB"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "3E2BC6D3EE95E97B"
-				item: "confluence:lesser_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{
@@ -1837,12 +1791,6 @@
 			hide_dependent_lines: true
 			id: "0FBB7596ACF679E6"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 4
-				id: "378AE2E409BD283C"
-				item: "confluence:lesser_healing_potion"
-				type: "item"
-			}]
 			shape: "sdbf_main"
 			size: 1.5d
 			tasks: [{

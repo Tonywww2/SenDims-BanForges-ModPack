@@ -261,6 +261,7 @@ if (Platform.isClientEnvironment()) {
         'key.confluence.soulcerer.overview',
         'key.confluence.soulcerer.skill_switching',
         'key.confluence.hook',
+        'key.confluence.healing',
         'key.confluence.mana',
         // ApricityUI
         'key.apricityui.reload',
@@ -406,6 +407,7 @@ if (Platform.isClientEnvironment()) {
         "quark.gui.keygroup.misc": 'other'
     };
     let actionGroups = {
+        "key.slashblade_sendims.estus_flask": 'special',
         "quark.keybind.autorun": 'basic',
         "key.confluence.activate_set_bonus": 'armor',
         "key.draconicevolution.toggle_flight": 'armor',
@@ -459,6 +461,10 @@ if (Platform.isClientEnvironment()) {
                     continue;
                 }
                 if (optionalKeys.includes(id)) unbindDefault(mapping);
+                // 材料档案只在物品界面内响应 H，原素瓶只在游戏内响应。
+                if (id === 'key.tetra_insight.material_dossier') {
+                    mapping.setKeyConflictContext(Java.loadClass('net.minecraftforge.client.settings.KeyConflictContext').GUI);
+                }
                 let group = actionGroups[id] || categoryGroups[String(mapping.getCategory())] || 'other';
                 event.modifyCategory(mapping, 'key.categories.sdbf.' + group);
                 visible.push(mapping);
