@@ -62,7 +62,7 @@
     "attributeslib:fire_damage.desc": "对近战攻击施加额外魔法伤害，并燃烧被击中的敌人。",
 
     "attributeslib:life_steal": "生命偷取",
-    "attributeslib:life_steal.desc": "击杀敌人后，基于敌人最大生命值一定的比例治疗自身。",
+    "attributeslib:life_steal.desc": "击杀敌人后，基于敌人最大生命值一定的比例治疗自身。\n单次生命偷取的恢复上限为最大生命值的5%%。\n一秒内生命偷取的恢复上限为最大生命值的10%%。",
 
     "attributeslib:current_hp_damage": "当前生命值伤害",
     "attributeslib:current_hp_damage.desc": "根据目标的生命值，对近战攻击施加额外物理伤害。",

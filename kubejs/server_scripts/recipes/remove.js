@@ -29,6 +29,7 @@ let toRemoveID = new Set([
     "terra_curio:workshop",
     "integrateddynamics:crafting/logic_director",
     "botania:brew/resistance",
+    "botania:brew/soul_cross",
     "easy_villagers:auto_trader",
     "integrateddynamics:squeezer/base/liquid_chorus_proto",
     "integrateddynamics:mechanical_squeezer/base/liquid_chorus_proto",

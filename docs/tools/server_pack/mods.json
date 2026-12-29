@@ -67,6 +67,7 @@
   },
   "exclude_files": {
     "lightspeed-1.20.1-2.0.16.jar": "本版专用服务端启动失败，BitSetVoxelStorageAccess 触发 IllegalClassLoadError。升级后重新测试。",
+    "lightspeed-1.20.1-2.0.5+hotfix.jar": "仅用于客户端发布版的启动优化，服务端不安装。",
     "JEI SlashBlade-*.jar": "入口仅注册客户端配置与客户端资源重载监听。",
     "oculus-flywheel-compat-Forge-*.jar": "客户端光影及 Flywheel 光影兼容。",
     "hotai-*.jar": "补丁已移入 SenDims，禁止重复加载。",

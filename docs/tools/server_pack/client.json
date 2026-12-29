@@ -3,8 +3,16 @@
   "author": "Tonywww",
   "recommendedRam": 8192,
   "required_ids": ["computercraft", "slashblade_sendims"],
-  "approved_jars": {
-    "lightspeed-1.20.1-2.0.16.jar": "f0b6e7867fa83f553f72d8a4ced6b162040f225c53fa4f90585fdee6fafa61b9"
+  "approved_jars": {},
+  "mod_replacements": {
+    "lightspeed-1.20.1-2.0.16.jar": {
+      "source_sha256": "f0b6e7867fa83f553f72d8a4ced6b162040f225c53fa4f90585fdee6fafa61b9",
+      "name": "LightSpeedRe - Launch optimizations",
+      "file": "lightspeed-1.20.1-2.0.5+hotfix.jar",
+      "projectID": 1388941,
+      "fileID": 9219287,
+      "sha256": "ae6b0dcb8b76c1a22efefb018d73be320f43c050e5ac3a7ccc018fe16513b743"
+    }
   },
   "rejected_file_ids": [10157352],
   "exclude_ids": {
@@ -48,7 +56,6 @@
     "resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.20.1.zip"
   ],
   "review": {
-    "lightspeed": "本版仅客户端内附。CurseForge 拒绝引用文件 10157352，内附方式仍需平台审核。",
     "tfthreadsafetyaddon": "该移植版已按本地例外名单内附，发布前需确认 CurseForge 第三方模组收录情况。",
     "computercraft": "请以内部版本为准，现有 CC 文件名可能与内部版本不同。"
   }

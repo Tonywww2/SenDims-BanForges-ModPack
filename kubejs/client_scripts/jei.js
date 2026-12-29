@@ -1,4 +1,5 @@
 JEIEvents.hideItems(event => {
+    global.soulCrossVariants().forEach(variant => event.hide(variant));
     event.hide('kubejs:linear_quest_book');
     global.confluenceRemovedItems.forEach(id => event.hide(id));
     event.hide("easy_villagers:farmer");

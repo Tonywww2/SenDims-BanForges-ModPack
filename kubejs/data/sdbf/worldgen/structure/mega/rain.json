@@ -31,6 +31,7 @@
     16,
     0
   ],
+  "generation_frequency": 0.5,
   "chance": 30,
   "bosses": [
     "block_factorys_bosses:underworld_knight"

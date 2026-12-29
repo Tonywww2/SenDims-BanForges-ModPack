@@ -11,6 +11,7 @@
     32,
     0
   ],
+  "generation_frequency": 0.5,
   "chance": 45,
   "bosses": [
     "slashblade_sendims:twilight_blade_warden"

@@ -91,7 +91,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(1, () => {
         .addTexture("shiny").addTexture("heavy")
         .addItemMaterial('tofucraft:tofu_core')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 铜材料

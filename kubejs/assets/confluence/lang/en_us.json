@@ -1,5 +1,13 @@
 {
   "tooltip.item.confluence.life_crystal.0": "Permanently increases max life by 1",
   "tooltip.item.confluence.life_fruit.0": "Permanently increases base max life by 0.5%",
-  "tooltip.item.confluence.vital_crystal.0": "Permanently increases healing received by 5%"
+  "tooltip.item.confluence.vital_crystal.0": "Permanently increases healing received by 5%",
+  "tooltip.item.confluence.suspicious_looking_eye.0": "Right-click to summon the Eye of Cthulhu at any time in Deep Realm I or at night on an Overworld sky island.",
+  "tooltip.confluence.dual_flash_lighthouse.line1": "Summon the Twins at any time in Deep Realm II.",
+  "tooltip.confluence.dual_flash_lighthouse.line2": "Once activated, the lighthouse emits an infrared signal that draws in two mechanical eyes.",
+  "tooltip.confluence.earthshaker_device.line1": "Summon the Destroyer at any time in Deep Realm II.",
+  "tooltip.confluence.earthshaker_device.line2": "Once activated, the device sends out tremors that attract a giant mechanical worm.",
+  "dialogs.confluence.old_man.3": "You want to enter? Lift my curse first.",
+  "dialogs.confluence.old_man.4": "My master lurks in this dungeon. Do you dare challenge him?",
+  "bestiary.entity.confluence.old_man.desc": "A curse binds this old man to the dungeon gate. They say he can summon the demon that guards it."
 }

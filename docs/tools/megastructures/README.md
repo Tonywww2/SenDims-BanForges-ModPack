@@ -26,6 +26,9 @@ python -B docs/tools/megastructures/assemble.py --out .codex-tmp/mega-export --o
 - `shell.py` 切分外景。每个房型分别维护室内与外景脚本。月球的 `port.py` 和 `terminal.py` 只负责中央关卡，航站区和飞行区在 Sendims 中逐区块生成。修改机场总图时参阅[坐标表](../../relics/wangshu.md)。
 - 保持普通遗址的选址与标识。深一将培养所的 7 份拆成普通 6 与巨构 1，原地标使用原来的抽签区间。旧 AE 实验室保持独立。空港沿用 `sdbf:relics/moon_port`。新增巨构走 `sdbf:mega/<site>`。
 
+- 七座巨构的结构定义都使用 `generation_frequency` 控制生成频率。当前值为 `0.5`，按世界种子、巨构类型和起始区块保留约一半候选点。设为 `1` 或省略该字段可恢复原频率，设为 `0` 则停止生成。调整时请同步修改 `assemble.py` 中的导出值。
+- `chance` 只控制挑战布局的概率。普通遗迹仍使用原有的共用选址网格。月球空港的场区与枢纽共用一次筛选结果。
+
 ## 运行时
 
 六座巨构的大厅桶由 `workshop.py` 定义，空港各区由 `airfreight.py` 定义。需要按队伍任务进度判定的加工材料由 SenDims 的 MegaRewardProgress 与 MegaRewards 在领取时处理。调整时分别核对[补给与刀材](../../relics/mega-implementation.md#六座巨构的补给与刀材)和[空港五档物资](../../relics/wangshu.md#luggage)。

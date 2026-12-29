@@ -16,8 +16,8 @@ EntityEvents.death('minecraft:player', event => {
     // 获取造成致命伤害的实际实体
     let killer = damageSource.actual;
 
-    // 如果击杀者不存在、或者不是生物实体，则跳过
-    if (!killer || !killer.isLiving()) return;
+    // 击杀玩家后的回满机制只给非玩家生物，PvP 由生命偷取正常结算。
+    if (!killer || !killer.isLiving() || killer.isPlayer()) return;
 
     // 获取击杀者的实体类型 ID（例如 'cataclysm:ignis'）
     let entityType = String(killer.type);

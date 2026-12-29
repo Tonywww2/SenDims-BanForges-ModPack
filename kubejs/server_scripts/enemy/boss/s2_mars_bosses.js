@@ -23,7 +23,6 @@ ServerEvents.highPriorityData(event => {
     marsBoss('ad_astra:star_crawler');
     // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
     marsBoss('confluence:gray_grunt');
-    marsBoss('confluence:brain_scrambler');
     marsBoss('confluence:ray_gunner');
     marsBoss('confluence:gigazapper');
     marsBoss('confluence:scutlix', [1.8, 1.7]);

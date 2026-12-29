@@ -13,6 +13,7 @@
     16,
     -60
   ],
+  "generation_frequency": 0.5,
   "chance": 25,
   "bosses": [
     "cataclysm:the_harbinger"

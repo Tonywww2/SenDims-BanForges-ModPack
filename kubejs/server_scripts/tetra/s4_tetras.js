@@ -79,7 +79,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .addItemMaterial('kubejs:delta_dust')
         .setRequiredTool("hammer_dig", 1)
         .addEnchantment("minecraft:power", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 7. 风暴精华 / Essence of the Storm
@@ -208,7 +208,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .addItemMaterial('kubejs:anchor_shard')
         .addEffects("sdbf_enderference", 1)
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 7. 奇点合金 / Basepoint Alloy
@@ -224,7 +224,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .addItemMaterial('kubejs:basepoint_alloy')
         .setRequiredTool("hammer_dig", 1)
         .addEnchantment("minecraft:protection", 0.5)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 8. 混沌真理 / Chaotic Truth
@@ -282,7 +282,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .addTexture("metal").addTexture("shiny")
         .addItemMaterial('kubejs:saturn_ring_alloy_ingot')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 3.3.2 龙锭
@@ -453,7 +453,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .addTexture("shiny").addTexture("default")
         .addItemMaterial('sgjourney:advanced_control_crystal')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 3.3.7 补天合金锭
@@ -468,7 +468,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .addTexture("metal").addTexture("shiny")
         .addItemMaterial('kubejs:celestial_filling_alloy_ingot')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 3.3.7 大型控制水晶
@@ -483,7 +483,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .addTexture("shiny").addTexture("default")
         .addItemMaterial('sgjourney:large_control_crystal')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 3.3.8 神龙核心（觉醒核心）
@@ -513,7 +513,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(4, () => {
         .addTexture("shiny").addTexture("default")
         .addItemMaterial('draconicevolution:chaotic_core')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
 }));

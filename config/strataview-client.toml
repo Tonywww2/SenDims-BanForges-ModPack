@@ -2,11 +2,11 @@
 enabled = true
 #Prediction radius in chunks. Clipped to the world border.
 #Range: 16 ~ 1875000
-distance = 900000
+distance = 1875000
 #1 for speed, 2 balanced, 3 finer nearby cells.
 #Range: 1 ~ 3
 quality = 2
-#Target projected size of a finest-ring cell in tenths of a pixel. 0 uses automatic distance. Subject to GPU budget.
+#Target cell width in tenths of a pixel across all rings. 0 spends the automatic tile budget.
 #Range: 0 ~ 160
 detailPixelTenths = 0
 #Colour cells by level of detail.
@@ -41,4 +41,13 @@ edgeBlend = 12
 zoomRefinement = true
 #Range: 2 ~ 20
 magnification = 5
+#Extra near detail priority in percent. Lower values extend distant detail at the same tile budget.
+#Range: 0 ~ 100
+nearDetailBias = 55
+#Match supported shader packs' border fog when distant terrain is ready. Requires extendFog.
+matchShaderBorderFog = true
+#Shade distant surfaces inside recognized shader packs. Other packs keep the late composite.
+shaderScene = true
+#Cover missing or uncompiled near chunks with predicted terrain until their meshes are ready.
+fillMissingChunks = true
 

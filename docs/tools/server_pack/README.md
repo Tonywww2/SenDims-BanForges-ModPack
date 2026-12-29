@@ -14,19 +14,19 @@
 
 ### 版本号
 
-菜单 1–4 使用最终版本号生成客户端 `overrides/config/sdbf_version.txt` 或服务端 `config/sdbf_version.txt`。生成并校验 ZIP 后，将同样的版本号写入本机 [config/sdbf_version.txt](../../../config/sdbf_version.txt)。例如 `pr_1214` 在 2026 年写为 `pr_261214`，保留前缀和下划线。预览包也会更新，预检、核对已有 ZIP 和失败的构建不会改写。窗口标题在下次启动客户端时读取新值。旧版独立服务端命令没有发布版本参数，沿用本机版本文件。
+新版本默认使用 `r_YYMMDD`。在版本提示处直接按回车即可使用本机当天的日期。以 2026 年 12 月 28 日为例，回车、`1228`、`r_1228`、`261228` 和 `r_261228` 都得到 `r_261228`。命令行 `-v` 使用相同的日期规则。跨年重打请写六位日期。核对旧预发布包时仍可显式输入 `pr_261227`。
 
-以 2026 年为例，输入 `pr_1212` 得到 `pr_261212`，输入 `1212` 得到正式版 `261212`。不填则采用运行当天的预发布版本。四位日期按本机当前年份补齐，跨年重打请写完整年份缩写。也可以输入 `pr_261212`、`261212`、`pr_1212a`、`1.2.0`。预发布标记用于版本号和文件名，平台的发布类型仍需上传时选择。
+菜单 1–4 使用最终版本号生成客户端 `overrides/config/sdbf_version.txt` 或服务端 `config/sdbf_version.txt`。生成并校验 ZIP 后，将同样的版本号写入本机 [config/sdbf_version.txt](../../../config/sdbf_version.txt)。预览包也会更新，预检、核对已有 ZIP 和失败的构建不会改写。窗口标题在下次启动客户端时读取新值。旧版独立服务端命令没有发布版本参数，沿用本机版本文件。
 
-新入口每次在 [docs/releases/packs/builds/](../../releases/packs/builds/) 新建独立目录。例子中的两个文件为 `SDBF_pr_261212.zip` 和 `SDBF_pr_261212-ServerPack.zip`，版本号也写入客户端 manifest 和服务端 pack.toml。Markdown 报告和 JSON 摘要只用于本地核对。出现未识别的模组时，两端只在 `packs/pending/` 生成以 `PREVIEW-` 开头的预览文件，退出码为 2。校验失败不会将半成品放入成品目录。
+新入口每次在 [docs/releases/packs/builds/](../../releases/packs/builds/) 新建独立目录。例子中的两个文件为 `SDBF_r_261228.zip` 和 `SDBF_r_261228-ServerPack.zip`，版本号也写入客户端 `manifest.json` 和服务端 `pack.toml`。Markdown 报告和 JSON 摘要只用于本地核对。出现未识别的模组时，两端只在 `packs/pending/` 生成以 `PREVIEW-` 开头的预览文件，退出码为 2。校验失败不会将半成品放入成品目录。
 
 ```powershell
-.\Build-Pack.cmd both -v pr_1212
-.\Build-Pack.cmd client -v 1212 --offline
-.\Build-Pack.cmd server -v pr_261212
-.\Build-Pack.cmd check -v pr_1212 --refresh
-.\Build-Pack.cmd audit -v pr_1212 --audit "D:\Export\SDBF_pr_261212.zip"
-.\Build-Pack.cmd both -v pr_1212 --test "D:\Server\eula.txt"
+.\Build-Pack.cmd both -v r_261228
+.\Build-Pack.cmd client -v 1228 --offline
+.\Build-Pack.cmd server -v 261228
+.\Build-Pack.cmd check -v r_1228 --refresh
+.\Build-Pack.cmd audit -v r_261228 --audit "D:\Export\SDBF_r_261228.zip"
+.\Build-Pack.cmd both -v r_261228 --test "D:\Server\eula.txt"
 ```
 
 ### 客户端内容与提交
@@ -34,7 +34,8 @@
 - [client.json](client.json) 控制客户端排除项、必要模组、光影和资源包。[curseforge.json](curseforge.json) 的发布排除规则和精确内附白名单由双端共用。服务端额外项、服务端专用的筛选规则不用于客户端。构建只读取当前实例的启用文件，不依赖桌面导出包、Prism 的 `.packignore` 或可能过时的 `mods/.index`。
 - 以实际 JAR 摘要查找 CurseForge 项目与文件 ID。限制第三方下载但已有 ID 的模组仍写入客户端清单，交由启动器获取。指定内附版本必须与 SHA-256 一致。遇到不匹配的文件请先查看报告。只在确认分发条件后添加新的例外。
 - 自有模组 SenDims（模组 ID 为 `slashblade_sendims`）优先引用与本地 JAR 完全匹配的 CurseForge 文件。没有匹配（离线时指本地缓存未命中）则把当前 JAR 写入客户端 `overrides/mods/` 和服务端附件 `mods/`，并在控制台和打包报告提醒。未匹配结果不会写入长期缓存；上传后联网重打即可切回文件 ID。内附不代表通过平台审核。
-- 仅客户端使用的内附例外写在 [client.json](client.json) 的 `approved_jars` 中，优先于 ID 缓存。LightSpeedRe 2.0.16 仅在客户端内附，服务端仍排除。已被平台拒绝的文件 ID 写入 `rejected_file_ids`，生成和检查客户端时都会拦截。下载成功无法证明文件仍可用于平台发布，内附也需单独核对审核要求。
+- LightSpeedRe 暂时按 [client.json](client.json) 的 `mod_replacements` 回退。本机保持 2.0.16，客户端 ZIP 仅引用 [Forge 1.20.1 的 2.0.5+hotfix](https://www.curseforge.com/minecraft/mc-mods/lightspeedre-launch-optimizations/files/9219287)，服务端排除这两版。构建时校验源文件与替换文件的 SHA-256、模组 ID 和依赖。首次联网预检或 `--refresh` 用 packwiz 下载指定版本到打包缓存，离线时缺失或校验失败会停止。旧版自带计时，导出时仅移除它不支持的 `showStartupTime` 设置。本机配置和启动参数保持原样。
+- 解除回退时，确认新文件已通过审核，再移除对应的 `mod_replacements` 条目。若恢复原文件 10157352，还需确认该 ID 已可用于主包，再从 `rejected_file_ids` 移除并联网预检。升级为其他文件名时不会套用此次回退。客户端专用内附例外写在 `approved_jars` 中，优先于 ID 缓存。生成和检查客户端时都会拦截被拒绝的 ID。
 - 保留客户端按键、语言、资源包、专用补丁和配置，清空 `options.txt` 的 `lastServer`。排除 JEI 世界收藏和历史、Probe、备份、YSM、DLC3 及启用记录。Photon SDBF、Tricked Shaders SDBF r2（含同名设置文件，如有）和指定汉化资源包保留在 overrides。原版 Photon、原版 Tricked、旧版 Tricked Shaders SDBF 和 Complementary Reimagined 仍排除。若本地选择旧版 Tricked Shaders SDBF，只有导出包的配置会切到 r2；服务端不带光影。发布定制光影前请核对上游授权和署名。Complementary Unbound 使用官方引用，设置随官方文件名更名。添加或更换光影时请更新 `shader_refs` 的 ID、名称和 SHA-256，新增需内附的资源写入 `embedded_assets`。
 - 双端共用缓存，`--offline` 只用已核验的版本，`--refresh` 强制联网重新验证。双端模式检查游戏、Forge、发布版本、共有模组的 SHA-256 及项目和文件 ID，并比对服务端使用的配置、脚本和补丁。两端独有的文件分开处理。
 - 自动生成的客户端可用于导入测试。按 [CurseForge 审核规则](https://support.curseforge.com/support/solutions/articles/9000197279)，平台提交要求使用 CurseForge App 创建整合包，禁止手改其导出清单。可在 App 内导入测试、设置版本并重新导出，用菜单 6 比对引用和 overrides。该检查只读，不替代审核。不自动上传。请核对第三方文件的收录状态和分发许可，特别是 TFThreadSafetyAddon 移植版和 Photon SDBF。

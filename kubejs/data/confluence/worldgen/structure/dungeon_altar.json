@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": {
+    "type": "forge:and",
+    "values": [
+      "#c:is_overworld",
+      {
+        "type": "forge:not",
+        "value": "#c:is_aquatic"
+      },
+      {
+        "type": "forge:not",
+        "value": "#sdbf:confluence_excluded_deep1"
+      }
+    ]
+  },
+  "max_distance_from_center": 116,
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "size": 7,
+  "spawn_overrides": {},
+  "start_height": {
+    "absolute": 0
+  },
+  "start_pool": "confluence:dungeon_altar/dungeon_altar",
+  "step": "top_layer_modification",
+  "terrain_adaptation": "beard_thin",
+  "use_expansion_hack": false
+}

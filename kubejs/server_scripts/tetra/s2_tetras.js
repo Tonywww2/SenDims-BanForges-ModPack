@@ -193,7 +193,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(2, () => {
         .setTints("ff0000", "9a0000").addTexture("heavy").addTexture("metal")
         .addItemMaterial('twilightforest:carminite')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 骑士金属：1.2.5（骑士要塞，暮色段 6），按暮色新流程 2026-11-18 由 1.2.6 改档
@@ -215,7 +215,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(2, () => {
         .setTints("dbfcfc", "c6d0db").addTexture("heavy").addTexture("metal")
         .addItemMaterial('deep_aether:squall_plate')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.7)
+        .setCountFactor(0.5)
         .build();
 
     // 海皇锭材料
@@ -228,7 +228,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(2, () => {
         .addTexture("metal").addTexture("heavy")
         .addItemMaterial('aether_treasure_reforging:neptune_mesh')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.7)
+        .setCountFactor(0.5)
         .build();
 
     // 武神锭材料
@@ -255,7 +255,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(2, () => {
         .addTexture("shiny").addTexture("metal")
         .addItemMaterial('aether_treasure_reforging:pyral_ingot')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.7)
+        .setCountFactor(0.5)
         .build();
 
     // 雪怪首领毛皮材料
@@ -268,7 +268,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(2, () => {
         .addTexture("crude").addTexture("default")
         .addItemMaterial('twilightforest:alpha_yeti_fur')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.7)
+        .setCountFactor(0.5)
         .build();
 
     // 炽铁锭材料：1.2.4（九头蛇，暮色段 4），按暮色新流程 2026-11-18 由 1.2.8 改档；基础 10.5 + 火焰伤害 1（按 2.5 计）= 攻击参考 13
@@ -336,7 +336,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(2, () => {
         .addTexture("heavy").addTexture("metal")
         .setTagMaterial('forge:ingots/netherite')
         .setRequiredTool("hammer_dig", 3)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 紫金材料
@@ -363,7 +363,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(2, () => {
         .addTexture("heavy").addTexture("metal").addTexture("shiny")
         .addItemMaterial('cataclysm:ignitium_ingot')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.7)
+        .setCountFactor(0.5)
         .build();
 
 }))

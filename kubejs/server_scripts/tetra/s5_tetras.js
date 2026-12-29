@@ -116,7 +116,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("crude")
         .addItemMaterial('kubejs:epsilon_dust')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 4.1.3 虹移之熵
@@ -131,7 +131,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("default")
         .addItemMaterial('kubejs:rainbowshift_entropy')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 4.1.4 不融冰
@@ -146,7 +146,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("default")
         .addItemMaterial('kubejs:unmelting_ice')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.5)
+        .setCountFactor(0.2)
         .build();
 
     // 4.1.4 风暴氢晶
@@ -176,7 +176,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("crude")
         .addItemMaterial('elder_bosses:gate_fragment')
         .setRequiredTool("hammer_dig", 1)
-        .setCountFactor(0.7)
+        .setCountFactor(0.2)
         .build();
 
 }));

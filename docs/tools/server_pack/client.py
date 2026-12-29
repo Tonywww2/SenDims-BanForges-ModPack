@@ -8,10 +8,48 @@ import zipfile
 
 import cf_mods
 import curseforge
-from pack import TOOL, custom_files, digest, read_json, require, select_mods
+from pack import TOOL, custom_files, digest, metadata, read_json, require, select_mods
 
 
-def client_files(settings, profile, release=None):
+def replace_mods(mods, settings, mc, forge, offline, refresh):
+    """Use the verified release JAR for the build plan, leaving the instance and its ID cache intact."""
+    for index, (source, item) in enumerate(mods):
+        rule = settings.get("mod_replacements", {}).get(source.name)
+        if not rule:
+            continue
+        require(digest(source) == rule["source_sha256"], f"替换源文件已变化，请重新审核 {source.name}")
+        filename = rule["file"]
+        require(Path(filename).name == filename and filename.endswith(".jar") and ":" not in filename,
+                f"替换文件名无效 {filename}")
+        require(rule["fileID"] not in settings.get("rejected_file_ids", []), f"替换文件已被平台拒绝 {filename}")
+        target = cf_mods.CACHE / "downloads" / filename
+        if refresh or not target.is_file():
+            require(not offline, f"缺少客户端替换缓存，请先联网预检 {filename}")
+            download = rule.copy()
+            cf_mods.validate_new([download], mc, forge, keep_downloads=True)
+            require(download["mode"] == "auto", f"无法自动验证替换文件 {filename}")
+        require(target.is_file() and digest(target) == rule["sha256"], f"客户端替换文件校验失败 {filename}")
+        ids, _, needs = metadata(target, for_client=True)
+        require(ids and set(ids) == set(item["ids"]), f"替换前后模组 ID 不一致 {source.name}")
+        missing = needs - {"minecraft", "forge"} - {i for _, m in mods for i in m["ids"]}
+        require(not missing, f"替换文件 {filename} 缺少依赖 {sorted(missing)}")
+        ref = {key: rule[key] for key in ("name", "file", "projectID", "fileID", "sha256")}
+        mods[index] = (target, dict(ref, ids=ids, origin="replacement", replaces=source.name))
+
+
+def lightspeed_205_config(data):
+    # Forge checks comments too. Match the 2.0.5+hotfix spec without changing shared option values.
+    data = re.sub(rb"(?m)^[ \t]*#Enable writing Lightspeed's -javaagent [^\r\n]*",
+                  b"\t#Explicitly install bootstrap Agent JVM arguments for the next launch. Disabled by default "
+                  b"to keep exported modpacks free of machine-specific startup paths. Restart after changing this option.",
+                  data)
+    data = data.replace(b"#Do not show the Java runtime recommendation after startup.",
+                        b"#Do not show Lightspeed's bootstrap Agent recommendation on startup.")
+    return re.sub(rb"(?m)^(?:[ \t]*#Show the completed JVM-to-menu[^\n]*\n)?"
+                  rb"[ \t]*showStartupTime[ \t]*=[^\n]*(?:\n|$)", b"", data)
+
+
+def client_files(settings, profile, release=None, *, lightspeed_205=False):
     # Share directory safety and backup exclusions, not the dedicated server's client filters.
     rules = read_json(TOOL / "files.json")
     rules["required"].extend(settings["required"])
@@ -25,6 +63,8 @@ def client_files(settings, profile, release=None):
             lines = src.read_text(encoding="utf-8-sig").splitlines()
             src = ("\n".join("lastServer:" if line.startswith("lastServer:") else line
                              for line in lines) + "\n").encode()
+        elif path == "config/lightspeed-common.toml" and lightspeed_205:
+            src = lightspeed_205_config(src.read_bytes())
         elif path == "config/resolutionscaler.json":
             # Keep frame generation opt-in even if the developer enabled it locally.
             cfg = read_json(src)
@@ -96,6 +136,7 @@ def assemble(mc, forge, release, offline, refresh, shared):
     profile["approved_jars"].update(settings.get("approved_jars", {}))
     settings["exclude_ids"].update(profile["exclude_ids"])
     mods, skipped = select_mods(settings, mc, offline, for_client=True)
+    replace_mods(mods, settings, mc, forge, offline, refresh)
     missing = set(settings["required_ids"]) - {mid for _, item in mods for mid in item["ids"]}
     require(not missing, f"客户端缺少必要模组 {sorted(missing)}")
     info = dict(minecraft=mc, forge=forge, release=release, name=settings["name"], author=settings["author"],
@@ -103,8 +144,12 @@ def assemble(mc, forge, release, offline, refresh, shared):
                 shaders=list(settings["shader_refs"].values()), curseforge={}, review=[],
                 rejected_file_ids=settings.get("rejected_file_ids", []))
     cf_mods.resolve(mods, info, profile, offline, refresh, shared=shared, client=True)
-    entries = list(client_files(settings, profile, release))
+    old_lightspeed = any(m.get("fileID") == 9219287 for _, m in mods)
+    entries = list(client_files(settings, profile, release, lightspeed_205=old_lightspeed))
     for path, mod in mods:
+        if "replaces" in mod:
+            info["review"].append(f'客户端替换 {mod["replaces"]} → {mod["file"]}，'
+                                  f'引用 CurseForge {mod["projectID"]} / {mod["fileID"]}。')
         if mod["mode"] == "bundled":
             entries.append(("overrides/mods/" + path.name, path))
             for mid in mod["ids"]:

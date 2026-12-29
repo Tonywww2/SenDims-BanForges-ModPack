@@ -1066,7 +1066,7 @@
 		{
 			dependencies: ["50617779BC2604F6"]
 			description: [
-				"·召唤：&b地震锤&r（困难模式砧合成），夜里在深境二层使用"
+				"·在困难模式砧合成&b地震锤&r，在深境二层的开阔地带使用"
 				"·掉落神圣锭、&b力量之魂&r"
 				""
 				"{\"text\":\"思索指南 · 解锁矿物与机械首领\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
@@ -1091,7 +1091,7 @@
 		{
 			dependencies: ["50617779BC2604F6"]
 			description: [
-				"·召唤：&b“灯塔”装置&r（困难模式砧合成），夜里在深境二层使用"
+				"·在困难模式砧合成&b“灯塔”装置&r，在深境二层的开阔地带使用"
 				"·激光眼和魔焰眼都要击败"
 				"·掉落神圣锭、&b视域之魂&r"
 				""

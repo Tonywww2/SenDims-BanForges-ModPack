@@ -114,7 +114,7 @@ def detect(paths, mc, forge):
         return matches
 
 
-def validate_new(items, mc, forge):
+def validate_new(items, mc, forge, *, keep_downloads=False):
     """Stock installer reports opted-out projects before downloading the rest."""
     installer = download(INSTALL_URL, CACHE / "packwiz-installer.jar", INSTALL_SHA, False)
     remaining = {m["fileID"]: m for m in items}
@@ -131,6 +131,10 @@ def validate_new(items, mc, forge):
                     target = work / "mods" / m["file"]
                     require(target.is_file() and digest(target) == m["sha256"],
                             "在线文件校验失败 " + m["file"])
+                    if keep_downloads:
+                        dest = CACHE / "downloads" / m["file"]
+                        dest.parent.mkdir(parents=True, exist_ok=True)
+                        target.replace(dest)
                     m["mode"] = "auto"
                 break
             links = re.findall(r"excluded from the CurseForge API[^\n]*\nPlease go to ("
@@ -166,9 +170,14 @@ def resolve(mods, manifest, profile, offline, refresh, *, shared=None, client=Fa
     for path, m in mods:
         name = m["file"]
         require(name == path.name and not re.search(r'[\x00-\x1f|\\/:*?"<>]', name), f"文件名不安全 {name}")
-        key = m["sha256"] = digest(path)
+        key = digest(path)
         require(key not in seen, f"发现重复 JAR 内容 {name}")
         seen.add(key)
+        if client and m.get("origin") == "replacement":
+            require(m["sha256"] == key, f"替换文件内容已改变 {name}")
+            m["mode"] = "auto"
+            continue
+        m["sha256"] = key
         if name in approvals:
             require(approvals[name] == key, f"内附文件校验失败，请重新审核 {name}")
             m["mode"] = "bundled"

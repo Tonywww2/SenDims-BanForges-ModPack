@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:raw_iron", "weight": 7 },
+        { "type": "minecraft:item", "name": "minecraft:raw_copper", "weight": 6 },
+        { "type": "minecraft:item", "name": "thermal:raw_lead", "weight": 3 },
+        { "type": "minecraft:item", "name": "thermal:raw_nickel", "weight": 3 },
+        { "type": "minecraft:item", "name": "thermal:raw_silver", "weight": 3 },
+        { "type": "minecraft:item", "name": "thermal:raw_tin", "weight": 3 },
+        { "type": "minecraft:item", "name": "nuclearcraft:boron_chunk", "weight": 3 },
+        { "type": "minecraft:item", "name": "nuclearcraft:cobalt_chunk", "weight": 3 },
+        { "type": "minecraft:item", "name": "nuclearcraft:lithium_chunk", "weight": 3 },
+        { "type": "minecraft:item", "name": "nuclearcraft:magnesium_chunk", "weight": 3 },
+        { "type": "minecraft:item", "name": "ad_astra:raw_desh", "weight": 2 },
+        { "type": "minecraft:item", "name": "ad_astra:raw_ostrum", "weight": 1 },
+        { "type": "minecraft:item", "name": "nuclearcraft:platinum_chunk", "weight": 1 },
+        { "type": "minecraft:item", "name": "nuclearcraft:thorium_chunk", "weight": 1 },
+        { "type": "minecraft:item", "name": "nuclearcraft:uranium_chunk", "weight": 1 }
+      ]
+    }
+  ]
+}

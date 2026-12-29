@@ -82,6 +82,7 @@ ItemEvents.tooltip(event => {
     event.add('tofucraft:blocktofugrilled', Text.translatable('info.kubejs.blocktofugrilled').color(Color.AQUA));
     event.add('ad_astra:moon_stone', Text.translatable('info.kubejs.moon_stone').color(Color.AQUA));
     event.add('ad_astra:moon_cobblestone', Text.translatable('info.kubejs.moon_cobblestone').color(Color.AQUA));
+    event.add('ad_astra:etrium_panel', Text.translatable('info.kubejs.etrium_panel').color(Color.AQUA));
     event.add('ad_astra_giselle_addon:oxygen_can', Text.translatable('info.kubejs.oxygen_can_hot_planets').color(Color.RED));
     event.add('thermal:steel_ingot', Text.translatable('info.kubejs.steel_ingot').color(Color.AQUA));
     event.add('kubejs:high_carbon_iron_dust', Text.translatable('info.kubejs.high_carbon_iron_dust').color(Color.AQUA));

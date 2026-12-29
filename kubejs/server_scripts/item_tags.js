@@ -1,4 +1,6 @@
 ServerEvents.tags("item", event => {
+    // 平成之梦退出小花标签以禁用噬魂炖菜，仍可用作普通花。
+    event.add('minecraft:flowers', 'botania:heisei_dream');
     global.confluenceHealingPotions.forEach(id => event.remove('c:potions', id));
 
     // 展开嵌套标签后过滤，确保通过 #forge:ores_in_ground/stone 引入的矿石也被移除。

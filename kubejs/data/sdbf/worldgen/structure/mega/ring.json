@@ -18,6 +18,7 @@
     16,
     0
   ],
+  "generation_frequency": 0.5,
   "chance": 35,
   "bosses": [
     "undergarden:forgotten_guardian"

@@ -1064,7 +1064,7 @@
 		{
 			dependencies: ["0FBB7596ACF679E6"]
 			description: [
-				"·第一次：夜里和门楼前的&b老人&r对话，选「诅咒」"
+				"·首次挑战时，和门楼前的&b老人&r对话，选「诅咒」"
 				"·之后：&b服装商巫毒娃娃&r（地牢里的骷髅类敌怪掉落）"
 				"·召唤需要很大的空间"
 				""
@@ -1630,7 +1630,7 @@
 		{
 			dependencies: ["52C6440CF8BCB90D"]
 			description: [
-				"·召唤：&b可疑眼球&r（祭坛合成），夜里在深境一层或空岛使用"
+				"·在祭坛合成&b可疑眼球&r。深境一层随时可用，主世界空岛仅限夜间"
 				"·空岛的夜里也可能自然出现"
 				""
 				"{\"text\":\"思索指南 · 识别腐化与猩红洞穴\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:demon_altar\"}}"

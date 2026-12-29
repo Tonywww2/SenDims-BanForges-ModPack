@@ -23,7 +23,7 @@ def version(raw, today=None):
     raw = raw.strip()
     require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,39}", raw)
             and ".." not in raw and not raw.endswith("."), "版本号可用字母、数字、点、下划线和短横线")
-    match = re.fullmatch(r"(pr_)?(\d{4}|\d{6})([a-zA-Z]|[._-][A-Za-z0-9_.-]+)?", raw, re.I)
+    match = re.fullmatch(r"(r_|pr_)?(\d{4}|\d{6})([a-zA-Z]|[._-][A-Za-z0-9_.-]+)?", raw, re.I)
     if match:
         prefix, digits, suffix = match.groups()
         if len(digits) == 4:
@@ -32,9 +32,9 @@ def version(raw, today=None):
             date(2000 + int(digits[:2]), int(digits[2:4]), int(digits[4:]))
         except ValueError as exc:
             raise ValueError(f"无效日期 {digits}，请用 MMDD 或 YYMMDD") from exc
-        return ("pr_" if prefix else "") + digits + (suffix or "")
-    require(raw.lower() not in ("pr", "pr_") and not re.fullmatch(r"(?:pr_)?\d+", raw, re.I),
-            "请输入完整版本号，例如 pr_1212 或 1212")
+        return (prefix or "r_").lower() + digits + (suffix or "")
+    require(raw.lower() not in ("r", "pr") and not raw.lower().startswith(("r_", "pr_"))
+            and not raw.isdigit(), "请输入有效日期，例如 r_261228、261228 或 1228")
     return raw
 
 
@@ -53,12 +53,13 @@ def menu():
 
 
 def ask_version():
-    default = "pr_" + date.today().strftime("%m%d")
-    print("\n  pr_1212 为预发布，1212 为正式版。四位日期自动补年份，也可输入完整版本号。")
+    today = date.today()
+    default = today.strftime("r_%y%m%d")
+    print("\n  回车使用当天版本 r_YYMMDD。输入 MMDD 自动补年份，输入 YYMMDD 自动补 r_。")
     while True:
         raw = input(f"发布版本 [{default}] > ").strip() or default
         try:
-            return version(raw)
+            return version(raw, today)
         except ValueError as exc:
             print(exc)
 
@@ -194,7 +195,7 @@ def run(target, tag, opts):
 def main():
     parser = argparse.ArgumentParser(description="SDBF 双端打包工具，直接运行打开菜单")
     parser.add_argument("target", nargs="?", choices=tuple(TITLES))
-    parser.add_argument("-v", "--version", metavar="VERSION", help="如 pr_1212、1212 或 pr_261212")
+    parser.add_argument("-v", "--version", metavar="VERSION", help="发布版本 r_YYMMDD，可简写为 YYMMDD 或 MMDD，例如 r_261228")
     parser.add_argument("--plan", action="store_true", help="只检查，不写入发布目录")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--offline", action="store_true", help="仅使用本地缓存")

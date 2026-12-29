@@ -36,8 +36,6 @@ ServerEvents.highPriorityData(event => {
     // 2026-12-10：汇流首领只用在地面上活动、不会飞也不会瞬移的生物（docs/development/汇流首领-2026-12-10.md）
     deepRealm2Boss("confluence:unicorn", [1.4, 2.25]);
     deepRealm2Boss("confluence:luminous_slime");
-    deepRealm2Boss("confluence:light_mummy");
     deepRealm2Boss("confluence:light_lamia");
-    deepRealm2Boss("confluence:dreamer_ghoul");
     deepRealm2Boss("confluence:armored_skeleton");
 })

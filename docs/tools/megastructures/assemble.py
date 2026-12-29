@@ -257,7 +257,8 @@ def structures(data,s,frame):
     if len(set(codes))!=len(codes):raise ValueError(('duplicate route codes',k))
     obj=dict(type='slashblade_sendims:mega',step='top_layer_modification',spawn_overrides={},
              terrain_adaptation='none',biomes=biomes,site=k,radius=s.radius,
-             dais=[s.arena[0],s.podium*16,s.arena[1]],chance=s.chance,bosses=list(s.boss),
+             dais=[s.arena[0],s.podium*16,s.arena[1]],generation_frequency=0.5,
+             chance=s.chance,bosses=list(s.boss),
              normal=codes[:mid],challenge=codes[mid:],frames=frame)
     dump(data/f'worldgen/structure/{sid(s)}.json',obj)
     return len(codes)

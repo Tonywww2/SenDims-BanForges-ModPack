@@ -84,34 +84,8 @@
           ]
         },
         {
-          "type": "minecraft:item",
-          "name": "minecraft:raw_iron",
-          "weight": 15,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 4,
-                "max": 12
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:raw_copper",
-          "weight": 12,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 5,
-                "max": 14
-              }
-            }
-          ]
+          "type": "minecraft:empty",
+          "weight": 27
         },
         {
           "type": "minecraft:item",
@@ -228,6 +202,30 @@
         }
       ],
       "name": "sdbf:relics/gem"
+    },
+    {
+      "name": "sdbf:asteroid_belt/raw_ores",
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 8
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "sdbf:shared/asteroid_raw_ores",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -24,8 +24,8 @@ class ReleaseTests(unittest.TestCase):
             for existing in (None, b"pr261212\r\n"):
                 if existing:
                     marker.write_bytes(existing)
-                self.assertEqual(list(pack.custom_files(rules, "pr_261214")),
-                                 [(pack.VERSION_FILE, b"pr_261214\r\n")])
+                self.assertEqual(list(pack.custom_files(rules, "r_261228")),
+                                 [(pack.VERSION_FILE, b"r_261228\r\n")])
                 self.assertEqual(marker.read_bytes() if marker.exists() else None, existing)
 
     def test_version_commit_and_rollback(self):
@@ -35,14 +35,14 @@ class ReleaseTests(unittest.TestCase):
             marker.parent.mkdir()
             work, final = root / "stage/result", root / "published"
             work.mkdir(parents=True)
-            release.publish(work, final, "261214")
+            release.publish(work, final, "r_261228")
             self.assertTrue(final.is_dir())
-            self.assertEqual(marker.read_bytes(), b"261214\r\n")
+            self.assertEqual(marker.read_bytes(), b"r_261228\r\n")
             work.mkdir()
             with patch.object(Path, "replace", side_effect=PermissionError), self.assertRaises(PermissionError):
-                release.publish(work, root / "failed", "pr_261215")
+                release.publish(work, root / "failed", "r_261229")
             self.assertFalse((root / "failed").exists())
-            self.assertEqual(marker.read_bytes(), b"261214\r\n")
+            self.assertEqual(marker.read_bytes(), b"r_261228\r\n")
 
     def test_preview_updates_version_but_plan_and_failed_build_do_not(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(pack, "ROOT", Path(tmp)), \
@@ -56,15 +56,16 @@ class ReleaseTests(unittest.TestCase):
             opts = SimpleNamespace(plan=True, offline=True, refresh=False, test=None)
             with patch.object(client, "assemble", return_value=bundle):
                 with self.assertRaises(ValueError):
-                    release.run("client", "pr_261214", opts)
+                    release.run("client", "r_261228", opts)
                 self.assertEqual(marker.read_bytes(), b"old")
                 opts.plan = False
                 with patch.object(release, "write_client", side_effect=ValueError), self.assertRaises(ValueError):
-                    release.run("client", "pr_261214", opts)
+                    release.run("client", "r_261228", opts)
                 self.assertEqual(marker.read_bytes(), b"old")
                 with patch.object(release, "write_client", side_effect=lambda path, _: path.touch()):
-                    self.assertEqual(release.run("client", "pr_261214", opts), 2)
-                self.assertEqual(marker.read_bytes(), b"pr_261214\r\n")
+                    self.assertEqual(release.run("client", "r_261228", opts), 2)
+                self.assertEqual(marker.read_bytes(), b"r_261228\r\n")
+                self.assertEqual(len(list(release.OUTPUT.glob("pending/*/PREVIEW-SDBF_r_261228.zip"))), 1)
 
     def test_client_shader_policy(self):
         settings = pack.read_json(pack.TOOL / "client.json")
@@ -115,35 +116,75 @@ class ReleaseTests(unittest.TestCase):
                                  b"enableShaders=true\nshaderPack=Tricked Shaders_sdbf_r2.zip\n")
                 self.assertEqual(props.read_bytes(), configured)
 
-    def test_client_exception_beats_cached_reference(self):
+    def test_lightspeed_rollback_beats_cached_reference(self):
         settings = pack.read_json(pack.TOOL / "client.json")
         filename = "lightspeed-1.20.1-2.0.16.jar"
-        checksum = settings["approved_jars"][filename]
+        rule = settings["mod_replacements"][filename]
+        checksum = rule["source_sha256"]
         profile = pack.read_json(pack.TOOL / "curseforge.json")
         self.assertNotIn(filename, profile["approved_jars"])
+        self.assertNotIn(filename, settings["approved_jars"])
         item = dict(file=filename, ids=["lightspeed"], origin="client")
         cached = dict(item, mode="auto", sha256=checksum, name="LightSpeedRe", projectID=1388941, fileID=10157352)
         paths = [(Path(filename), item)]
-        with patch.object(client, "select_mods", return_value=(paths, [])), \
+        with tempfile.TemporaryDirectory() as tmp, patch.object(cf_mods, "CACHE", Path(tmp)), \
+                patch.object(cf_mods, "LOCK", Path(tmp) / "cache.json"), \
+                patch.object(client, "select_mods", return_value=(paths, [])), \
                 patch.object(client, "client_files", return_value=[]), \
-                patch.object(client, "read_json", side_effect=[dict(settings, required_ids=[]), profile]), \
-                patch.object(cf_mods, "digest", return_value=checksum):
-            entries, info, _ = client.assemble("1.20.1", "47.4.28", "pr_261212", True, False, {checksum: cached})
-        self.assertIn("overrides/mods/" + filename, dict(entries))
-        self.assertNotIn(b"10157352", dict(entries)["manifest.json"])
-        self.assertNotIn(b"1388941", dict(entries)["modlist.html"])
+                patch.object(client, "read_json", side_effect=[dict(settings, required_ids=[], shader_refs={}), profile]), \
+                patch.object(client, "digest", side_effect=lambda p: checksum if p.name == filename else pack.digest(p)):
+            with self.assertRaisesRegex(ValueError, "缺少客户端替换缓存"):
+                client.replace_mods(paths, settings, "1.20.1", "47.4.28", True, False)
+            target = Path(tmp) / "downloads" / rule["file"]
+            target.parent.mkdir()
+            with zipfile.ZipFile(target, "w") as z:
+                z.writestr("META-INF/mods.toml", '[[mods]]\nmodId = "lightspeed"\n')
+            with self.assertRaisesRegex(ValueError, "替换文件校验失败"):
+                client.replace_mods(paths, settings, "1.20.1", "47.4.28", True, False)
+            rule["sha256"] = pack.digest(target)
+            entries, info, mods = client.assemble("1.20.1", "47.4.28", "pr_261212", True, False, {checksum: cached})
+            self.assertEqual(mods[0][0], target)
+        self.assertFalse(any(path.endswith(".jar") for path, _ in entries))
+        self.assertEqual(json.loads(dict(entries)["manifest.json"])["files"],
+                         [dict(projectID=1388941, fileID=9219287, required=True)])
+        self.assertIn(b"1388941", dict(entries)["modlist.html"])
         with self.assertRaisesRegex(ValueError, "10157352"):
             client.descriptor(dict(info, included=[cached]))
 
+    def test_lightspeed_205_config_only_for_export(self):
+        settings = pack.read_json(pack.TOOL / "client.json")
+        settings.update(shader_refs={}, embedded_assets=[])
+        key = "config/lightspeed-common.toml"
+        with tempfile.TemporaryDirectory() as tmp:
+            config = Path(tmp) / "lightspeed-common.toml"
+            common = b"[startup]\r\ninstallBootstrapAgent = true\r\n"
+            original = common + b"\t#Show the completed JVM-to-menu startup time.\r\n\tshowStartupTime = true\r\n"
+            config.write_bytes(original)
+            with patch.object(client, "custom_files", return_value=[(key, config)]):
+                for downgrade in (False, True):
+                    files = dict(client.client_files(settings, dict(exclude_paths=[]), lightspeed_205=downgrade))
+                    self.assertEqual(files["overrides/" + key], common if downgrade else config)
+            self.assertEqual(config.read_bytes(), original)
+
     def test_versions(self):
-        today = date(2026, 12, 13)
-        for raw, expected in [("pr_1212", "pr_261212"), ("1212", "261212"),
+        today = date(2026, 12, 28)
+        for raw in ("1228", "261228", "r_1228", "r_261228", " R_261228 "):
+            self.assertEqual(release.version(raw, today), "r_261228")
+        for raw, expected in [("pr_1212", "pr_261212"), ("0101", "r_260101"),
                               ("pr_261212", "pr_261212"), ("pr_0101a", "pr_260101a"),
-                              ("251230", "251230"), ("1.3.4", "1.3.4"), ("pr_240229", "pr_240229")]:
+                              ("251230", "r_251230"), ("1.3.4", "1.3.4"), ("r_240229", "r_240229")]:
             self.assertEqual(release.version(raw, today), expected)
-        for bad in ("", "pr_", "pr_123", "pr_0231", "pr_1301", "12121", "../a", "a/b", "a:b", "a " + "b"):
+        for bad in ("", "r", "r_", "r_123", "r_260229", "r_261332", "r_20261228", "r_r_261228",
+                    "pr_", "pr_123", "pr_0231", "pr_1301", "12121", "../a", "a/b", "a:b", "a " + "b"):
             with self.assertRaises(ValueError):
                 release.version(bad, today)
+
+    def test_menu_defaults_to_full_release_date(self):
+        with patch.object(release, "date", wraps=date) as calendar, \
+                patch("builtins.input", return_value="") as prompt:
+            calendar.today.return_value = date(2027, 1, 2)
+            self.assertEqual(release.ask_version(), "r_270102")
+            self.assertIn("r_270102", prompt.call_args.args[0])
 
     def test_side_selection(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(pack, "ROOT", Path(tmp)):
