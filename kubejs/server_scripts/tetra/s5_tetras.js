@@ -101,6 +101,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("metal").addTexture("heavy")
         .addItemMaterial('kubejs:titan-ii_composite_ingot')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.3 ε尘
@@ -115,6 +116,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("crude")
         .addItemMaterial('kubejs:epsilon_dust')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.3 虹移之熵
@@ -129,6 +131,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("default")
         .addItemMaterial('kubejs:rainbowshift_entropy')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.4 不融冰
@@ -143,6 +146,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("default")
         .addItemMaterial('kubejs:unmelting_ice')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.4 风暴氢晶
@@ -157,6 +161,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("default")
         .addItemMaterial('kubejs:storm_hydrogen_crystal')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.4 神门残片
@@ -171,6 +176,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(5, () => {
         .addTexture("shiny").addTexture("crude")
         .addItemMaterial('elder_bosses:gate_fragment')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.7)
         .build();
 
 }));

@@ -91,6 +91,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(1, () => {
         .addTexture("shiny").addTexture("heavy")
         .addItemMaterial('tofucraft:tofu_core')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 铜材料
@@ -299,6 +300,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(1, () => {
         .addTexture("heavy").addTexture("metal")
         .addItemMaterial('cataclysm:witherite_ingot')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.7)
         .build();
 
     tetraMaterialBuilder(event, "bamboo").setCategory("misc")

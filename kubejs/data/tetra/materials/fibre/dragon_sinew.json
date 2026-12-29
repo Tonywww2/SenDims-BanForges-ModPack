@@ -1,6 +1,7 @@
 {
     "key": "dragon_sinew",
     "category": "fibre",
+    "countFactor": 0.7,
     "primary": 1,
     "secondary": 1.5,
     "tertiary": 2,

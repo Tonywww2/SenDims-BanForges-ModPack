@@ -117,6 +117,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("heavy")
         .addItemMaterial('kubejs:mercury_refractory_structural_component')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.2)
         .build();
 
     // 9. 逻辑导向零件 (修改颜色)
@@ -130,6 +131,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("default")
         .addItemMaterial('integrateddynamics:logic_director')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     tetraMaterialBuilder(event, "manasteel").setCategory("metal")
@@ -220,6 +222,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("heavy")
         .setTagMaterial('forge:ingots/extreme')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 16. 贵豪 (无需修改)
@@ -246,6 +249,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("crude")
         .setTagMaterial('forge:ingots/forgotten_metal')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.7)
         .build();
 
     // 18. 中子 (Neutronium - 原有修复)
@@ -259,6 +263,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("heavy")
         .setTagMaterial('forge:ingots/neutronium')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 20. 悲哀线圈 (新加)
@@ -274,6 +279,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addItemMaterial('kubejs:coil_of_sorrow')
         .setRequiredTool("hammer_dig", 1)
         .addEffects("fot:fe_store", 24000)
+        .setCountFactor(0.5)
         .build();
 
     // 21. Xenorium 298 (新加)
@@ -288,6 +294,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("shiny")
         .addItemMaterial('nuclearcraft:xenorium_298')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.7)
         .build();
 
     // 22. 铍青铜复合材料 (替换原铍青铜)
@@ -302,6 +309,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("heavy")
         .addItemMaterial('kubejs:menril-silicon_sic_sic_cmc_ingot')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 23. 虚空石 (新加)
@@ -329,6 +337,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .setRequiredTool("hammer_dig", 1)
         .addEnchantment("minecraft:power", 1)
         .addEnchantment("minecraft:sharpness", 1)
+        .setCountFactor(0.7)
         .build();
 
     // 25. 幻境石水晶 (无需修改)
@@ -387,6 +396,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("shiny")
         .addItemMaterial('kubejs:chorus_logic_composite_coil')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 30. 夜冥
@@ -450,6 +460,7 @@ ServerEvents.highPriorityData(event => withTetraMaterialStage(3, () => {
         .addTexture("metal").addTexture("heavy")
         .addItemMaterial('kubejs:scoria_ingot')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
 }))

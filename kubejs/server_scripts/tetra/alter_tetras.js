@@ -13,6 +13,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("b98cff", "e0b040").addTexture("shiny").addTexture("metal")
         .addItemMaterial('kubejs:alter_gold')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 3.1.3 怒涛海皇锭：海皇锭 + 风暴精华（融合）
@@ -25,6 +26,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("4fe0ff", "1f8fd0").addTexture("metal").addTexture("heavy")
         .addItemMaterial('kubejs:alter_neptune')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 3.2.2 世界树铁木：铁木锭 + 泰拉钢（融合）。2026-11-18 由 50/48 下调到 46/44；
@@ -41,6 +43,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("6bfa8f", "5a8f3c").addTexture("heavy").addTexture("metal")
         .addItemMaterial('kubejs:alter_ironwood')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 3.3.2 涅槃凤凰锭：凤凰锭 + 龙锭（融合）
@@ -55,6 +58,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("b07cff", "c8462a").addTexture("shiny").addTexture("metal")
         .addItemMaterial('kubejs:alter_phoenix')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 3.3.4 辐变萎天獠牙：萎天兔獠牙 + 辐射零件组（突变）
@@ -69,6 +73,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("b6ff2e", "8fae3a").addTexture("vent").addTexture("metal")
         .addItemMaterial('kubejs:alter_blightbunny_fang')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 3.3.8 觉醒钻石：钻石 + 神龙核心（融合）
@@ -82,6 +87,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("ffb833", "3fd0c8").addTexture("shiny").addTexture("crude")
         .addItemMaterial('kubejs:alter_diamond')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 3.3.9 混沌紫颂：爆裂紫颂果 + 混沌核心（突变）
@@ -96,6 +102,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("ff2a4a", "8a3a6e").addTexture("crude").addTexture("default")
         .addItemMaterial('kubejs:alter_chorus')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.3 陨星合金：下界合金 + 陨铁锭 + 生物电池（突变）。2026-11-18 由 4.1.1 上调（原与陨铁锭同值，贴着土卫六最低）
@@ -109,6 +116,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("ff7a2e", "4d4f5c").addTexture("heavy").addTexture("metal")
         .addItemMaterial('kubejs:alter_netherite')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.1 夜鸦神经羽：渡鸦羽毛 + 强韧神经腺（突变）
@@ -123,6 +131,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("ff6fa3", "5b3550").addTexture("vent").addTexture("metal")
         .addItemMaterial('kubejs:alter_raven_feather')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.2 深渊铼骨：铼碎片 + 星浆晶体（融合）
@@ -136,6 +145,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("d0ecff", "3a5be0").addTexture("metal").addTexture("crude")
         .addItemMaterial('kubejs:alter_rendium')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.3 双星岩：金星石、水星石 + 虹移之熵（融合）
@@ -151,6 +161,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("ffb347", "85929e").addTexture("grainy").addTexture("crude")
         .addItemMaterial('kubejs:alter_twin_star_stone')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.1.4 千冻豆腐核心：豆腐能剑核心 + 不融冰（突变）
@@ -163,6 +174,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("d6f8ff", "a8e6ff").addTexture("shiny").addTexture("heavy")
         .addItemMaterial('kubejs:alter_tofu_core')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 4.2 百炼钢：钢 + 泰坦二型复合锭（终式）
@@ -177,6 +189,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("ffcf6b", "6f84b8").addTexture("heavy").addTexture("metal")
         .addItemMaterial('kubejs:alter_steel')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // ======== 2.x 扩充（设计草案第 8 节）。数值规则同上；韧性、耐久、魔力容量、完整度、工具等级取催化材料 ========
@@ -192,6 +205,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("25faf3", "416230").addTexture("heavy").addTexture("metal")
         .addItemMaterial('kubejs:alter_steeleaf')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.2.2 豆腐逻辑电路板：豆腐能电路板 + 门瑞欧结晶 + 神秘碱晶（融合，深境二层）。2026-11-18 去掉逻辑导向零件，由 2.1.2 上调；韧性等取 2.2.2 的遗忆
@@ -204,6 +218,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("8e44ad", "fffede").addTexture("shiny").addTexture("metal")
         .addItemMaterial('kubejs:alter_tf_circuit')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.1.2 熔核炽铁：炽铁锭 + 耐热金属（突变「熔核」，金星）
@@ -218,6 +233,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("e74c3c", "ff4500").addTexture("metal").addTexture("heavy")
         .addItemMaterial('kubejs:alter_fiery')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.2.1 炎狱玄武岩：岩石裂骸 + 炎狱尖塔块 + 骸龙之骨（融合，金星）。2026-11-18 由 2.1.0 上调，元素占比不变
@@ -230,6 +246,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("b03a2e", "7f7f7f").addTexture("grainy").addTexture("crude")
         .addItemMaterial('kubejs:alter_basalz')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.1.1 汞霜钻石豆腐：钻石豆腐 + 水星石（融合，水星）
@@ -242,6 +259,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("85929e", "e0ffff").addTexture("shiny").addTexture("heavy")
         .addItemMaterial('kubejs:alter_tofu_diamond')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.2.0 夜冥骑士金属：骑士金属 + 夜冥（融合，深境三层·午夜）
@@ -254,6 +272,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("5b2c6f", "7b8771").addTexture("heavy").addTexture("metal")
         .addItemMaterial('kubejs:alter_knightmetal')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.2.1 幽光紫水晶：紫水晶 + 幽光（融合，深境三层·午夜）
@@ -266,6 +285,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("d4a5ff", "9966cc").addTexture("shiny").addTexture("crude")
         .addItemMaterial('kubejs:alter_amethyst')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.2.2 铼霜雪鬃：雪怪首领毛皮 + 铼碎片（融合，深境三层·午夜）
@@ -278,6 +298,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("5dade2", "f0f0f0").addTexture("crude").addTexture("default")
         .addItemMaterial('kubejs:alter_yeti_fur')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.2.2 王权神能晶：神能晶片 + 贵豪（融合，深园）
@@ -291,6 +312,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("f39c12", "f9f882").addTexture("shiny").addTexture("crude")
         .addItemMaterial('kubejs:alter_ambrosium')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.2.1 霜钢娜迦鳞：娜迦鳞片 + 霜钢（融合，深园）
@@ -303,6 +325,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("85c1e9", "426737").addTexture("heavy").addTexture("metal")
         .addItemMaterial('kubejs:alter_naga_scale')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.2.2 遗忆骸骨：骨块 + 遗忆锭（突变「守望」，深园）
@@ -316,6 +339,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("d5dbdb", "e8e4d0").addTexture("bone").addTexture("crude")
         .addItemMaterial('kubejs:alter_bone')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
     // 2.3.1 末影紫晶石：紫晶石 + 末地钢（融合，末地）
@@ -329,6 +353,7 @@ ServerEvents.highPriorityData(event => {
         .setTints("1d8348", "bd94f9").addTexture("heavy").addTexture("metal")
         .addItemMaterial('kubejs:alter_zanite')
         .setRequiredTool("hammer_dig", 1)
+        .setCountFactor(0.5)
         .build();
 
 });

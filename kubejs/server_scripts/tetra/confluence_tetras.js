@@ -134,6 +134,7 @@ ServerEvents.highPriorityData(event => {
             .addTexture("shiny").addTexture("crude")
             .addItemMaterial('confluence:shadow_scale')
             .setRequiredTool("hammer_dig", 1)
+            .setCountFactor(0.7)
             .build();
 
         // 组织样本（1.1.4）
@@ -146,6 +147,7 @@ ServerEvents.highPriorityData(event => {
             .addTexture("crude").addTexture("default")
             .addItemMaterial('confluence:tissue_sample')
             .setRequiredTool("hammer_dig", 1)
+            .setCountFactor(0.7)
             .build();
     });
 
@@ -295,6 +297,7 @@ ServerEvents.highPriorityData(event => {
             .addTexture("metal").addTexture("shiny")
             .addItemMaterial('confluence:hallowed_ingot')
             .setRequiredTool("hammer_dig", 1)
+            .setCountFactor(0.7)
             .build();
 
         // 力量之魂（2.1.2）
@@ -307,6 +310,7 @@ ServerEvents.highPriorityData(event => {
             .addTexture("shiny").addTexture("default")
             .addItemMaterial('confluence:soul_of_might')
             .setRequiredTool("hammer_dig", 1)
+            .setCountFactor(0.7)
             .build();
 
         // 视域之魂（2.1.2）
@@ -319,6 +323,7 @@ ServerEvents.highPriorityData(event => {
             .addTexture("shiny").addTexture("default")
             .addItemMaterial('confluence:soul_of_sight')
             .setRequiredTool("hammer_dig", 1)
+            .setCountFactor(0.7)
             .build();
 
         // 叶绿（2.2.2）
