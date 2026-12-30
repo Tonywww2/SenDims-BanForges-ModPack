@@ -936,8 +936,8 @@
 			dependencies: ["5BDE6A80B0A1AB53"]
 			description: [
 				"{sdbf.quest.dr4_trial.arid.1}"
+				""
 				"{sdbf.quest.dr4_trial.arid.2}"
-				"{sdbf.quest.dr4_trial.arid.3}"
 			]
 			icon: {
 				Count: 1
@@ -981,7 +981,9 @@
 			dependencies: ["5BDE6A80B0A1AB53"]
 			description: [
 				"{sdbf.quest.dr4_trial.infernal.1}"
+				""
 				"{sdbf.quest.dr4_trial.infernal.2}"
+				""
 				"{sdbf.quest.dr4_trial.infernal.3}"
 			]
 			icon: {
@@ -1026,7 +1028,9 @@
 			dependencies: ["5BDE6A80B0A1AB53"]
 			description: [
 				"{sdbf.quest.dr4_trial.woodland.1}"
+				""
 				"{sdbf.quest.dr4_trial.woodland.2}"
+				""
 				"{sdbf.quest.dr4_trial.woodland.3}"
 			]
 			icon: {
@@ -1071,8 +1075,8 @@
 			dependencies: ["5BDE6A80B0A1AB53"]
 			description: [
 				"{sdbf.quest.dr4_trial.oceanic.1}"
+				""
 				"{sdbf.quest.dr4_trial.oceanic.2}"
-				"{sdbf.quest.dr4_trial.oceanic.3}"
 			]
 			icon: {
 				Count: 1
@@ -1121,10 +1125,16 @@
 			]
 			description: [
 				"{sdbf.quest.dr4_trial.convergence.1}"
+				""
 				"{sdbf.quest.dr4_trial.convergence.2}"
 				"{sdbf.quest.dr4_trial.convergence.3}"
 				"{sdbf.quest.dr4_trial.convergence.4}"
 				"{sdbf.quest.dr4_trial.convergence.5}"
+				"{sdbf.quest.dr4_trial.convergence.6}"
+				""
+				"{sdbf.quest.dr4_trial.convergence.7}"
+				""
+				"{sdbf.quest.dr4_trial.convergence.8}"
 			]
 			icon: {
 				Count: 1

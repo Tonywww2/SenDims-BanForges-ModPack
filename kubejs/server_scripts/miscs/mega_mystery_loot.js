@@ -121,3 +121,24 @@ SBSDEvents.megaGuardLoot(event => {
     } else return;
     if (event.nextInt(100) < chance) event.addLoot(Item.of(charms[event.nextInt(charms.length)]));
 });
+
+// 独立结算正式守卫的专属材料，保留原饰品和神秘奖励的随机序列。
+let MEGA_GUARD_MATERIALS = {
+    well: 'kubejs:sounding_quartz',
+    tide: 'kubejs:tidal_cell',
+    rain: 'kubejs:decay_couple',
+    wax: 'kubejs:wing_reed',
+    ring: 'kubejs:pressure_accumulator',
+    dock: 'kubejs:cryo_vane'
+};
+
+SBSDEvents.megaMaterial(event => {
+    let material = MEGA_GUARD_MATERIALS[String(event.site)];
+    if (!material) return;
+    let encounter = String(event.encounter);
+    if (encounter != 'hall' && encounter != 'elite' && encounter != 'vault') return;
+
+    // SenDims 只派发前两次中央有效击杀。片区按第二波队长的有效击杀顺序计数。
+    let guaranteed = encounter == 'hall' || (encounter == 'vault' && (event.rank == 1 || event.rank == 3));
+    if (guaranteed || event.nextInt(4) == 0) event.addLoot(Item.of(material));
+});

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>深境一层 · 地牢与洞穴</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#0a1419;color:#e3eae7;font:16px/1.75 "Microsoft YaHei","PingFang SC",sans-serif;scroll-behavior:smooth}body{margin:0}main,header,footer{max-width:1340px;margin:auto;padding:0 5%}header,nav,.row,.labels,.switch{display:flex;align-items:center;gap:16px;flex-wrap:wrap}header,.row{justify-content:space-between}header{padding-top:2.2rem;padding-bottom:1.5rem;border-bottom:1px solid #355059;font-size:14px}a{color:#b1d5d3;text-decoration:none}a:hover{color:#ffe2a9}header strong,small,.code,output{font:13px/1.5 Consolas,monospace;letter-spacing:.09em;color:#ffcf88}section{padding:42px 0;border-bottom:1px solid #2e454d}p{max-width:53em;color:#afc2c5;margin:.5em 0 1.25em}h1,h2{font-weight:600;margin:0;line-height:1.4;letter-spacing:.04em}h1{font-size:clamp(30px,4vw,56px)}h2{font-size:clamp(22px,3vw,34px)}figure{margin:0}img,canvas{display:block;width:100%;height:auto}figure a{display:block;position:relative;background:#101b20}figure a:after{content:"↗";position:absolute;right:12px;bottom:12px;background:#0a131abf;padding:.1em .7em;color:white}img{border:1px solid #28414b}figcaption,.hint,footer{color:#8ea6ac;font-size:14px;line-height:1.75}figcaption{margin:10px 0 18px}button{background:#152a33;color:#d9e7ed;border:1px solid #35505a;padding:.6em 1.2em;font:inherit;cursor:pointer}button[aria-pressed=true],button:hover{color:#10252d;background:#aadbd5;border-color:#aadbd5}button:focus-visible,a:focus-visible{outline:2px solid #ffcf88}nav{gap:22px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px}.row span{color:#9dbabf}.switch{gap:6px;font-size:14px}input{min-width:130px;flex:1;accent-color:#ffcd86}.tools{background:#12242d;padding:14px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}.tools output{min-width:74px;text-align:center}.labels{font-size:13px;color:#bfced1;gap:20px;margin:16px 0}.labels span:before{content:"";width:10px;height:10px;background:var(--c);display:inline-block;margin-right:6px}.plate{border:1px solid #34505b;background:#0c171d}canvas{max-height:77vh;object-fit:contain}footer{padding-top:32px;padding-bottom:52px}code{color:#d5dfdf;overflow-wrap:anywhere}.details{display:flex;flex-wrap:wrap;gap:6px 28px;padding:12px 0}.details div{color:#99afb4}.details b{color:#d9e9e9;font-family:Consolas,monospace;font-weight:400}.tag{display:block;margin-bottom:.55em;font-size:12px;letter-spacing:.15em;color:#efc587} @media(max-width:740px){.pair{grid-template-columns:1fr;gap:4px}section{padding:26px 0}nav{gap:13px}header{padding-top:18px}.tools{gap:10px}.switch{width:100%}.switch button{flex:1;padding:.5em}canvas{max-height:none}.labels{gap:8px 14px}}
+</style>
+</head>
+<body>
+<header><strong>SDBF &nbsp; / &nbsp; DEEP REALM &nbsp; 01</strong><nav><a href="#gate">洞层入口</a><a href="#rock">外围岩体</a><a href="#inside">地牢纵剖</a><a href="#slice">逐格查看</a></nav></header>
+<main>
+<section id="gate">
+<span class="tag">实测存档 · 地形图册</span>
+<h1>深境一层的地牢</h1>
+<p>这座门楼坐落在 Y153 的洞穴里。沿台阶进入门楼，穿过中央的竖井，就能抵达下方的地牢大厅。</p>
+<figure><a href="entrance-1.png"><img src="entrance-1.png" alt="洞穴中的地牢门楼"></a><figcaption>门楼近景。下方各图取自同一座地牢，点击图片可查看原图。</figcaption></figure>
+<div class="pair">
+<figure><a href="entrance-2.png"><img src="entrance-2.png" alt="门楼台基与周围洞穴" loading="lazy"></a><figcaption>从洞穴另一端看门楼。台基向外逐渐变成岩坡，柱边仍能看到天然岩锥。</figcaption></figure>
+<figure><a href="entrance-3.png"><img src="entrance-3.png" alt="门楼中央的竖井" loading="lazy"></a><figcaption>走近井口，向下看通往地牢的竖井。</figcaption></figure>
+</div>
+</section>
+<section id="rock">
+<span class="tag">01 &nbsp; / &nbsp; 硫酸海与岩壁</span>
+<h2>岩层沿大厅外墙收坡</h2>
+<p>大厅横跨 207 格。海面附近的岩脚向外伸展，中段向内收拢，靠近顶部时逐渐接入原有洞层。主厅上方的岩层随地势起伏，只在门楼周围托起较高的台地。</p>
+<p>在这座地牢的<a href="#slice">井口东西剖面</a>上，沿东侧岩坡从 X −1260 向东 52 格，地面从 Y151 逐渐降到 Y112。不同位置的坡度会随洞穴形状变化。</p>
+<figure><a href="exterior.png"><img src="exterior.png" alt="地牢外部岩壁及下方硫酸海" loading="lazy"></a><figcaption>为便于观察，渲染时隐藏了部分遮挡视线的方块。存档中的洞顶仍然存在。</figcaption></figure>
+</section>
+<section id="inside">
+<span class="tag">02 &nbsp; / &nbsp; 从台基到地下层</span>
+<h2>门楼、竖井与大厅</h2>
+<p>门楼留在洞穴中，主体藏在岩层里。顺着井道向下看，可以分辨出高敞的主厅和下方的多层房间。</p>
+<figure><a href="cutaway.png"><img src="cutaway.png" alt="沿井道剖开的地牢与支撑岩层" loading="lazy"></a><figcaption>剖切视图沿井道展开。下方可拖动的剖面保留了每一层方块的实际位置。</figcaption></figure>
+</section>
+<section id="slice">
+<span class="tag">03 &nbsp; / &nbsp; 逐格剖面</span>
+<h2>沿洞层查看地牢</h2>
+<p>拖动滑杆移动切面，或用方向键逐格调整。竖井会转弯，单张切面只能看到其中一段。</p>
+<div class="tools"><div class="switch"><button id="ew" aria-pressed="true">东西剖面</button><button id="ns" aria-pressed="false">南北剖面</button><button id="reset">回到井口</button></div><input type="range" id="slider" min="0" max="143" value="72" aria-label="剖面位置"><output id="pos"></output></div>
+<div class="plate"><canvas width="1440" height="976" id="canvas" aria-label="随位置改变的地牢剖面"></canvas></div>
+<div class="labels"><span style="--c:#6dafe7">地牢砖与机关</span><span style="--c:#ffce77">容器、光源及刷怪笼</span><span style="--c:#526673">洞穴岩层</span><span style="--c:#a5b4b2">方解石</span><span style="--c:#c4d864">硫酸</span><span style="--c:#3c96ac">水</span></div>
+</section>
+<footer style="padding-inline:0">
+<div class="details"><div>种子 &nbsp; <b>6967310503754839314</b></div><div>门楼基准 &nbsp; <b>−1288 / 153 / −280</b></div><div>范围 &nbsp; <b>320 × 224 × 320</b></div></div>
+<div>数据来自 Minecraft 1.20.1 隔离服务端生成的 400 个区块。SenDims 1.2.4 · 汇流 1.2.16 · <code>sdbf:deep_realm_1/dungeon</code></div>
+<div>图册按保存的方块数据离线渲染。光照、雾效和部分方块形状经过简化，剖面按方块类别着色。</div>
+<div><a href="volume.npz" download>下载本次展示的方块数据（NPZ，2.6 MiB）</a></div>
+</footer></main>
+<script>
+const $=id=>document.getElementById(id);
+const ctx=$('canvas').getContext('2d'), slider=$('slider'), maps={};
+let axis='z';
+function draw(){
+ const i=Number(slider.value), isZ=axis==='z', source=maps[axis], n=(isZ?-448:-1456)+96+i;
+ $('pos').textContent=axis.toUpperCase()+' = '+n;
+ $('ew').setAttribute('aria-pressed',isZ);$('ns').setAttribute('aria-pressed',!isZ);
+ if(!source || !source.naturalWidth)return;
+ ctx.fillStyle='#0c171d';ctx.fillRect(0,0,1440,976);ctx.imageSmoothingEnabled=false;
+ ctx.drawImage(source,(i%12)*320,Math.floor(i/12)*224,320,224,80,32,1280,896);
+ ctx.font='20px Consolas,monospace';ctx.textAlign='right';
+ for(const y of [0,12,47,98,120,153,176,208]){
+   const h=926-4*y;
+   ctx.strokeStyle=y===153?'#ffce77a0':'#d5edf229';ctx.beginPath();ctx.setLineDash([6,9]);ctx.moveTo(80,h);ctx.lineTo(1360,h);ctx.stroke();
+   ctx.fillStyle=y===153?'#ffce77':'#c3d3d8';ctx.fillText('Y'+y,70,h+6);
+ }
+ ctx.fillStyle='#bdd2d8';ctx.textAlign='left';ctx.fillText(isZ?'W   X −1456':'N   Z −448',80,959);
+ ctx.textAlign='right';ctx.fillText(isZ?'X −1137   E':'Z −129   S',1360,959);
+ ctx.textAlign='center';ctx.fillText(isZ?'X −1288':'Z −280',754,959);
+}
+for(const a of ['z','x']){const pic=new Image();maps[a]=pic;pic.onload=draw;pic.src='planes-'+a+'.png'}
+$('ew').onclick=()=>{axis='z';draw()};$('ns').onclick=()=>{axis='x';draw()};
+slider.oninput=draw;$('reset').onclick=()=>{slider.value=72;draw()};draw();
+</script>
+</body>
+</html>

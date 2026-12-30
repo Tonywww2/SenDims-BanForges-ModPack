@@ -98,7 +98,7 @@ ServerEvents.recipes(event => {
         'D#D'
     ], {
         '#': '#ad_astra:steel_plates',
-        D: 'minecraft:diamond',
+        D: Ingredient.of(['minecraft:diamond', 'kubejs:sounding_quartz']),
         R: 'minecraft:redstone'
     }).id('sdbf:capacitor');
 

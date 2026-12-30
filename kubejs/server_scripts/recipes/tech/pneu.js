@@ -30,10 +30,10 @@ ServerEvents.recipes(event => {
         'ACA',
         'ADA'
     ], {
-        A: '#pneumaticcraft:reinforced_stone',
+        A: Ingredient.of(['#pneumaticcraft:reinforced_stone', 'kubejs:radiator_fin']),
         B: 'ae2:cell_component_16k',
         C: 'pneumaticcraft:small_tank',
-        D: 'nuclearcraft:centrifuge'
+        D: Ingredient.of(['nuclearcraft:centrifuge', 'kubejs:pressure_accumulator'])
     }).id('sdbf:refinery_output')
 
     event.shaped('pneumaticcraft:thermopneumatic_processing_plant', [
@@ -42,9 +42,9 @@ ServerEvents.recipes(event => {
         'ABA'
     ], {
         A: '#pneumaticcraft:reinforced_stone',
-        B: '#forge:plates/calorite',
+        B: Ingredient.of(['#forge:plates/calorite', 'kubejs:radiator_fin']),
         C: 'nuclearcraft:chemical_reactor',
-        D: 'pneumaticcraft:small_tank'
+        D: Ingredient.of(['pneumaticcraft:small_tank', 'kubejs:pressure_accumulator'])
     }).id('sdbf:thermopneumatic_processing_plant')
 
     event.custom({

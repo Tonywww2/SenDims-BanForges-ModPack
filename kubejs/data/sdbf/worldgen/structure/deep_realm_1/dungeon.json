@@ -6,13 +6,19 @@
       "bounding_box": "full",
       "spawns": [
         {
+          "type": "confluence:cursed_skull",
+          "maxCount": 4,
+          "minCount": 3,
+          "weight": 200
+        },
+        {
           "type": "confluence:anger_bones",
           "maxCount": 9,
           "minCount": 8,
           "weight": 240
         },
         {
-          "type": "confluence:big_anger_bones",
+          "type": "confluence:short_bones",
           "maxCount": 9,
           "minCount": 8,
           "weight": 240
@@ -24,7 +30,7 @@
           "weight": 240
         },
         {
-          "type": "confluence:big_helmet_anger_bones",
+          "type": "confluence:big_anger_bones",
           "maxCount": 9,
           "minCount": 8,
           "weight": 240
@@ -36,10 +42,16 @@
           "weight": 240
         },
         {
-          "type": "confluence:short_bones",
+          "type": "confluence:big_helmet_anger_bones",
           "maxCount": 9,
           "minCount": 8,
           "weight": 240
+        },
+        {
+          "type": "confluence:dungeon_slime",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 120
         },
         {
           "type": "confluence:dark_caster",
@@ -54,16 +66,10 @@
           "weight": 15
         },
         {
-          "type": "confluence:cursed_skull",
-          "maxCount": 4,
-          "minCount": 3,
-          "weight": 200
-        },
-        {
-          "type": "confluence:dungeon_slime",
-          "maxCount": 2,
+          "type": "confluence:giant_cursed_skull",
+          "maxCount": 1,
           "minCount": 1,
-          "weight": 120
+          "weight": 8
         },
         {
           "type": "confluence:paladin",
@@ -81,19 +87,133 @@
           "type": "confluence:necromancer",
           "maxCount": 1,
           "minCount": 1,
-          "weight": 80
+          "weight": 40
         },
         {
           "type": "confluence:diabolist",
           "maxCount": 1,
           "minCount": 1,
-          "weight": 80
+          "weight": 40
         },
         {
           "type": "confluence:ragged_caster",
           "maxCount": 1,
           "minCount": 1,
-          "weight": 80
+          "weight": 40
+        },
+        {
+          "type": "confluence:rusty_armored_bones_axe",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:rusty_armored_bones_flail",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:rusty_armored_bones_sword",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:rusty_armored_bones_sword_no_armor",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:blue_armored_bones",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:blue_armored_bones_mace",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:blue_armored_bones_no_pants",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:blue_armored_bones_sword",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:hell_armored_bones",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:hell_armored_bones_spike_shield",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:hell_armored_bones_mace",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:hell_armored_bones_sword",
+          "maxCount": 2,
+          "minCount": 1,
+          "weight": 60
+        },
+        {
+          "type": "confluence:ragged_caster_open_coat",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 40
+        },
+        {
+          "type": "confluence:necromancer_armored",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 40
+        },
+        {
+          "type": "confluence:diabolist_white",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 40
+        },
+        {
+          "type": "confluence:skeleton_sniper",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 20
+        },
+        {
+          "type": "confluence:tactical_skeleton",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 20
+        },
+        {
+          "type": "confluence:skeleton_commando",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 20
+        },
+        {
+          "type": "confluence:librarian_skeleton",
+          "maxCount": 1,
+          "minCount": 1,
+          "weight": 40
         }
       ]
     }

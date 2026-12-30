@@ -48,7 +48,7 @@ ServerEvents.recipes(event => {
     ], {
         "D": "kubejs:permafrost_crystal_dust",
         "I": "minecraft:blue_ice",
-        "A": "titan_moon:cryo_alloy_ingot",
+        "A": Ingredient.of(["titan_moon:cryo_alloy_ingot", 'kubejs:keel_plate']),
         "S": "kubejs:ancient_soul"
     }).id("sdbf:frost_crystal_embryo_s5");
 
@@ -128,7 +128,7 @@ ServerEvents.recipes(event => {
     ], {
         "B": bladeRequirement("slashblade_addon:crimsoncherry", 20000, 200000, 150),
         "L": bladeRequirement("sjap_adder:kamuy_life", 10000, 100000, 125),
-        "I": "kubejs:unmelting_ice",
+        "I": Ingredient.of(["kubejs:unmelting_ice", 'kubejs:stillwater_core']),
         "R": "minecraft:redstone_block",
         "P": "slashblade:proudsoul_trapezohedron",
         "S": "slashblade:proudsoul_sphere",
@@ -145,7 +145,7 @@ ServerEvents.recipes(event => {
         "C": bladeRequirement("sjap_adder:crimsoncherryex", 15000, 150000, 100),
         "A": bladeRequirement("sjap_adder:nihilulex", 15000, 150000, 100),
         "B": bladeRequirement("slashblade_addon:nihilul", 15000, 150000, 100),
-        "I": "kubejs:unmelting_ice",
+        "I": Ingredient.of(["kubejs:unmelting_ice", 'kubejs:stillwater_core']),
         "E": "minecraft:diamond_block",
         "P": "slashblade:proudsoul_trapezohedron",
         "S": "slashblade:proudsoul_sphere"
@@ -159,11 +159,11 @@ ServerEvents.recipes(event => {
     ], {
         "F": bladeRequirement("slashblade:greatsword_of_damnation_full", 30000, 300000, 150),
         "A": bladeRequirement("slashblade_addon:kamuy_fire", 10000, 100000, 150),
-        "I": "kubejs:unmelting_ice",
+        "I": Ingredient.of(["kubejs:unmelting_ice", 'kubejs:stillwater_core']),
         "B": "last_smith:scroll_sharpness",
         "N": "minecraft:nether_star",
         "P": "slashblade:proudsoul_trapezohedron",
-        "C": "draconicevolution:awakened_core",
+        "C": Ingredient.of(["draconicevolution:awakened_core", 'kubejs:stillwater_core']),
         "G": "cataclysm:ignitium_ingot"
     }, "slashblade_sendims:greatsword_of_damnation_final").id("sdbf:greatsword_of_damnation_final_s5");
 })

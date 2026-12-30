@@ -512,7 +512,15 @@
 		}
 		{
 			dependencies: ["2E150AF7AD2E748B"]
-			description: ["一艘断裂的巨船横在冰原上，船尾架在坞台上，另一侧船舷深陷冰层。青蓝色的浮冰之间，暗红的船肋从断口探出。"]
+			description: [
+				"{sdbf.quest.mega.dock.view}"
+				""
+				"{sdbf.quest.mega.dock.supplies}"
+				""
+				"{sdbf.quest.mega.dock.core}"
+				""
+				"{sdbf.quest.mega.dock.recipe}"
+			]
 			hide_dependency_lines: true
 			icon: "ad_astra:ice_shard"
 			id: "22BBFF8BAB292520"
@@ -525,7 +533,7 @@
 				structure: "sdbf:mega/dock"
 				type: "structure"
 			}]
-			title: "冰封船坞"
+			title: "{sdbf.quest.mega.dock.title}"
 			x: -2.35d
 			y: -2.0d
 		}

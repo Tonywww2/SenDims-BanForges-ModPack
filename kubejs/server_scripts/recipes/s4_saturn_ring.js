@@ -270,7 +270,7 @@ ServerEvents.recipes(event => {
     //    crimsoncherry = (nihilex 5000/50000 + nihil 5000/50000) + 3000/30000.
     //    nihil_soul = (2000+1000+3000+1500+1000) / (15000+15000+20000+15000+10000) + 3000/30000.
     //    murakumo is an entity-drop blade (ur-ghast), so it keeps the original 3000/30000 gate.
-    //  辅材: 古魂四角 + 补天合金锭上下.
+    //  古魂占对角。两颗流体球和两块补天合金可逐格换成双环电磁铁。
     // ========================================================================
     event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
         "PJX",
@@ -278,8 +278,11 @@ ServerEvents.recipes(event => {
         "XJP"
     ], {
         "P": "kubejs:ancient_soul",
-        "X": Item.of('thermal:florb', '{Fluid:{Amount:1000,FluidName:"kubejs:dense_proudsoul_blend"}}').weakNBT(),
-        "J": "kubejs:celestial_filling_alloy_ingot",
+        "X": Ingredient.of([
+            Item.of('thermal:florb', '{Fluid:{Amount:1000,FluidName:"kubejs:dense_proudsoul_blend"}}').weakNBT(),
+            'kubejs:twin_ring_core'
+        ]),
+        "J": Ingredient.of(["kubejs:celestial_filling_alloy_ingot", 'kubejs:twin_ring_core']),
         "N": SlashBladeIngredient.of(
             SlashBladeRequestDefinition.newInstance()
                 .name("sjap_adder:nihil_soul")

@@ -1,0 +1,669 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "confluence:wooden_crate",
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "confluence:iron_crate",
+          "quality": 1,
+          "weight": 95
+        },
+        {
+          "type": "minecraft:item",
+          "name": "confluence:golden_crate",
+          "quality": 2,
+          "weight": 19
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "position": {
+                  "y": {
+                    "max": 320.0,
+                    "min": 260.0
+                  }
+                }
+              }
+            }
+          ],
+          "name": "confluence:sky_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:jungle",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:sparse_jungle",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:bamboo_jungle",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:lush_caves",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:jungle_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:desert",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:badlands",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:eroded_badlands",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:wooded_badlands",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:oasis_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:deep_ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:cold_ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:deep_cold_ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:frozen_ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:deep_frozen_ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:lukewarm_ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:deep_lukewarm_ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:warm_ocean",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:beach",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:snowy_beach",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:stony_shore",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:ocean_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:snowy_plains",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:ice_spikes",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:snowy_taiga",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:snowy_beach",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:snowy_slopes",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:frozen_peaks",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:jagged_peaks",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:grove",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:frozen_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:savanna",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:savanna_plateau",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "minecraft:windswept_savanna",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:savanna_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_corruption",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_corruption_desert",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_corruption_tundra",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:corrupt_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_crimson",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_crimson_desert",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_crimson_tundra",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:crimson_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_hallow",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_hallow_desert",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biome": "confluence:the_hallow_tundra",
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:hallowed_crate",
+          "quality": 1,
+          "weight": 72
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    },
+                    "structure": "confluence:dungeon"
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "position": {
+                      "y": {
+                        "max": 260.0,
+                        "min": -64.0
+                      }
+                    },
+                    "structure": "sdbf:deep_realm_1/dungeon"
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "confluence:dungeon_crate",
+          "quality": 1,
+          "weight": 72
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "confluence:gameplay/crate"
+}

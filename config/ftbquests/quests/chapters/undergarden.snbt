@@ -1141,9 +1141,9 @@
 		{
 			dependencies: ["0C89D465C723995A"]
 			description: [
-				"·击败毁灭者或双子魔眼后，丛林草上开始长生命果"
-				"·只长在海洋层岸边的丛林草上"
-				"·使用后基础最大生命永久增加 0.5%，最多 20 个；要先用满 15 个生命水晶"
+				"{sdbf.quest.mech.fruit}"
+				"{sdbf.quest.mech.fruit_bonus}"
+				"{sdbf.quest.mech.fruit_requirement}"
 				""
 				"{\"text\":\"实操指南 · 从生命水晶到生命果\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:life_fruit\"}}"
 			]
@@ -1199,7 +1199,15 @@
 		}
 		{
 			dependencies: ["35A8F36675442F8B"]
-			description: ["两排狭长的病房悬在岩顶下，玻璃窗间夹着几处缺口。中央垂下一座圆形玻璃井，井壁后透出大片绿叶。"]
+			description: [
+				"{sdbf.quest.mega.rain.view}"
+				""
+				"{sdbf.quest.mega.rain.supplies}"
+				""
+				"{sdbf.quest.mega.rain.guards}"
+				""
+				"{sdbf.quest.mega.rain.core}"
+			]
 			hide_dependency_lines: true
 			icon: "nuclearcraft:geiger_counter"
 			id: "0EA01E70B91F31BC"
@@ -1212,7 +1220,7 @@
 				structure: "sdbf:mega/rain"
 				type: "structure"
 			}]
-			title: "雨幕隔离院"
+			title: "{sdbf.quest.mega.rain.title}"
 			x: -2.35d
 			y: -2.0d
 		}

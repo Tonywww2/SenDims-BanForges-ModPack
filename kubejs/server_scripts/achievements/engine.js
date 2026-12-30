@@ -11,9 +11,22 @@ let achievementRealPlayer = player => player && player.isPlayer() && !player.lev
     && global.isRealDifficultyPlayer(player) && !player.isSpectator();
 let achievementDimension = player => String(player.level.dimension);
 let achievementCompound = (tag, key) => $AchievementRules.child(tag, key);
-let achievementPlayerState = (server, uuid) => achievementCompound(
-    achievementCompound(server.persistentData, achievementProgressKey), String(uuid)
-);
+let achievementPlayerState = (server, uuid) => {
+    let state = achievementCompound(achievementCompound(server.persistentData, achievementProgressKey), String(uuid));
+    // 第三版删去了证章这一步。旧版同一步内已完成的目标按 ID 保存，无需调整。
+    if (state.getInt('routeVersion') === 2) {
+        let step = state.getInt('routeStep');
+        let failure = String(state.getString('routeFailure'));
+        if (step === 0 && (failure === '提前完成「进入豆腐世界」' || failure === '在主世界获得深境证章的维度条件未满足')) {
+            state.remove('routeFailure');
+            state.putInt('routeStep', state.getBoolean('visitedTofu') ? 1 : 0);
+        } else if (step > 0) {
+            state.putInt('routeStep', step - 1);
+        }
+        state.putInt('routeVersion', 3);
+    }
+    return state;
+};
 let achievementIslands = server => achievementCompound(server.persistentData, 'sdbf_achievement_islands');
 // 管理员可以更改后续建岛模板，世界开局只取第一次加载的选择。
 let achievementInitialIsland = server => {

@@ -1159,6 +1159,36 @@
 		{
 			dependencies: ["15A185332C0674F3"]
 			description: [
+				"{sdbf.quest.empress.prep}"
+				""
+				"{sdbf.quest.empress.summon}"
+				""
+				"{sdbf.quest.empress.day}"
+				""
+				"{sdbf.quest.empress.catch}"
+				""
+				"{sdbf.quest.empress.retreat}"
+			]
+			icon: "confluence:prismatic_lacewing"
+			icon_scale: 0.7d
+			id: "21C924435931ADB7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_boss"
+			size: 1.5d
+			tasks: [{
+				entity: "confluence:empress_of_light"
+				id: "56BF04D08315C09B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "{entity.confluence.empress_of_light}"
+			x: 20.6d
+			y: 30.6d
+		}
+		{
+			dependencies: ["15A185332C0674F3"]
+			description: [
 				"·离原点 2400 格以外"
 				"·骷髅王被击败后，地牢里刷骷髅类敌怪"
 			]

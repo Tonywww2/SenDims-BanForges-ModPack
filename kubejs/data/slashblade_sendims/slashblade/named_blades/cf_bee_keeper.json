@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_bee_keeper.obj",
-        "texture": "confluence:textures/item/sword/bee_keeper.png",
+        "texture": "confluence:textures/item/weapon/melee/bee_keeper.png",
         "summon_sword_color": 16103470
     }
 }

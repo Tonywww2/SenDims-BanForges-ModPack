@@ -18,7 +18,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_phaseblade.obj",
-        "texture": "confluence:textures/item/phaseblade/green_phaseblade_item.png",
+        "texture": "confluence:textures/item/weapon/melee/green_phaseblade_item.png",
         "summon_sword_color": 3800938
     }
 }

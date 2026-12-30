@@ -3,24 +3,59 @@
   "pools": [
     {
       "bonus_rolls": 0.0,
-      "conditions": [
-        {
-          "condition": "confluence:difficulty_chance",
-          "expert_chance": 0.19000006,
-          "normal_chance": 0.1
-        }
-      ],
       "entries": [
         {
           "type": "minecraft:item",
-          "functions": [
+          "conditions": [
             {
-              "bonus": 1,
-              "function": "confluence:looting_bonus_count"
+              "condition": "confluence:looting_scaled_chance",
+              "unenchanted_chance": 0.14285715
             }
           ],
-          "name": "terra_curio:paladins_shield",
+          "name": "confluence:bbq_ribs"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
           "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:all_of",
+                  "terms": [
+                    {
+                      "condition": "confluence:difficulty_chance",
+                      "expert_chance": 0.0,
+                      "normal_chance": 1.0
+                    },
+                    {
+                      "condition": "confluence:looting_scaled_chance",
+                      "unenchanted_chance": 0.1
+                    }
+                  ]
+                },
+                {
+                  "condition": "minecraft:all_of",
+                  "terms": [
+                    {
+                      "condition": "confluence:difficulty_chance",
+                      "expert_chance": 1.0,
+                      "normal_chance": 0.0
+                    },
+                    {
+                      "condition": "confluence:looting_scaled_chance",
+                      "unenchanted_chance": 0.19
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "condition": "minecraft:damage_source_properties",
               "predicate": {
@@ -30,7 +65,8 @@
                 "is_direct": true
               }
             }
-          ]
+          ],
+          "name": "terra_curio:paladins_shield"
         }
       ],
       "rolls": 1.0

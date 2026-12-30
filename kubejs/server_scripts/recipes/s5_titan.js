@@ -34,7 +34,7 @@ ServerEvents.recipes(event => {
         'CRC',
         'AMA'
     ], {
-        A: 'titan_moon:cryo_alloy_ingot',
+        A: Ingredient.of(['titan_moon:cryo_alloy_ingot', 'kubejs:keel_plate']),
         M: 'titan_moon:azotosome_sheet',
         C: 'titan_moon:polyphosphazene_coenzyme',
         R: 'titan_moon:cryo_alloy_ring_mount'

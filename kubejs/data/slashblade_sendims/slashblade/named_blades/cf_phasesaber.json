@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_phasesaber.obj",
-        "texture": "confluence:textures/item/phasesaber/green_phasesaber_item.png",
+        "texture": "confluence:textures/item/weapon/melee/green_phasesaber_item.png",
         "summon_sword_color": 7077786
     }
 }

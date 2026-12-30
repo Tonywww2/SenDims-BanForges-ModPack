@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:string"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    }
+  },
+  "pattern": [
+    "#C#",
+    "###",
+    "#C#"
+  ],
+  "result": {
+    "count": 2,
+    "item": "confluence:silk_chain"
+  },
+  "show_notification": true
+}

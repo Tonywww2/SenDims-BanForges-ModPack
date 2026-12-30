@@ -110,8 +110,8 @@
     {
       "type": "confluence:goldfish",
       "maxCount": 3,
-      "minCount": 1,
-      "weight": 10
+      "minCount": 2,
+      "weight": 15
     },
     {
       "type": "confluence:bunny",
@@ -124,6 +124,36 @@
       "maxCount": 1,
       "minCount": 1,
       "weight": 2
+    },
+    {
+      "type": "confluence:pigron_corruption",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 10
+    },
+    {
+      "type": "confluence:pigron_crimson",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 10
+    },
+    {
+      "type": "confluence:pigron_hallow",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 10
+    },
+    {
+      "type": "confluence:wandering_eye",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 18
+    },
+    {
+      "type": "confluence:anomura_fungus",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 8
     }
   ]
 }

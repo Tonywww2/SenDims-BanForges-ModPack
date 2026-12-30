@@ -124,7 +124,7 @@ ServerEvents.recipes(event => {
                 .refineCount(100)
                 .build()
         ),
-        "A": 'kubejs:celestial_filling_alloy_ingot',
+        "A": Ingredient.of(['kubejs:celestial_filling_alloy_ingot', 'kubejs:twin_ring_core']),
         "C": 'last_smith:scroll_tengu_full',
         "Q": 'slashblade:proudsoul_crystal'
     }, "slashblade_sendims:mizushi")
@@ -140,7 +140,7 @@ ServerEvents.recipes(event => {
         "ABA"
     ], {
         "C": "slashblade:proudsoul_crystal",
-        "G": "kubejs:galatic_cycle_component",
+        "G": Ingredient.of(["kubejs:galatic_cycle_component", 'kubejs:twin_ring_core']),
         "W": limitlessBlade("slashblade_addon:kamuy_water"),
         "N": limitlessBlade("last_smith:amagumo_munin"),
         "F": limitlessBlade("slashblade_addon:kamuy_fire"),

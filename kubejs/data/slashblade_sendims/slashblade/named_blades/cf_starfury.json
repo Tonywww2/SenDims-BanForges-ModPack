@@ -14,7 +14,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_starfury.obj",
-        "texture": "confluence:textures/item/sword/starfury.png",
+        "texture": "confluence:textures/item/weapon/melee/starfury.png",
         "summon_sword_color": 15909198
     }
 }

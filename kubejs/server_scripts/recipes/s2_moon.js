@@ -93,8 +93,8 @@ ServerEvents.recipes(event => {
         "DAD"
     ], {
         "A": "minecraft:diamond_block",
-        "B": 'ad_astra:wheel',
-        "D": 'ad_astra:airlock',
+        "B": Ingredient.of(['ad_astra:wheel', 'kubejs:gimbal']),
+        "D": Ingredient.of(['ad_astra:airlock', 'kubejs:cabin_panel']),
         "E": SlashBladeIngredient.of(
             SlashBladeRequestDefinition.newInstance()
                 .name("slashblade_addon:tboen") // 要求：拟刃·黎明破晓 (Pseudosword)
@@ -120,7 +120,7 @@ ServerEvents.recipes(event => {
         "DEF"
     ], {
         "A": ['ad_astra:moon_sand', 'nuclearcraft:wasteland_earth'],
-        "B": 'ad_astra:rocket_nose_cone',
+        "B": Ingredient.of(['ad_astra:rocket_nose_cone', 'kubejs:gimbal']),
         "D": 'ad_astra:moon_stone',
         "E": 'terra_curio:rocket_boots',
         "F": "minecraft:obsidian",
@@ -142,7 +142,7 @@ ServerEvents.recipes(event => {
     ], {
         "I": "#forge:dusts/redstone",             // 红石粉 (Redstone Dust Tag)
         "Q": 'slashblade:proudsoul',                // 石英 (Quartz Tag)
-        "C": ['ad_astra:desh_tank', 'kubejs:chorus_logic_composite_coil'],
+        "C": ['ad_astra:desh_tank', 'kubejs:chorus_logic_composite_coil', 'kubejs:avionics'],
         "B": SlashBladeIngredient.of(
             SlashBladeRequestDefinition.newInstance()
                 .name("slashblade_addon:wanderer")    // 要求：浪人 (Wanderer)

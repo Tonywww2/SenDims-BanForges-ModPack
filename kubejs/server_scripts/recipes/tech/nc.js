@@ -78,9 +78,9 @@ ServerEvents.recipes(event => {
         'TAT'
     ], {
         B: '#forge:storage_blocks/diamond',  // 标签使用 # 前缀 / Tags use the # prefix
-        T: '#forge:ingots/tough_alloy',    // 标签使用 # 前缀 / Tags use the # prefix
+        T: Ingredient.of(['#forge:ingots/tough_alloy', 'kubejs:lead_filter']),    // 标签使用 # 前缀 / Tags use the # prefix
         C: '#forge:ingots/tin_silver',     // 标签使用 # 前缀 / Tags use the # prefix
-        A: 'nuclearcraft:actuator'
+        A: Ingredient.of(['nuclearcraft:actuator', 'kubejs:isotope_capsule'])
     }).id('sdbf:decay_hastener')
 
     event.custom({

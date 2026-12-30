@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_muramasa.obj",
-        "texture": "confluence:textures/item/sword/muramasa.png",
+        "texture": "confluence:textures/item/weapon/melee/muramasa.png",
         "summon_sword_color": 3832831
     }
 }

@@ -247,11 +247,8 @@ ItemEvents.tooltip(event => {
 
         }
 
-        let astralGem = global.sdbfAstral && item.nbt && (
-            item.id === global.sdbfAstral.fillerId || item.id === global.sdbfAstral.badgeId ||
-            item.nbt.contains(global.sdbfAstral.gemKey, 10)
-        );
-        if (event.alt && item.nbt && !astralGem) {
+        // 星界宝石有自己的提示框，不再附上原始数据
+        if (event.alt && item.nbt && !item.nbt.contains('sdbf.astral_gem') && !item.nbt.contains('sdbf.astral_badge')) {
             text.add(Text.of('NBT: ').append(Text.prettyPrintNbt(item.nbt)));
         }
     })

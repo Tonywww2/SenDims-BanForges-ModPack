@@ -2063,7 +2063,17 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
-			description: ["四座石台从岩壁探出，托着一圈悬梁。三道开口的金属环向井底逐层收窄，中央倒悬着一簇浅蓝色的水晶。"]
+			description: [
+				"{sdbf.quest.mega.well.view}"
+				""
+				"{sdbf.quest.mega.well.supplies}"
+				""
+				"{sdbf.quest.mega.well.guards}"
+				""
+				"{sdbf.quest.mega.well.core}"
+				""
+				"{sdbf.quest.mega.well.bonus}"
+			]
 			hide_dependency_lines: true
 			icon: "ae2:quartz_cluster"
 			id: "637A217A53CA7FFB"
@@ -2076,7 +2086,7 @@
 				structure: "sdbf:mega/well"
 				type: "structure"
 			}]
-			title: "回声晶井"
+			title: "{sdbf.quest.mega.well.title}"
 			x: -2.35d
 			y: -2.0d
 		}

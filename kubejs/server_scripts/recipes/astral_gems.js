@@ -1,59 +1,114 @@
-// Survival recipes; all removals belong to recipes/remove.js.
-; (() => {
-  let A = global.sdbfAstral, P = A.processing;
-  ServerEvents.recipes(event => {
-    if (!A.apiReady) return;
-    let stack = (item, count) => ({ item: item, count: count || 1 });
-    let materialInputs = rows => {
-      let inputs = [];
-      rows.forEach(row => {
-        let remaining = row[1];
-        while (remaining > 0) { let amount = Math.min(64, remaining); inputs.push({ stack: stack(P.materials[row[0]], amount), data_predicate: 'sdbf:astral_material', exact_data: false }); remaining -= amount; }
-      });
-      if (inputs.length > 12) throw new Error('Astral forging exceeds twelve input slots'); return inputs;
+// 星界宝石系统的配方：容器、空徽章、加工剂、耀魂精炼、强化剂。移除的配方 ID 写在 remove.js。
+// 组合锻造在锻造皮革垫上进行，材料最多 12 组；每种加工剂和强化剂另有更划算的压力室配方。
+ServerEvents.recipes(event => {
+    let plain = text => {
+        let stack = Item.of(text);
+        return { item: stack.id, count: stack.count };
     };
-    let forging = (id, result, ingredients, clicks, transform) => {
-      let json = { type: 'deeprealm_4th:combination_forging', result: result, ingredients: ingredients, clicks: clicks, cooldown: 5, levels: 0 };
-      if (transform) json.data_transform = transform; event.custom(json).id('sdbf:astral/' + id);
-    };
-    let machine = (id, result, rows, pressure) => {
-      let inputs = [];
-      rows.forEach(row => {
-        let remaining = row[1];
-        while (remaining > 0) { let amount = Math.min(64, remaining); inputs.push({ type: 'pneumaticcraft:stacked_item', item: P.materials[row[0]], count: amount }); remaining -= amount; }
-      });
-      event.custom({ type: 'pneumaticcraft:pressure_chamber', inputs: inputs, pressure: pressure, results: [result] }).id('sdbf:astral/' + id + '_pressure');
-    };
+    // 不比对 NBT，因此要带一个总是通过的数据条件
+    let input = text => ({ stack: plain(text), data_predicate: 'sdbf:any_data', exact_data: false });
+    let forging = (id, result, clicks, inputs) => event.custom({
+        type: 'deeprealm_4th:combination_forging', result: plain(result), ingredients: inputs.map(input),
+        clicks: clicks, cooldown: 5, levels: 0
+    }).id('sdbf:astral/' + id);
+    let pressure = (id, result, bar, inputs) => event.custom({
+        type: 'pneumaticcraft:pressure_chamber', results: [plain(result)], pressure: bar,
+        inputs: inputs.map(text => Object.assign({ type: 'pneumaticcraft:stacked_item' }, plain(text)))
+    }).id('sdbf:astral/' + id + '_pressure');
+
+    // 容器。升级时躯体里的填充物随之迁入新容器
     event.shaped('deeprealm_4th:base_container', ['AGA', 'GMG', 'AGA'], {
-      A: 'minecraft:amethyst_shard', G: P.materials.iron, M: P.materials.star
+        A: 'minecraft:amethyst_shard', G: 'titan_moon:meteoric_iron_ingot', M: 'deeprealm_4th:star_slurry'
     }).id('sdbf:astral/base_container');
-    // 升级容器：锻造皮革垫组合锻造，消耗星界躯体，躯体里的填充物随之迁入（startup_scripts/astral_gems/35_container_upgrade.js）。
-    // 共同材料：神门残片 ×2、固相星浆 ×4、耀魂结晶 ×1；6 次敲击、30 级。
-    // 卢恩是密集布局（四邻完整格 16、2×2 区域 25），用更贵的卢恩残片；框架是长轴布局，用投影框架、透星片和低温合金。
-    let upgrade = (kind, extra) => {
-      let body = { stack: stack(A.containers.base.id), name: 'body', data_predicate: 'sdbf:astral_upgradable_body', exact_data: false };
-      event.custom({
-        type: 'deeprealm_4th:combination_forging', result: stack(A.containers[kind].id),
-        ingredients: [body].concat(materialInputs([['gate', 2], ['solid', 4], ['crystal', 1]]), extra),
+    let upgrade = (kind, inputs) => event.custom({
+        type: 'deeprealm_4th:combination_forging', result: plain('kubejs:astral_' + kind),
+        ingredients: [Object.assign({ name: 'body' }, input('deeprealm_4th:base_container'))].concat(inputs.map(input)),
         clicks: 6, cooldown: 5, levels: 30, data_transform: 'sdbf:astral_container_upgrade'
-      }).id('sdbf:astral/container_' + kind);
-    };
-    upgrade('rune', [{ stack: stack('elder_bosses:rune_fragment') }, { stack: stack('minecraft:amethyst_block', 8) }]);
-    upgrade('frame', [{ stack: stack('deeprealm_4th:projection_frame', 4) }].concat(materialInputs([['lens', 4], ['alloy', 16]])));
-    forging('empty_badge', stack(A.badgeId), materialInputs([['alloy', 1], ['sheet', 1], ['solid', 1], ['lens', 1]]), 2);
-    Object.keys(P.tiers).forEach(tier => {
-      let rule = P.manufacture[tier], item = P.tiers[tier].id;
-      forging('agent_' + tier, stack(item, rule.count), materialInputs(rule.inputs), rule.clicks);
-      machine('agent_' + tier, stack(item, rule.machine.count), rule.machine.inputs, rule.machine.pressure);
-    });
-    Object.keys(P.soulRefining).forEach(kind => {
-      let rule = P.soulRefining[kind]; forging('soul_' + kind, stack(P.materials[kind]), materialInputs(rule.inputs), rule.clicks);
-    });
-    Object.keys(P.enhancements).forEach(kind => {
-      let item = P.enhancements[kind].id, rows = P.reinforcementRecipes[kind];
-      forging('enhancement_' + kind, stack(item, 2), materialInputs(rows), 2);
-      let machineRows = rows.map(row => [row[0], row[1] * (['ingot', 'sphere', 'crystal'].indexOf(row[0]) >= 0 ? 4 : 3)]);
-      machine('enhancement_' + kind, stack(item, 8), machineRows, 2.5);
-    });
-  });
-})();
+    }).id('sdbf:astral/container_' + kind);
+    upgrade('rune', [
+        '2x elder_bosses:gate_fragment', '4x deeprealm_4th:stabilized_star_slurry', 'slashblade:proudsoul_crystal',
+        'elder_bosses:rune_fragment', '8x minecraft:amethyst_block'
+    ]);
+    upgrade('frame', [
+        '2x elder_bosses:gate_fragment', '4x deeprealm_4th:stabilized_star_slurry', 'slashblade:proudsoul_crystal',
+        '4x deeprealm_4th:projection_frame', '4x deeprealm_4th:astral_lens', '16x titan_moon:cryo_alloy_ingot'
+    ]);
+
+    forging('empty_badge', 'kubejs:astral_gem_badge', 2, [
+        'titan_moon:cryo_alloy_ingot', 'titan_moon:azotosome_sheet', 'deeprealm_4th:stabilized_star_slurry',
+        'deeprealm_4th:astral_lens'
+    ]);
+
+    // 加工剂
+    forging('agent_low', '2x kubejs:astral_gem_agent_low', 2, [
+        'titan_moon:meteoric_iron_ingot', '16x titan_moon:cryo_carapace', '8x titan_moon:tholin_silk_sac',
+        'deeprealm_4th:star_slurry_blank', '2x slashblade:proudsoul'
+    ]);
+    pressure('agent_low', '3x kubejs:astral_gem_agent_low', 1.5, [
+        'titan_moon:meteoric_iron_ingot', '24x titan_moon:cryo_carapace', '16x titan_moon:tholin_silk_sac',
+        '2x deeprealm_4th:star_slurry_blank', '4x slashblade:proudsoul'
+    ]);
+    forging('agent_mid', '2x kubejs:astral_gem_agent_mid', 4, [
+        '16x titan_moon:cryo_alloy_ingot', '8x titan_moon:azotosome_sheet', 'titan_moon:polyphosphazene_coenzyme',
+        'deeprealm_4th:stabilized_star_slurry', 'deeprealm_4th:astral_lens', 'slashblade:proudsoul_sphere'
+    ]);
+    pressure('agent_mid', '3x kubejs:astral_gem_agent_mid', 2.5, [
+        '24x titan_moon:cryo_alloy_ingot', '16x titan_moon:azotosome_sheet', 'titan_moon:polyphosphazene_coenzyme',
+        '2x deeprealm_4th:stabilized_star_slurry', '2x deeprealm_4th:astral_lens', '2x slashblade:proudsoul_sphere'
+    ]);
+    forging('agent_high', 'kubejs:astral_gem_agent_high', 6, [
+        '16x titan_moon:cryo_alloy_ingot', '16x titan_moon:azotosome_sheet', '2x titan_moon:polyphosphazene_coenzyme',
+        '2x deeprealm_4th:stabilized_star_slurry', 'deeprealm_4th:astral_lens', '8x titan_moon:tough_neural_gland',
+        'elder_bosses:gate_fragment', 'slashblade:proudsoul_crystal'
+    ]);
+    pressure('agent_high', '2x kubejs:astral_gem_agent_high', 3.5, [
+        '24x titan_moon:cryo_alloy_ingot', '24x titan_moon:azotosome_sheet', '3x titan_moon:polyphosphazene_coenzyme',
+        '3x deeprealm_4th:stabilized_star_slurry', '2x deeprealm_4th:astral_lens', '16x titan_moon:tough_neural_gland',
+        '2x elder_bosses:gate_fragment', '2x slashblade:proudsoul_crystal'
+    ]);
+
+    // 耀魂精炼
+    forging('soul_ingot', 'slashblade:proudsoul_ingot', 2, [
+        '4x slashblade:proudsoul', '2x titan_moon:meteoric_iron_ingot', 'titan_moon:ammonia_salt'
+    ]);
+    forging('soul_sphere', 'slashblade:proudsoul_sphere', 3, [
+        '3x slashblade:proudsoul_ingot', 'titan_moon:polyphosphazene_coenzyme', 'titan_moon:azotosome_sheet'
+    ]);
+    forging('soul_crystal', 'slashblade:proudsoul_crystal', 4, [
+        '3x slashblade:proudsoul_sphere', 'deeprealm_4th:astral_lens', 'deeprealm_4th:stabilized_star_slurry'
+    ]);
+
+    // 强化剂
+    forging('enhancement_cleanse', '2x kubejs:astral_gem_cleanser', 2, [
+        '16x titan_moon:toxic_gland', 'deeprealm_4th:stabilized_star_slurry', 'titan_moon:polyphosphazene_coenzyme',
+        'titan_moon:ammonia_salt', 'slashblade:proudsoul_crystal'
+    ]);
+    pressure('enhancement_cleanse', '8x kubejs:astral_gem_cleanser', 2.5, [
+        '48x titan_moon:toxic_gland', '3x deeprealm_4th:stabilized_star_slurry',
+        '3x titan_moon:polyphosphazene_coenzyme', '3x titan_moon:ammonia_salt', '4x slashblade:proudsoul_crystal'
+    ]);
+    forging('enhancement_size', '2x kubejs:astral_gem_shaper', 2, [
+        '16x titan_moon:cryo_carapace', '2x titan_moon:meteoric_iron_ingot', 'deeprealm_4th:stabilized_star_slurry',
+        'titan_moon:azotosome_sheet', 'slashblade:proudsoul_ingot'
+    ]);
+    pressure('enhancement_size', '8x kubejs:astral_gem_shaper', 2.5, [
+        '48x titan_moon:cryo_carapace', '6x titan_moon:meteoric_iron_ingot', '3x deeprealm_4th:stabilized_star_slurry',
+        '3x titan_moon:azotosome_sheet', '4x slashblade:proudsoul_ingot'
+    ]);
+    forging('enhancement_purity', '2x kubejs:astral_gem_purifier', 2, [
+        '8x titan_moon:aero_membrane', 'titan_moon:polyphosphazene_coenzyme', 'deeprealm_4th:stabilized_star_slurry',
+        '2x titan_moon:ammonia_salt', 'slashblade:proudsoul_sphere'
+    ]);
+    pressure('enhancement_purity', '8x kubejs:astral_gem_purifier', 2.5, [
+        '24x titan_moon:aero_membrane', '3x titan_moon:polyphosphazene_coenzyme',
+        '3x deeprealm_4th:stabilized_star_slurry', '6x titan_moon:ammonia_salt', '4x slashblade:proudsoul_sphere'
+    ]);
+    forging('enhancement_polish', '2x kubejs:astral_gem_polisher', 2, [
+        '16x titan_moon:tholin_silk_sac', 'deeprealm_4th:astral_lens', 'deeprealm_4th:stabilized_star_slurry',
+        'titan_moon:silicon_dust', 'slashblade:proudsoul_sphere'
+    ]);
+    pressure('enhancement_polish', '8x kubejs:astral_gem_polisher', 2.5, [
+        '48x titan_moon:tholin_silk_sac', '3x deeprealm_4th:astral_lens', '3x deeprealm_4th:stabilized_star_slurry',
+        '3x titan_moon:silicon_dust', '4x slashblade:proudsoul_sphere'
+    ]);
+});

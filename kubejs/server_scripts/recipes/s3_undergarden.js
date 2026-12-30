@@ -24,8 +24,8 @@ ServerEvents.recipes(event => {
         "BAF"
     ], {
         "A": 'kubejs:coil_of_sorrow',
-        "B": 'nuclearcraft:plutonium_rtg',
-        "F": 'nuclearcraft:americium_rtg',
+        "B": Ingredient.of(['nuclearcraft:plutonium_rtg', 'kubejs:decay_couple']),
+        "F": Ingredient.of(['nuclearcraft:americium_rtg', 'kubejs:isotope_capsule']),
         "C": '#forge:ingots/neutronium',
         "G": 'last_smith:scroll_exorcism',
         "D": SlashBladeIngredient.of(
@@ -79,8 +79,8 @@ ServerEvents.recipes(event => {
         "C": 'last_smith:scroll_sakura_full',
         "D": 'last_smith:scroll_exorcism',
         "E": Item.of('enderio:filled_soul_vial', '{BlockEntityTag:{EntityStorage:{Entity:{id:"minecraft:ghast"}}}}').weakNBT(),
-        "F": 'nuclearcraft:xenorium_298',
-        "G": 'nuclearcraft:radaway'
+        "F": Ingredient.of(['nuclearcraft:xenorium_298', 'kubejs:decay_couple']),
+        "G": Ingredient.of(['nuclearcraft:radaway', 'kubejs:lead_filter'])
     }, "last_smith:hakurouken")
         .id("sdbf:hakurouken_s3")
 

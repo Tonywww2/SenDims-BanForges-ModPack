@@ -3,6 +3,13 @@ ServerEvents.tags("item", event => {
     event.add('minecraft:flowers', 'botania:heisei_dream');
     global.confluenceHealingPotions.forEach(id => event.remove('c:potions', id));
 
+    // 这些武器还能从实体代码直接掉落，由 SenDims 在汇流追加掉落后过滤。
+    let directDrops = new Set(['confluence:terraprisma', 'confluence:kaleidoscope',
+        'confluence:bloody_machete', 'confluence:bladed_glove']);
+    global.confluenceRemovedItems.forEach(id => {
+        if (directDrops.has(id)) event.add('sdbf:disabled_confluence_drops', id);
+    });
+
     // 展开嵌套标签后过滤，确保通过 #forge:ores_in_ground/stone 引入的矿石也被移除。
     let excludedBoonDrops = new Set([
         'sgjourney:naquadah_ore',

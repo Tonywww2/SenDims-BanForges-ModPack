@@ -55,7 +55,7 @@ ServerEvents.recipes(event => {
         'BCB',
         'ADA'
     ], {
-        A: 'minecraft:hopper',
+        A: Ingredient.of(['minecraft:hopper', 'kubejs:hoist_spring']),
         B: '#quark:framed_glasses',
         C: 'cataclysm:mech_eye',
         D: 'cataclysm:witherite_ingot'
@@ -76,7 +76,7 @@ ServerEvents.recipes(event => {
                 .build()
         ),
         "I": '#forge:ingots/iron',
-        "S": '#forge:ingots/steel',
+        "S": Ingredient.of(['#forge:ingots/steel', 'kubejs:hoist_spring']),
         "P": 'slashblade:proudsoul',
         "C": '#forge:storage_blocks/raw_gold',
         "L": '#forge:storage_blocks/lapis'
@@ -144,7 +144,7 @@ ServerEvents.recipes(event => {
     ], {
         "A": 'minecraft:sculk_vein',
         "B": 'minecraft:iron_sword',
-        "C": 'minecraft:sculk_catalyst'
+        "C": Ingredient.of(['minecraft:sculk_catalyst', 'kubejs:echo_resonator'])
     }, "sjap_adder:break_moon")
         .id("sdbf:break_moon_s2")
 

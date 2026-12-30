@@ -199,7 +199,7 @@ ServerEvents.recipes(event => {
     ], {
         "S": 'kubejs:mysterious_alkali_crystal',
         "L": 'block_factorys_bosses:kraken_tooth',
-        "J": "#forge:storage_blocks/redstone", // 红石块标签 / Redstone block tag
+        "J": Ingredient.of(["#forge:storage_blocks/redstone", 'kubejs:menril_carbon']), // 红石块标签 / Redstone block tag
         "B": SlashBladeIngredient.of(
             SlashBladeRequestDefinition.newInstance().name("slashblade_addon:tboen")
                 .killCount(1500)
@@ -212,7 +212,7 @@ ServerEvents.recipes(event => {
                 .refineCount(25)
                 .build()
         ),
-        "P": 'thermal:rf_potato'
+        "P": Ingredient.of(['thermal:rf_potato', 'kubejs:tidal_cell'])
     }, "energyblade:hf_blade")
         .id("sdbf:hf_blade_s3")
 

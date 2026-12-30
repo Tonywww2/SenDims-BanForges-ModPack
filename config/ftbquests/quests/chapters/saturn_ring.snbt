@@ -1033,7 +1033,15 @@
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
-			description: ["两道巨大的金属圆环垂直交错，中央留着一个贯穿上下的圆孔。成排的散热翼向外展开，一侧覆着白霜，另一侧遍布焦痕。"]
+			description: [
+				"{sdbf.quest.mega.ring.view}"
+				""
+				"{sdbf.quest.mega.ring.supplies}"
+				""
+				"{sdbf.quest.mega.ring.recipe}"
+				""
+				"{sdbf.quest.mega.ring.core}"
+			]
 			hide_dependency_lines: true
 			icon: "nuclearcraft:fission_reactor_casing"
 			id: "0BDEEA1D36A2C9D8"
@@ -1046,7 +1054,7 @@
 				structure: "sdbf:mega/ring"
 				type: "structure"
 			}]
-			title: "双环停堆站"
+			title: "{sdbf.quest.mega.ring.title}"
 			x: -2.35d
 			y: -2.0d
 		}

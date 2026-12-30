@@ -7,6 +7,17 @@ from plans import SITES
 from workshop import supplies
 
 
+# One per district kit. Cache barrels and the extra barrel in elite rooms share the reserve roll.
+SITE_MATERIALS = {
+    'well': 'kubejs:hoist_spring',
+    'tide': 'kubejs:menril_carbon',
+    'rain': 'kubejs:lead_filter',
+    'wax': 'kubejs:gilded_wax',
+    'ring': 'kubejs:radiator_fin',
+    'dock': 'kubejs:keel_plate',
+}
+
+
 def crop(key, low=1, high=None, weight=1):
     return item(key, high if high is not None else low, low, weight)
 
@@ -147,6 +158,7 @@ def export_loot(data, site, zones):
     local, aid, blade = (p['entries'] for p in supplies(site)['pools'])
     parts = [crop(*x) for x in PARTS[site]]
     forge = [crop(*x) for x in FORGE[site]]
+    material = item(SITE_MATERIALS[site])
     soul, salvage, gem = rewards(tier)
     path = data / 'loot_tables/chests/mega' / site / 'district'
 
@@ -154,7 +166,7 @@ def export_loot(data, site, zones):
         write(path / (name + '.json'), dict(type='minecraft:chest', pools=list(pools)))
 
     save('field', pool(*local), chance(aid, .25))
-    save('reserve', pool(*parts), pool(*aid, *blade))
+    save('reserve', pool(*parts), pool(*aid, *blade), chance([material], .25))
     save('skirmish', pool(*aid), pool(*blade), chance(parts, .5))
     save('crossfire', pool(*parts), pool(*blade), salvage)
     save('hold', pool(*parts, rolls=2), pool(*aid), soul, gem)
@@ -164,4 +176,4 @@ def export_loot(data, site, zones):
                         ('breakthrough', MILESTONES[site][1])]:
         save(name, soul, salvage, gem, pool(*forge), *fixed(bonus))
     for i, kit in enumerate(KITS[site], 1):
-        save('kit_' + str(i), *fixed(kit))
+        save('kit_' + str(i), *fixed(kit), pool(material))

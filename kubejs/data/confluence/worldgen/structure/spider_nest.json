@@ -29,5 +29,5 @@
       ]
     }
   },
-  "step": "top_layer_modification"
+  "step": "local_modifications"
 }

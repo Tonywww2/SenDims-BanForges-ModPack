@@ -18,7 +18,7 @@ ServerEvents.recipes(event => {
         B: '#forge:gears/steel',
         C: 'kubejs:gamma_dust',
         D: 'thermal:machine_frame',
-        E: ['thermal:energy_cell', "nuclearcraft:elite_voltaic_pile"],
+        E: ['thermal:energy_cell', "nuclearcraft:elite_voltaic_pile", 'kubejs:tidal_abacus'],
     }).id('sdbf:void_chassis')
 
     event.recipes.enderio.alloy_smelting('kubejs:soul_filter_matrix', [

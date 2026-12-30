@@ -16,7 +16,13 @@ let LIMIT_ITEM_DIMENSIONS = {
     'confluence:gelatin_crystal': ['sdbf:deep_realm_level_2'],
     'confluence:goblin_battle_standard': ['sdbf:deep_realm_level_2'],
     'confluence:earthshaker_device': ['sdbf:deep_realm_level_2'],
-    'confluence:dual_flash_lighthouse': ['sdbf:deep_realm_level_2']
+    'confluence:dual_flash_lighthouse': ['sdbf:deep_realm_level_2'],
+    'confluence:phantom_base_station': ['sdbf:deep_realm_level_2'],
+    'confluence:the_destroyer_spawn_egg': ['sdbf:deep_realm_level_2'],
+    'confluence:retinazer_spawn_egg': ['sdbf:deep_realm_level_2'],
+    'confluence:spazmatism_spawn_egg': ['sdbf:deep_realm_level_2'],
+    'confluence:skeletron_prime_spawn_egg': ['sdbf:deep_realm_level_2'],
+    'confluence:empress_of_light_spawn_egg': ['minecraft:overworld']
 };
 
 let limitUseDimension = (event) => {
@@ -82,6 +88,14 @@ ItemEvents.rightClicked(event => {
 })
 
 BlockEvents.rightClicked(event => {
+    // 旧存档放下的召唤装置也会自行蓄力。这里给手动交互提示，蓄力由 SenDims 限制。
+    let dimensions = LIMIT_ITEM_DIMENSIONS[String(event.block.id)];
+    if (dimensions && dimensions.indexOf(String(event.getLevel().getDimension())) < 0) {
+        event.player.tell(Text.translatable("info.kubejs.dimension_limit")
+            .append(Text.of(dimensions.join(", "))).color(Color.WHITE));
+        event.cancel(true);
+        return;
+    }
     if (event.item && !event.item.isEmpty()) {
         limitUseDimension(event);
     }

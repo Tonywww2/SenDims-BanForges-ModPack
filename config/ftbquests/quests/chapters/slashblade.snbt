@@ -1793,7 +1793,17 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
-			description: ["·地牢里上锁的金箱子，用金钥匙打开"]
+			description: [
+				"在&b深境一层&r的地牢里，&b地牢史莱姆&r必定掉落&6地牢金钥匙&r。"
+				""
+				"用它打开上锁的&b地牢箱，有机会开出这把刀&r。"
+				""
+				"地牢深处有一个箱子必定藏着&6「村正」&r。"
+				""
+				"钓鱼获得的&b地牢匣&r和&b围栏匣&r里都装着&6金锁盒&r。"
+				""
+				"打开金锁盒，也有机会获得&6「村正」&r。"
+			]
 			hide_dependent_lines: true
 			id: "14E000AC12443992"
 			quest_enhance_disable_scroll_paging: false

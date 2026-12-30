@@ -84,6 +84,14 @@
     {
       "id": "confluence:plantera",
       "required": false
+    },
+    {
+      "id": "confluence:empress_of_light",
+      "required": false
+    },
+    {
+      "id": "confluence:duke_fishron",
+      "required": false
     }
   ]
 }

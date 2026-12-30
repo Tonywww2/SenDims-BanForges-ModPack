@@ -1033,10 +1033,13 @@
 		{
 			dependencies: ["3DA6E818573A9A69"]
 			description: [
-				"·击败血肉墙或血肉山后，世界进入&c困难模式&r"
-				"·用&b神锤&r砸深境一层的祭坛，困难模式矿会逐步显形（全服共享）"
-				"·秘银或山铜可以做&b困难模式砧&r，召唤机械首领的装置在这里合成"
-				"·深境一层腐化、猩红洞穴的怪掉&b暗影之魂&r，神圣之地的怪掉&b光明之魂&r"
+				"{sdbf.quest.mech.hardmode}"
+				"{sdbf.quest.mech.altar}"
+				"{sdbf.quest.mech.anvil}"
+				"{sdbf.quest.mech.rule}"
+				"{sdbf.quest.mech.spawn}"
+				"{sdbf.quest.mech.bulb}"
+				"{sdbf.quest.mech.souls}"
 				""
 				"{\"text\":\"思索指南 · 解锁矿物与机械首领\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
 			]
@@ -1066,8 +1069,8 @@
 		{
 			dependencies: ["50617779BC2604F6"]
 			description: [
-				"·在困难模式砧合成&b地震锤&r，在深境二层的开阔地带使用"
-				"·掉落神圣锭、&b力量之魂&r"
+				"{sdbf.quest.mech.destroyer}"
+				"{sdbf.quest.mech.destroyer_loot}"
 				""
 				"{\"text\":\"思索指南 · 解锁矿物与机械首领\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
 				"{\"text\":\"实操指南 · 毁灭者的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_destroyer\"}}"
@@ -1091,9 +1094,8 @@
 		{
 			dependencies: ["50617779BC2604F6"]
 			description: [
-				"·在困难模式砧合成&b“灯塔”装置&r，在深境二层的开阔地带使用"
-				"·激光眼和魔焰眼都要击败"
-				"·掉落神圣锭、&b视域之魂&r"
+				"{sdbf.quest.mech.twins}"
+				"{sdbf.quest.mech.twins_loot}"
 				""
 				"{\"text\":\"思索指南 · 解锁矿物与机械首领\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:pwnhammer\"}}"
 				"{\"text\":\"实操指南 · 双子魔眼的召唤条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:summon_twins\"}}"
@@ -1121,6 +1123,29 @@
 			title: "双子魔眼"
 			x: 25.4d
 			y: 13.0d
+		}
+		{
+			dependencies: ["50617779BC2604F6"]
+			description: [
+				"{sdbf.quest.mech.prime}"
+				"{sdbf.quest.mech.prime_loot}"
+			]
+			icon: "confluence:phantom_base_station"
+			icon_scale: 0.7d
+			id: "20D78CE15BB1F849"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_boss"
+			size: 1.5d
+			tasks: [{
+				entity: "confluence:skeletron_prime"
+				id: "56DB2BF9CBCD7D0C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "{entity.confluence.skeletron_prime}"
+			x: 29.6d
+			y: 10.7d
 		}
 		{
 			dependencies: ["50617779BC2604F6"]
@@ -1369,6 +1394,21 @@
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
+			hide_dependent_lines: true
+			id: "33D95D66D8F96BB5"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_slot"
+			tasks: [{
+				id: "48B73A5477B62F26"
+				item: "confluence:soul_of_fright"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.1d
+		}
+		{
+			dependencies: ["3DA6E818573A9A69"]
 			hide_dependency_lines: true
 			id: "3BF2836484555323"
 			optional: true
@@ -1394,7 +1434,15 @@
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
-			description: ["水面上连着一排石拱，青蓝色的门瑞欧木柱从拱顶升起。层层黛瓦向上收拢，翘起的檐角掩映在树冠间。"]
+			description: [
+				"{sdbf.quest.mega.tide.view}"
+				""
+				"{sdbf.quest.mega.tide.supplies}"
+				""
+				"{sdbf.quest.mega.tide.guards}"
+				""
+				"{sdbf.quest.mega.tide.core}"
+			]
 			hide_dependency_lines: true
 			icon: "integrateddynamics:crystalized_menril_block"
 			id: "2DCB3D2F3648A43D"
@@ -1407,7 +1455,7 @@
 				structure: "sdbf:mega/tide"
 				type: "structure"
 			}]
-			title: "门瑞欧寺·潮生院"
+			title: "{sdbf.quest.mega.tide.title}"
 			x: -2.35d
 			y: -2.0d
 		}

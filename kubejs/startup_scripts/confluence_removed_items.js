@@ -1,5 +1,5 @@
-// Confluence 接入 P2：主包移除的 Confluence 物品（共 844 个）。
-// 配方删除按配方 ID 写在 server_scripts/recipes/remove.js；本表供 JEI 隐藏（client_scripts/jei.js）与战利品清理（server_scripts/miscs/confluence_removed_loot.js）。
+// 主包移除的 Confluence 物品。
+// 配方按 ID 在 server_scripts/recipes/remove.js 移除。JEI、战利品和 NPC 交易共用本表。
 global.confluenceHealingPotions = [
     "confluence:lesser_healing_potion",
     "confluence:healing_potion",
@@ -8,7 +8,47 @@ global.confluenceHealingPotions = [
 ];
 
 global.confluenceRemovedItems = [
-    // 武器、弹药与武器专用材料（334）
+    // 1.2.16 新增或开放的武器、护甲与坐骑
+    "confluence:axearang",
+    "confluence:bananarang",
+    "confluence:bejeweled_staff",
+    "confluence:bladed_glove",
+    "confluence:bloody_machete",
+    "confluence:cob_whip",
+    "confluence:constellation",
+    "confluence:cool_whip",
+    "confluence:dark_harvest",
+    "confluence:durendal",
+    "confluence:electric_eel",
+    "confluence:fetid_baghnakhs",
+    "confluence:flying_knife",
+    "confluence:fruitcake_chakram",
+    "confluence:gravity_gun",
+    "confluence:kaleidoscope",
+    "confluence:morning_star",
+    "confluence:optic_staff",
+    "confluence:possessed_hatchet",
+    "confluence:possession",
+    "confluence:sergeant_united_shield",
+    "confluence:slime_whip",
+    "confluence:soulscourge",
+    "confluence:starcrash",
+    "confluence:vasculash",
+    "confluence:vulgar_display_of_flower",
+    "confluence:chlorophyte_boots",
+    "confluence:chlorophyte_chestplate",
+    "confluence:chlorophyte_headgear",
+    "confluence:chlorophyte_helmet",
+    "confluence:chlorophyte_leggings",
+    "confluence:chlorophyte_mask",
+    "confluence:chlorophyte_visor",
+    "confluence:ancient_horn",
+    "confluence:blue_roller_skates",
+    "confluence:classic_roller_skates",
+    "confluence:glider_saddle",
+    "confluence:green_roller_skates",
+    "confluence:party_roller_skates",
+    // 武器、弹药与武器专用材料（335）
     "confluence:adamantite_glaive",
     "confluence:adamantite_repeater",
     "confluence:adamantite_sword",
@@ -32,6 +72,7 @@ global.confluenceRemovedItems = [
     "confluence:bee_keeper",
     "confluence:bei_dou_boomerang",
     "confluence:blade_bow",
+    "confluence:blade_staff",
     "confluence:blade_of_grass",
     "confluence:bladetongue",
     "confluence:blood_butcherer",
@@ -858,9 +899,10 @@ global.confluenceRemovedItems = [
     "confluence:chlorophyte_extractinator"
 ].concat(global.confluenceHealingPotions);
 
-// 商人和骷髅商人的货架在交易时生成，不经过战利品表。
 if (Platform.isLoaded('confluence')) {
+    // NPC 货架在交易时生成，不经过战利品表。
+    let removed = new Set(global.confluenceRemovedItems);
     ForgeEvents.onEvent('org.confluence.mod.api.event.npc.NPCTradeOffersEvent', event => {
-        event.getOffers().removeIf(offer => global.confluenceHealingPotions.includes(String(offer.stack().getId())));
+        event.getOffers().removeIf(offer => removed.has(String(offer.stack().getId())));
     });
 }

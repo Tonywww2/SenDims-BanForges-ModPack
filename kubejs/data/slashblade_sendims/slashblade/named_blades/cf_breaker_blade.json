@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "ninja",
         "model": "sdbf:model/confluence_blades/cf_breaker_blade.obj",
-        "texture": "confluence:textures/item/sword/breaker_blade.png",
+        "texture": "confluence:textures/item/weapon/melee/breaker_blade.png",
         "summon_sword_color": 9187119
     }
 }

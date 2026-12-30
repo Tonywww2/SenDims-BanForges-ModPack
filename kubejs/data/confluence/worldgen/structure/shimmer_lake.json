@@ -11,13 +11,13 @@
     ]
   },
   "spawn_overrides": {
-    "creature": {
+    "monster": {
       "bounding_box": "full",
       "spawns": [
         {
           "type": "confluence:fealing",
-          "maxCount": 5,
-          "minCount": 2,
+          "maxCount": 2,
+          "minCount": 1,
           "weight": 30
         }
       ]

@@ -20,7 +20,7 @@
     "render": {
         "carry_type": "default",
         "model": "sdbf:model/confluence_blades/cf_nights_edge.obj",
-        "texture": "confluence:textures/item/sword/nights_edge.png",
+        "texture": "confluence:textures/item/weapon/melee/nights_edge.png",
         "summon_sword_color": 9059583
     }
 }

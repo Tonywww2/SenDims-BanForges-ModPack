@@ -326,6 +326,19 @@ ServerEvents.highPriorityData(event => {
             .setCountFactor(1)
             .build();
 
+        // 恐惧之魂（2.1.2）
+        tetraMaterialBuilder(event, "soul_of_fright").setCategory("misc")
+            .setPrimary(12).setSecondary(14).setTertiary(7)
+            .setDurability(240).setIntegrityCost(4).setIntegrityGain(6)
+            .setMagicCapacity(160).setToolEfficiency(4.5)
+            .addAttributes("attributeslib:crit_damage", 0.04)
+            .setTints("b93929", "ff8451")
+            .addTexture("shiny").addTexture("default")
+            .addItemMaterial('confluence:soul_of_fright')
+            .setRequiredTool("hammer_dig", 1)
+            .setCountFactor(1)
+            .build();
+
         // 叶绿（2.2.2）
         tetraMaterialBuilder(event, "chlorophyte").setCategory("metal")
             .setPrimary(20).setSecondary(15).setTertiary(10)

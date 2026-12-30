@@ -169,7 +169,7 @@ ServerEvents.recipes(event => {
         }),
         "B": 'last_smith:scroll_named',
         "P": Item.of('minecraft:potion', '{Potion:"minecraft:strong_swiftness"}').weakNBT(),
-        "Q": 'ae2:singularity',
+        "Q": Ingredient.of(['ae2:singularity', 'kubejs:stillwater_core']),
         "V": 'minecraft:dragon_breath'
     }, "last_smith:uma_tachyon")
         .id("sdbf:uma_tachyon_s5")

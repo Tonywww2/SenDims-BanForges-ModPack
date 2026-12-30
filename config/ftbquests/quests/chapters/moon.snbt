@@ -871,7 +871,26 @@
 		}
 		{
 			dependencies: ["5D5BA71C5348297D"]
-			description: ["灰白的月面上，两座航站楼伸出细长的指廊，与卫星厅遥遥相对。五条跑道分列两侧，停机坪上散落着几艘覆满月尘的飞船。"]
+			description: [
+				"{sdbf.quest.mega.port.view}"
+				""
+				"{sdbf.quest.mega.port.supplies}"
+				""
+				"{sdbf.quest.mega.port.recipe}"
+				""
+				"{sdbf.quest.mega.port.t1}"
+				"{sdbf.quest.mega.port.t2}"
+				"{sdbf.quest.mega.port.tower}"
+				"{sdbf.quest.mega.port.cargo}"
+				"{sdbf.quest.mega.port.hangar}"
+				"{sdbf.quest.mega.port.test}"
+				"{sdbf.quest.mega.port.rescue}"
+				"{sdbf.quest.mega.port.oxygen}"
+				""
+				"{sdbf.quest.mega.port.core}"
+				""
+				"{sdbf.quest.mega.port.bonus}"
+			]
 			hide_dependency_lines: true
 			icon: "ad_astra:tier_1_rocket"
 			id: "1618C50BF8546FBD"
@@ -884,7 +903,7 @@
 				structure: "sdbf:relics/moon_port"
 				type: "structure"
 			}]
-			title: "望舒空港"
+			title: "{sdbf.quest.mega.port.title}"
 			x: -2.35d
 			y: -2.0d
 		}

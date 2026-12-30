@@ -1,13 +1,22 @@
-// 1.2.13 的旧刀会把 TextureName 保存在物品里。旧路径只在客户端读取时解析，避免改写玩家物品。
+// 1.2.15 的刀保存 sword 路径，其中六把还存在更早的 zenith 路径。资源重载时统一解析到当前材质。
 ClientEvents.highPriorityAssets(event => {
     let assets = Java.loadClass('com.tonywww.slashblade_sendims.client.confluence.ConfluenceClientAssets');
     let aliases = {
-        lights_bane: 'lights_bane_standalone',
-        blood_butcherer: 'blood_butcherer_standalone',
+        bee_keeper: '',
+        blade_of_grass: '',
+        blood_butcherer_standalone: 'blood_butcherer',
+        breaker_blade: '',
         excalibur: 'excalibur',
-        true_nights_edge: 'true_nights_edge',
+        green_phaseblade_item: '',
+        green_phasesaber_item: '',
+        lights_bane_standalone: 'lights_bane',
+        muramasa: '',
+        nights_edge: '',
+        starfury: '',
+        terra_blade: 'true_terra_blade',
         true_excalibur: 'true_excalibur',
-        true_terra_blade: 'terra_blade'
+        true_nights_edge: 'true_nights_edge',
+        volcano: ''
     };
-    Object.keys(aliases).forEach(legacy => assets.blade(event.generator, legacy, aliases[legacy]));
+    Object.keys(aliases).forEach(current => assets.blade(event.generator, aliases[current], current));
 });

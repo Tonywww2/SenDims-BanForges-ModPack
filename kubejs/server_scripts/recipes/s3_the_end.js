@@ -212,7 +212,7 @@ ServerEvents.recipes(event => {
         "B": 'apotheosis:infused_breath',
         "C": 'slashblade:proudsoul_sphere',
         "D": 'minecraft:dragon_breath',
-        "F": 'enderio:double_layer_capacitor',
+        "F": Ingredient.of(['enderio:double_layer_capacitor', 'kubejs:tidal_cell']),
         "E": SlashBladeIngredient.of(
             SlashBladeRequestDefinition.newInstance()
                 .name("pseudoedge_break_dawn:dragonblade")

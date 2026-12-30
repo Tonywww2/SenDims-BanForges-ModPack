@@ -60,6 +60,16 @@
           ]
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:keel_plate",
+          "weight": 1
+        }
+      ]
     }
   ]
 }

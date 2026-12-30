@@ -93,7 +93,7 @@ ServerEvents.recipes(event => {
         "P": 'slashblade:proudsoul_ingot',
         "R": "minecraft:redstone_block",
         "Q": 'midnight:corrupted_pearl',
-        "L": 'integrateddynamics:portable_logic_programmer',
+        "L": Ingredient.of(['integrateddynamics:portable_logic_programmer', 'kubejs:tidal_abacus']),
         "G": "minecraft:gold_block",
         "C": "minecraft:cherry_leaves",
         "B": SlashBladeIngredient.of(
