@@ -524,7 +524,7 @@
   "se.sjap_adder.nightingales.desc": "挥刀时，有一定概率召唤幻影剑，伤害随锻造数提升。\n评级较高时增加幻影剑数量，评级进一步提升后额外召唤雷剑；雷剑命中露天目标时引下雷霆。",
   "se.sjap_adder.life_for_health.desc": "持刀时，受到达到自身最大生命值一定比例的伤害时，随机降低部分本次伤害。",
   "se.sjap_adder.cold_guardian.desc": "击杀敌人积蓄霜魂；霜魂充足时可抵消伤害并冻结周围敌人",
-  "se.sjap_adder.agitos.desc": "受击时以刀的耐久为代价换取力量强化",
+  "se.sjap_adder.agitos.desc": "命中时使目标大撕裂并回满刀的耐久，同时获得 5 秒力量；连续命中最高提升至力量 III",
   "se.sjap_adder.agitos_ex.desc": "继承噬魂之鄂，并随八岐之魂层数进一步强化攻击",
   "se.sjap_adder.dark_cuter.desc": "挥刀时，有一定概率在锁定目标或视线前方释放一次次元斩，对周围的目标造成多段魔法伤害。\n成功触发后进入短暂的冷却。",
   "se.sjap_adder.soul_devouring.desc": "命中时吞噬死念，按锻造数与耀魂数对目标追加伤害",

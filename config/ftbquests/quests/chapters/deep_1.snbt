@@ -1239,10 +1239,8 @@
 			y: -2.2d
 		}
 		{
-			dependencies: [
-				"1DE54DDD04540738"
-				"5BB642BD0BE40541"
-			]
+			dependencies: ["5BB642BD0BE40541"]
+			hide_dependent_lines: true
 			id: "4F316EFF191CEBF5"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_site"
@@ -2043,7 +2041,6 @@
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_side"
-			size: 1.25d
 			tasks: [{
 				id: "47980E65087C2FCF"
 				item: {
@@ -2057,25 +2054,24 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "回声晶井 · 结构羽毛笔"
-			x: -2.35d
-			y: 0.0d
+			x: -2.28d
+			y: 22.2d
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
 			description: [
 				"{sdbf.quest.mega.well.view}"
 				""
-				"{sdbf.quest.mega.well.supplies}"
-				""
-				"{sdbf.quest.mega.well.guards}"
-				""
-				"{sdbf.quest.mega.well.core}"
-				""
-				"{sdbf.quest.mega.well.bonus}"
+				"{sdbf.quest.mega.well.note}"
 			]
 			hide_dependency_lines: true
-			icon: "ae2:quartz_cluster"
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "637A217A53CA7FFB"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -2087,8 +2083,8 @@
 				type: "structure"
 			}]
 			title: "{sdbf.quest.mega.well.title}"
-			x: -2.35d
-			y: -2.0d
+			x: -3.95d
+			y: 22.2d
 		}
 	]
 	subtitle: ["{sdbf.quest.chapter.difficulty} &e[II]"]

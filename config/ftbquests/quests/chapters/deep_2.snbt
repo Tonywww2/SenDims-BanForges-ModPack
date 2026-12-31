@@ -1414,7 +1414,6 @@
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_side"
-			size: 1.25d
 			tasks: [{
 				id: "575C56A2F394BD6C"
 				item: {
@@ -1428,21 +1427,12 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "门瑞欧寺·潮生院 · 结构羽毛笔"
-			x: -2.35d
-			y: 0.0d
+			x: 1.75d
+			y: 17.22d
 		}
 		{
 			dependencies: ["3DA6E818573A9A69"]
-			description: [
-				"{sdbf.quest.mega.tide.view}"
-				""
-				"{sdbf.quest.mega.tide.supplies}"
-				""
-				"{sdbf.quest.mega.tide.guards}"
-				""
-				"{sdbf.quest.mega.tide.core}"
-			]
+			description: ["{sdbf.quest.mega.tide.view}"]
 			hide_dependency_lines: true
 			icon: "integrateddynamics:crystalized_menril_block"
 			id: "2DCB3D2F3648A43D"
@@ -1456,8 +1446,8 @@
 				type: "structure"
 			}]
 			title: "{sdbf.quest.mega.tide.title}"
-			x: -2.35d
-			y: -2.0d
+			x: 4.95d
+			y: 17.22d
 		}
 	]
 	subtitle: ["{sdbf.quest.chapter.difficulty} &e[VI]"]

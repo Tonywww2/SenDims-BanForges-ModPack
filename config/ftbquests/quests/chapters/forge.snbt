@@ -86,6 +86,16 @@
 			reveal_on_hover: 0b
 			source: "q:719ed73018a54964"
 		}
+		{
+			dependency: "q:514cf1593551f00f"
+			reveal_on_hover: 0b
+			source: "q:2e7b41c95ad0836f"
+		}
+		{
+			dependency: "q:2e7b41c95ad0836f"
+			reveal_on_hover: 1b
+			source: "q:37a5d80e6c41f29b"
+		}
 	]
 	quest_links: [ ]
 	quests: [
@@ -499,6 +509,51 @@
 			title: "我的电池没电了怎么办"
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["514CF1593551F00F"]
+			description: [
+				"{sdbf.quest.grind.mini.line1}"
+				"{sdbf.quest.grind.mini.line2}"
+				""
+				"{sdbf.quest.grind.mini.line3}"
+				""
+				"{sdbf.quest.grind.mini.line4}"
+				""
+				"{sdbf.quest.grind.mini.line5}"
+			]
+			hide_dependent_lines: true
+			id: "2E7B41C95AD0836F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
+			subtitle: "{sdbf.quest.grind.mini.subtitle}"
+			tasks: [{
+				id: "5C19E6037F2BA84D"
+				item: "grindstone_honing:minigrindstone"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 13.4d
+		}
+		{
+			dependencies: ["2E7B41C95AD0836F"]
+			description: [
+				"{sdbf.quest.grind.netherite.line1}"
+				"{sdbf.quest.grind.netherite.line2}"
+				""
+				"{sdbf.quest.grind.netherite.line3}"
+			]
+			id: "37A5D80E6C41F29B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
+			subtitle: "{sdbf.quest.grind.netherite.subtitle}"
+			tasks: [{
+				id: "1D86F24B903E57CA"
+				item: "grindstone_honing:mininetheritegrindstone"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 16.0d
 		}
 	]
 	title: "锻造"

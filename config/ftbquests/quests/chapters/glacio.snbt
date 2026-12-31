@@ -491,8 +491,7 @@
 			id: "524CBB195E55241A"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "sdbf_tech"
-			size: 1.25d
+			shape: "sdbf_side"
 			tasks: [{
 				id: "7AEBB94F49FC8902"
 				item: {
@@ -506,21 +505,12 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "冰封船坞 · 结构羽毛笔"
-			x: -2.35d
-			y: 0.0d
+			x: 3.5d
+			y: 14.1d
 		}
 		{
 			dependencies: ["2E150AF7AD2E748B"]
-			description: [
-				"{sdbf.quest.mega.dock.view}"
-				""
-				"{sdbf.quest.mega.dock.supplies}"
-				""
-				"{sdbf.quest.mega.dock.core}"
-				""
-				"{sdbf.quest.mega.dock.recipe}"
-			]
+			description: ["{sdbf.quest.mega.dock.view}"]
 			hide_dependency_lines: true
 			icon: "ad_astra:ice_shard"
 			id: "22BBFF8BAB292520"
@@ -534,8 +524,8 @@
 				type: "structure"
 			}]
 			title: "{sdbf.quest.mega.dock.title}"
-			x: -2.35d
-			y: -2.0d
+			x: 5.35d
+			y: 14.1d
 		}
 	]
 	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XII]"]

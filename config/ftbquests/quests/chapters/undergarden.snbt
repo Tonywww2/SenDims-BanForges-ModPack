@@ -1179,7 +1179,6 @@
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_side"
-			size: 1.25d
 			tasks: [{
 				id: "36890218805F57CC"
 				item: {
@@ -1193,21 +1192,12 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "雨幕隔离院 · 结构羽毛笔"
-			x: -2.35d
-			y: 0.0d
+			x: 1.45d
+			y: 6.5d
 		}
 		{
 			dependencies: ["35A8F36675442F8B"]
-			description: [
-				"{sdbf.quest.mega.rain.view}"
-				""
-				"{sdbf.quest.mega.rain.supplies}"
-				""
-				"{sdbf.quest.mega.rain.guards}"
-				""
-				"{sdbf.quest.mega.rain.core}"
-			]
+			description: ["{sdbf.quest.mega.rain.view}"]
 			hide_dependency_lines: true
 			icon: "nuclearcraft:geiger_counter"
 			id: "0EA01E70B91F31BC"
@@ -1221,8 +1211,8 @@
 				type: "structure"
 			}]
 			title: "{sdbf.quest.mega.rain.title}"
-			x: -2.35d
-			y: -2.0d
+			x: 3.0d
+			y: 6.5d
 		}
 	]
 	subtitle: ["{sdbf.quest.chapter.difficulty} &e[VII]"]

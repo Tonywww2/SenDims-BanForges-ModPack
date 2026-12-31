@@ -1012,8 +1012,7 @@
 			id: "7CC47AE2374507A7"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			shape: "sdbf_tech"
-			size: 1.25d
+			shape: "sdbf_side"
 			tasks: [{
 				id: "59A796472F2F9912"
 				item: {
@@ -1027,21 +1026,12 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "双环停堆站 · 结构羽毛笔"
-			x: -2.35d
-			y: 0.0d
+			x: -2.0d
+			y: 7.15d
 		}
 		{
 			dependencies: ["6035D1A1774B2FAF"]
-			description: [
-				"{sdbf.quest.mega.ring.view}"
-				""
-				"{sdbf.quest.mega.ring.supplies}"
-				""
-				"{sdbf.quest.mega.ring.recipe}"
-				""
-				"{sdbf.quest.mega.ring.core}"
-			]
+			description: ["{sdbf.quest.mega.ring.view}"]
 			hide_dependency_lines: true
 			icon: "nuclearcraft:fission_reactor_casing"
 			id: "0BDEEA1D36A2C9D8"
@@ -1055,8 +1045,8 @@
 				type: "structure"
 			}]
 			title: "{sdbf.quest.mega.ring.title}"
-			x: -2.35d
-			y: -2.0d
+			x: -3.95d
+			y: 7.15d
 		}
 	]
 	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XI]"]

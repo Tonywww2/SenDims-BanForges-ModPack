@@ -418,7 +418,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5BB642BD0BE40541"]
+			dependencies: [
+				"5BB642BD0BE40541"
+				"4F316EFF191CEBF5"
+			]
 			dependency_requirement: "one_completed"
 			description: [
 				"千百年之前，一个拥有着发达机械技术的古代文明曾活跃在深境之中，他们留下来的一些痕迹或许能帮助到你......"

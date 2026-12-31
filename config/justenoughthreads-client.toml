@@ -144,11 +144,14 @@
 	tooltipStringCache = true
 	#Reuse an equipment check when MineColonies repeats it to calculate the mining level.
 	#Empty Tweaks rule sets are skipped; configured rules keep their original path.
-	#Matches are single-use and require the same stack, count and item data during the JEI scan.
+	#Mining level matches require the same stack, count and item data and are consumed once.
+	#Within one job, reuse negative built-in tool checks for unchanged plain items with default Forge actions.
 	cacheMineColoniesToolScan = true
 	#Apply attribute modifiers in MineColonies JEI recipe calculations using vanilla equipment remove-then-add rules.
 	#Does not change item modifiers, citizen AI or player attributes. Only applies to verified MineColonies attribute calculation code.
 	fixMineColoniesAttributeModifiers = true
+	#Share identical recipe sequences within supported JEI reverse indexes. Requires a client restart.
+	sharedRecipeIndex = true
 
 [async]
 	#Retired compatibility key. This option is always disabled.
@@ -210,4 +213,6 @@
 	#Experimental: capture tooltips on client ticks and build their native substring index on a worker.
 	#Requires asynchronous startup and a supported stock JEI search backend. Publishes only complete results.
 	tooltipSearchIndex = false
+	#Adapt search slices to queued tasks, recent callback costs and worker backpressure within the tick budget.
+	adaptiveScheduling = true
 

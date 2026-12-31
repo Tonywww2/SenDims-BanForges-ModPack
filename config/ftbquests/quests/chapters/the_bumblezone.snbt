@@ -1001,7 +1001,6 @@
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_side"
-			size: 1.25d
 			tasks: [{
 				id: "098766753BE2909B"
 				item: {
@@ -1015,21 +1014,12 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "六蜡育王宫 · 结构羽毛笔"
-			x: -2.35d
-			y: 0.0d
+			x: 17.0d
+			y: 4.35d
 		}
 		{
 			dependencies: ["220AEBF0A8A46F7C"]
-			description: [
-				"{sdbf.quest.mega.wax.view}"
-				""
-				"{sdbf.quest.mega.wax.supplies}"
-				""
-				"{sdbf.quest.mega.wax.recipe}"
-				""
-				"{sdbf.quest.mega.wax.core}"
-			]
+			description: ["{sdbf.quest.mega.wax.view}"]
 			hide_dependency_lines: true
 			icon: "the_bumblezone:glistering_honey_crystal"
 			id: "1737F61EA090C18F"
@@ -1043,8 +1033,8 @@
 				type: "structure"
 			}]
 			title: "{sdbf.quest.mega.wax.title}"
-			x: -2.35d
-			y: -2.0d
+			x: 19.5d
+			y: 4.35d
 		}
 	]
 	subtitle: ["{sdbf.quest.chapter.difficulty} &e[X]"]
