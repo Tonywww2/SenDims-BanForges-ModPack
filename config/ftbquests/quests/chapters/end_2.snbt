@@ -376,15 +376,12 @@
 	]
 	quests: [
 		{
-			dependencies: ["28CAD1DD57B60440"]
+			dependencies: ["28CAD1DD57B60440", "5CCEAB83DF5ACE81"]
 			description: [
 				"{sdbf.quest.end.line1}"
 				"{sdbf.quest.end.line2}"
 				""
 				"{sdbf.quest.end.line3}"
-				""
-				"{\"translate\":\"sdbf.quest.end.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade_sendims:blessing_petals\"}}"
-				"{\"translate\":\"sdbf.quest.end.link2\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:enter_end_realm\"}}"
 			]
 			hide_dependent_lines: true
 			id: "0A68F5EE8F25F036"
@@ -395,9 +392,10 @@
 				dimension: "minecraft:the_end"
 				icon: "minecraft:end_stone"
 				id: "17A6BE0AC45FB95F"
-				title: "末地"
+				title: "{sdbf.quest.end.gate}"
 				type: "dimension"
 			}]
+			title: "{sdbf.quest.end.gate}"
 			x: 5.8d
 			y: 0.0d
 		}
@@ -926,6 +924,7 @@
 				"73EC367B170C5EF6"
 			]
 			dependency_requirement: "one_completed"
+			description: ["{sdbf.quest.end.flower}"]
 			hide_dependent_lines: true
 			id: "28CAD1DD57B60440"
 			quest_enhance_disable_scroll_paging: false
@@ -933,18 +932,11 @@
 			size: 1.5d
 			tasks: [{
 				id: "54507E443D0F2512"
-				item: {
-					Count: 1
-					id: "slashblade_sendims:blessing_petals"
-					tag: {
-						blessing_petals: {
-							item_counts: 0
-							item_list: [ ]
-						}
-					}
-				}
+				item: "slashblade_sendims:blessing_petals"
+				match_nbt: false
 				type: "item"
 			}]
+			title: "{sdbf.quest.end.flowerTitle}"
 			x: 0.0d
 			y: 0.0d
 		}

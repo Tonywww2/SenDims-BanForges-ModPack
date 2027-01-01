@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+.check/
+sendims-static.zip
+*.local
+.env*
+*.log
+*.tsbuildinfo

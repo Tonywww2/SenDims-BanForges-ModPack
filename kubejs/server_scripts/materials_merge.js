@@ -221,8 +221,13 @@ LootJS.modifiers((event) => {
     let fishingModifier = event.addLootTypeModifier(LootType.FISHING);
     let chestModifier = event.addLootTypeModifier(LootType.CHEST);
 
+    // Exclude the Vampiric Glove from loot, including custom loot table types.
+    event.addLootTableModifier(/.*/).removeLoot('artifacts:vampiric_glove');
+    [entityModifier, blockModifier, fishingModifier, chestModifier].forEach(modifier => modifier.removeLoot('artifacts:vampiric_glove'));
+
     for (let to of global.materialReplaceRules.keySet()) {
         global.materialReplaceRules.get(to).list.forEach(from => {
+            if (from === 'artifacts:vampiric_glove') return;
             entityModifier.replaceLoot(from, to, true);
             blockModifier.replaceLoot(from, to, true);
             fishingModifier.replaceLoot(from, to, true);

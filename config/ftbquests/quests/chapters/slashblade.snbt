@@ -1381,6 +1381,18 @@
 				"3C0F4DC6CA3B4AAD"
 			]
 			description: [
+				"&c&l复制前先看 JEI！&r"
+				""
+				"若目标 SE 标为&6「可移除」&r，复制成功后它会从原刀上移除。"
+				""
+				"标为&a「不可移除」&r的则会保留，原刀上的其他 SE 不受影响。"
+				""
+				"将刀摆上刀挂台，主手拿一枚未写入 SE 的耀魂结晶。"
+				""
+				"&e&l只有一条可复制的 SE 时，左键敲击就会立即复制。&r"
+				""
+				"有多条时，左键敲击后会出现选择菜单。"
+				""
 				"{\"text\":\"思索指南 · 在刀挂台复制 SE\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder slashblade:proudsoul_crystal\"}}"
 				"{\"text\":\"实操指南 · 核对 SE 复制条件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:copy_se\"}}"
 			]

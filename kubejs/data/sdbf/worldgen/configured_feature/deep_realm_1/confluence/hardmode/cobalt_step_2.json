@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 21,
+    "targets": [
+      {
+        "state": {
+          "Name": "confluence:deepslate_cobalt_ore",
+          "Properties": {
+            "reveal_step": "2"
+          }
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "sdbf:deep_realm_1/hardmode_ore_replaceables"
+        }
+      }
+    ]
+  }
+}

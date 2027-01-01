@@ -1,0 +1,9 @@
+import {defineConfig} from 'vite'
+import vue from '@vitejs/plugin-vue'
+
+export default defineConfig({
+  base: './',
+  plugins: [vue()],
+  build: { target: 'es2022', sourcemap: false },
+  server: { fs: {strict:true, allow:['.']} },
+})

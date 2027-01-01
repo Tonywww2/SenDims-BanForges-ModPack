@@ -216,4 +216,22 @@ ServerEvents.recipes(event => {
     }, "slashblade_sendims:cf_blade_of_grass")
         .id("sdbf:cf_blade_of_grass_s2")
 
+    // 汇流系列拔刀剑：村正（地牢战利品之外的合成途径）
+    event.recipes.slashblade.slashblade_shaped_recipe("slashblade:slashblade", [
+        "TKT",
+        "MBS",
+        "TST"
+    ], {
+        "T": '#forge:ingots/tungsten',
+        "K": 'confluence:golden_dungeon_key',
+        "M": 'confluence:memory_of_bonebrand',
+        "S": 'minecraft:bone',
+        "B": SlashBladeIngredient.of(
+            SlashBladeRequestDefinition.newInstance()
+                .name("slashblade:doutanuki")
+                .build()
+        )
+    }, "slashblade_sendims:cf_muramasa")
+        .id("sdbf:cf_muramasa_s2")
+
 })

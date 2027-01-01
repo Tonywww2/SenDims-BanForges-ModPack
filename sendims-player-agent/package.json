@@ -1,0 +1,25 @@
+{
+  "name": "sendims-player-agent",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "package": "npm run build && node package-site.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "start": "node serve.mjs"
+  },
+  "dependencies": {
+    "@lucide/vue": "1.98.0",
+    "fflate": "0.8.4",
+    "vue": "3.5.49"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@vitejs/plugin-vue": "6.1.2",
+    "typescript": "~5.9.3",
+    "vite": "7.3.8",
+    "vue-tsc": "^3.2.0"
+  }
+}

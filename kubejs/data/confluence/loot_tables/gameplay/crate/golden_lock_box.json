@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:gift",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": true,
+          "guarantee": true,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "name": "confluence:muramasa"
+              },
+              "percent": 33.33333333333333
+            },
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "name": "terra_curio:cobalt_shield"
+              },
+              "percent": 33.33333333333333
+            },
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "name": "terra_curio:ram_rune"
+              },
+              "percent": 33.33333333333333
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "confluence:percentage",
+          "exclusive": false,
+          "guarantee": false,
+          "rules": [
+            {
+              "entry": {
+                "type": "minecraft:item",
+                "name": "confluence:shadow_key"
+              },
+              "percent": 33.333333333333336
+            }
+          ]
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "confluence:gameplay/crate/golden_lock_box"
+}

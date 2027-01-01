@@ -1,0 +1,223 @@
+{
+  "width": 512,
+  "height": 256,
+  "cell": 64,
+  "icons": {
+    "enemy_attack_1": {
+      "name": "玩家承伤 Ⅰ",
+      "x": 0,
+      "y": 0,
+      "group": "enemy",
+      "requiredLevel": 3,
+      "score": 1,
+      "reviewOnly": false
+    },
+    "enemy_attack_2": {
+      "name": "玩家承伤 Ⅱ",
+      "x": 64,
+      "y": 0,
+      "group": "enemy",
+      "requiredLevel": 5,
+      "score": 2,
+      "reviewOnly": false
+    },
+    "enemy_attack_3": {
+      "name": "玩家承伤 Ⅲ",
+      "x": 128,
+      "y": 0,
+      "group": "enemy",
+      "requiredLevel": 10,
+      "score": 3,
+      "reviewOnly": false
+    },
+    "enemy_attack_4": {
+      "name": "玩家承伤 Ⅳ",
+      "x": 192,
+      "y": 0,
+      "group": "enemy",
+      "requiredLevel": 15,
+      "score": 4,
+      "reviewOnly": false
+    },
+    "enemy_attack_5": {
+      "name": "玩家承伤 Ⅴ",
+      "x": 256,
+      "y": 0,
+      "group": "enemy",
+      "requiredLevel": 18,
+      "score": 5,
+      "reviewOnly": false
+    },
+    "enemy_health_1": {
+      "name": "敌人生命 Ⅰ",
+      "x": 0,
+      "y": 64,
+      "group": "enemy",
+      "requiredLevel": 3,
+      "score": 1,
+      "reviewOnly": false
+    },
+    "enemy_health_2": {
+      "name": "敌人生命 Ⅱ",
+      "x": 64,
+      "y": 64,
+      "group": "enemy",
+      "requiredLevel": 5,
+      "score": 1,
+      "reviewOnly": false
+    },
+    "enemy_health_3": {
+      "name": "敌人生命 Ⅲ",
+      "x": 128,
+      "y": 64,
+      "group": "enemy",
+      "requiredLevel": 10,
+      "score": 1,
+      "reviewOnly": false
+    },
+    "enemy_health_4": {
+      "name": "敌人生命 Ⅳ",
+      "x": 192,
+      "y": 64,
+      "group": "enemy",
+      "requiredLevel": 15,
+      "score": 1,
+      "reviewOnly": false
+    },
+    "enemy_health_5": {
+      "name": "敌人生命 Ⅴ",
+      "x": 256,
+      "y": 64,
+      "group": "enemy",
+      "requiredLevel": 18,
+      "score": 1,
+      "reviewOnly": false
+    },
+    "ground_duel": {
+      "name": "正面对决",
+      "x": 0,
+      "y": 128,
+      "group": "proposal",
+      "requiredLevel": 3,
+      "score": 2,
+      "reviewOnly": true
+    },
+    "pursuit": {
+      "name": "追命",
+      "x": 64,
+      "y": 128,
+      "group": "proposal",
+      "requiredLevel": 5,
+      "score": 3,
+      "reviewOnly": true
+    },
+    "blade_nature": {
+      "name": "刀剑本色",
+      "x": 128,
+      "y": 128,
+      "group": "proposal",
+      "requiredLevel": 6,
+      "score": 2,
+      "reviewOnly": true
+    },
+    "art_seal": {
+      "name": "绝技封印",
+      "x": 192,
+      "y": 128,
+      "group": "proposal",
+      "requiredLevel": 8,
+      "score": 2,
+      "reviewOnly": true
+    },
+    "no_regen": {
+      "name": "以攻为守",
+      "x": 256,
+      "y": 128,
+      "group": "proposal",
+      "requiredLevel": 9,
+      "score": 3,
+      "reviewOnly": true
+    },
+    "blood_tip": {
+      "name": "刀尖饮血",
+      "x": 0,
+      "y": 192,
+      "group": "proposal",
+      "requiredLevel": 10,
+      "score": 2,
+      "reviewOnly": true
+    },
+    "echo": {
+      "name": "灾厄回响",
+      "x": 64,
+      "y": 192,
+      "group": "proposal",
+      "requiredLevel": 14,
+      "score": 3,
+      "reviewOnly": true
+    },
+    "hunt": {
+      "name": "无尽追猎",
+      "x": 128,
+      "y": 192,
+      "group": "proposal",
+      "requiredLevel": 14,
+      "score": 3,
+      "reviewOnly": true
+    },
+    "mortal": {
+      "name": "凡人之躯",
+      "x": 192,
+      "y": 192,
+      "group": "proposal",
+      "requiredLevel": 18,
+      "score": 5,
+      "reviewOnly": true
+    },
+    "finale": {
+      "name": "最后的演出",
+      "x": 256,
+      "y": 192,
+      "group": "proposal",
+      "requiredLevel": 18,
+      "score": 4,
+      "reviewOnly": true
+    },
+    "ap_gain": {
+      "name": "AP 获取强化",
+      "x": 320,
+      "y": 0,
+      "group": "attribute",
+      "requiredLevel": -5,
+      "score": -1,
+      "reviewOnly": false
+    },
+    "ap_reduce": {
+      "name": "AP 消耗减免",
+      "x": 320,
+      "y": 64,
+      "group": "attribute",
+      "requiredLevel": -5,
+      "score": -1,
+      "reviewOnly": false
+    },
+    "drop_2": {
+      "name": "怪物掉落 Ⅱ",
+      "x": 320,
+      "y": 128,
+      "group": "mob_drop",
+      "requiredLevel": -4,
+      "score": -1,
+      "reviewOnly": false
+    },
+    "drop_3": {
+      "name": "怪物掉落 Ⅲ",
+      "x": 320,
+      "y": 192,
+      "group": "mob_drop",
+      "requiredLevel": -5,
+      "score": -1,
+      "reviewOnly": false
+    }
+  }
+}

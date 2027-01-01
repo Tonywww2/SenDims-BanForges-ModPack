@@ -2,6 +2,12 @@
   "feature": "confluence:deepslate_palladium_ore_step_2",
   "placement": [
     {
+      "type": "ultraterraforged:dimension_filter",
+      "blacklist": [
+        "sdbf:deep_realm_level_1"
+      ]
+    },
+    {
       "type": "minecraft:in_square"
     },
     {

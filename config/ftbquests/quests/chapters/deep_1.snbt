@@ -183,37 +183,57 @@
 			y: 16.6643d
 		}
 		{
-			dependency: "5BB642BD0BE40541"
-			height: 28.5d
-			image: "sdbf:textures/gui/quest/road/73x342_696d.png"
+			height: 9.6667d
+			image: "sdbf:textures/gui/quest/deep_1/fork_bed.png"
 			order: 1
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
-			width: 6.0833d
-			x: 2.4643d
-			y: 12.2d
+			width: 21.0833d
+			x: 8.4643d
+			y: 20.6214d
+		}
+		{
+			dependency: "5CCEAB83DF5ACE81"
+			height: 3.6667d
+			image: "sdbf:textures/gui/quest/deep_1/fork_eye.png"
+			order: 2
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 11.2500d
+			x: 12.6786d
+			y: 18.0500d
 		}
 		{
 			dependency: "4A7A22C5F8893EB8"
-			height: 0.4167d
-			image: "sdbf:textures/gui/quest/road/78x5_7837.png"
-			order: 1
+			height: 6.6667d
+			image: "sdbf:textures/gui/quest/deep_1/fork_petals.png"
+			order: 2
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
-			width: 6.5d
-			x: 7.7857d
-			y: 24.2357d
+			width: 4.4167d
+			x: 3.2500d
+			y: 21.7643d
 		}
 		{
 			dependency: "28CAD1DD57B60440"
-			height: 0.4167d
-			image: "sdbf:textures/gui/quest/road/85x5_39ab.png"
-			order: 1
+			height: 0.5833d
+			image: "sdbf:textures/gui/quest/deep_1/fork_gate.png"
+			order: 2
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
-			width: 7.0833d
-			x: 13.5357d
-			y: 24.2357d
+			width: 13.7500d
+			x: 10.7500d
+			y: 24.2286d
+		}
+		{
+			height: 2.5000d
+			image: "sdbf:textures/gui/quest/deep_1/fork_signs.png"
+			order: 3
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.0000d
+			x: 17.7857d
+			y: 17.1929d
 		}
 	]
 	order_index: 0
@@ -299,6 +319,16 @@
 			dependency: "q:5cceab83df5ace81"
 			reveal_on_hover: 0b
 			source: "q:7267904f019cefd6"
+		}
+		{
+			dependency: "q:5cceab83df5ace81"
+			reveal_on_hover: 0b
+			source: "q:4a7a22c5f8893eb8"
+		}
+		{
+			dependency: "q:5cceab83df5ace81"
+			reveal_on_hover: 0b
+			source: "l:6a5b8831349de020"
 		}
 		{
 			dependency: "q:7267904f019cefd6"
@@ -447,6 +477,7 @@
 		}
 	]
 	quest_links: [
+
 		{
 			id: "20ABFC2B67E2EA9F"
 			linked_quest: "00880D674BE17F9A"
@@ -511,7 +542,7 @@
 			linked_quest: "28CAD1DD57B60440"
 			shape: "sdbf_main"
 			size: 1.5d
-			x: 10.5d
+			x: 5.0d
 			y: 24.2d
 		}
 		{
@@ -1006,8 +1037,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5BB642BD0BE40541"]
-			description: ["深境一层中可以找到要塞，但是一股神秘的力量阻止着你进入末地......"]
+			dependencies: ["5CCEAB83DF5ACE81"]
+			description: [
+				"{sdbf.quest.end.eyes}"
+			]
 			hide_dependent_lines: true
 			id: "4A7A22C5F8893EB8"
 			quest_enhance_disable_scroll_paging: false
@@ -1018,8 +1051,9 @@
 				item: "minecraft:ender_eye"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 24.2d
+			title: "{sdbf.quest.end.eye}"
+			x: 8.0d
+			y: 19.2643d
 		}
 		{
 			dependencies: [
@@ -1064,11 +1098,13 @@
 		{
 			dependencies: ["0FBB7596ACF679E6"]
 			description: [
-				"·首次挑战时，和门楼前的&b老人&r对话，选「诅咒」"
-				"·之后：&b服装商巫毒娃娃&r（地牢里的骷髅类敌怪掉落）"
-				"·召唤需要很大的空间"
+				"{sdbf.quest.end.b1}"
+				"{sdbf.quest.end.b3}"
 				""
-				"{\"text\":\"实操指南 · 骷髅王与地牢入口\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:skeletron\"}}"
+				"{sdbf.quest.end.b2}"
+				"{sdbf.quest.end.bEnd}"
+				""
+				"{\"translate\":\"sdbf.quest.end.blink\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:skeletron\"}}"
 			]
 			hide_dependent_lines: true
 			icon: "confluence:clothier_voodoo_doll"
@@ -1089,7 +1125,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "骷髅王"
+			title: "{sdbf.quest.end.boss}"
 			x: 17.0d
 			y: 16.6d
 		}
@@ -1748,7 +1784,9 @@
 		}
 		{
 			dependencies: ["5BB642BD0BE40541"]
-			description: ["可以制作地牢的结构羽毛笔。"]
+			description: [
+				"{sdbf.quest.end.quill}"
+			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "5C6643AD302B9CFB"
@@ -1767,6 +1805,7 @@
 				}
 				type: "item"
 			}]
+			title: "{sdbf.quest.end.quillTitle}"
 			x: 5.0d
 			y: 16.6d
 		}
@@ -1777,13 +1816,14 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"·深境一层只有 3 座，离原点约 1000～2000 格"
-				"·门楼建在洞穴地面上，竖井通往大厅"
-				"·&c骷髅王被击败前&r，进入大厅会召唤地牢守卫"
+				"{sdbf.quest.end.d1}"
+				"{sdbf.quest.end.d2}"
+				"{sdbf.quest.end.d3}"
 				""
-				"{\"text\":\"实操指南 · 从门楼到地牢\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_dungeon\"}}"
+				"{\"translate\":\"sdbf.quest.end.dlink\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/sdbfguide open sdbf:deep_dungeon\"}}"
 			]
 			hide_dependent_lines: true
+			icon: "confluence:blue_bricks"
 			id: "0FBB7596ACF679E6"
 			quest_enhance_disable_scroll_paging: false
 			shape: "sdbf_main"
@@ -1793,7 +1833,7 @@
 				structure: "sdbf:deep_realm_1/dungeon"
 				type: "structure"
 			}]
-			title: "地牢"
+			title: "{sdbf.quest.end.dungeon}"
 			x: 11.0d
 			y: 16.6d
 		}
