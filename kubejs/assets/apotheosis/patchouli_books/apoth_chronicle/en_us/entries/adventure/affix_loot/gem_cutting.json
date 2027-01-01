@@ -1,0 +1,19 @@
+{
+  "name": "Gem Cutting",
+  "icon": "apotheosis:gem_cutting_table",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:gem_cutting_table",
+      "text": "Place two $(l:apotheosis:adventure/affix_loot/gems)gems$() of the same type and quality in the table. Add $(9)Gem Dust$() and two rarity materials of the target tier to make one upgraded gem."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Upgrade Costs",
+      "text": "Making a Flawless gem costs 7 Gem Dust and 2 Godforged Pearls.$(p)Upgrading a $(9)Flawless$() gem to $(9)Perfect$() costs 9 Gem Dust and 2 $(9)Manifestations of Infinity$().$(p)Insert the first gem to see the remaining requirements."
+    }
+  ]
+}

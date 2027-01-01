@@ -152,6 +152,10 @@
 	fixMineColoniesAttributeModifiers = true
 	#Share identical recipe sequences within supported JEI reverse indexes. Requires a client restart.
 	sharedRecipeIndex = true
+	#Pack shared recipe sequences into flat integer arrays at compaction.
+	compactRecipeIndex = true
+	#Optimize supported KubeJS JEI hide scans. Requires restart.
+	kubeJsHideIndex = true
 
 [async]
 	#Retired compatibility key. This option is always disabled.
@@ -215,4 +219,17 @@
 	tooltipSearchIndex = false
 	#Adapt search slices to queued tasks, recent callback costs and worker backpressure within the tick budget.
 	adaptiveScheduling = true
+	#Run runtime callbacks in order across bounded client slices before publishing JEI.
+	budgetedPublication = true
+	#Use spare frame time before the FPS limiter for indexing. Tick-only work remains on ticks.
+	frameSlackScheduling = true
+	#Prepare deterministic search text during recipe registration.
+	overlappedExtraction = true
+	#Prepare the initial empty search order from a snapshot of JEI sort indices.
+	backgroundSort = true
+	#Exact JEI plugin IDs audited for concurrent, read-only recipe collection.
+	#Only contiguous groups of at least two eligible plugins run concurrently.
+	#Plugins may only publish through addRecipes. Client-thread policies always take precedence.
+	#Leave empty unless the plugins have been verified for this modpack.
+	parallelRecipePlugins = []
 

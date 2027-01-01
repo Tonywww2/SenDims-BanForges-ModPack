@@ -1,0 +1,19 @@
+{
+  "name": "宝石切割",
+  "icon": "apotheosis:gem_cutting_table",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:gem_cutting_table",
+      "text": "把两颗$(l:apotheosis:adventure/affix_loot/gems)同种、同品质的宝石$()放入切割台，再加入$(9)宝石粉$()和两份$(9)目标品质的珍宝材料$()，即可合成一颗更高品质的宝石。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "升级花费",
+      "text": "合成一颗无瑕宝石，需要 7 份宝石粉和 2 颗神铸珍珠。$(p)从$(9)无瑕$()升到$(9)完美$()，需要 9 份宝石粉和 2 份$(9)无限之体现$()。$(p)放入第一颗宝石后，切割台会列出其余材料。"
+    }
+  ]
+}
