@@ -104,6 +104,45 @@
 		flywheelDraconic = true
 		#Leave Integrated Dynamics cables, AE2 cable buses and PneumaticCraft pressure tubes out of block entity rendering while they carry no part that uses it.
 		skipEmptyRenderers = true
+		#Cache stable block entity shadows in the two SDBF shader packs. Experimental.
+		staticShadowCache = false
+		#Maximum camera travel in blocks per shadow anchor.
+		#Range: 1 ~ 8
+		staticShadowTravel = 4
+		#Rebuild once the light turns by this many hundredths of a degree.
+		#Range: 1 ~ 100
+		staticShadowSunStep = 35
+		#Minimum number of eligible stable block entities for a shadow layer.
+		#Range: 1 ~ 512
+		staticShadowMinCasters = 12
+		#Instance Productive Bees feeding slabs, food and both centrifuge comb displays. Special items keep their original renderer.
+		flywheelProductiveBees = true
+		#Instance the rotating rings on Mana, Natura and Gaia pylons. Keep Botania crystal shaders and effects.
+		flywheelBotaniaPylons = true
+		#Instance Tetra scrolls, glyphs and ribbons. Keep the original labels.
+		flywheelTetraScrolls = true
+		#Instance ordinary items on Tetra racks. Modular tools and SlashBlades keep their original display.
+		flywheelTetraRacks = true
+		#Instance AE2 assemblers, storage indicators and cranks.
+		flywheelAeMachines = true
+		#Instance NetMusic players, moving records and speakers. Preserve lyrics.
+		flywheelNetMusic = true
+		#Instance sign boards. Keep all native text and glow rendering.
+		flywheelSigns = true
+		#Instance supported modded chest bodies and lids.
+		flywheelChests = true
+		#Instance Botania floating flowers and islands.
+		flywheelFlowers = true
+		#Instance miniature villager scenes.
+		flywheelScenes = true
+		#Instance additional animated books, gates and mechanical parts.
+		flywheelMotion = true
+		#Instance compatible GeckoLib block geometry.
+		flywheelGeo = true
+		#Instance supported moving item displays.
+		flywheelDisplays = true
+		#Cache only matching stable geometry from listed block renderers. Keep unsupported layers live.
+		flywheelSnapshots = true
 
 	[performance.hud]
 		#Client only. Use SenDims blade gauges for ClassicBar's seven vanilla bars. False keeps ClassicBar's renderer.

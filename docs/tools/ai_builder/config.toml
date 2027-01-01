@@ -1,0 +1,19 @@
+minecraft = "1.20.1"
+forge = "47.4.28"
+max_kib = 400
+# 优先级可按玩家问题调整。此处填 JAR 元数据中的 modId。
+core = ["slashblade", "confluence", "ad_astra", "thermal_expansion", "nuclearcraft", "twilightforest", "apotheosis", "cataclysm", "tetra"]
+# 可用 SENDIMS_SRC 或 --sendims 指定工作树，留空时尝试同级目录、本机开发目录和 .ai_cache
+sendims = ""
+config_globs = ["config/slashblade_sendims.toml", "config/*-common.toml", "config/*-server.toml", "defaultconfigs/**/*.toml", "config/ftbquests/quests/**/*.snbt", "config/*/data/**/*.json"]
+# 仅供本机私用。未命中时不嵌入。向不允许接收第三方源码的工具提供前设置为空列表并重建。
+embed_classes = ["org.confluence.mod.common.entity.animal.PrismaticLacewing"]
+
+[cold]
+# 留空时从本机 Gradle 和 Prism 缓存查找。支持指定独立工具或完整 classpath。
+java = ""
+tiny_classpath = ""
+vineflower = ""
+mappings = ""
+game_srg = ""
+threads = 4

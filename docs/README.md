@@ -23,6 +23,8 @@
 
 ## 常用文档
 
+- [AI 问答知识包构建与离线检索](tools/ai_builder/README.md) · [设计与验收](development/AI_KNOWLEDGE_DESIGN.md)
+
 - [Tetra 挖掘等级、锤子等级与加工要求](development/挖掘等级重设计-2026-12-09.md)
 - [Flywheel 方块重写与静态阴影缓存：优化计划](development/SDBF-Flywheel方块与静态阴影缓存-优化计划-2026-12-31.md)
 

@@ -4,6 +4,7 @@ from datetime import date, datetime
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 import tempfile
 import zipfile
@@ -179,6 +180,11 @@ def run(target, tag, opts):
             summary += ["", "## 未匹配的自有模组已直接内附", ""] + ["- " + s for s in fallback_warnings]
         summary += ["", "## SHA-256", ""] + [f"- {p.name}  {pack.digest(p)}" for p in paths]
         (work / "README.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
+        if getattr(opts, "ai", False) and not pending:
+            # Build locally before committing the release. Never add private caches or sources to a ZIP.
+            builder = pack.ROOT / "docs/tools/ai_builder/export_artifacts.py"
+            result = subprocess.run([sys.executable, "-X", "utf8", builder, "--release", tag, "--rehash"])
+            require(result.returncode == 0, "问答知识包构建失败，未发布此次打包结果")
         publish(work, final, tag)
     print(f"已写入 {pack.VERSION_FILE}  {tag}")
     print("\n输出目录  " + str(final))
@@ -197,6 +203,7 @@ def main():
     parser.add_argument("target", nargs="?", choices=tuple(TITLES))
     parser.add_argument("-v", "--version", metavar="VERSION", help="发布版本 r_YYMMDD，可简写为 YYMMDD 或 MMDD，例如 r_261228")
     parser.add_argument("--plan", action="store_true", help="只检查，不写入发布目录")
+    parser.add_argument("--ai", action="store_true", help="正式打包时同步生成本地 dist/SENDIMS_CHAT_PACK.md，不放入 ZIP")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--offline", action="store_true", help="仅使用本地缓存")
     group.add_argument("--refresh", action="store_true", help="重新识别并验证所有模组")
