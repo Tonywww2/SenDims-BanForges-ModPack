@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "thermal:lead_nugget",
+    "thermal:silver_nugget",
+    "thermal:tin_nugget"
+  ]
+}

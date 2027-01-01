@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "thermal:lead_ingot",
+    "thermal:silver_ingot",
+    "thermal:tin_ingot"
+  ]
+}

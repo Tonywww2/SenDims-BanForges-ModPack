@@ -16,5 +16,5 @@ ServerEvents.recipes(event => {
     event.shaped(pearl('convergence'), ['ABA', 'CDE', 'AFA'], {
         A: 'deeprealm_4th:stabilized_star_slurry', D: 'slashblade:proudsoul_trapezohedron',
         B: seals[0], C: seals[1], E: seals[2], F: seals[3]
-    }).keepIngredient(Ingredient.of(seals)).id('sdbf:sdbf_dr4_convergence_trial_s5');
+    }).keepIngredient(seals[0]).keepIngredient(seals[1]).keepIngredient(seals[2]).keepIngredient(seals[3]).id('sdbf:sdbf_dr4_convergence_trial_s5');
 });

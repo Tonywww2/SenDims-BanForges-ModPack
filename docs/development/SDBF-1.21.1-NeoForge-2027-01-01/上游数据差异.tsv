@@ -1,0 +1,811 @@
+﻿项目	数据类型	JAR内路径	两版JSON对比	本包同路径文件	本包与新版对比
+tetra	actions	data/tetra/actions/geode.json	相同	kubejs/data/tetra/actions/geode.json	变化
+tetra	actions	data/tetra/actions/salvage.json	相同	kubejs/data/tetra/actions/salvage.json	相同
+tetra	improvements	data/tetra/improvements/bow/laminated_stave/outer_layer.json	变化		
+tetra	improvements	data/tetra/improvements/bow/shared/destabilized/burdened.json	仅新版		
+tetra	improvements	data/tetra/improvements/bow/shared/hollow.json	相同		
+tetra	improvements	data/tetra/improvements/bow/shared/quality.json	相同		
+tetra	improvements	data/tetra/improvements/bow/shared_stave/gusting.json	仅新版		
+tetra	improvements	data/tetra/improvements/bow/shared_stave/hone_attack_knockback.json	仅新版		
+tetra	improvements	data/tetra/improvements/bow/shared_stave/hone_speed.json	相同		
+tetra	improvements	data/tetra/improvements/bow/shared_stave/wrap.json	变化		
+tetra	improvements	data/tetra/improvements/bow/shared_string/hone_damage.json	相同		
+tetra	improvements	data/tetra/improvements/bow/shared_string/release_latch.json	变化		
+tetra	improvements	data/tetra/improvements/crossbow/shared/destabilized/burdened.json	仅新版		
+tetra	improvements	data/tetra/improvements/crossbow/shared/hollow.json	相同		
+tetra	improvements	data/tetra/improvements/crossbow/shared/quality.json	相同		
+tetra	improvements	data/tetra/improvements/crossbow/stave/gusting.json	仅新版		
+tetra	improvements	data/tetra/improvements/crossbow/stave/hone_attack_knockback.json	仅新版		
+tetra	improvements	data/tetra/improvements/crossbow/stock/trigger.json	相同		
+tetra	improvements	data/tetra/improvements/double/adze/axe_efficiency.json	相同		
+tetra	improvements	data/tetra/improvements/double/adze/axe_tier.json	相同		
+tetra	improvements	data/tetra/improvements/double/adze/shovel_efficiency.json	相同		
+tetra	improvements	data/tetra/improvements/double/adze/shovel_tier.json	相同		
+tetra	improvements	data/tetra/improvements/double/adze/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/axe/axe_efficiency.json	相同		
+tetra	improvements	data/tetra/improvements/double/axe/axe_tier.json	相同		
+tetra	improvements	data/tetra/improvements/double/axe/damage.json	相同		
+tetra	improvements	data/tetra/improvements/double/axe/severing.json	相同		
+tetra	improvements	data/tetra/improvements/double/axe/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/basic_handle/soot.json	变化		
+tetra	improvements	data/tetra/improvements/double/basic_handle/wrap.json	变化		
+tetra	improvements	data/tetra/improvements/double/butt/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/claw/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/extractor/hone.json	相同		
+tetra	improvements	data/tetra/improvements/double/extractor/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/hammer/hammer_tier.json	相同	kubejs/data/tetra/improvements/double/hammer/hammer_tier.json	变化
+tetra	improvements	data/tetra/improvements/double/hammer/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/hoe/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/pickaxe/pickaxe_efficiency.json	相同		
+tetra	improvements	data/tetra/improvements/double/pickaxe/pickaxe_tier.json	相同	kubejs/data/tetra/improvements/double/pickaxe/pickaxe_tier.json	变化
+tetra	improvements	data/tetra/improvements/double/pickaxe/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/shared/hollow.json	相同		
+tetra	improvements	data/tetra/improvements/double/shared/lifted.json	仅新版		
+tetra	improvements	data/tetra/improvements/double/shared/quality.json	变化		
+tetra	improvements	data/tetra/improvements/double/shared_handle/speed.json	相同		
+tetra	improvements	data/tetra/improvements/double/shared_head/durability.json	相同		
+tetra	improvements	data/tetra/improvements/double/shared_head/speed.json	相同		
+tetra	improvements	data/tetra/improvements/double/sickle/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/double/unbound_extractor/bound.json	相同		
+tetra	improvements	data/tetra/improvements/double/unbound_extractor/fractured.json	相同		
+tetra	improvements	data/tetra/improvements/double/unbound_extractor/limiter.json	相同		
+tetra	improvements	data/tetra/improvements/double/unbound_extractor/potency.json	相同		
+tetra	improvements	data/tetra/improvements/double/unbound_extractor/warforged.json	变化		
+tetra	improvements	data/tetra/improvements/holo/scanner/algometer.json	仅新版		
+tetra	improvements	data/tetra/improvements/holo/scanner/percussion_scanner.json	变化		
+tetra	improvements	data/tetra/improvements/holo/scanner/sweeper.json	变化		
+tetra	improvements	data/tetra/improvements/holo/scanner/sweeper_adjustable.json	变化		
+tetra	improvements	data/tetra/improvements/shared/coerced.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/crying.json	相同		
+tetra	improvements	data/tetra/improvements/shared/destabilized/bloodbound.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/burdened.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/chaotic.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/combusting.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/delving.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/exiled.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/heroic.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/infested.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/lunar.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/ravenous.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/riding.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/satiating.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/soaring.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/vexing.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/destabilized/winded.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/gilded_material.json	相同		
+tetra	improvements	data/tetra/improvements/shared/haunted.json	仅旧版		
+tetra	improvements	data/tetra/improvements/shared/hone_gild.json	相同		
+tetra	improvements	data/tetra/improvements/shared/hone_smash_knockback.json	仅新版		
+tetra	improvements	data/tetra/improvements/shared/quality.json	变化	kubejs/data/tetra/improvements/shared/quality.json	变化
+tetra	improvements	data/tetra/improvements/shared/settled.json	相同		
+tetra	improvements	data/tetra/improvements/shared/workable.json	相同		
+tetra	improvements	data/tetra/improvements/shield/grip/basic_grip/hone_damage_flat.json	相同		
+tetra	improvements	data/tetra/improvements/shield/grip/basic_grip/hone_speed_mult.json	相同		
+tetra	improvements	data/tetra/improvements/shield/grip/shared/hone_durability.json	相同		
+tetra	improvements	data/tetra/improvements/shield/grip/straps/hone_damage_mult.json	相同		
+tetra	improvements	data/tetra/improvements/shield/grip/straps/hone_speed_flat.json	相同		
+tetra	improvements	data/tetra/improvements/shield/plate/buckler/aerodynamic_trim.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/buckler/banner.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/buckler/studs.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/buckler/trim.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/heater/aerodynamic_trim.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/heater/banner.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/heater/studs.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/heater/trim.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/shared/hone_damage.json	相同		
+tetra	improvements	data/tetra/improvements/shield/plate/shared/hone_durability.json	相同		
+tetra	improvements	data/tetra/improvements/shield/plate/shared/hone_speed.json	相同		
+tetra	improvements	data/tetra/improvements/shield/plate/shared/piercing.json	相同		
+tetra	improvements	data/tetra/improvements/shield/plate/shared/ricochet.json	相同		
+tetra	improvements	data/tetra/improvements/shield/plate/tower/aerodynamic_trim.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/tower/banner.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/tower/studs.json	变化		
+tetra	improvements	data/tetra/improvements/shield/plate/tower/trim.json	变化		
+tetra	improvements	data/tetra/improvements/shield/shared/destabilized/burdened.json	仅新版		
+tetra	improvements	data/tetra/improvements/shield/shared/hollow.json	相同		
+tetra	improvements	data/tetra/improvements/shield/shared/lifted.json	仅新版		
+tetra	improvements	data/tetra/improvements/shield/shared/quality.json	相同		
+tetra	improvements	data/tetra/improvements/single/basic_handle/soot.json	变化		
+tetra	improvements	data/tetra/improvements/single/earthpiercer/efficiency.json	相同		
+tetra	improvements	data/tetra/improvements/single/earthpiercer/piercing.json	相同		
+tetra	improvements	data/tetra/improvements/single/earthpiercer/tier.json	相同	kubejs/data/tetra/improvements/single/earthpiercer/tier.json	变化
+tetra	improvements	data/tetra/improvements/single/mace/hone_damage.json	仅新版		
+tetra	improvements	data/tetra/improvements/single/mace/hone_smash.json	仅新版		
+tetra	improvements	data/tetra/improvements/single/shared/hollow.json	相同		
+tetra	improvements	data/tetra/improvements/single/shared/lifted.json	仅新版		
+tetra	improvements	data/tetra/improvements/single/shared/quality.json	变化		
+tetra	improvements	data/tetra/improvements/single/shared_handle/decorative_cap.json	仅新版		
+tetra	improvements	data/tetra/improvements/single/shared_handle/hone_speed.json	相同		
+tetra	improvements	data/tetra/improvements/single/shared_handle/wrap.json	变化		
+tetra	improvements	data/tetra/improvements/single/shared_head/hone_durability.json	相同		
+tetra	improvements	data/tetra/improvements/single/shared_head/hone_speed.json	相同		
+tetra	improvements	data/tetra/improvements/single/shovel/hone_efficiency.json	相同		
+tetra	improvements	data/tetra/improvements/single/shovel/hone_tier.json	相同		
+tetra	improvements	data/tetra/improvements/single/spearhead/hone_damage.json	相同		
+tetra	improvements	data/tetra/improvements/single/spearhead/serrated.json	相同		
+tetra	improvements	data/tetra/improvements/single/spearhead/tempered.json	相同		
+tetra	improvements	data/tetra/improvements/single/unbound_earthpiercer/bound.json	相同		
+tetra	improvements	data/tetra/improvements/single/unbound_earthpiercer/earth_attunement.json	相同		
+tetra	improvements	data/tetra/improvements/single/unbound_earthpiercer/efficiency.json	相同		
+tetra	improvements	data/tetra/improvements/single/unbound_earthpiercer/fractured.json	相同		
+tetra	improvements	data/tetra/improvements/single/unbound_earthpiercer/piercing.json	相同		
+tetra	improvements	data/tetra/improvements/single/unbound_earthpiercer/state.json	变化		
+tetra	improvements	data/tetra/improvements/single/unbound_earthpiercer/tier.json	相同	kubejs/data/tetra/improvements/single/unbound_earthpiercer/tier.json	变化
+tetra	improvements	data/tetra/improvements/single/unbound_earthpiercer/wood_attunement.json	相同		
+tetra	improvements	data/tetra/improvements/sword/basic_blade/hooked.json	变化		
+tetra	improvements	data/tetra/improvements/sword/basic_blade/serrated.json	变化		
+tetra	improvements	data/tetra/improvements/sword/basic_blade/tempered.json	变化		
+tetra	improvements	data/tetra/improvements/sword/basic_hilt/soot.json	变化		
+tetra	improvements	data/tetra/improvements/sword/basic_hilt/wrap.json	变化		
+tetra	improvements	data/tetra/improvements/sword/heavy_blade/serrated.json	变化		
+tetra	improvements	data/tetra/improvements/sword/heavy_blade/tempered.json	变化		
+tetra	improvements	data/tetra/improvements/sword/machete/serrated.json	变化		
+tetra	improvements	data/tetra/improvements/sword/machete/tempered.json	变化		
+tetra	improvements	data/tetra/improvements/sword/shared/hollow.json	相同		
+tetra	improvements	data/tetra/improvements/sword/shared/lifted.json	仅新版		
+tetra	improvements	data/tetra/improvements/sword/shared/quality.json	变化		
+tetra	improvements	data/tetra/improvements/sword/shared_blade/hone_damage.json	相同		
+tetra	improvements	data/tetra/improvements/sword/shared_blade/hone_speed.json	相同		
+tetra	improvements	data/tetra/improvements/sword/shared_hilt/hone_damage.json	相同		
+tetra	improvements	data/tetra/improvements/sword/shared_hilt/hone_speed.json	相同		
+tetra	improvements	data/tetra/improvements/sword/short_blade/hooked.json	变化		
+tetra	improvements	data/tetra/improvements/sword/short_blade/serrated.json	变化		
+tetra	improvements	data/tetra/improvements/sword/short_blade/tempered.json	变化		
+tetra	improvements	data/tetra/improvements/sword/stonecutter/hone_efficiency.json	相同		
+tetra	improvements	data/tetra/improvements/sword/stonecutter/hone_tier.json	相同	kubejs/data/tetra/improvements/sword/stonecutter/hone_tier.json	变化
+tetra	improvements	data/tetra/improvements/sword/unbound_stonecutter/adjustable_focus.json	相同		
+tetra	improvements	data/tetra/improvements/sword/unbound_stonecutter/bound.json	相同		
+tetra	improvements	data/tetra/improvements/sword/unbound_stonecutter/fractured.json	相同		
+tetra	improvements	data/tetra/improvements/sword/unbound_stonecutter/planar_guide.json	相同		
+tetra	improvements	data/tetra/improvements/sword/unbound_stonecutter/shattered.json	变化		
+tetra	improvements	data/tetra/improvements/sword/unbound_stonecutter/state.json	变化		
+tetra	improvements	data/tetra/improvements/toolbelt/quiver.json	相同		
+tetra	improvements	data/tetra/improvements/toolbelt/storage.json	相同		
+tetra	improvements	data/tetra/improvements/toolbelt/strap.json	相同		
+tetra	materials	data/tetra/materials/bone/bone.json	变化		
+tetra	materials	data/tetra/materials/dye/dye_black.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_blue.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_brown.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_cyan.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_gray.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_green.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_light_blue.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_light_gray.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_lime.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_magenta.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_orange.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_pink.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_purple.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_red.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_white.json	仅新版		
+tetra	materials	data/tetra/materials/dye/dye_yellow.json	仅新版		
+tetra	materials	data/tetra/materials/fabric/wool/wool.json	相同	kubejs/data/tetra/materials/fabric/wool/wool.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_black.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_black.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_blue.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_blue.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_brown.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_brown.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_cyan.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_cyan.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_gray.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_gray.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_green.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_green.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_light_blue.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_light_blue.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_light_gray.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_light_gray.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_lime.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_lime.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_magenta.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_magenta.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_orange.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_orange.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_pink.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_pink.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_purple.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_purple.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_red.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_red.json	变化
+tetra	materials	data/tetra/materials/fabric/wool/wool_yellow.json	相同	kubejs/data/tetra/materials/fabric/wool/wool_yellow.json	变化
+tetra	materials	data/tetra/materials/fibre/azalea_root.json	仅新版		
+tetra	materials	data/tetra/materials/fibre/dragon_sinew.json	变化	kubejs/data/tetra/materials/fibre/dragon_sinew.json	变化
+tetra	materials	data/tetra/materials/fibre/mangrove_root.json	仅新版		
+tetra	materials	data/tetra/materials/fibre/phantom_membrane.json	变化	kubejs/data/tetra/materials/fibre/phantom_membrane.json	变化
+tetra	materials	data/tetra/materials/fibre/string.json	变化	kubejs/data/tetra/materials/fibre/string.json	变化
+tetra	materials	data/tetra/materials/fibre/twisting_vine.json	变化	kubejs/data/tetra/materials/fibre/twisting_vine.json	变化
+tetra	materials	data/tetra/materials/fibre/vine.json	变化	kubejs/data/tetra/materials/fibre/vine.json	变化
+tetra	materials	data/tetra/materials/fibre/weeping_vine.json	变化	kubejs/data/tetra/materials/fibre/weeping_vine.json	变化
+tetra	materials	data/tetra/materials/gem/amethyst.json	相同		
+tetra	materials	data/tetra/materials/gem/diamond.json	变化		
+tetra	materials	data/tetra/materials/gem/emerald.json	变化		
+tetra	materials	data/tetra/materials/metal/copper.json	变化		
+tetra	materials	data/tetra/materials/metal/gold.json	变化		
+tetra	materials	data/tetra/materials/metal/iron.json	变化		
+tetra	materials	data/tetra/materials/metal/netherite.json	相同		
+tetra	materials	data/tetra/materials/misc/forged_mesh.json	仅新版		
+tetra	materials	data/tetra/materials/misc/vent_plate.json	变化	kubejs/data/tetra/materials/misc/vent_plate.json	变化
+tetra	materials	data/tetra/materials/rod/bamboo.json	相同	kubejs/data/tetra/materials/rod/bamboo.json	变化
+tetra	materials	data/tetra/materials/rod/blaze_rod.json	变化	kubejs/data/tetra/materials/rod/blaze_rod.json	变化
+tetra	materials	data/tetra/materials/rod/breeze_rod.json	仅新版		
+tetra	materials	data/tetra/materials/rod/end_rod.json	变化	kubejs/data/tetra/materials/rod/end_rod.json	变化
+tetra	materials	data/tetra/materials/rod/forged_beam.json	变化	kubejs/data/tetra/materials/rod/forged_beam.json	变化
+tetra	materials	data/tetra/materials/rod/stick.json	变化	kubejs/data/tetra/materials/rod/stick.json	变化
+tetra	materials	data/tetra/materials/scale/shulker_shell.json	变化		
+tetra	materials	data/tetra/materials/scale/turtle_scute.json	变化		
+tetra	materials	data/tetra/materials/skin/hide.json	变化		
+tetra	materials	data/tetra/materials/skin/leather.json	变化		
+tetra	materials	data/tetra/materials/socket/amethyst.json	变化		
+tetra	materials	data/tetra/materials/socket/diamond.json	变化		
+tetra	materials	data/tetra/materials/socket/emerald.json	变化		
+tetra	materials	data/tetra/materials/socket/ender_pearl.json	相同		
+tetra	materials	data/tetra/materials/socket/lapis.json	变化		
+tetra	materials	data/tetra/materials/socket/nether_star.json	相同		
+tetra	materials	data/tetra/materials/socket/pristine_amethyst.json	变化		
+tetra	materials	data/tetra/materials/socket/pristine_diamond.json	变化		
+tetra	materials	data/tetra/materials/socket/pristine_emerald.json	变化		
+tetra	materials	data/tetra/materials/socket/pristine_lapis.json	变化		
+tetra	materials	data/tetra/materials/stone/andesite.json	变化	kubejs/data/tetra/materials/stone/andesite.json	变化
+tetra	materials	data/tetra/materials/stone/blackstone.json	变化	kubejs/data/tetra/materials/stone/blackstone.json	变化
+tetra	materials	data/tetra/materials/stone/diorite.json	变化	kubejs/data/tetra/materials/stone/diorite.json	变化
+tetra	materials	data/tetra/materials/stone/flint.json	变化	kubejs/data/tetra/materials/stone/flint.json	变化
+tetra	materials	data/tetra/materials/stone/granite.json	变化	kubejs/data/tetra/materials/stone/granite.json	变化
+tetra	materials	data/tetra/materials/stone/obsidian.json	变化	kubejs/data/tetra/materials/stone/obsidian.json	变化
+tetra	materials	data/tetra/materials/stone/stone.json	变化	kubejs/data/tetra/materials/stone/stone.json	变化
+tetra	materials	data/tetra/materials/wood/acacia.json	变化	kubejs/data/tetra/materials/wood/acacia.json	变化
+tetra	materials	data/tetra/materials/wood/birch.json	变化	kubejs/data/tetra/materials/wood/birch.json	变化
+tetra	materials	data/tetra/materials/wood/cherry.json	相同	kubejs/data/tetra/materials/wood/cherry.json	变化
+tetra	materials	data/tetra/materials/wood/crimson.json	变化	kubejs/data/tetra/materials/wood/crimson.json	变化
+tetra	materials	data/tetra/materials/wood/dark_oak.json	变化	kubejs/data/tetra/materials/wood/dark_oak.json	变化
+tetra	materials	data/tetra/materials/wood/jungle.json	变化	kubejs/data/tetra/materials/wood/jungle.json	变化
+tetra	materials	data/tetra/materials/wood/mangrove.json	仅新版		
+tetra	materials	data/tetra/materials/wood/oak.json	变化	kubejs/data/tetra/materials/wood/oak.json	变化
+tetra	materials	data/tetra/materials/wood/spruce.json	变化	kubejs/data/tetra/materials/wood/spruce.json	变化
+tetra	materials	data/tetra/materials/wood/warped.json	变化	kubejs/data/tetra/materials/wood/warped.json	变化
+tetra	modules	data/tetra/modules/bow/adjustable_strength.json	变化		
+tetra	modules	data/tetra/modules/bow/basic_string.json	变化		
+tetra	modules	data/tetra/modules/bow/extended_rest.json	变化		
+tetra	modules	data/tetra/modules/bow/laminated_stave.json	变化		
+tetra	modules	data/tetra/modules/bow/long_stave.json	变化		
+tetra	modules	data/tetra/modules/bow/recurve_stave.json	变化		
+tetra	modules	data/tetra/modules/bow/sights.json	变化		
+tetra	modules	data/tetra/modules/bow/stabilizer.json	变化		
+tetra	modules	data/tetra/modules/bow/straight_stave.json	变化		
+tetra	modules	data/tetra/modules/crossbow/basic_stave.json	变化		
+tetra	modules	data/tetra/modules/crossbow/basic_stock.json	变化		
+tetra	modules	data/tetra/modules/crossbow/basic_string.json	变化		
+tetra	modules	data/tetra/modules/crossbow/stirrup.json	变化		
+tetra	modules	data/tetra/modules/double/adze.json	变化	kubejs/data/tetra/modules/double/adze.json	变化
+tetra	modules	data/tetra/modules/double/basic_axe.json	变化	kubejs/data/tetra/modules/double/basic_axe.json	变化
+tetra	modules	data/tetra/modules/double/basic_hammer.json	变化	kubejs/data/tetra/modules/double/basic_hammer.json	变化
+tetra	modules	data/tetra/modules/double/basic_handle.json	变化	kubejs/data/tetra/modules/double/basic_handle.json	变化
+tetra	modules	data/tetra/modules/double/basic_pickaxe.json	变化	kubejs/data/tetra/modules/double/basic_pickaxe.json	变化
+tetra	modules	data/tetra/modules/double/binding.json	变化	kubejs/data/tetra/modules/double/binding.json	变化
+tetra	modules	data/tetra/modules/double/butt.json	变化	kubejs/data/tetra/modules/double/butt.json	变化
+tetra	modules	data/tetra/modules/double/claw.json	变化	kubejs/data/tetra/modules/double/claw.json	变化
+tetra	modules	data/tetra/modules/double/extractor.json	变化	kubejs/data/tetra/modules/double/extractor.json	变化
+tetra	modules	data/tetra/modules/double/hoe.json	变化	kubejs/data/tetra/modules/double/hoe.json	变化
+tetra	modules	data/tetra/modules/double/perk_socket_0.json	变化	kubejs/data/tetra/modules/double/perk_socket_0.json	变化
+tetra	modules	data/tetra/modules/double/sickle.json	变化	kubejs/data/tetra/modules/double/sickle.json	变化
+tetra	modules	data/tetra/modules/double/socket.json	变化	kubejs/data/tetra/modules/double/socket.json	变化
+tetra	modules	data/tetra/modules/double/unbound_extractor.json	变化	kubejs/data/tetra/modules/double/unbound_extractor.json	变化
+tetra	modules	data/tetra/modules/holo/core.json	相同		
+tetra	modules	data/tetra/modules/holo/frame.json	变化		
+tetra	modules	data/tetra/modules/holo/repo.json	相同		
+tetra	modules	data/tetra/modules/holo/scanner.json	相同		
+tetra	modules	data/tetra/modules/shield/basic_grip.json	变化	kubejs/data/tetra/modules/shield/basic_grip.json	变化
+tetra	modules	data/tetra/modules/shield/buckler.json	变化	kubejs/data/tetra/modules/shield/buckler.json	变化
+tetra	modules	data/tetra/modules/shield/heater.json	变化	kubejs/data/tetra/modules/shield/heater.json	变化
+tetra	modules	data/tetra/modules/shield/spike.json	变化	kubejs/data/tetra/modules/shield/spike.json	变化
+tetra	modules	data/tetra/modules/shield/straps.json	变化	kubejs/data/tetra/modules/shield/straps.json	变化
+tetra	modules	data/tetra/modules/shield/sturdy_boss.json	变化	kubejs/data/tetra/modules/shield/sturdy_boss.json	变化
+tetra	modules	data/tetra/modules/shield/tower.json	变化	kubejs/data/tetra/modules/shield/tower.json	变化
+tetra	modules	data/tetra/modules/single/basic_handle.json	变化	kubejs/data/tetra/modules/single/basic_handle.json	变化
+tetra	modules	data/tetra/modules/single/basic_shovel.json	变化	kubejs/data/tetra/modules/single/basic_shovel.json	变化
+tetra	modules	data/tetra/modules/single/binding.json	变化	kubejs/data/tetra/modules/single/binding.json	变化
+tetra	modules	data/tetra/modules/single/earthpiercer.json	变化	kubejs/data/tetra/modules/single/earthpiercer.json	变化
+tetra	modules	data/tetra/modules/single/light_handle.json	变化	kubejs/data/tetra/modules/single/light_handle.json	变化
+tetra	modules	data/tetra/modules/single/long_handle.json	变化	kubejs/data/tetra/modules/single/long_handle.json	变化
+tetra	modules	data/tetra/modules/single/mace.json	仅新版		
+tetra	modules	data/tetra/modules/single/perk_socket_0.json	变化	kubejs/data/tetra/modules/single/perk_socket_0.json	变化
+tetra	modules	data/tetra/modules/single/socket.json	变化	kubejs/data/tetra/modules/single/socket.json	变化
+tetra	modules	data/tetra/modules/single/spearhead.json	变化	kubejs/data/tetra/modules/single/spearhead.json	变化
+tetra	modules	data/tetra/modules/single/trident.json	变化	kubejs/data/tetra/modules/single/trident.json	变化
+tetra	modules	data/tetra/modules/single/unbound_earthpiercer.json	变化	kubejs/data/tetra/modules/single/unbound_earthpiercer.json	变化
+tetra	modules	data/tetra/modules/sword/basic_blade.json	变化	kubejs/data/tetra/modules/sword/basic_blade.json	变化
+tetra	modules	data/tetra/modules/sword/basic_hilt.json	变化	kubejs/data/tetra/modules/sword/basic_hilt.json	变化
+tetra	modules	data/tetra/modules/sword/binding.json	变化	kubejs/data/tetra/modules/sword/binding.json	变化
+tetra	modules	data/tetra/modules/sword/counterweight.json	变化	kubejs/data/tetra/modules/sword/counterweight.json	变化
+tetra	modules	data/tetra/modules/sword/decorative_guard.json	变化	kubejs/data/tetra/modules/sword/decorative_guard.json	变化
+tetra	modules	data/tetra/modules/sword/decorative_pommel.json	变化	kubejs/data/tetra/modules/sword/decorative_pommel.json	变化
+tetra	modules	data/tetra/modules/sword/forefinger_ring.json	变化	kubejs/data/tetra/modules/sword/forefinger_ring.json	变化
+tetra	modules	data/tetra/modules/sword/grip_loop.json	变化	kubejs/data/tetra/modules/sword/grip_loop.json	变化
+tetra	modules	data/tetra/modules/sword/heavy_blade.json	变化	kubejs/data/tetra/modules/sword/heavy_blade.json	变化
+tetra	modules	data/tetra/modules/sword/howling.json	变化	kubejs/data/tetra/modules/sword/howling.json	变化
+tetra	modules	data/tetra/modules/sword/machete.json	变化	kubejs/data/tetra/modules/sword/machete.json	变化
+tetra	modules	data/tetra/modules/sword/makeshift_guard.json	变化	kubejs/data/tetra/modules/sword/makeshift_guard.json	变化
+tetra	modules	data/tetra/modules/sword/perk_socket_0.json	变化	kubejs/data/tetra/modules/sword/perk_socket_0.json	变化
+tetra	modules	data/tetra/modules/sword/reinforced_fuller.json	变化	kubejs/data/tetra/modules/sword/reinforced_fuller.json	变化
+tetra	modules	data/tetra/modules/sword/short_blade.json	变化	kubejs/data/tetra/modules/sword/short_blade.json	变化
+tetra	modules	data/tetra/modules/sword/socket.json	变化	kubejs/data/tetra/modules/sword/socket.json	变化
+tetra	modules	data/tetra/modules/sword/stonecutter.json	变化	kubejs/data/tetra/modules/sword/stonecutter.json	变化
+tetra	modules	data/tetra/modules/sword/sturdy_guard.json	变化	kubejs/data/tetra/modules/sword/sturdy_guard.json	变化
+tetra	modules	data/tetra/modules/sword/throwing_knife.json	变化	kubejs/data/tetra/modules/sword/throwing_knife.json	变化
+tetra	modules	data/tetra/modules/sword/unbound_stonecutter.json	变化	kubejs/data/tetra/modules/sword/unbound_stonecutter.json	变化
+tetra	modules	data/tetra/modules/sword/wide_guard.json	变化	kubejs/data/tetra/modules/sword/wide_guard.json	变化
+tetra	modules	data/tetra/modules/toolbelt/belt.json	变化		
+tetra	modules	data/tetra/modules/toolbelt/belt_wool.json	变化		
+tetra	modules	data/tetra/modules/toolbelt/booster.json	变化		
+tetra	modules	data/tetra/modules/toolbelt/potion_storage.json	相同		
+tetra	modules	data/tetra/modules/toolbelt/quiver.json	相同		
+tetra	modules	data/tetra/modules/toolbelt/storage.json	相同		
+tetra	modules	data/tetra/modules/toolbelt/strap.json	相同		
+tetra	modules	data/tetra/modules/toolbelt/suspender.json	相同		
+tetra	replacements	data/tetra/replacements/bow.json	相同	kubejs/data/tetra/replacements/bow.json	变化
+tetra	replacements	data/tetra/replacements/crossbow.json	相同	kubejs/data/tetra/replacements/crossbow.json	变化
+tetra	replacements	data/tetra/replacements/mace.json	仅新版		
+tetra	replacements	data/tetra/replacements/material/diamond.json	相同		
+tetra	replacements	data/tetra/replacements/material/gold.json	相同		
+tetra	replacements	data/tetra/replacements/material/iron.json	相同		
+tetra	replacements	data/tetra/replacements/material/netherite.json	相同		
+tetra	replacements	data/tetra/replacements/material/stone.json	相同		
+tetra	replacements	data/tetra/replacements/material/wooden.json	相同		
+tetra	replacements	data/tetra/replacements/shield.json	相同		
+tetra	replacements	data/tetra/replacements/trident.json	相同	kubejs/data/tetra/replacements/trident.json	变化
+tetra	schematics	data/tetra/schematics/bow/riser/adjustable_strength.json	变化		
+tetra	schematics	data/tetra/schematics/bow/riser/extended_rest.json	相同		
+tetra	schematics	data/tetra/schematics/bow/riser/sights.json	相同		
+tetra	schematics	data/tetra/schematics/bow/riser/stabilizer.json	相同		
+tetra	schematics	data/tetra/schematics/bow/stave/hone_speed_1.json	相同		
+tetra	schematics	data/tetra/schematics/bow/stave/hone_speed_2.json	相同		
+tetra	schematics	data/tetra/schematics/bow/stave/hone_speed_3.json	相同		
+tetra	schematics	data/tetra/schematics/bow/stave/hone_speed_4.json	相同		
+tetra	schematics	data/tetra/schematics/bow/stave/hone_speed_5.json	相同		
+tetra	schematics	data/tetra/schematics/bow/stave/laminated_stave.json	变化		
+tetra	schematics	data/tetra/schematics/bow/stave/long_stave.json	变化		
+tetra	schematics	data/tetra/schematics/bow/stave/recurve_stave.json	变化		
+tetra	schematics	data/tetra/schematics/bow/stave/straight_stave.json	变化		
+tetra	schematics	data/tetra/schematics/bow/stave/wrap_grip.json	相同		
+tetra	schematics	data/tetra/schematics/bow/string/basic_string.json	相同		
+tetra	schematics	data/tetra/schematics/bow/string/hone_damage_1.json	相同		
+tetra	schematics	data/tetra/schematics/bow/string/hone_damage_2.json	相同		
+tetra	schematics	data/tetra/schematics/bow/string/hone_damage_3.json	相同		
+tetra	schematics	data/tetra/schematics/bow/string/hone_damage_4.json	相同		
+tetra	schematics	data/tetra/schematics/bow/string/hone_damage_5.json	相同		
+tetra	schematics	data/tetra/schematics/bow/string/release_latch.json	相同		
+tetra	schematics	data/tetra/schematics/crossbow/attachment/stirrup.json	相同		
+tetra	schematics	data/tetra/schematics/crossbow/stave/basic_stave.json	变化		
+tetra	schematics	data/tetra/schematics/crossbow/stock/basic_stock.json	相同		
+tetra	schematics	data/tetra/schematics/crossbow/string/basic_string.json	相同		
+tetra	schematics	data/tetra/schematics/double/adze/adze.json	相同		
+tetra	schematics	data/tetra/schematics/double/adze/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_axe/basic_axe.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_axe/hone_damage_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_axe/hone_damage_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_axe/hone_damage_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_axe/hone_damage_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_axe/hone_damage_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_axe/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_hammer/basic_hammer.json	变化	kubejs/data/tetra/schematics/double/basic_hammer/basic_hammer.json	变化
+tetra	schematics	data/tetra/schematics/double/basic_hammer/hone_hammer_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_hammer/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_handle/basic_handle.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_handle/hone_speed_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_handle/hone_speed_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_handle/hone_speed_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_handle/hone_speed_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_handle/hone_speed_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_handle/wrap_handle.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_pickaxe/basic_pickaxe.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_pickaxe/hone_pickaxe_efficiency_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_pickaxe/hone_pickaxe_efficiency_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_pickaxe/hone_pickaxe_efficiency_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_pickaxe/hone_pickaxe_efficiency_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_pickaxe/hone_pickaxe_efficiency_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_pickaxe/hone_pickaxe_tier_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/basic_pickaxe/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/binding.json	相同		
+tetra	schematics	data/tetra/schematics/double/butt/butt.json	相同		
+tetra	schematics	data/tetra/schematics/double/butt/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/claw/claw.json	相同		
+tetra	schematics	data/tetra/schematics/double/claw/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/extractor/extractor.json	相同		
+tetra	schematics	data/tetra/schematics/double/extractor/hone_extractor_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/extractor/hone_extractor_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/extractor/hone_extractor_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/extractor/hone_extractor_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/extractor/hone_extractor_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/extractor/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/hoe/hoe.json	相同		
+tetra	schematics	data/tetra/schematics/double/hoe/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/perk_socket_0.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_axe_efficiency_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_axe_efficiency_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_axe_efficiency_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_axe_efficiency_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_axe_efficiency_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_axe_tier_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_durability_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_durability_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_durability_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_durability_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_durability_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_shovel_efficiency_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_shovel_efficiency_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_shovel_efficiency_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_shovel_efficiency_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_shovel_efficiency_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_shovel_tier_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_speed_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_speed_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_speed_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_speed_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/shared_head/hone_speed_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/sickle/sickle.json	相同		
+tetra	schematics	data/tetra/schematics/double/sickle/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/double/socket.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/axial_limiter.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_10.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_6.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_7.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_8.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/bind_9.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/fracture_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/fracture_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/fracture_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/lateral_limiter.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/medial_limiter.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/potency_1.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/potency_2.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/potency_3.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/potency_4.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/potency_5.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/unbound_extractor.json	相同		
+tetra	schematics	data/tetra/schematics/double/unbound_extractor/warforge.json	相同		
+tetra	schematics	data/tetra/schematics/holo/scanner/adjustable.json	相同		
+tetra	schematics	data/tetra/schematics/holo/scanner/algometer.json	仅新版		
+tetra	schematics	data/tetra/schematics/holo/scanner/percussion_scanner.json	相同		
+tetra	schematics	data/tetra/schematics/holo/scanner/sweeper.json	相同		
+tetra	schematics	data/tetra/schematics/shared/coerce.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_attack_knockback_1.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_attack_knockback_2.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_attack_knockback_3.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_attack_knockback_4.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_attack_knockback_5.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_gild_1.json	相同		
+tetra	schematics	data/tetra/schematics/shared/hone_gild_2.json	相同		
+tetra	schematics	data/tetra/schematics/shared/hone_gild_3.json	相同		
+tetra	schematics	data/tetra/schematics/shared/hone_gild_4.json	相同		
+tetra	schematics	data/tetra/schematics/shared/hone_gild_5.json	相同		
+tetra	schematics	data/tetra/schematics/shared/hone_smash_knockback_1.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_smash_knockback_2.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_smash_knockback_3.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_smash_knockback_4.json	仅新版		
+tetra	schematics	data/tetra/schematics/shared/hone_smash_knockback_5.json	仅新版		
+tetra	schematics	data/tetra/schematics/shield/grip/basic_grip.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_1_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_1_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_2_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_2_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_3_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_3_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_4_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_4_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_5_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_damage_5_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_durability_1.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_durability_2.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_durability_3.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_durability_4.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_durability_5.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_1_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_1_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_2_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_2_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_3_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_3_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_4_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_4_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_5_flat.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/hone_speed_5_mult.json	相同		
+tetra	schematics	data/tetra/schematics/shield/grip/straps.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/aerodynamic_trim.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/buckler.json	相同	kubejs/data/tetra/schematics/shield/plate/buckler.json	变化
+tetra	schematics	data/tetra/schematics/shield/plate/heater.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_damage_1.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_damage_2.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_damage_3.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_damage_4.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_damage_5.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_durability_1.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_durability_2.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_durability_3.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_durability_4.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_durability_5.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_speed_1.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_speed_2.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_speed_3.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_speed_4.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/hone_speed_5.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/ricochet_1.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/ricochet_2.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/ricochet_3.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/studs.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/tower.json	相同		
+tetra	schematics	data/tetra/schematics/shield/plate/trim.json	相同		
+tetra	schematics	data/tetra/schematics/shield/spike.json	相同		
+tetra	schematics	data/tetra/schematics/shield/sturdy_boss.json	相同		
+tetra	schematics	data/tetra/schematics/single/binding.json	相同		
+tetra	schematics	data/tetra/schematics/single/handle/basic_handle.json	相同		
+tetra	schematics	data/tetra/schematics/single/handle/hone_speed_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/handle/hone_speed_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/handle/hone_speed_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/handle/hone_speed_4.json	相同		
+tetra	schematics	data/tetra/schematics/single/handle/hone_speed_5.json	相同		
+tetra	schematics	data/tetra/schematics/single/handle/light_handle.json	相同		
+tetra	schematics	data/tetra/schematics/single/handle/long_handle.json	变化		
+tetra	schematics	data/tetra/schematics/single/handle/wrap_handle.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/basic_shovel/basic_shovel.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/basic_shovel/hone_shovel_efficiency_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/basic_shovel/hone_shovel_efficiency_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/basic_shovel/hone_shovel_efficiency_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/basic_shovel/hone_shovel_efficiency_4.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/basic_shovel/hone_shovel_efficiency_5.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/basic_shovel/hone_shovel_tier_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/earthpiercer.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_efficiency_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_efficiency_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_efficiency_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_efficiency_4.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_efficiency_5.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_piercing_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_piercing_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_piercing_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_piercing_4.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/earthpiercer/hone_tier_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_durability_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_durability_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_durability_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_durability_4.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_durability_5.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_speed_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_speed_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_speed_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_speed_4.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/hone_speed_5.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_damage_1.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_damage_2.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_damage_3.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_damage_4.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_damage_5.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_smash_1.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_smash_2.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_smash_3.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_smash_4.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/hone_smash_5.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/mace/mace.json	仅新版		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/hone_damage_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/hone_damage_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/hone_damage_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/hone_damage_4.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/hone_damage_5.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/serrated_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/serrated_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/serrated_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/spearhead.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/tempered_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/tempered_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/spearhead/tempered_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/attune_earth.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/attune_wood.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_10.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_4.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_5.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_6.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_7.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_8.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/bind_9.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/empower.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/fracture_1.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/fracture_2.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/fracture_3.json	相同		
+tetra	schematics	data/tetra/schematics/single/head/unbound_earthpiercer/unbound_earthpiercer.json	相同		
+tetra	schematics	data/tetra/schematics/single/perk_socket_0.json	相同		
+tetra	schematics	data/tetra/schematics/single/socket.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_blade.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/basic_hilt.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_damage_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_damage_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_damage_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_damage_4.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_damage_5.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_speed_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_speed_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_speed_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_speed_4.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/hone_speed_5.json	相同		
+tetra	schematics	data/tetra/schematics/sword/basic_hilt/wrap_hilt.json	相同		
+tetra	schematics	data/tetra/schematics/sword/binding.json	相同		
+tetra	schematics	data/tetra/schematics/sword/counterweight.json	相同		
+tetra	schematics	data/tetra/schematics/sword/decorative_guard.json	相同		
+tetra	schematics	data/tetra/schematics/sword/forefinger_ring.json	相同		
+tetra	schematics	data/tetra/schematics/sword/grip_loop.json	相同		
+tetra	schematics	data/tetra/schematics/sword/heavy_blade.json	相同		
+tetra	schematics	data/tetra/schematics/sword/howling.json	相同		
+tetra	schematics	data/tetra/schematics/sword/machete.json	相同		
+tetra	schematics	data/tetra/schematics/sword/perk_socket_0.json	相同		
+tetra	schematics	data/tetra/schematics/sword/reinforced_fuller.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_damage_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_damage_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_damage_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_damage_4.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_damage_5.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_speed_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_speed_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_speed_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_speed_4.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hone_speed_5.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hooked_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hooked_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/hooked_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/serrated_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/serrated_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/serrated_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/tempered_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/tempered_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/shared_blade/tempered_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/short_blade.json	相同		
+tetra	schematics	data/tetra/schematics/sword/socket.json	相同		
+tetra	schematics	data/tetra/schematics/sword/stonecutter/hone_pickaxe_efficiency_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/stonecutter/hone_pickaxe_efficiency_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/stonecutter/hone_pickaxe_efficiency_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/stonecutter/hone_pickaxe_efficiency_4.json	相同		
+tetra	schematics	data/tetra/schematics/sword/stonecutter/hone_pickaxe_efficiency_5.json	相同		
+tetra	schematics	data/tetra/schematics/sword/stonecutter/hone_pickaxe_tier_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/stonecutter/stonecutter.json	相同		
+tetra	schematics	data/tetra/schematics/sword/sturdy_guard.json	相同		
+tetra	schematics	data/tetra/schematics/sword/throwing_knife.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/adjustable_focus.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_10.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_4.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_5.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_6.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_7.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_8.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/bind_9.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/empower.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/fracture_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/fracture_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/fracture_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/hone_pickaxe_efficiency_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/hone_pickaxe_efficiency_2.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/hone_pickaxe_efficiency_3.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/hone_pickaxe_efficiency_4.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/hone_pickaxe_efficiency_5.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/hone_pickaxe_tier_1.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/planar_guide.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/shatter.json	相同		
+tetra	schematics	data/tetra/schematics/sword/unbound_stonecutter/unbound_stonecutter.json	相同		
+tetra	schematics	data/tetra/schematics/sword/wide_guard.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/belt/belt_0.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/belt/belt_1.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/belt/belt_2.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/belt/belt_3.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/booster.json	变化		
+tetra	schematics	data/tetra/schematics/toolbelt/potion_storage.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/quiver/quickslot.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/quiver/quiver.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/storage/quickslot.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/storage/storage.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/strap/quickslot_1.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/strap/quickslot_2.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/strap/quickslot_3.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/strap/quickslot_4.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/strap/strap_1.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/strap/strap_2.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/strap/strap_3.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/strap/strap_4.json	相同		
+tetra	schematics	data/tetra/schematics/toolbelt/suspender.json	相同		
+tetra	synergies	data/tetra/synergies/double/damage_bonus.json	相同		
+tetra	synergies	data/tetra/synergies/double/names.json	相同		
+tetra	synergies	data/tetra/synergies/double/nether_star_perk_socket.json	相同	kubejs/data/tetra/synergies/double/nether_star_perk_socket.json	变化
+tetra	synergies	data/tetra/synergies/double/nether_star_socket.json	相同	kubejs/data/tetra/synergies/double/nether_star_socket.json	变化
+tetra	synergies	data/tetra/synergies/double/tier_bonus.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/adze.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/axe.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/butt.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/claw.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/extractor.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/hammer.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/hoe.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/pickaxe.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/sickle.json	相同		
+tetra	synergies	data/tetra/synergies/double/warforged/unbound_extractor.json	相同		
+tetra	synergies	data/tetra/synergies/single/attuned_tier_hone.json	相同		
+tetra	synergies	data/tetra/synergies/single/names.json	相同		
+tetra	synergies	data/tetra/synergies/single/nether_star_perk_socket.json	相同	kubejs/data/tetra/synergies/single/nether_star_perk_socket.json	变化
+tetra	synergies	data/tetra/synergies/single/nether_star_socket.json	相同	kubejs/data/tetra/synergies/single/nether_star_socket.json	变化
+tetra	synergies	data/tetra/synergies/single/piercing_bonus.json	相同		
+tetra	synergies	data/tetra/synergies/sword/nether_star_perk_socket.json	相同	kubejs/data/tetra/synergies/sword/nether_star_perk_socket.json	变化
+tetra	synergies	data/tetra/synergies/sword/nether_star_socket.json	相同	kubejs/data/tetra/synergies/sword/nether_star_socket.json	变化
+tetra	tiers	data/tetra/tiers/vanilla.json	相同		
+SlashBladeTetra	improvements	data/tetra/improvements/slashblade/handle/wrap.json	相同	kubejs/data/tetra/improvements/slashblade/handle/wrap.json	变化
+SlashBladeTetra	improvements	data/tetra/improvements/slashblade/shared/settled.json	相同	kubejs/data/tetra/improvements/slashblade/shared/settled.json	变化
+SlashBladeTetra	improvements	data/tetra/improvements/slashblade/shared/soul_infusion.json	相同	kubejs/data/tetra/improvements/slashblade/shared/soul_infusion.json	变化
+SlashBladeTetra	improvements	data/tetra/improvements/slashblade/tsuba/socket.json	相同	kubejs/data/tetra/improvements/slashblade/tsuba/socket.json	变化
+SlashBladeTetra	modules	data/tetra/modules/slashblade/blade/blade.json	变化	kubejs/data/tetra/modules/slashblade/blade/blade.json	变化
+SlashBladeTetra	modules	data/tetra/modules/slashblade/blade/brittle_blade.json	变化	kubejs/data/tetra/modules/slashblade/blade/brittle_blade.json	变化
+SlashBladeTetra	modules	data/tetra/modules/slashblade/blade/soul_blade.json	变化	kubejs/data/tetra/modules/slashblade/blade/soul_blade.json	变化
+SlashBladeTetra	modules	data/tetra/modules/slashblade/handle/handle.json	相同	kubejs/data/tetra/modules/slashblade/handle/handle.json	变化
+SlashBladeTetra	modules	data/tetra/modules/slashblade/scabbard/scabbard.json	相同	kubejs/data/tetra/modules/slashblade/scabbard/scabbard.json	变化
+SlashBladeTetra	modules	data/tetra/modules/slashblade/soul/sa.json	变化		
+SlashBladeTetra	modules	data/tetra/modules/slashblade/tsuba/tsuba.json	相同	kubejs/data/tetra/modules/slashblade/tsuba/tsuba.json	变化
+SlashBladeTetra	replacements	data/tetra/replacements/slashblade_replacement.json	变化		
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/blade/blade.json	相同	kubejs/data/tetra/schematics/slashblade/blade/blade.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/blade/brittle_blade.json	相同	kubejs/data/tetra/schematics/slashblade/blade/brittle_blade.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/blade/soul_blade.json	相同	kubejs/data/tetra/schematics/slashblade/blade/soul_blade.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/handle/handle.json	相同	kubejs/data/tetra/schematics/slashblade/handle/handle.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/handle/wrap.json	相同		
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/scabbard/scabbard.json	相同	kubejs/data/tetra/schematics/slashblade/scabbard/scabbard.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/shared/hone/soul_infusion_1.json	相同	kubejs/data/tetra/schematics/slashblade/shared/hone/soul_infusion_1.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/shared/hone/soul_infusion_2.json	相同	kubejs/data/tetra/schematics/slashblade/shared/hone/soul_infusion_2.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/shared/hone/soul_infusion_3.json	相同	kubejs/data/tetra/schematics/slashblade/shared/hone/soul_infusion_3.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/shared/hone/soul_infusion_4.json	相同	kubejs/data/tetra/schematics/slashblade/shared/hone/soul_infusion_4.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/shared/hone/soul_infusion_5.json	相同	kubejs/data/tetra/schematics/slashblade/shared/hone/soul_infusion_5.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/shared/hone/soul_infusion_6.json	相同	kubejs/data/tetra/schematics/slashblade/shared/hone/soul_infusion_6.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/tsuba/socket.json	相同	kubejs/data/tetra/schematics/slashblade/tsuba/socket.json	变化
+SlashBladeTetra	schematics	data/tetra/schematics/slashblade/tsuba/tsuba.json	相同	kubejs/data/tetra/schematics/slashblade/tsuba/tsuba.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/agito.json	相同	kubejs/data/slashblade/slashblade/named_blades/agito.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/agito_rust.json	相同	kubejs/data/slashblade/slashblade/named_blades/agito_rust.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/doutanuki.json	相同	kubejs/data/slashblade/slashblade/named_blades/doutanuki.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/fox_black.json	相同	kubejs/data/slashblade/slashblade/named_blades/fox_black.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/fox_white.json	相同	kubejs/data/slashblade/slashblade/named_blades/fox_white.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/koseki.json	相同	kubejs/data/slashblade/slashblade/named_blades/koseki.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/muramasa.json	相同	kubejs/data/slashblade/slashblade/named_blades/muramasa.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/orotiagito.json	相同	kubejs/data/slashblade/slashblade/named_blades/orotiagito.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/orotiagito_rust.json	相同	kubejs/data/slashblade/slashblade/named_blades/orotiagito_rust.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/orotiagito_sealed.json	相同	kubejs/data/slashblade/slashblade/named_blades/orotiagito_sealed.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/rodai_diamond.json	相同	kubejs/data/slashblade/slashblade/named_blades/rodai_diamond.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/rodai_golden.json	相同	kubejs/data/slashblade/slashblade/named_blades/rodai_golden.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/rodai_iron.json	相同	kubejs/data/slashblade/slashblade/named_blades/rodai_iron.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/rodai_netherite.json	相同	kubejs/data/slashblade/slashblade/named_blades/rodai_netherite.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/rodai_stone.json	相同	kubejs/data/slashblade/slashblade/named_blades/rodai_stone.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/rodai_wooden.json	相同	kubejs/data/slashblade/slashblade/named_blades/rodai_wooden.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/ruby.json	相同	kubejs/data/slashblade/slashblade/named_blades/ruby.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/sabigatana.json	相同	kubejs/data/slashblade/slashblade/named_blades/sabigatana.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/sabigatana_broken.json	相同	kubejs/data/slashblade/slashblade/named_blades/sabigatana_broken.json	相同
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/sange.json	相同	kubejs/data/slashblade/slashblade/named_blades/sange.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/tagayasan.json	相同	kubejs/data/slashblade/slashblade/named_blades/tagayasan.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/yamato.json	相同	kubejs/data/slashblade/slashblade/named_blades/yamato.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/yamato_broken.json	相同	kubejs/data/slashblade/slashblade/named_blades/yamato_broken.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/yasha.json	相同	kubejs/data/slashblade/slashblade/named_blades/yasha.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/yasha_true.json	相同	kubejs/data/slashblade/slashblade/named_blades/yasha_true.json	变化
+SlashBladeResharped	named_blades	data/slashblade/slashblade/named_blades/yuzukitukumo.json	相同	kubejs/data/slashblade/slashblade/named_blades/yuzukitukumo.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/aquablaze.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/aquablaze.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/blue.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/blue.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/crimsoncherry.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/crimsoncherry.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/dark_raven.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/dark_raven.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/fluorescent_bar.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/fluorescent_bar.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/frost_wolf.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/frost_wolf.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/frosty_cherry.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/frosty_cherry.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/green_mist.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/green_mist.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/hf_murasama.json	变化	kubejs/data/slashblade_addon/slashblade/named_blades/hf_murasama.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/kamuy_fire.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/kamuy_fire.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/kamuy_lightning.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/kamuy_lightning.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/kamuy_none.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/kamuy_none.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/kamuy_water.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/kamuy_water.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/katana.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/katana.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/kirisaya.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/kirisaya.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/laemmle.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/laemmle.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/moonlight_cherry.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/moonlight_cherry.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/murakumo.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/murakumo.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/nihil.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/nihil.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/nihilbx.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/nihilbx.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/nihilex.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/nihilex.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/nihilul.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/nihilul.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/snow_crow.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/snow_crow.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/tachi.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/tachi.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/tboen.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/tboen.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/terra_blade.json	仅旧版	kubejs/data/slashblade_addon/slashblade/named_blades/terra_blade.json	
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/toyako.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/toyako.json	相同
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/wanderer.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/wanderer.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/wanderer_hf.json	变化	kubejs/data/slashblade_addon/slashblade/named_blades/wanderer_hf.json	变化
+SJAP_Resharpened	named_blades	data/slashblade_addon/slashblade/named_blades/yukari.json	相同	kubejs/data/slashblade_addon/slashblade/named_blades/yukari.json	变化

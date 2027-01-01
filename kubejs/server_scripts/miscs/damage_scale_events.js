@@ -16,8 +16,8 @@ NativeEvents.onEvent($LivingHurtEvent,
         let damage = event.getAmount();
         // print(damage)
 
-        if (entity.type == "minecraft:phantom") {
-            // 白天（每日 0–12000 tick）在主世界受到任意火焰伤害时，直接移除幻翼
+        if (entity.type == "minecraft:phantom" || entity.type == "confluence:nightmare") {
+            // 白天（每日 0–12000 tick）在主世界受到任意火焰伤害时，直接移除幻翼和梦魇
             if (source.is($DamageTypeTags.IS_FIRE) &&
                 String(entity.level.dimension) == "minecraft:overworld" &&
                 entity.level.dayTime() % 24000 < 12000

@@ -173,8 +173,6 @@
 				"{sdbf.quest.tofu.line1}"
 				"{sdbf.quest.tofu.line2}"
 				""
-				"{sdbf.quest.shared.before_tofu}"
-				""
 				"{sdbf.quest.tofu.line4}"
 				""
 				"{image:sdbf:textures/gui/tofu_gate.png width:100 height:100 align:center}"

@@ -24,6 +24,7 @@
 ## 常用文档
 
 - [Tetra 挖掘等级、锤子等级与加工要求](development/挖掘等级重设计-2026-12-09.md)
+- [Flywheel 方块重写与静态阴影缓存：优化计划](development/SDBF-Flywheel方块与静态阴影缓存-优化计划-2026-12-31.md)
 
 - [UTF 与 C2MEF 实施报告及 11/08 补丁合并](development/SDBF-UTF与C2MEF实施阶段报告-2026-11-09.md)
 - [双端打包指南](tools/server_pack/README.md) · [服务端打包规范](development/SDBF-服务端打包规范.md)

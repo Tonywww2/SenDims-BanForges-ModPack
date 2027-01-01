@@ -114,6 +114,16 @@ ServerEvents.recipes(event => {
         result: [{ item: 'ad_astra:etrium_plate' }]
     }).id('sdbf:thermal_press/etrium_plate')
 
+    // 冲压机：青金石 → 青金石齿轮，用量与模具同 thermal:machines/press/press_iron_ingot_to_gear
+    event.custom({
+        type: 'thermal:press',
+        ingredients: [
+            { tag: 'forge:gems/lapis', count: 4 },
+            { item: 'thermal:press_gear_die' }
+        ],
+        result: [{ item: 'thermal:lapis_gear' }]
+    }).id('sdbf:thermal_press/lapis_gear')
+
     // 磨粉机：赛特斯石英水晶 / 福鲁伊克斯水晶 → 对应粉，参数同 thermal:machines/pulverizer/pulverizer_quartz
     let thermalAeDustRecipes = [
         ['certus_quartz', 'forge:gems/certus_quartz', 'ae2:certus_quartz_dust'],

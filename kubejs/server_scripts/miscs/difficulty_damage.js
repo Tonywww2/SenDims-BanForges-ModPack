@@ -1,6 +1,7 @@
 // priority: 70
 
 let $DifficultyEventPriority = Java.loadClass('net.minecraftforge.eventbus.api.EventPriority');
+let $WorldSeedDamage = Java.loadClass('com.tonywww.slashblade_sendims.seed.SeedRules');
 let difficultyUnaffectedDamageTag = 'sdbf:difficulty_unaffected';
 // Maintain difficulty damage exclusions here; these bypass only this system's multiplier.
 let difficultyUnaffectedDamageTypeIds = [
@@ -29,5 +30,7 @@ NativeEvents.onEvent($DifficultyEventPriority.LOWEST, false, $LivingHurtEvent, e
     let player = event.entity;
     if (!player.isPlayer() || !global.isRealDifficultyPlayer(player)) return;
     if (event.getAmount() <= 0 || event.source.is(difficultyUnaffectedDamageTypes)) return;
-    event.setAmount(event.getAmount() * global.getPlayerDamageTakenMultiplier(player));
+    let incoming = event.getAmount() * global.getPlayerDamageTakenMultiplier(player);
+    // 只截取本次由彩蛋触发的随机灾害，普通受伤和巨石世界直击照常结算。
+    event.setAmount($WorldSeedDamage.afterDifficulty(player, event.source, incoming));
 });

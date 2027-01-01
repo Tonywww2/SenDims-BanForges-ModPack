@@ -1,0 +1,162 @@
+﻿旧引用	建议类型	候选ID	JS文件数	数据JSON数	任务章节数	一处来源	注意事项
+thermal:apatite	焓能学同名资源	mekenthalpy:apatite	1	0	0	kubejs/startup_scripts/astral_gems/catalog.js:69	仅同路径资源命中。
+thermal:apatite_ore	焓能学同名资源	mekenthalpy:apatite_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_apatite.json:11	仅同路径资源命中。
+thermal:basalz	生物译名线索	mekenthalpy:basalz	6	1	0	kubejs/data/sdbf/forge/biome_modifier/sgjourney_tollan_spawns.json:36	需实测注册、生成、属性与关卡。
+thermal:basalz_rod	焓能学同名资源	mekenthalpy:basalz_rod	4	0	1	config/ftbquests/quests/chapters/nether.snbt:1112	仅同路径资源命中。
+thermal:bitumen	焓能学同名资源	mekenthalpy:bitumen	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3290	仅同路径资源命中。
+thermal:blitz	生物译名线索	mekenthalpy:blitz	1	0	0	kubejs/server_scripts/enemy/enemy_attributes_mobs.js:185	需实测注册、生成、属性与关卡。
+thermal:blizz	生物译名线索	mekenthalpy:blizz	1	0	0	kubejs/server_scripts/enemy/enemy_attributes_mobs.js:184	需实测注册、生成、属性与关卡。
+thermal:bottler	配方类型	mekenthalpy:fluid_transposing	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3335	核玻璃瓶与定量流体输出自定义物品。
+thermal:brewer	配方类型	mekenthalpy:brewing	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3356	旧配方物品加水输出自定义流体。优先试 pneumaticcraft:thermo_plant。
+thermal:bronze_block	Mek 材料候选	mekanism:block_bronze	0	1	0	kubejs/data/oei/replacements/forge_storage_blocks_bronze.json:6	改用目标材料，核新标签和产出。
+thermal:bronze_dust	Mek 材料候选	mekanism:dust_bronze	0	1	0	kubejs/data/oei/replacements/forge_dusts_bronze.json:6	改用目标材料，核新标签和产出。
+thermal:bronze_ingot	Mek 材料候选	mekanism:ingot_bronze	0	6	0	kubejs/data/oei/replacements/forge_ingots_bronze.json:6	改用目标材料，核新标签和产出。
+thermal:bronze_nugget	Mek 材料候选	mekanism:nugget_bronze	0	1	0	kubejs/data/oei/replacements/forge_nuggets_bronze.json:6	改用目标材料，核新标签和产出。
+thermal:bronze_plate	焓能学同名资源	mekenthalpy:bronze_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_bronze.json:6	仅同路径资源命中。
+thermal:centrifuge	配方类型	mekenthalpy:centrifuging	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3272	单独核 SenDims 蜜脾的动态产物、概率、液体和插槽。
+thermal:charcoal_block	Mek 材料候选	mekanism:block_charcoal	0	1	0	kubejs/data/oei/replacements/forge_storage_blocks_charcoal.json:6	改用目标材料，核新标签和产出。
+thermal:chiller	配方类型	mekenthalpy:cold_forming	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3254	核 1000 mB 流体输出固体。
+thermal:cinnabar	焓能学同名资源	mekenthalpy:cinnabar	1	0	0	kubejs/startup_scripts/astral_gems/catalog.js:71	仅同路径资源命中。
+thermal:cinnabar_ore	焓能学同名资源	mekenthalpy:cinnabar_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_cinnabar.json:11	仅同路径资源命中。
+thermal:constantan_ingot	焓能学同名资源	mekenthalpy:constantan_ingot	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2298	仅同路径资源命中。
+thermal:constantan_plate	焓能学同名资源	mekenthalpy:constantan_plate	1	0	0	kubejs/server_scripts/recipes/tech/nc.js:34	仅同路径资源命中。
+thermal:copper_dust	Mek 材料候选	mekanism:dust_copper	0	2	0	kubejs/data/oei/replacements/forge_dusts_copper.json:7	改用目标材料，核新标签和产出。
+thermal:copper_gear	焓能学同名资源	mekenthalpy:copper_gear	0	10	0	kubejs/data/sdbf/loot_tables/chests/mega/port/cargo/3.json:167	仅同路径资源命中。
+thermal:copper_plate	焓能学同名资源	mekenthalpy:copper_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_copper.json:6	仅同路径资源命中。
+thermal:crucible	配方类型	mekenthalpy:rock_melting	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3239	核物品转流体的批量与最低能量。
+thermal:crystallizer	配方类型	mekenthalpy:crystallizing	3	0	0	kubejs/server_scripts/recipes/s5_glacio.js:56	核物品、流体和消耗量，原服未找到同名能耗倍率项。
+thermal:deepslate_apatite_ore	焓能学同名资源	mekenthalpy:deepslate_apatite_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_apatite.json:4	仅同路径资源命中。
+thermal:deepslate_cinnabar_ore	焓能学同名资源	mekenthalpy:deepslate_cinnabar_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_cinnabar.json:4	仅同路径资源命中。
+thermal:deepslate_lead_ore	Mek 同名资源	mekanism:deepslate_lead_ore	0	3	0	kubejs/data/oei/replacements/forge_ores_lead.json:17	仅同路径资源命中。
+thermal:deepslate_nickel_ore	焓能学同名资源	mekenthalpy:deepslate_nickel_ore	0	3	0	kubejs/data/oei/replacements/forge_ores_nickel.json:11	仅同路径资源命中。
+thermal:deepslate_ruby_ore	焓能学同名资源	mekenthalpy:deepslate_ruby_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_ruby.json:16	仅同路径资源命中。
+thermal:deepslate_sapphire_ore	焓能学同名资源	mekenthalpy:deepslate_sapphire_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_sapphire.json:16	仅同路径资源命中。
+thermal:deepslate_silver_ore	焓能学同名资源	mekenthalpy:deepslate_silver_ore	0	3	0	kubejs/data/oei/replacements/forge_ores_silver.json:18	仅同路径资源命中。
+thermal:deepslate_sulfur_ore	焓能学同名资源	mekenthalpy:deepslate_sulfur_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_sulfur.json:11	仅同路径资源命中。
+thermal:deepslate_tin_ore	Mek 同名资源	mekanism:deepslate_tin_ore	0	3	0	kubejs/data/oei/replacements/forge_ores_tin.json:17	仅同路径资源命中。
+thermal:device_tree_extractor	焓能学近似功能	mekenthalpy:arboreal_extractor	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:4829	核阶段、输入和输出。
+thermal:diamond_dust	Mek 材料候选	mekanism:dust_diamond	0	1	0	kubejs/data/oei/replacements/forge_dusts_diamond.json:6	改用目标材料，核新标签和产出。
+thermal:dynamo_magmatic	焓能学近似功能	mekenthalpy:lava_dynamo	2	0	0	kubejs/server_scripts/recipes/s2_moon.js:37	核阶段、输入和输出。
+thermal:earth_charge	焓能学同名资源	mekenthalpy:earth_charge	1	0	0	kubejs/server_scripts/recipes/s4_asteroid_belt.js:18	仅同路径资源命中。
+thermal:electrum_block	焓能学同名资源	mekenthalpy:electrum_block	0	1	0	kubejs/data/oei/replacements/forge_storage_blocks_electrum.json:6	仅同路径资源命中。
+thermal:electrum_dust	焓能学同名资源	mekenthalpy:electrum_dust	0	1	0	kubejs/data/oei/replacements/forge_dusts_electrum.json:6	仅同路径资源命中。
+thermal:electrum_ingot	焓能学同名资源	mekenthalpy:electrum_ingot	0	2	0	kubejs/data/oei/replacements/forge_ingots_electrum.json:6	仅同路径资源命中。
+thermal:electrum_nugget	焓能学同名资源	mekenthalpy:electrum_nugget	0	1	0	kubejs/data/oei/replacements/forge_nuggets_electrum.json:6	仅同路径资源命中。
+thermal:electrum_plate	焓能学同名资源	mekenthalpy:electrum_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_electrum.json:6	仅同路径资源命中。
+thermal:emerald_dust	Mek 材料候选	mekanism:dust_emerald	0	1	0	kubejs/data/oei/replacements/forge_dusts_emerald.json:6	改用目标材料，核新标签和产出。
+thermal:enderium_dust	焓能学同名资源	mekenthalpy:enderium_dust	0	1	0	kubejs/data/oei/replacements/forge_dusts_enderium.json:6	仅同路径资源命中。
+thermal:enderium_dust_2	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:176	按新版实际产物与配方 ID 重做禁用清单。
+thermal:enderium_glass	焓能学同名资源	mekenthalpy:enderium_glass	1	0	0	kubejs/server_scripts/recipes/s4_inside_the_end.js:88	仅同路径资源命中。
+thermal:enderium_ingot	焓能学同名资源	mekenthalpy:enderium_ingot	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2483	仅同路径资源命中。
+thermal:enderium_plate	焓能学同名资源	mekenthalpy:enderium_plate	1	0	0	kubejs/server_scripts/recipes/tech/nc.js:36	仅同路径资源命中。
+thermal:energy_cell	Mek 近似功能	mekanism:basic_energy_cube	1	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2177	核容量、默认电量、配方状态和背包持有。
+thermal:energy_duct	焓能学同名资源	mekenthalpy:energy_duct	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:3801	仅同路径资源命中。
+thermal:energy_limiter_attachment	焓能学近似功能	mekenthalpy:energy_limiter	1	0	0	kubejs/server_scripts/recipes/s4_inside_the_end.js:84	不同装配方式，核 s4_inside_the_end。
+thermal:fire_charge/bronze_ingot_4	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:18	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/constantan_ingot_2	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:17	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/electrum_ingot_2	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:16	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/enderium_glass_2	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:19	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/enderium_ingot_2	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:15	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/invar_ingot_3	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:22	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/lumium_glass_2	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:21	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/lumium_ingot_4	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:14	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/obsidian_glass_2	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:13	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/signalum_glass_2	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:12	按新版实际产物与配方 ID 重做禁用清单。
+thermal:fire_charge/signalum_ingot_4	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:20	按新版实际产物与配方 ID 重做禁用清单。
+thermal:florb	焓能学同名资源	mekenthalpy:florb	3	0	1	config/ftbquests/quests/chapters/tech_1.snbt:4032	由旧 Fluid NBT 改用 mekenthalpy:florb_fluid 组件，查容积与配方退还。
+thermal:furnace	配方类型	mekenthalpy:native_smelting	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3157	核原生电炉接管与热力专属配方优先级，避免普通熔炉提前可做。
+thermal:gold_dust	Mek 材料候选	mekanism:dust_gold	0	1	0	kubejs/data/oei/replacements/forge_dusts_gold.json:7	改用目标材料，核新标签和产出。
+thermal:gold_gear	焓能学同名资源	mekenthalpy:gold_gear	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2352	仅同路径资源命中。
+thermal:gold_plate	焓能学同名资源	mekenthalpy:gold_plate	1	0	0	kubejs/server_scripts/recipes/tech/nc.js:37	仅同路径资源命中。
+thermal:insolator	配方类型	mekenthalpy:organic_infusing	2	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3436	核 seed、liquid、harvest 和种子返还，防止额外增殖。
+thermal:invar_dust	焓能学同名资源	mekenthalpy:invar_dust	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2278	仅同路径资源命中。
+thermal:invar_plate	焓能学同名资源	mekenthalpy:invar_plate	1	0	0	kubejs/server_scripts/recipes/tech/nc.js:38	仅同路径资源命中。
+thermal:iron_dust	Mek 材料候选	mekanism:dust_iron	1	2	0	kubejs/data/oei/replacements/forge_dusts_iron.json:7	还涉及 SenDims 的 AutoRules 与 Tetra 掉落。
+thermal:iron_gear	焓能学同名资源	mekenthalpy:iron_gear	0	22	0	kubejs/data/oei/replacements/forge_gears_iron.json:7	仅同路径资源命中。
+thermal:iron_plate	焓能学同名资源	mekenthalpy:iron_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_iron.json:7	仅同路径资源命中。
+thermal:lapis_dust	Mek 近似功能	mekanism:dust_lapis_lazuli	0	1	0	kubejs/data/oei/replacements/forge_dusts_lapis.json:7	核材料标签与加工途径。
+thermal:lapis_gear	焓能学同名资源	mekenthalpy:lapis_gear	1	0	0	kubejs/server_scripts/recipes/tech/thermal.js:124	仅同路径资源命中。
+thermal:latex_bucket	焓能学同名资源	mekenthalpy:latex_bucket	2	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3558	仅同路径资源命中。
+thermal:lead_block	Mek 材料候选	mekanism:block_lead	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:54	改用目标材料，核新标签和产出。
+thermal:lead_dust	Mek 材料候选	mekanism:dust_lead	0	1	0	kubejs/data/oei/replacements/forge_dusts_lead.json:6	改用目标材料，核新标签和产出。
+thermal:lead_ingot	Mek 材料候选	mekanism:ingot_lead	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:42	改用目标材料，核新标签和产出。
+thermal:lead_nugget	Mek 材料候选	mekanism:nugget_lead	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:48	改用目标材料，核新标签和产出。
+thermal:lead_ore	Mek 同名资源	mekanism:lead_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_lead.json:4	仅同路径资源命中。
+thermal:lead_plate	焓能学同名资源	mekenthalpy:lead_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_lead.json:6	仅同路径资源命中。
+thermal:lightning_charge	焓能学同名资源	mekenthalpy:lightning_charge	1	0	0	kubejs/server_scripts/recipes/s5_deep_realm_4.js:110	仅同路径资源命中。
+thermal:lumium_dust_4	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:177	按新版实际产物与配方 ID 重做禁用清单。
+thermal:machine_crystallizer	焓能学近似功能	mekenthalpy:brine_crystallizer	0	1	0	kubejs/data/sdbf/loot_tables/chests/mega/dock/district/debut.json:119	核阶段、输入和输出。
+thermal:machine_frame	需重新设计		5	2	2	config/ftbquests/quests/chapters/moon.snbt:800	保留本包独立阶段件及核电和太空两条来源。不要全局替换成 steel_casing。
+thermal:machine_furnace	Mek 近似功能	mekanism:energized_smelter	1	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2238	核材料标签与加工途径。
+thermal:machine_output_augment	需重新设计		1	0	0	kubejs/server_scripts/recipes/tech/thermal.js:9	热能离心升级前置，连同 SenDims 蜜脾逻辑重设。
+thermal:machine_press	焓能学近似功能	mekenthalpy:mechanical_press	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2318	核阶段、输入和输出。
+thermal:machine_pulverizer	焓能学近似功能	mekenthalpy:pulverizer	1	1	1	config/ftbquests/quests/chapters/tech_1.snbt:2219	核阶段、输入和输出。
+thermal:machine_refinery	焓能学近似功能	mekenthalpy:fractionator	1	0	0	kubejs/server_scripts/recipes/tech/pneu.js:23	核阶段、输入和输出。
+thermal:machine_smelter	焓能学近似功能	mekenthalpy:induction_reclaimer	1	1	1	config/ftbquests/quests/chapters/tech_1.snbt:2258	核阶段、输入和输出。
+thermal:machines/press/press_iron_ingot_to_gear	注释示例		1	0	0	kubejs/server_scripts/recipes/tech/thermal.js:117	原脚本中的参考配方。
+thermal:machines/pulverizer/pulverizer_quartz	注释示例		1	0	0	kubejs/server_scripts/recipes/tech/thermal.js:127	原脚本中的参考配方。
+thermal:netherite_dust	Mek 材料候选	mekanism:dust_netherite	0	1	0	kubejs/data/oei/replacements/forge_dusts_netherite.json:6	改用目标材料，核新标签和产出。
+thermal:netherite_plate	焓能学同名资源	mekenthalpy:netherite_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_netherite.json:6	仅同路径资源命中。
+thermal:nickel_ingot	焓能学同名资源	mekenthalpy:nickel_ingot	0	1	0	kubejs/data/oei/replacements/forge_ingots_nickel.json:6	仅同路径资源命中。
+thermal:nickel_ore	焓能学同名资源	mekenthalpy:nickel_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_nickel.json:4	仅同路径资源命中。
+thermal:nickel_plate	焓能学同名资源	mekenthalpy:nickel_plate	1	0	0	kubejs/server_scripts/recipes/tech/nc.js:39	仅同路径资源命中。
+thermal:niter	焓能学同名资源	mekenthalpy:niter	2	0	0	kubejs/server_scripts/recipes/tech/thermal.js:74	仅同路径资源命中。
+thermal:press	配方类型	mekenthalpy:pressing	2	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3222	核模具保留、无模具冲板和输入数量。
+thermal:press_gear_die	焓能学近似功能	mekenthalpy:gear_die	1	0	0	kubejs/server_scripts/recipes/tech/thermal.js:122	核阶段、输入和输出。
+thermal:pulverizer	配方类型	mekenthalpy:dry_milling	3	0	0	kubejs/server_scripts/recipes/s5_glacio.js:35	核主产物、byproduct、tailings、extra_tailings 的独立概率与催化剂。
+thermal:pyrolyzer	配方类型	mekenthalpy:pyrolyzing	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3304	旧万象工序只出液体。目标样例有固体和液体，先测纯流体或改用流体加工。
+thermal:raw_lead	Mek 同名资源	mekanism:raw_lead	1	4	2	config/ftbquests/quests/chapters/tech_1.snbt:2192	仅同路径资源命中。
+thermal:raw_lead_block	Mek 材料候选	mekanism:block_raw_lead	1	1	0	kubejs/data/oei/replacements/confluence_unify.json:60	改用目标材料，核新标签和产出。
+thermal:raw_nickel	焓能学同名资源	mekenthalpy:raw_nickel	1	1	0	kubejs/data/sdbf/loot_tables/shared/asteroid_raw_ores.json:10	仅同路径资源命中。
+thermal:raw_nickel_block	焓能学同名资源	mekenthalpy:raw_nickel_block	1	0	0	kubejs/server_scripts/enemy/deep_realm_carried_materials.js:18	仅同路径资源命中。
+thermal:raw_silver	焓能学同名资源	mekenthalpy:raw_silver	1	4	0	kubejs/data/confluence/data_maps/item/extractinator.json:56	仅同路径资源命中。
+thermal:raw_silver_block	焓能学同名资源	mekenthalpy:raw_silver_block	1	1	0	kubejs/data/oei/replacements/confluence_unify.json:90	仅同路径资源命中。
+thermal:raw_tin	Mek 同名资源	mekanism:raw_tin	1	4	0	kubejs/data/confluence/data_maps/item/extractinator.json:46	仅同路径资源命中。
+thermal:raw_tin_block	Mek 材料候选	mekanism:block_raw_tin	1	1	0	kubejs/data/oei/replacements/confluence_unify.json:30	改用目标材料，核新标签和产出。
+thermal:red_rockwool	焓能学同名资源	mekenthalpy:red_rockwool	1	0	0	kubejs/server_scripts/recipes/s3_venus_mercury.js:23	仅同路径资源命中。
+thermal:refinery	配方类型	mekenthalpy:fractionating	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3319	核 light、heavy、residue 物品与流体的分配。
+thermal:resin	焓能学同名资源	mekenthalpy:resin	1	0	0	kubejs/server_scripts/recipes/general.js:497	核流体注册和熔融耀魂副产物。
+thermal:rf_coil	需重新设计		4	2	0	kubejs/data/sdbf/loot_tables/chests/mega/dock/district/kit_3.json:9	保留独立阶段件，复核抽奖与奖励中的配方和物品双重检查。
+thermal:rf_potato	需重新设计		1	0	0	kubejs/server_scripts/recipes/s3_deep_realm_2.js:215	s3_deep_realm_2.js 已允许 kubejs:tidal_cell，核实保留替代输入。
+thermal:rich_slag	焓能学同名资源	mekenthalpy:rich_slag	1	0	0	kubejs/server_scripts/recipes/tech/thermal.js:71	仅同路径资源命中。
+thermal:rose_gold_plate	焓能学同名资源	mekenthalpy:rose_gold_plate	1	0	0	kubejs/server_scripts/recipes/tech/nc.js:41	仅同路径资源命中。
+thermal:ruby	焓能学同名资源	mekenthalpy:ruby	1	2	1	config/ftbquests/quests/chapters/deep_1.snbt:1900	仅同路径资源命中。
+thermal:ruby_block	焓能学同名资源	mekenthalpy:ruby_block	0	1	0	kubejs/data/oei/replacements/confluence_unify.json:102	仅同路径资源命中。
+thermal:ruby_ore	焓能学同名资源	mekenthalpy:ruby_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_ruby.json:4	仅同路径资源命中。
+thermal:sapphire	焓能学同名资源	mekenthalpy:sapphire	1	2	1	config/ftbquests/quests/chapters/deep_1.snbt:1846	仅同路径资源命中。
+thermal:sapphire_block	焓能学同名资源	mekenthalpy:sapphire_block	0	1	0	kubejs/data/oei/replacements/confluence_unify.json:114	仅同路径资源命中。
+thermal:sapphire_ore	焓能学同名资源	mekenthalpy:sapphire_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_sapphire.json:4	仅同路径资源命中。
+thermal:sawmill	配方类型	mekenthalpy:reclaiming_sawing	1	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3172	检查原生锯木机、额外产物及每批耗能。
+thermal:signalum_dust_4	删除列表		1	0	0	kubejs/server_scripts/recipes/remove.js:178	按新版实际产物与配方 ID 重做禁用清单。
+thermal:signalum_gear	焓能学同名资源	mekenthalpy:signalum_gear	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2415	仅同路径资源命中。
+thermal:signalum_ingot	焓能学同名资源	mekenthalpy:signalum_ingot	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2392	重查默认合金配方和阶段。
+thermal:silver_block	焓能学同名资源	mekenthalpy:silver_block	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:84	仅同路径资源命中。
+thermal:silver_dust	焓能学同名资源	mekenthalpy:silver_dust	0	1	0	kubejs/data/oei/replacements/forge_dusts_silver.json:6	仅同路径资源命中。
+thermal:silver_ingot	焓能学同名资源	mekenthalpy:silver_ingot	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:72	仅同路径资源命中。
+thermal:silver_nugget	焓能学同名资源	mekenthalpy:silver_nugget	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:78	仅同路径资源命中。
+thermal:silver_ore	焓能学同名资源	mekenthalpy:silver_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_silver.json:4	仅同路径资源命中。
+thermal:silver_plate	焓能学同名资源	mekenthalpy:silver_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_silver.json:6	仅同路径资源命中。
+thermal:slag	焓能学同名资源	mekenthalpy:slag	1	0	0	kubejs/server_scripts/recipes/tech/thermal.js:72	仅同路径资源命中。
+thermal:smelter	配方类型	mekenthalpy:metal_reclaiming	2	0	0	kubejs/server_scripts/recipes/s5_omni_alloy.js:3202	核 scrap、flux、additive 的槽位、数量、换序和副产物。
+thermal:smelter_recycle	配方类型		1	0	0	kubejs/server_scripts/recipes/tech/thermal_blasting.js:14	核对回收与热力高炉自动配方冲突排除逻辑。
+thermal:steel_block	Mek 材料候选	mekanism:block_steel	1	1	0	kubejs/data/oei/replacements/forge_storage_blocks_steel.json:7	改用目标材料，核新标签和产出。
+thermal:steel_dust	Mek 材料候选	mekanism:dust_steel	0	1	0	kubejs/data/oei/replacements/forge_dusts_steel.json:6	改用目标材料，核新标签和产出。
+thermal:steel_gear	焓能学同名资源	mekenthalpy:steel_gear	0	1	0	kubejs/data/oei/replacements/forge_gears_steel.json:6	仅同路径资源命中。
+thermal:steel_ingot	Mek 材料候选	mekanism:ingot_steel	3	5	2	config/ftbquests/quests/chapters/deep_1.snbt:1037	防冶金灌注绕过高碳铁粉与高炉路线。
+thermal:steel_nugget	Mek 材料候选	mekanism:nugget_steel	0	1	0	kubejs/data/oei/replacements/forge_nuggets_steel.json:7	改用目标材料，核新标签和产出。
+thermal:steel_plate	焓能学同名资源	mekenthalpy:steel_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_steel.json:7	仅同路径资源命中。
+thermal:sulfur_block	焓能学同名资源	mekenthalpy:sulfur_block	1	0	0	kubejs/server_scripts/enemy/gateways/s2_gw.js:63	仅同路径资源命中。
+thermal:sulfur_dust	Mek 材料候选	mekanism:dust_sulfur	0	1	0	kubejs/data/oei/replacements/forge_dusts_sulfur.json:6	改用目标材料，核新标签和产出。
+thermal:sulfur_ore	焓能学同名资源	mekenthalpy:sulfur_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_sulfur.json:4	仅同路径资源命中。
+thermal:tin_block	Mek 材料候选	mekanism:block_tin	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:24	改用目标材料，核新标签和产出。
+thermal:tin_dust	Mek 材料候选	mekanism:dust_tin	0	2	0	kubejs/data/oei/replacements/forge_dusts_tin.json:7	改用目标材料，核新标签和产出。
+thermal:tin_ingot	Mek 材料候选	mekanism:ingot_tin	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:12	改用目标材料，核新标签和产出。
+thermal:tin_nugget	Mek 材料候选	mekanism:nugget_tin	0	2	0	kubejs/data/oei/replacements/confluence_unify.json:18	改用目标材料，核新标签和产出。
+thermal:tin_ore	Mek 同名资源	mekanism:tin_ore	0	1	0	kubejs/data/oei/replacements/forge_ores_tin.json:4	仅同路径资源命中。
+thermal:tin_plate	焓能学同名资源	mekenthalpy:tin_plate	0	1	0	kubejs/data/oei/replacements/forge_plates_tin.json:6	仅同路径资源命中。
+thermal:tinker_bench	焓能学同名资源	mekenthalpy:tinker_bench	1	0	0	kubejs/server_scripts/recipes/s3_venus_mercury.js:26	仅同路径资源命中。
+thermal:tree_extractor	配方类型	mekenthalpy:tree_extracting	0	1	0	kubejs/data/sdbf/recipes/melted_proudsoul_from_log.json:2	按原木与树叶标签匹配，核高 4–10、叶 16–24、非持久叶、5 mB 产出及扫描频率。
+thermal:upgrade_augment_1	焓能学近似功能	mekenthalpy:hardened_integral_component	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2372	核阶段、输入和输出。
+thermal:upgrade_augment_2	焓能学近似功能	mekenthalpy:reinforced_integral_component	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2438	核阶段、输入和输出。
+thermal:upgrade_augment_3	焓能学近似功能	mekenthalpy:resonant_integral_component	3	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2505	核阶段、输入和输出。
+thermal:wrench	Mek 近似功能	mekanism:configurator	0	0	1	config/ftbquests/quests/chapters/tech_1.snbt:2168	核拆机与旋转语义。

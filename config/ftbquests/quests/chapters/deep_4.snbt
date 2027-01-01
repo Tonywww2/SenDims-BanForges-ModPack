@@ -127,6 +127,50 @@
 			x: 23.0d
 			y: 2.3143d
 		}
+		{
+			dependency: "5DBF4D01A5700001"
+			height: 3.0833d
+			image: "sdbf:textures/gui/quest/road/56x37_bb60.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 4.6667d
+			x: 28.7857d
+			y: 20.9071d
+		}
+		{
+			dependency: "5DBF4D01A5700002"
+			height: 2.1667d
+			image: "sdbf:textures/gui/quest/road/62x26_c62f.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.1667d
+			x: 19.8571d
+			y: 21.3d
+		}
+		{
+			dependency: "5DBF4D01A5700003"
+			height: 5.3333d
+			image: "sdbf:textures/gui/quest/road/22x64_1306.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 1.8333d
+			x: 26.7143d
+			y: 25.3d
+		}
+		{
+			dependency: "5DBF4D01A5700004"
+			height: 5.4167d
+			image: "sdbf:textures/gui/quest/road/21x65_bdaf.png"
+			order: 1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 1.75d
+			x: 22.1786d
+			y: 25.2643d
+		}
 	]
 	order_index: 2
 	quest_enhance_chapter_background: "sdbf:textures/gui/quest/backdrop.png"
@@ -247,14 +291,34 @@
 			reveal_on_hover: 1b
 			source: "q:3deacefa579940a1"
 		}
+		{
+			dependency: "q:5dbf4d01a5700001"
+			reveal_on_hover: 1b
+			source: "q:5dbf4d01a5700005"
+		}
+		{
+			dependency: "q:5dbf4d01a5700002"
+			reveal_on_hover: 1b
+			source: "q:5dbf4d01a5700005"
+		}
+		{
+			dependency: "q:5dbf4d01a5700003"
+			reveal_on_hover: 1b
+			source: "q:5dbf4d01a5700005"
+		}
+		{
+			dependency: "q:5dbf4d01a5700004"
+			reveal_on_hover: 1b
+			source: "q:5dbf4d01a5700005"
+		}
 	]
 	quest_links: [
 		{
 			id: "5DBF4D03A5700001"
 			linked_quest: "5DBFA001CD31E03F"
 			shape: "sdbf_medal2"
-			x: 11.4d
-			y: -7.6d
+			x: 24.4d
+			y: 26.9d
 		}
 		{
 			id: "08DF65FFE58E627E"
@@ -974,8 +1038,8 @@
 				}
 			]
 			title: "{sdbf.quest.dr4_trial.arid.title}"
-			x: 2.4d
-			y: -3.8d
+			x: 30.6d
+			y: 18.2d
 		}
 		{
 			dependencies: ["5BDE6A80B0A1AB53"]
@@ -1021,8 +1085,8 @@
 				}
 			]
 			title: "{sdbf.quest.dr4_trial.infernal.title}"
-			x: 4.8d
-			y: -3.8d
+			x: 18.0d
+			y: 18.2d
 		}
 		{
 			dependencies: ["5BDE6A80B0A1AB53"]
@@ -1068,8 +1132,8 @@
 				}
 			]
 			title: "{sdbf.quest.dr4_trial.woodland.title}"
-			x: 7.2d
-			y: -3.8d
+			x: 30.7d
+			y: 25.7d
 		}
 		{
 			dependencies: ["5BDE6A80B0A1AB53"]
@@ -1113,8 +1177,8 @@
 				}
 			]
 			title: "{sdbf.quest.dr4_trial.oceanic.title}"
-			x: 9.6d
-			y: -3.8d
+			x: 18.5d
+			y: 26.1d
 		}
 		{
 			dependencies: [
@@ -1173,8 +1237,8 @@
 				}
 			]
 			title: "{sdbf.quest.dr4_trial.convergence.title}"
-			x: 6.0d
-			y: -7.6d
+			x: 24.4d
+			y: 22.2d
 		}
 	]
 	subtitle: ["{sdbf.quest.chapter.difficulty} &e[XIII]"]

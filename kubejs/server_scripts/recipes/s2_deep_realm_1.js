@@ -6,6 +6,7 @@ ServerEvents.recipes(event => {
     sqRecipe(event, "cavernous:stone_village", '#forge:cobblestone', 0, "s2");
     sqRecipe(event, "dungeons_arise:plague_asylum", 'kubejs:capacitor', 0, "s2");
     sqRecipe(event, "sdbf:deep_realm_1/dungeon", 'minecraft:bone', 0, "s2");
+    sqRecipe(event, "cataclysm:ancient_factory", "botania:forest_eye", 0, "s2");
 
     // 一体机按八个固定槽位匹配，六份火药需分别放入六个输入槽。
     event.custom({

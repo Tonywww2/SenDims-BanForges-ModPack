@@ -51,7 +51,7 @@ ServerEvents.recipes(event => {
         'BDB',
         'FGF'
     ], {
-        A: 'terra_curio:demon_heart',
+        A: 'minecraft:nether_star',
         B: 'kubejs:mysterious_alkali_crystal',
         D: 'midnight:rift_placer',
         F: 'nuclearcraft:sulfuric_acid_bucket',

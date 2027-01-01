@@ -751,6 +751,21 @@
 	]
 	quests: [
 		{
+			description: ["{sdbf.seed.quest.fallback}"]
+			icon: "minecraft:torchflower_seeds"
+			id: "07AD019059FA1308"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
+			tasks: [{
+				id: "51DBF00A12AC2027"
+				type: "checkmark"
+			}]
+			title: "{sdbf.seed.quest.title}"
+			x: -4.0d
+			y: -1.9d
+		}
+		{
 			dependencies: ["0C7B137A72152B01"]
 			hide_dependent_lines: true
 			id: "5748351A76910019"
@@ -1816,10 +1831,37 @@
 		{
 			dependencies: ["62C0631125654B3D"]
 			description: [
+				"{sdbf.quest.skyblock.line1}"
+				""
+				"{sdbf.quest.skyblock.line2}"
+				"{sdbf.quest.skyblock.line3}"
+				"{sdbf.quest.skyblock.line4}"
+				"{sdbf.quest.skyblock.line5}"
+				"{sdbf.quest.skyblock.line6}"
+				""
+				"{sdbf.quest.skyblock.line7}"
+				"{sdbf.quest.skyblock.line8}"
+				"{sdbf.quest.skyblock.line9}"
+				"{sdbf.quest.skyblock.line10}"
+				"{sdbf.quest.skyblock.line11}"
+			]
+			icon: "minecraft:compass"
+			id: "0635AF86550DCA69"
+			quest_enhance_disable_scroll_paging: false
+			shape: "sdbf_info"
+			tasks: [{
+				id: "3C459BB8F683C6FB"
+				type: "checkmark"
+			}]
+			title: "{sdbf.quest.skyblock.title}"
+			x: -4.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["62C0631125654B3D"]
+			description: [
 				"{sdbf.quest.skip_island.line1}"
 				"{sdbf.quest.skip_island.line2}"
-				""
-				"{sdbf.quest.shared.before_tofu}"
 				""
 				"{\"translate\":\"sdbf.quest.skip_island.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"6140B0BCEB7F9D64\"}}"
 			]
@@ -1841,8 +1883,6 @@
 			description: [
 				"{sdbf.quest.skip_tofu.line1}"
 				"{sdbf.quest.skip_tofu.line2}"
-				""
-				"{sdbf.quest.skip_tofu.line3}"
 				""
 				"{\"translate\":\"sdbf.quest.skip_tofu.link1\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"change_page\",\"value\":\"5BB642BD0BE40541\"}}"
 			]
@@ -1929,8 +1969,9 @@
 			dependencies: ["4BD7697D6D72D38E"]
 			description: [
 				"·NPC 要有空房才会搬来"
-				"·房屋要封闭，不能太小也不能太大（至少 3×3）"
-				"·要有椅子或床、桌子或工作台，光线足够亮"
+				"·房屋要封闭，室内长宽各至少 4 格（建议内高 3 格，外廓 6×6）"
+				"·连通空间需在 16～1500 格内，距离检查点的每轴不超过 15 格"
+				"·要有椅子或床、桌子或工作台，以及自身亮度至少为 10 的光源（如火把）"
 				"·满足条件的 NPC 会陆续入住"
 				""
 				"{\"text\":\"思索指南 · 为城镇 NPC 搭建空房\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ponder confluence:guide_spawn_egg\"}}"

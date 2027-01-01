@@ -1,0 +1,413 @@
+﻿模组,方块示例,方块实体 ID,对应方块数,原评估,候选处理,设置,稳定层模式,范围,当前实机状态,实际渲染器
+原版（含模组加进原版类型的方块）,橡胶木告示牌,minecraft:sign,72,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+原版（含模组加进原版类型的方块）,悬挂式橡胶木告示牌,minecraft:hanging_sign,72,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+原版（含模组加进原版类型的方块）,刷怪笼,minecraft:mob_spawner,1,不建议或不能,保留原渲染,—,,里面是任意生物的完整模型，每帧都在转,本轮未接管,net.minecraft.client.renderer.blockentity.SpawnerRenderer
+原版（含模组加进原版类型的方块）,移动中的活塞,minecraft:piston,1,不建议或不能,保留原渲染,—,,移动中的方块只存在几刻，建实例比直接画更贵,本轮未接管,net.minecraft.client.renderer.blockentity.PistonHeadRenderer
+原版（含模组加进原版类型的方块）,附魔台,minecraft:enchanting_table,1,可重写,书与织物、潮涌核心,flywheelMotion,,书页、旗杆、挂毯或核心部件。额外展示和原版旗布图案由原渲染器绘制。,待渲染批次验收,net.minecraft.client.renderer.blockentity.EnchantTableRenderer
+原版（含模组加进原版类型的方块）,末地传送门,minecraft:end_portal,1,不建议或不能,保留原渲染,—,,用原版的星空着色器，折跃门还带光束,本轮未接管,net.minecraft.client.renderer.blockentity.TheEndPortalRenderer
+原版（含模组加进原版类型的方块）,信标,minecraft:beacon,1,不建议或不能,保留原渲染,—,,只画光束，是滚动贴图的半透明层,本轮未接管,net.minecraft.client.renderer.blockentity.BeaconRenderer
+原版（含模组加进原版类型的方块）,猪灵头颅,minecraft:skull,14,可重写,跨帧稳定层,flywheelSnapshots,HEAD,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SkullBlockRenderer
+原版（含模组加进原版类型的方块）,黑色旗帜,minecraft:banner,32,部分可重写,书与织物、潮涌核心,flywheelMotion,,书页、旗杆、挂毯或核心部件。额外展示和原版旗布图案由原渲染器绘制。,待渲染批次验收,net.minecraft.client.renderer.blockentity.BannerRenderer
+原版（含模组加进原版类型的方块）,结构方块,minecraft:structure_block,1,不建议或不能,保留原渲染,—,,编辑用的线框和文字,本轮未接管,net.minecraft.client.renderer.blockentity.StructureBlockRenderer
+原版（含模组加进原版类型的方块）,末地折跃门,minecraft:end_gateway,1,不建议或不能,保留原渲染,—,,用原版的星空着色器，折跃门还带光束,本轮未接管,net.minecraft.client.renderer.blockentity.TheEndGatewayRenderer
+原版（含模组加进原版类型的方块）,黄色床,minecraft:bed,16,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.minecraft.client.renderer.blockentity.BedRenderer
+原版（含模组加进原版类型的方块）,潮涌核心,minecraft:conduit,1,可重写,书与织物、潮涌核心,flywheelMotion,,书页、旗杆、挂毯或核心部件。额外展示和原版旗布图案由原渲染器绘制。,待渲染批次验收,net.minecraft.client.renderer.blockentity.ConduitRenderer
+原版（含模组加进原版类型的方块）,讲台,minecraft:lectern,1,可重写,书与织物、潮涌核心,flywheelMotion,,书页、旗杆、挂毯或核心部件。额外展示和原版旗布图案由原渲染器绘制。,待渲染批次验收,net.minecraft.client.renderer.blockentity.LecternRenderer
+原版（含模组加进原版类型的方块）,拼图方块,minecraft:jigsaw,1,不建议或不能,保留原渲染,—,,编辑用的线框和文字,本轮未接管,com.legacy.structure_gel.core.client.renderers.block_entity.GelJigsawRenderer
+原版（含模组加进原版类型的方块）,营火,minecraft:campfire,3,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.minecraft.client.renderer.blockentity.CampfireRenderer
+原版（含模组加进原版类型的方块）,可疑的红沙,minecraft:brushable_block,5,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.minecraft.client.renderer.blockentity.BrushableBlockRenderer
+原版（含模组加进原版类型的方块）,饰纹陶罐,minecraft:decorated_pot,1,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.minecraft.client.renderer.blockentity.DecoratedPotRenderer
+应用能源 2,陨石储罐,ae2:sky_tank,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,appeng.client.render.tesr.SkyStoneTankBlockEntityRenderer
+应用能源 2,充能器,ae2:charger,1,可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,appeng.client.render.tesr.ModularTESR
+应用能源 2,陨石块箱子,ae2:sky_chest,2,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,appeng.client.render.tesr.SkyChestTESR
+应用能源 2,木质曲柄,ae2:crank,1,可重写,AE2,flywheelAeMachines,,装配室灯层、存储指示或曲柄。保留原有附加显示。,待渲染批次验收,appeng.client.render.tesr.CrankRenderer
+应用能源 2,ME驱动器,ae2:drive,1,可重写,AE2,flywheelAeMachines,,装配室灯层、存储指示或曲柄。保留原有附加显示。,待渲染批次验收,appeng.client.render.tesr.DriveLedBlockEntityRenderer
+应用能源 2,ME箱子,ae2:chest,1,可重写,AE2,flywheelAeMachines,,装配室灯层、存储指示或曲柄。保留原有附加显示。,待渲染批次验收,appeng.client.render.tesr.ChestBlockEntityRenderer
+应用能源 2,合成监控器,ae2:crafting_monitor,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,appeng.client.render.crafting.CraftingMonitorRenderer
+应用能源 2,分子装配室,ae2:molecular_assembler,1,可重写,AE2,flywheelAeMachines,,装配室灯层、存储指示或曲柄。保留原有附加显示。,待渲染批次验收,appeng.client.render.crafting.MolecularAssemblerRenderer
+YUNG 洞穴,可疑的远古沙子,yungscavebiomes:suspicious_ancient_sand,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,com.yungnickyoung.minecraft.yungscavebiomes.client.render.SuspiciousAncientSandBlockRenderer
+Structure Gel,数据方块,structure_gel:data_handler,1,不建议或不能,保留原渲染,—,,编辑用的线框和文字,本轮未接管,com.legacy.structure_gel.core.client.renderers.block_entity.DataHandlerRenderer
+Structure Gel,动态刷怪笼,structure_gel:dynamic_spawner,1,不建议或不能,保留原渲染,—,,里面是任意生物的完整模型,本轮未接管,com.legacy.structure_gel.core.client.renderers.block_entity.DynamicSpawnerRenderer
+Block Factory's Bosses,飞龙旗帜,block_factorys_bosses:dragon_banner,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.unusual.block_factorys_bosses.client.renderer.block.DragonBannerBlockRenderer
+Block Factory's Bosses,冥界竞技场门,block_factorys_bosses:underworld_arena_door,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,net.unusual.block_factorys_bosses.client.renderer.block.HugeDoorBlockEntityRenderer
+Block Factory's Bosses,绳卷,block_factorys_bosses:rope_roll,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,net.unusual.block_factorys_bosses.client.renderer.block.RopeRollBlockEntityRenderer
+Block Factory's Bosses,木板堆,block_factorys_bosses:plank,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,net.unusual.block_factorys_bosses.geckolib.PlankBlockEntityRenderer
+植物魔法,小土豆,botania:tiny_potato,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.TinyPotatoBlockEntityRenderer
+植物魔法,精灵门核心,botania:alfheim_portal,1,不建议或不能,保留原渲染,—,,只画传送门面，半透明并持续变化。没打开时是空调用,本轮未接管,vazkii.botania.client.render.block_entity.AlfheimPortalBlockEntityRenderer
+植物魔法,多媒体索引,botania:corporea_index,1,可重写,植物魔法活动部件,flywheelMotion,,接管选定的运动部件。保留特效和附加层。,待渲染批次验收,vazkii.botania.client.render.block_entity.CorporeaIndexBlockEntityRenderer
+植物魔法,福鲁伊克斯魔力池,botania:mana_pool,5,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.ManaPoolBlockEntityRenderer
+植物魔法,魔力棱镜,botania:prism,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.ManaPrismBlockEntityRenderer
+植物魔法,红线容器,botania:red_string_container,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,vazkii.botania.client.render.block_entity.RedStringBlockEntityRenderer
+植物魔法,魔力泵,botania:pump,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.ManaPumpBlockEntityRenderer
+植物魔法,红线施肥器,botania:red_string_fertilizer,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,vazkii.botania.client.render.block_entity.RedStringBlockEntityRenderer
+植物魔法,符文祭坛,botania:runic_altar,1,可重写,植物魔法活动部件,flywheelMotion,,接管选定的运动部件。保留特效和附加层。,待渲染批次验收,vazkii.botania.client.render.block_entity.RunicAltarBlockEntityRenderer
+植物魔法,魔力附魔台,botania:enchanter,1,不建议或不能,保留原渲染,—,,只在仪式进行时画一层自带着色器的光效，平时是空调用,本轮未接管,vazkii.botania.client.render.block_entity.ManaEnchanterBlockEntityRenderer
+植物魔法,植物酿造台,botania:brewery,1,可重写,植物魔法活动部件,flywheelMotion,,接管选定的运动部件。保留特效和附加层。,待渲染批次验收,vazkii.botania.client.render.block_entity.BotanicalBreweryBlockEntityRenderer
+植物魔法,红线拦截器,botania:red_string_interceptor,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,vazkii.botania.client.render.block_entity.RedStringBlockEntityRenderer
+植物魔法,活木化身,botania:avatar,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.AvatarBlockEntityRenderer
+植物魔法,火花工匠台,botania:spark_changer,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SparkTinkererBlockEntityRenderer
+植物魔法,多媒体水晶魔方,botania:corporea_crystal_cube,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.CorporeaCrystalCubeBlockEntityRenderer
+植物魔法,星空制造器,botania:starfield,1,不建议或不能,保留原渲染,—,,只画自带着色器的光效,本轮未接管,vazkii.botania.client.render.block_entity.StarfieldCreatorBlockEntityRenderer
+植物魔法,红线比较器,botania:red_string_comparator,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,vazkii.botania.client.render.block_entity.RedStringBlockEntityRenderer
+植物魔法,深板岩花药台,botania:altar,12,可重写,植物魔法活动部件,flywheelMotion,,接管选定的运动部件。保留特效和附加层。,待渲染批次验收,vazkii.botania.client.render.block_entity.PetalApothecaryBlockEntityRenderer
+植物魔法,泰拉凝聚板,botania:terra_plate,1,不建议或不能,保留原渲染,—,,只在仪式进行时画一层自带着色器的光效，平时是空调用,本轮未接管,vazkii.botania.client.render.block_entity.TerrestrialAgglomerationPlateBlockEntityRenderer
+植物魔法,盖亚魔力发射器,botania:mana_spreader,4,可重写,植物魔法活动部件,flywheelMotion,,接管选定的运动部件。保留特效和附加层。,待渲染批次验收,vazkii.botania.client.render.block_entity.ManaSpreaderBlockEntityRenderer
+植物魔法,随想之茧,botania:cocoon,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.CocoonBlockEntityRenderer
+植物魔法,岔路微光,botania:light_relay,4,不建议或不能,保留原渲染,—,,只画自带着色器的光效,本轮未接管,vazkii.botania.client.render.block_entity.LuminizerBlockEntityRenderer
+植物魔法,晴天娃娃,botania:teru_teru_bozu,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.TeruTeruBozuBlockEntityRenderer
+植物魔法,粉红色浮空花,botania:mini_island,16,可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.FloatingFlowerBlockEntityRenderer
+植物魔法,悬浮沙漏,botania:hourglass,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.HoveringHourglassBlockEntityRenderer
+植物魔法,红线发射器,botania:red_string_dispenser,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,vazkii.botania.client.render.block_entity.RedStringBlockEntityRenderer
+植物魔法,红线继电器,botania:red_string_relay,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,vazkii.botania.client.render.block_entity.RedStringBlockEntityRenderer
+植物魔法,活化红石火把,botania:animated_torch,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.AnimatedTorchBlockEntityRenderer
+植物魔法,魔源风箱,botania:bellows,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.BellowsBlockEntityRenderer
+植物魔法,香盘,botania:incense_plate,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.IncensePlateBlockEntityRenderer
+植物魔法,盖亚守护者的头,botania:gaia_head,2,不建议或不能,保留原渲染,—,,用盖亚守护者自己的着色器,本轮未接管,vazkii.botania.client.render.block_entity.GaiaHeadBlockEntityRenderer
+植物魔法,浮空白雏菊,botania:pure_daisy,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空魔力星,botania:manastar,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空水绣球,botania:hydroangeas,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空火红莲,botania:endoflame,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空炽玫瑰,botania:thermalily,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空阿卡纳蔷薇,botania:rosa_arcana,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空咀叶花,botania:munchdew,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空热爆花,botania:entropinnyum,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空贪食花,botania:kekimurus,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空彼方兰,botania:gourmaryllis,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空粘球草,botania:narslimmus,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空斑斓花,botania:spectrolus,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空启命英,botania:dandelifeon,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空噬草花,botania:rafflowsia,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空勿落草,botania:shulk_me_not,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空娇媚之刺,botania:bellethorn,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小娇媚之刺,botania:bellethorn_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,消音柑,botania:bergamute,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空恐惧之刺,botania:dreadthorn,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空平成之梦,botania:heisei_dream,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空虎之眼,botania:tigerseye,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空翡翠苋,botania:jaded_amaranthus,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空凝矿兰,botania:orechid,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空天降之奏,botania:fallen_kanade,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空冶炼火,botania:exoflame,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空田园康乃馨,botania:agricarnation,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小田园康乃馨,botania:agricarnation_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空漏斗花,botania:hopperhock,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小漏斗花,botania:hopperhock_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空束缚莓,botania:tangleberrie,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小束缚莓,botania:tangleberrie_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空自由之翼,botania:jiyuulia,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小自由之翼,botania:jiyuulia_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空手掌花,botania:rannuncarpus,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小手掌花,botania:rannuncarpus_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空毒风信,botania:hyacidus,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空畜牧花,botania:pollidisiac,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空黏土花,botania:clayconia,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小黏土花,botania:clayconia_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空聚宝花,botania:loonium,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空扇水仙,botania:daffomill,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空诱引莲,botania:vinculotus,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空凌空蓟,botania:spectranthemum,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空石化草,botania:medumone,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空异构花,botania:marimorphosis,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小异构花,botania:marimorphosis_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空气泡铃,botania:bubbell,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小气泡铃,botania:bubbell_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空弱磁兰,botania:solegnolia,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空小弱磁兰,botania:solegnolia_chibi,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空炎矿兰,botania:orechid_ignem,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+植物魔法,浮空铭刻莲,botania:labellia,2,部分可重写,浮空花与浮岛,flywheelFlowers,,仅浮空变体的花和岛。地面花、单片镜范围与粒子走原路径。,待渲染批次验收,vazkii.botania.client.render.block_entity.SpecialFlowerBlockEntityRenderer
+立直麻将,麻将桌,riichi_mahjong_forge:mahjong_table_new,1,不建议或不能,保留原渲染,—,,牌面、分数和操作提示混在一起画，牌局一变就全变,本轮未接管,com.riichimahjongforge.mahjongtable.client.MahjongTableRenderer
+立直麻将,伪麻将（麻将接龙）,riichi_mahjong_forge:mahjong_solitaire,1,不建议或不能,保留原渲染,—,,牌面、分数和操作提示混在一起画，牌局一变就全变,本轮未接管,com.riichimahjongforge.mahjongsolitaire.client.MahjongSolitaireRenderer
+立直麻将,麻将祭坛,riichi_mahjong_forge:mahjong_altar,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,com.riichimahjongforge.mahjongaltar.client.MahjongAltarBlockEntityRenderer
+墓碑,墓碑,gravestone:gravestone,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,de.maxhenkel.gravestone.tileentity.render.GravestoneRenderer
+Ad Astra,氧气分配器,ad_astra:oxygen_distributor,1,可重写,机械转动与滑动,flywheelMotion,,机械运动部件。附加物品及特殊通道保留。,待渲染批次验收,earth.terrarium.adastra.client.renderers.blocks.OxygenDistributorBlockEntityRenderer
+Ad Astra,重力规正器,ad_astra:gravity_normalizer,1,可重写,机械转动与滑动,flywheelMotion,,机械运动部件。附加物品及特殊通道保留。,待渲染批次验收,earth.terrarium.adastra.client.renderers.blocks.GravityNormalizerBlockEntityRenderer
+Ad Astra,充能器,ad_astra:energizer,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,earth.terrarium.adastra.client.renderers.blocks.EnergizerBlockEntityRenderer
+Ad Astra,霜原星仪,ad_astra:globe,6,可重写,机械转动与滑动,flywheelMotion,,机械运动部件。附加物品及特殊通道保留。,待渲染批次验收,earth.terrarium.adastra.client.renderers.blocks.GlobeBlockEntityRenderer
+Ad Astra,黄色旗帜,ad_astra:flag,16,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,earth.terrarium.adastra.client.renderers.blocks.FlagBlockEntityRenderer
+Ad Astra,耐热金属滑动门,ad_astra:sliding_door,7,可重写,机械转动与滑动,flywheelMotion,,机械运动部件。附加物品及特殊通道保留。,待渲染批次验收,earth.terrarium.adastra.client.renderers.blocks.SlidingDoorBlockEntityRenderer
+神化,重铸台,apotheosis:reforging_table,2,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,dev.shadowsoffire.apotheosis.adventure.affix.reforging.ReforgingTableTileRenderer
+神化,强化台,apotheosis:augmenting_table,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,dev.shadowsoffire.apotheosis.adventure.affix.augmenting.AugmentingTableTileRenderer
+精妙背包,下界合金背包,sophisticatedbackpacks:backpack,6,可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.p3pp3rf1y.sophisticatedbackpacks.client.render.BackpackBlockEntityRenderer
+灾变,虚空祭坛,cataclysm:altar_of_void,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.RendererAltar_of_Void
+灾变,烈焰祭坛,cataclysm:altar_of_fire,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.RendererAltar_of_Fire
+灾变,紫水晶祭坛,cataclysm:altar_of_amethyst,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.RendererAltar_of_Amethyst
+灾变,深渊祭坛,cataclysm:altar_of_abyss,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.RendererAltar_of_Abyss
+灾变,被诅咒的墓碑,cataclysm:cursed_tombstone,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.Cursed_Tombstone_Renderer
+灾变,深渊之卵,cataclysm:abyssal_egg,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.RendererAbyssal_Egg
+灾变,电磁脉冲装置,cataclysm:emp,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.RendererEMP
+灾变,魂尸的头,cataclysm:cataclysm_skull,6,可重写,跨帧稳定层,flywheelSnapshots,HEAD,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SkullBlockRenderer
+灾变,封印之门,cataclysm:door_of_seal,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.Door_Of_Seal_Renderer
+灾变,女神雕像,cataclysm:goddess_statue,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.Goddess_Statue_Renderer
+灾变,Boss重生笼,cataclysm:boss_respawner,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.L_Ender.cataclysm.client.render.blockentity.Boss_Respawn_Spawn_Renderer
+Undergarden,油绿木告示牌,undergarden:undergarden_sign,6,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+Undergarden,悬挂式油绿木告示牌,undergarden:undergarden_hanging_sign,6,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+Undergarden,渊邃石床,undergarden:depthrock_bed,1,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,quek.undergarden.client.render.blockentity.DepthrockBedRender
+Undergarden,油绿蚧,undergarden:gronglet,1,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,quek.undergarden.client.render.blockentity.GrongletRender
+Species,生日蛋糕,species:birtday_cake,1,不建议或不能,保留原渲染,—,,只画岁数，是始终朝向镜头的文字,本轮未接管,com.ninni.species.client.renderer.update_1.block.BirtdayCakeBlockEntityRenderer
+Species,嗅探兽化石座,species:fossil_mount,4,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.ninni.species.client.renderer.update_2.block.FossilMountBlockEntityRenderer
+Species,狼人首领,species:mob_head,8,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.ninni.species.client.renderer.update_3.block.MobHeadBlockEntityRenderer
+Species,光谱之剑,species:spectralibur,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.ninni.species.client.renderer.update_3.block.SpectraliburPedestalBlockEntityRenderer
+Species,光谱灯,species:speclight,1,不建议或不能,保留原渲染,—,,只画几片发光的半透明光柱，用自带渲染类型，数量也很少,本轮未接管,com.ninni.species.client.renderer.update_3.block.SpeclightBlockEntityRenderer
+Species,锁链吊灯,species:chaindelier,1,不建议或不能,保留原渲染,—,,只画几片发光的半透明光柱，用自带渲染类型，数量也很少,本轮未接管,com.ninni.species.client.renderer.update_3.block.ChaindelierBlockEntityRenderer
+Species,希望之光,species:hopelight,1,不建议或不能,保留原渲染,—,,只画几片发光的半透明光柱，用自带渲染类型，数量也很少,本轮未接管,com.ninni.species.client.renderer.update_3.block.HopelightBlockEntityRenderer
+豆腐工艺,豆腐床,tofucraft:tofubed,1,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,baguchan.tofucraft.client.render.tileentity.TofuBedRenderer
+豆腐工艺,豆腐箱子,tofucraft:tofuchest,1,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,baguchan.tofucraft.client.render.tileentity.TofuChestRenderer
+豆腐工艺,食物盘子,tofucraft:foodplate,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,baguchan.tofucraft.client.render.tileentity.FoodPlateRender
+豆腐工艺,豆腐村民雕像,tofucraft:tofunian_statue,1,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,baguchan.tofucraft.client.render.tileentity.TofunianStatueRender
+豆腐工艺,可疑的天然豆腐岩,tofucraft:suspicious_tofu_terrain,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.minecraft.client.renderer.blockentity.BrushableBlockRenderer
+豆腐工艺,葱茎告示牌,tofucraft:tofu_sign,6,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+豆腐工艺,悬挂式葱茎告示牌,tofucraft:tofu_hanging_sign,6,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+Easy Magic,附魔台,easymagic:enchanting_table,1,可重写,书与织物、潮涌核心,flywheelMotion,,书页、旗杆、挂毯或核心部件。额外展示和原版旗布图案由原渲染器绘制。,待渲染批次验收,fuzs.easymagic.client.renderer.blockentity.ModEnchantTableRenderer
+樱花,石磨,sakura:stone_mortar,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,cn.mcmod.sakura.client.render.StoneMortarRenderer
+樱花,供盘,sakura:obon,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,cn.mcmod.sakura.client.render.ObonRender
+樱花,砧板,sakura:chopping_board,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,cn.mcmod.sakura.client.render.ChoppingBoardRender
+末影接口,末影人的头,enderio:ender_skull,2,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.enderio.base.client.renderer.block.EnderSkullRenderer
+末影接口,流体储罐,enderio:fluid_tank,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.enderio.machines.client.rendering.blockentity.FluidTankBER
+末影接口,加压流体储罐,enderio:pressurized_fluid_tank,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.enderio.machines.client.rendering.blockentity.FluidTankBER
+末影接口,基础电容库,enderio:basic_capacitor_bank,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.enderio.machines.client.rendering.blockentity.CapacitorBankBER
+末影接口,高级电容库,enderio:advanced_capacitor_bank,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.enderio.machines.client.rendering.blockentity.CapacitorBankBER
+末影接口,振动电容库,enderio:vibrant_capacitor_bank,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.enderio.machines.client.rendering.blockentity.CapacitorBankBER
+末影接口,经验方尖碑,enderio:xp_obelisk,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,com.enderio.machines.client.rendering.blockentity.XPObeliskBER
+末影接口,驱避方尖碑,enderio:aversion_obelisk,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,com.enderio.machines.client.rendering.blockentity.ObeliskBER
+简易村民,农民耕种器,easy_villagers:farmer,1,可重写,村民场景,flywheelScenes,,村民与小场景，沿用模组内容显示设置。,待渲染批次验收,de.maxhenkel.easyvillagers.blocks.tileentity.render.FarmerRenderer
+简易村民,繁殖器,easy_villagers:breeder,1,可重写,村民场景,flywheelScenes,,村民与小场景，沿用模组内容显示设置。,待渲染批次验收,de.maxhenkel.easyvillagers.blocks.tileentity.render.BreederRenderer
+简易村民,转化器,easy_villagers:converter,1,可重写,村民场景,flywheelScenes,,村民与小场景，沿用模组内容显示设置。,待渲染批次验收,de.maxhenkel.easyvillagers.blocks.tileentity.render.ConverterRenderer
+简易村民,铁傀儡农场,easy_villagers:iron_farm,1,可重写,村民场景,flywheelScenes,,村民与小场景，沿用模组内容显示设置。,待渲染批次验收,de.maxhenkel.easyvillagers.blocks.tileentity.render.IronFarmRenderer
+简易村民,培育器,easy_villagers:incubator,1,可重写,村民场景,flywheelScenes,,村民与小场景，沿用模组内容显示设置。,待渲染批次验收,de.maxhenkel.easyvillagers.blocks.tileentity.render.IncubatorRenderer
+储物抽屉,framed半抽屉（1 格）,storagedrawers:standard_drawers_1,24,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.jaquadro.minecraft.storagedrawers.client.renderer.BlockEntityDrawersRenderer
+储物抽屉,framed半抽屉（2 格）,storagedrawers:standard_drawers_2,24,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.jaquadro.minecraft.storagedrawers.client.renderer.BlockEntityDrawersRenderer
+储物抽屉,framed半抽屉（4 格）,storagedrawers:standard_drawers_4,24,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.jaquadro.minecraft.storagedrawers.client.renderer.BlockEntityDrawersRenderer
+储物抽屉,镶框小型压缩抽屉（2级）,storagedrawers:fractional_drawers_2,4,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.jaquadro.minecraft.storagedrawers.client.renderer.BlockEntityDrawersRenderer
+储物抽屉,镶框小型压缩抽屉（3级）,storagedrawers:fractional_drawers_3,4,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.jaquadro.minecraft.storagedrawers.client.renderer.BlockEntityDrawersRenderer
+储物抽屉,成型台,storagedrawers:framing_table,1,可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.jaquadro.minecraft.storagedrawers.client.renderer.BlockEntityFramingRenderer
+Ad Astra Giselle 附属,火箭传感器,ad_astra_giselle_addon:rocket_sensor,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,ad_astra_giselle_addon.client.renderer.blockentity.WorkingAreaBlockEntityRenderer
+Ad Astra Giselle 附属,燃料加注器,ad_astra_giselle_addon:fuel_loader,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,ad_astra_giselle_addon.client.renderer.blockentity.WorkingAreaBlockEntityRenderer
+Ad Astra Giselle 附属,重力标准化器,ad_astra_giselle_addon:gravity_normalizer,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,ad_astra_giselle_addon.client.renderer.blockentity.WorkingAreaBlockEntityRenderer
+Darker Depths,石化木告示牌,darkerdepths:dd_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+Darker Depths,石化悬挂告示牌,darkerdepths:dd_hanging_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+Darker Depths,墓穴,darkerdepths:tomb,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.naterbobber.darkerdepths.client.render.renderers.TombBlockEntityRenderer
+Darker Depths,偏执祭坛,darkerdepths:paranoia_altar,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.naterbobber.darkerdepths.client.render.renderers.ParanoiaAltarBlockEntityRenderer
+Darker Depths,虚空魂瓮,darkerdepths:void_soul_jar,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.naterbobber.darkerdepths.client.render.renderers.VoidSoulJarBlockEntityRenderer
+Umapyoi,三女神像,umapyoi:three_goddess,1,可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.tracen.umapyoi.client.renderer.blockentity.ThreeGoddessBlockRender
+Umapyoi,马娘召唤基座,umapyoi:uma_pedestal,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,net.tracen.umapyoi.client.renderer.blockentity.UmaPedestalBlockRender
+Umapyoi,支援相册基座,umapyoi:support_album_pedestal,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,net.tracen.umapyoi.client.renderer.blockentity.SupportAlbumPedestalBlockRender
+Umapyoi,银色马娘召唤基座,umapyoi:silver_uma_pedestal,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,net.tracen.umapyoi.client.renderer.blockentity.SilverUmaPedestalBlockRender
+Umapyoi,银色支援相册基座,umapyoi:silver_support_album_pedestal,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,net.tracen.umapyoi.client.renderer.blockentity.SilverSupportAlbumPedestalBlockRender
+Umapyoi,马娘雕像,umapyoi:uma_statues,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.tracen.umapyoi.client.renderer.blockentity.UmaStatuesBlockRender
+Umapyoi,闸门,umapyoi:gate_entity,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.tracen.umapyoi.client.renderer.blockentity.GateRender
+镶框方块,镶框告示牌,framedblocks:framed_sign,2,不建议或不能,保留原渲染,—,,板面本来就是静态方块，渲染器只画文字,本轮未接管,xfacthd.framedblocks.client.render.block.FramedSignRenderer
+镶框方块,镶框悬挂告示牌,framedblocks:framed_hanging_sign,2,不建议或不能,保留原渲染,—,,板面本来就是静态方块，渲染器只画文字,本轮未接管,xfacthd.framedblocks.client.render.block.FramedHangingSignRenderer
+镶框方块,镶框箱子,framedblocks:framed_chest,1,可重写,跨帧稳定层,flywheelSnapshots,LID,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,xfacthd.framedblocks.client.render.block.FramedChestRenderer
+镶框方块,镶框发光物品展示框,framedblocks:framed_item_frame,2,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,xfacthd.framedblocks.client.render.block.FramedItemFrameRenderer
+气动工艺,压力管道,pneumaticcraft:pressure_tube,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.PressureTubeModuleRenderer
+气动工艺,高级压力管道,pneumaticcraft:advanced_pressure_tube,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.PressureTubeModuleRenderer
+气动工艺,空气炮,pneumaticcraft:air_cannon,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.AirCannonRenderer
+气动工艺,手动压缩机,pneumaticcraft:manual_compressor,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.ManualCompressorRenderer
+气动工艺,压力室气阀,pneumaticcraft:pressure_chamber_valve,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.PressureChamberRenderer
+气动工艺,充气站,pneumaticcraft:charging_station,1,可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.ChargingStationRenderer
+气动工艺,电梯基座,pneumaticcraft:elevator_base,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.ElevatorBaseRenderer
+气动工艺,压力室接口,pneumaticcraft:pressure_chamber_interface,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.PressureChamberInterfaceRenderer
+气动工艺,真空泵,pneumaticcraft:vacuum_pump,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.VacuumPumpRenderer
+气动工艺,气动门基座,pneumaticcraft:pneumatic_door_base,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.PneumaticDoorBaseRenderer
+气动工艺,气动门,pneumaticcraft:pneumatic_door,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.PneumaticDoorRenderer
+气动工艺,装配台 IO 设备（导出）,pneumaticcraft:assembly_io_unit,2,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.AssemblyIOUnitRenderer
+气动工艺,装配平台,pneumaticcraft:assembly_platform,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.AssemblyPlatformRenderer
+气动工艺,装配钻头,pneumaticcraft:assembly_drill,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.AssemblyDrillRenderer
+气动工艺,装配激光,pneumaticcraft:assembly_laser,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.AssemblyLaserRenderer
+气动工艺,装配控制器,pneumaticcraft:assembly_controller,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.AssemblyControllerRenderer
+气动工艺,万能传感器,pneumaticcraft:universal_sensor,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.UniversalSensorRenderer
+气动工艺,空气接口,pneumaticcraft:aerial_interface,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.AerialInterfaceRenderer
+气动工艺,格言瓷砖,pneumaticcraft:aphorism_tile,1,不建议或不能,保留原渲染,—,,内容以文字为主,本轮未接管,me.desht.pneumaticcraft.client.render.blockentity.AphorismTileRenderer
+气动工艺,液体漏斗,pneumaticcraft:liquid_hopper,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderLiquidHopper
+气动工艺,电梯呼叫器,pneumaticcraft:elevator_caller,1,不建议或不能,保留原渲染,—,,内容以文字为主,本轮未接管,me.desht.pneumaticcraft.client.render.blockentity.ElevatorCallerRenderer
+气动工艺,编程器,pneumaticcraft:programmer,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.ProgrammerRenderer
+气动工艺,液体压缩机,pneumaticcraft:liquid_compressor,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderLiquidCompressor
+气动工艺,高级液体压缩机,pneumaticcraft:advanced_liquid_compressor,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderAdvancedLiquidCompressor
+气动工艺,气举,pneumaticcraft:gas_lift,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderGasLift
+气动工艺,精炼厂控制器,pneumaticcraft:refinery,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderRefineryController
+气动工艺,精炼厂输出端,pneumaticcraft:refinery_output,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderRefineryOutput
+气动工艺,热气动加工机,pneumaticcraft:thermopneumatic_processing_plant,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderThermopneumaticProcessingPlant
+气动工艺,煤油灯,pneumaticcraft:kerosene_lamp,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderKeroseneLamp
+气动工艺,哨戒炮,pneumaticcraft:sentry_turret,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.SentryTurretRenderer
+气动工艺,蚀刻器,pneumaticcraft:etching_tank,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderEtchingTank
+气动工艺,小型流体储罐,pneumaticcraft:small_tank,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderFluidTank
+气动工艺,中型流体储罐,pneumaticcraft:medium_tank,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderFluidTank
+气动工艺,大型流体储罐,pneumaticcraft:large_tank,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderFluidTank
+气动工艺,巨型流体储罐,pneumaticcraft:huge_tank,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderFluidTank
+气动工艺,标签工作台,pneumaticcraft:tag_workbench,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.TagWorkbenchRenderer
+气动工艺,展示台,pneumaticcraft:display_table,2,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.DisplayTableRenderer
+气动工艺,流体混合器,pneumaticcraft:fluid_mixer,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.fluid.RenderFluidMixer
+气动工艺,刷怪笼抽取器,pneumaticcraft:spawner_extractor,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.SpawnerExtractorRenderer
+气动工艺,强化压力管道,pneumaticcraft:reinforced_pressure_tube,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.PressureTubeModuleRenderer
+气动工艺,太阳能压缩机,pneumaticcraft:solar_compressor,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,me.desht.pneumaticcraft.client.render.blockentity.SolarCompressorRenderer
+午夜,枯朽木箱子,midnight:chest,9,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,com.crypticmushroom.minecraft.midnight.client.renderer.blockentity.MnChestRenderer
+午夜,纠缠木告示牌,midnight:sign,18,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+午夜,枯朽木悬挂式告示牌,midnight:hanging_sign,18,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+阿撒兹勒教团,面孔谜题,netherman:face_puzzle_right_down,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.FacePuzzleRightDownRenderer
+阿撒兹勒教团,面孔谜题,netherman:face_puzzle_left_up,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.FacePuzzleLeftUpRenderer
+阿撒兹勒教团,面孔谜题,netherman:face_puzzle_right_up,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.FacePuzzleRightUpRenderer
+阿撒兹勒教团,面孔谜题,netherman:face_puzzle_left_down,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.FacePuzzleLeftDownRenderer
+阿撒兹勒教团,参孙石钟（samsonite_bell）,netherman:samsonite_bell,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.benji.netherman.client.renderer.SamsoniteBellRenderer
+阿撒兹勒教团,红色虚空线条,netherman:voidnether_midcorner,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.VoidNetherMidCornerRenderer
+阿撒兹勒教团,红色虚空角落,netherman:voidnether_corner,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.VoidNetherCornerRenderer
+阿撒兹勒教团,红色虚空中心,netherman:voidnether_mid,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.VoidNetherMidRenderer
+阿撒兹勒教团,眼之方块,netherman:eye_block,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.EyeRenderer
+阿撒兹勒教团,传送门传送器,netherman:labyrinth_teleport,1,不建议或不能,保留原渲染,—,,只在特定模式下画一道光束,本轮未接管,com.benji.netherman.client.renderer.LabyrinthTeleportRenderer
+阿撒兹勒教团,祭坛,netherman:altar,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.AltarRenderer
+阿撒兹勒教团,陷阱蜂巢,netherman:traphive,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.TraphiveRenderer
+阿撒兹勒教团,宏伟之门,netherman:grand_door,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.GrandDoorRenderer
+阿撒兹勒教团,迷宫门,netherman:maze_door,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.MazeDoorRenderer
+阿撒兹勒教团,尖刺黑石,netherman:pointed_blackstone,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,com.benji.netherman.client.renderer.PointedBlackstoneRenderer
+Pipez 管道,物品管道,pipez:item_pipe,1,可重写,跨帧稳定层,flywheelSnapshots,PORT,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,de.maxhenkel.pipez.blocks.tileentity.render.ItemPipeRenderer
+Pipez 管道,流体管道,pipez:fluid_pipe,1,可重写,跨帧稳定层,flywheelSnapshots,PORT,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,de.maxhenkel.pipez.blocks.tileentity.render.FluidPipeRenderer
+Pipez 管道,能量管道,pipez:energy_pipe,1,可重写,跨帧稳定层,flywheelSnapshots,PORT,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,de.maxhenkel.pipez.blocks.tileentity.render.EnergyPipeRenderer
+Pipez 管道,气体管道,pipez:gas_pipe,1,可重写,跨帧稳定层,flywheelSnapshots,PORT,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,de.maxhenkel.pipez.blocks.tileentity.render.GasPipeRenderer
+Pipez 管道,通用管道,pipez:universal_pipe,1,可重写,跨帧稳定层,flywheelSnapshots,PORT,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,de.maxhenkel.pipez.blocks.tileentity.render.UniversalPipeRenderer
+集成动力,烘干池,integrateddynamics:drying_basin,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,org.cyclops.integrateddynamics.client.render.blockentity.RenderBlockEntityDryingBasin
+集成动力,创造能量电池,integrateddynamics:energy_battery,2,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,org.cyclops.integrateddynamics.client.render.blockentity.RenderBlockEntityEnergyBattery
+集成动力,挤压机,integrateddynamics:squeezer,1,可重写,跨帧稳定层,flywheelSnapshots,TANK,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,org.cyclops.integrateddynamics.client.render.blockentity.RenderBlockEntitySqueezer
+Tom's Peripherals,显示器,toms_peripherals:monitor,1,不建议或不能,保留原渲染,—,,每块屏幕有自己的动态贴图，合并不了。只加距离和空屏过滤,本轮未接管,com.tom.peripherals.client.MonitorBlockEntityRenderer
+Tetra,高级加工台,tetra:workbench,2,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,se.mickelus.tetra.blocks.workbench.WorkbenchTESR
+Tetra,锻造锤,tetra:hammer_base,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,se.mickelus.tetra.blocks.forged.hammer.HammerBaseRenderer
+Tetra,锤头,tetra:hammer_head,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,se.mickelus.tetra.blocks.forged.hammer.HammerHeadRenderer
+Tetra,提取活塞,tetra:extractor_piston,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,se.mickelus.tetra.blocks.forged.extractor.CoreExtractorPistonRenderer
+Tetra,高级容器,tetra:forged_container,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,se.mickelus.tetra.blocks.forged.container.ForgedContainerRenderer
+Tetra,全息球,tetra:holosphere,1,不建议或不能,保留原渲染,—,,全息面板始终朝向镜头。没启动扫描时是空调用,本轮未接管,se.mickelus.tetra.blocks.holo.HolosphereEntityRenderer
+汇流来世,虚空,confluence:void_entity,1,不建议或不能,保留原渲染,—,,每帧随机变形的半透明光效，没有固定模型,本轮未接管,org.confluence.mod.client.renderer.block.VoidBlockRenderer
+汇流来世,敌怪旗,confluence:enemy_banner_entity,2,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,org.confluence.mod.client.renderer.block.EnemyBannerBlockRenderer
+汇流来世,丛林蜥蜴箱,confluence:base_chest_entity,13,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,org.confluence.mod.client.renderer.block.BaseChestBlockRenderer
+汇流来世,死人木箱,confluence:death_chest_entity,2,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,org.confluence.mod.client.renderer.block.DeathChestBlockRenderer
+汇流来世,壁画,confluence:mural_entity_block,1,不建议或不能,保留原渲染,—,,内容是文字和自定义图片,本轮未接管,org.confluence.mod.client.renderer.block.MuralBlockRenderer
+汇流来世,花园侏儒,confluence:garden_gnome,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,software.bernie.geckolib.renderer.GeoBlockRenderer
+汇流来世,机械骷髅王圣物,confluence:relic_entity,11,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.mod.client.renderer.block.IgnoreEnvironmentLightGeoBlockRenderer
+汇流来世,世界改造器,confluence:environmental_machine,2,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.mod.client.renderer.block.EnvironmentalMachineRenderer
+汇流来世,提炼机,confluence:extractinator_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.mod.client.renderer.block.ExtractinatorBlockRenderer
+汇流来世,猩红祭坛,confluence:altar_block_entity,2,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.mod.client.renderer.block.AltarBlockRenderer
+汇流来世,天磨,confluence:sky_mill_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.mod.client.renderer.block.SkyMillBlockRenderer
+汇流来世,烹饪锅,confluence:cooking_pot_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,software.bernie.geckolib.renderer.GeoBlockRenderer
+汇流来世,风向标,confluence:weather_vane_entity,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,org.confluence.mod.client.renderer.block.WeatherVaneBlockRenderer
+汇流来世,“屠杀”广播基站-66.6MHz,confluence:boss_conjuring_entity,3,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.mod.client.renderer.block.BossConjuringDeviceRenderer
+汇流来世,凝灰岩展台,confluence:tuff_booth_entity,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,org.confluence.mod.client.renderer.block.TuffBoothBlockRenderer
+汇流来世,施法桌,confluence:bewitching_table_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.mod.client.renderer.block.BewitchingTableBlockRenderer
+汇流来世,织布机,confluence:loom_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.mod.client.renderer.block.LoomBlockRenderer
+汇流来世,虚空保险库,confluence:void_vault_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,software.bernie.geckolib.renderer.GeoBlockRenderer
+汇流来世,保险箱,confluence:safe_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,software.bernie.geckolib.renderer.GeoBlockRenderer
+汇流来世,呆萌气球机,confluence:silly_balloon_machine_entity,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,org.confluence.mod.client.renderer.block.MechanicalBlockRenderer
+汇流来世,生命水晶巨石,confluence:lifecrystal_boulder_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,software.bernie.geckolib.renderer.GeoBlockRenderer
+汇流来世,广播盒,confluence:announcement_box_entity,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+汇流来世,暗影蜡烛,confluence:mechanical_block_entity,41,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,org.confluence.mod.client.renderer.block.MechanicalBlockRenderer
+汇流来世,启迪之魂瓶,confluence:soul_bottle_entity,9,不建议或不能,保留原渲染,—,,每帧随机变形的半透明光效，没有固定模型,本轮未接管,org.confluence.mod.client.renderer.block.SoulBottleBlockRenderer
+汇流来世,生命水晶,confluence:life_crystal_block_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,software.bernie.geckolib.renderer.GeoBlockRenderer
+汇流来世,世纪之花花苞,confluence:plantera_bulb_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,software.bernie.geckolib.renderer.GeoBlockRenderer
+汇流来世,虚空树根,confluence:void_tree_root_block,1,不建议或不能,保留原渲染,—,,每帧随机变形的半透明光效，没有固定模型,本轮未接管,org.confluence.mod.client.renderer.block.VoidTreeRootBlockRenderer
+汇流来世,巴斯特雕像,confluence:behaviour_statue_entity,12,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,org.confluence.mod.client.renderer.block.MechanicalBlockRenderer
+泰拉家具（汇流来世自带）,塑料椅,terra_furniture:plastic_chair_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.terra_furniture.api.client.renderer.block.BaseFunctionalGeoBER
+泰拉家具（汇流来世自带）,帐篷,terra_furniture:tent_block_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.terra_furniture.api.client.renderer.block.BaseFunctionalGeoBER
+泰拉家具（汇流来世自带）,吊挂盆,terra_furniture:hanging_pot_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.terra_furniture.api.client.renderer.block.BaseFunctionalGeoBER
+泰拉家具（汇流来世自带）,风车,terra_furniture:pin_wheel_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.terra_furniture.api.client.renderer.block.BaseFunctionalGeoBER
+泰拉家具（汇流来世自带）,蓝地牢大型吊灯,terra_furniture:large_chandelier_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.terra_furniture.api.client.renderer.block.MultiRenderTypeGeoBER
+泰拉家具（汇流来世自带）,蓝地牢时钟,terra_furniture:clock_entity,2,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.terra_furniture.api.client.renderer.block.BaseFunctionalGeoBER
+泰拉家具（汇流来世自带）,云杉木箱,terra_furniture:chest_entity,2,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.terra_furniture.client.renderer.block.TFChestRenderer
+泰拉家具（汇流来世自带）,云杉单腿桌,terra_furniture:one_leg_table_entity,1,可重写,GeckoLib 骨骼,flywheelGeo,,无光影、普通缓冲区的实体实心与裁切层。半透明、特效、破坏和光影路径保留。,待渲染批次验收,org.confluence.terra_furniture.client.renderer.block.OneLegTableGeoRenderer
+天境,拟箱陷阱,aether:chest_mimic,1,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,com.aetherteam.aether.client.renderer.blockentity.ChestMimicRenderer
+天境,藏宝箱,aether:treasure_chest,1,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,com.aetherteam.aether.client.renderer.blockentity.TreasureChestRenderer
+天境,天根木床,aether:skyroot_bed,1,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.aetherteam.aether.client.renderer.blockentity.SkyrootBedRenderer
+天境,天根告示牌,aether:skyroot_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+天境,悬挂式天根木告示牌,aether:skyroot_hanging_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+深层天境,乌根木告示牌,deep_aether:sign,10,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+深层天境,悬挂式乌根木告示牌,deep_aether:hanging_sign,10,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+远古天境,天境樱花木告示牌,ancient_aether:sign,4,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+远古天境,悬挂式天境樱花木告示牌,ancient_aether:hanging_sign,4,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+远古天境,神能营火,ancient_aether:campfire,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.minecraft.client.renderer.blockentity.CampfireRenderer
+天境 Redux,田根木告示牌,aether_redux:fieldsproot_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+天境 Redux,田根木悬挂告示牌,aether_redux:fieldsproot_hanging_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+天境 Redux,疫纤木告示牌,aether_redux:blightwillow_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+天境 Redux,疫纤木悬挂式告示牌,aether_redux:blightwillow_hanging_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+天境 Redux,云帽告示牌,aether_redux:cloudcap_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+天境 Redux,云帽悬挂式告示牌,aether_redux:cloudcap_hanging_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+天境 Redux,果冻菇告示牌,aether_redux:jellyshroom_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+天境 Redux,果冻菇悬挂式告示牌,aether_redux:jellyshroom_hanging_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+天境 Redux,水晶木告示牌,aether_redux:crystal_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+天境 Redux,水晶木悬挂式告示牌,aether_redux:crystal_hanging_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+天境 Redux,冰川木告示牌,aether_redux:glacia_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+天境 Redux,冰川木悬挂式告示牌,aether_redux:glacia_hanging_sign,2,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+NetMusic,唱片机,netmusic:music_player,1,部分可重写,NetMusic,flywheelNetMusic,,机身、唱片和喇叭。保留歌词和原生播放逻辑。,待渲染批次验收,com.github.tartaricacid.netmusic.client.renderer.MusicPlayerRenderer
+NetMusic,大喇叭,netmusic:big_megaphone,1,可重写,NetMusic,flywheelNetMusic,,机身、唱片和喇叭。保留歌词和原生播放逻辑。,待渲染批次验收,com.github.tartaricacid.netmusic.client.renderer.BigMegaphoneRenderer
+Citadel,讲台,citadel:lectern,1,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.github.alexthe666.citadel.client.render.CitadelLecternRenderer
+暮色森林,谜题羊奖杯,twilightforest:trophy,18,可重写,跨帧稳定层,flywheelSnapshots,HEAD,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,twilightforest.client.renderer.tileentity.TrophyTileEntityRenderer
+暮色森林,蝉,twilightforest:cicada,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,twilightforest.client.renderer.tileentity.CicadaTileEntityRenderer
+暮色森林,萤火虫,twilightforest:firefly,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,twilightforest.client.renderer.tileentity.FireflyTileEntityRenderer
+暮色森林,月光蠕虫,twilightforest:moonworm,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,twilightforest.client.renderer.tileentity.MoonwormTileEntityRenderer
+暮色森林,遗物匣,twilightforest:keepsake_casket,1,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,twilightforest.client.renderer.tileentity.CasketTileEntityRenderer
+暮色森林,分类木告示牌,twilightforest:tf_sign,16,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+暮色森林,悬挂式分类木告示牌,twilightforest:tf_hanging_sign,16,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+暮色森林,分类木箱子,twilightforest:tf_chest,8,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,twilightforest.client.renderer.tileentity.TwilightChestRenderer
+暮色森林,悬吊式猪灵头颅烛台,twilightforest:skull_candle,12,可重写,跨帧稳定层,flywheelSnapshots,FIXED,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,twilightforest.client.renderer.tileentity.SkullCandleTileEntityRenderer
+暮色森林,红线,twilightforest:red_thread,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,twilightforest.client.renderer.tileentity.RedThreadRenderer
+Biome Makeover,装有萤火虫的瓶子,biomemakeover:lightning_bug_bottle,1,不建议或不能,保留原渲染,—,,里面是活的萤火虫实体，每帧随机移动,本轮未接管,party.lemons.biomemakeover.block.blockentity.render.LightningBugBottleRenderer
+Biome Makeover,仲裁者挂毯,biomemakeover:tapestry,34,可重写,书与织物、潮涌核心,flywheelMotion,,书页、旗杆、挂毯或核心部件。额外展示和原版旗布图案由原渲染器绘制。,待渲染批次验收,party.lemons.biomemakeover.block.blockentity.render.TapestryRenderer
+Biome Makeover,祭坛,biomemakeover:altar,1,可重写,书与织物、潮涌核心,flywheelMotion,,书页、旗杆、挂毯或核心部件。额外展示和原版旗布图案由原渲染器绘制。,待渲染批次验收,party.lemons.biomemakeover.block.blockentity.render.AltarRenderer
+CC: Tweaked,显示器,computercraft:monitor_normal,1,不建议或不能,保留原渲染,—,,文字内容已经缓存在显存里，只在改动时更新,本轮未接管,dan200.computercraft.client.render.monitor.MonitorBlockEntityRenderer
+CC: Tweaked,高级显示器,computercraft:monitor_advanced,1,不建议或不能,保留原渲染,—,,文字内容已经缓存在显存里，只在改动时更新,本轮未接管,dan200.computercraft.client.render.monitor.MonitorBlockEntityRenderer
+CC: Tweaked,海龟,computercraft:turtle_normal,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,dan200.computercraft.client.render.TurtleBlockEntityRenderer
+CC: Tweaked,高级海龟,computercraft:turtle_advanced,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,dan200.computercraft.client.render.TurtleBlockEntityRenderer
+CC: Tweaked,讲台（放着掌上电脑或打印纸）,computercraft:lectern,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,dan200.computercraft.client.render.CustomLecternRenderer
+星际之门旅程,宇宙星门,sgjourney:universe_stargate,1,部分可重写,星门,flywheelMotion,,按门型接管兼容环体和部件。保留事件视界等专用效果。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.stargate.UniverseStargateRenderer
+星际之门旅程,飞马座星门,sgjourney:pegasus_stargate,1,部分可重写,星门,flywheelMotion,,按门型接管兼容环体和部件。保留事件视界等专用效果。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.stargate.PegasusStargateRenderer
+星际之门旅程,经典式星门,sgjourney:classic_stargate,1,部分可重写,星门,flywheelMotion,,按门型接管兼容环体和部件。保留事件视界等专用效果。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.stargate.ClassicStargateRenderer
+星际之门旅程,托兰星门,sgjourney:tollan_stargate,1,部分可重写,星门,flywheelMotion,,按门型接管兼容环体和部件。保留事件视界等专用效果。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.stargate.TollanStargateRenderer
+星际之门旅程,仙女座星门,sgjourney:andromeda_stargate,1,部分可重写,星门,flywheelMotion,,按门型接管兼容环体和部件。保留事件视界等专用效果。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.stargate.AndromedaStargateRenderer
+星际之门旅程,零点模块支架,sgjourney:zpm_holder,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.zpm.ZPMHolderRenderer
+星际之门旅程,零点模块接头,sgjourney:zpm_plug,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.zpm.ZPMPlugRenderer
+星际之门旅程,零点模块端口,sgjourney:zpm_port,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.zpm.ZPMPortRenderer
+星际之门旅程,零点模块枢纽,sgjourney:zpm_hub,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.povstalec.sgjourney.client.render.block_entity.zpm.ZPMHubRenderer
+资源蜜蜂,琥珀块,productivebees:amber,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,cy.jdkdigital.productivebees.client.render.block.AmberBlockEntityRenderer
+资源蜜蜂,装瓶机,productivebees:bottler,1,可重写,跨帧稳定层,flywheelSnapshots,CONTENTS,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,cy.jdkdigital.productivebees.client.render.block.BottlerBlockEntityRenderer
+资源蜜蜂,蜂罐,productivebees:jar,1,不建议或不能,保留原渲染,—,,里面是一直在动的蜜蜂实体,本轮未接管,cy.jdkdigital.productivebees.client.render.block.JarBlockEntityRenderer
+蜜蜂维度,白色精华块,the_bumblezone:essence_block,6,不建议或不能,保留原渲染,—,,用自带的星空着色器,本轮未接管,com.telepathicgrunt.the_bumblezone.client.blockentityrenderer.EssenceBlockEntityRenderer
+蜜蜂维度,可疑的花粉堆,the_bumblezone:state_focused_brushable_block_entity,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.minecraft.client.renderer.blockentity.BrushableBlockRenderer
+精妙存储,下界合金桶,sophisticatedstorage:barrel,6,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.BarrelRenderer
+精妙存储,限类下界合金桶V,sophisticatedstorage:limited_barrel,24,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.LimitedBarrelRenderer
+精妙存储,下界合金箱子,sophisticatedstorage:chest,6,部分可重写,跨帧稳定层,flywheelSnapshots,LID,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.ChestRenderer
+精妙存储,下界合金储罐,sophisticatedstorage:tank,6,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.TankRenderer
+精妙存储,下界合金潜影盒,sophisticatedstorage:shulker_box,6,部分可重写,跨帧稳定层,flywheelSnapshots,LID,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.ShulkerBoxRenderer
+精妙存储,存储控制器,sophisticatedstorage:controller,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.ControllerRenderer
+精妙存储,存储链接,sophisticatedstorage:storage_link,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.SimpleMaterialOverlayRenderer
+精妙存储,存储IO端口,sophisticatedstorage:storage_io,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.SimpleMaterialOverlayRenderer
+精妙存储,存储输入端口,sophisticatedstorage:storage_input,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.SimpleMaterialOverlayRenderer
+精妙存储,存储输出端口,sophisticatedstorage:storage_output,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.SimpleMaterialOverlayRenderer
+精妙存储,竹存储连接器,sophisticatedstorage:storage_connector,11,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.SimpleMaterialOverlayRenderer
+精妙存储,装饰台,sophisticatedstorage:decoration_table,1,可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,net.p3pp3rf1y.sophisticatedstorage.client.render.DecorationTableRenderer
+FTB 任务,任务屏幕 (5x5),ftbquests:core_task_screen,4,不建议或不能,保留原渲染,—,,任务屏幕以文字和图标为主,本轮未接管,dev.ftb.mods.ftbquests.client.TaskScreenRenderer
+核电工艺,充电站,nuclearcraft:charging_station,1,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,igentuman.nc.client.block.ChargingStationRenderer
+核电工艺,聚变堆核心,nuclearcraft:fusion_core,1,可重写,机械转动与滑动,flywheelMotion,,机械运动部件。附加物品及特殊通道保留。,待渲染批次验收,igentuman.nc.client.block.fusion.FusionCoreRenderer
+核电工艺,EXPL,nuclearcraft:expl,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,igentuman.nc.client.block.kugelblitz.EXPLRenderer
+核电工艺,黑洞,nuclearcraft:black_hole,1,不建议或不能,保留原渲染,—,,黑洞光效，自带着色器,本轮未接管,igentuman.nc.client.renderer.BlackholeRenderer
+核电工艺,涡轮机转子轴,nuclearcraft:turbine_rotor_shaft,1,可重写,机械转动与滑动,flywheelMotion,,机械运动部件。附加物品及特殊通道保留。,待渲染批次验收,igentuman.nc.client.block.turbine.TurbineRotorRenderer
+盆栽,盆栽盆,bonsaitrees3:bonsaipot,1,可重写,跨帧稳定层,flywheelSnapshots,TREE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.davenonymous.bonsaitrees3.client.BonsaiPotRenderer
+龙之研究,发电机,draconicevolution:generator,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileGenerator
+龙之研究,怪物磨床,draconicevolution:grinder,1,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileGrinder
+龙之研究,祛魔器,draconicevolution:disenchanter,1,可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileDisenchanter
+龙之研究,能量注入器,draconicevolution:energy_transfuser,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileEnergyTransfuser
+龙之研究,传送符咒基座,draconicevolution:dislocator_pedestal,1,部分可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileDislocatorPedestal
+龙之研究,高级实体探测器,draconicevolution:entity_detector,2,可重写,动态物品展示,flywheelDisplays,,支持的展示物随原有动画运动。特殊或含不受支持内容的展示回退。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileEntityDetector
+龙之研究,稳定刷怪笼,draconicevolution:stabilized_spawner,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileStabilizedSpawner
+龙之研究,电位计,draconicevolution:potentiometer,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTilePotentiometer
+龙之研究,苍穹变换器,draconicevolution:celestial_manipulator,1,只过滤,空调用过滤,skipEmptyRenderers,,仅空绘制时生效。依赖玩家状态的条件在世界绘制入口判断。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileCelestialManipulator
+龙之研究,龙箱,draconicevolution:draconium_chest,1,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.DraconiumChestTileRenderer
+龙之研究,神龙反应堆核心,draconicevolution:reactor_core,1,不建议或不能,保留原渲染,—,,核心、护盾和光束全是自带着色器,本轮未接管,com.brandon3055.draconicevolution.client.render.tile.RenderTileReactorCore
+龙之研究,反应堆稳定器,draconicevolution:reactor_stabilizer,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileReactorComponent
+龙之研究,反应堆能量注入器,draconicevolution:reactor_injector,1,可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileReactorComponent
+龙之研究,混沌水晶（部件）,draconicevolution:chaos_crystal,2,不建议或不能,保留原渲染,—,,水晶和护盾靠龙研自己的着色器，而且只在混沌岛出现,本轮未接管,com.brandon3055.draconicevolution.client.render.tile.RenderTileChaosCrystal
+龙之研究,神龙能量端口水晶,draconicevolution:io_crystal,3,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileEnergyCrystal
+龙之研究,神龙能量中继水晶,draconicevolution:relay_crystal,3,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileEnergyCrystal
+龙之研究,神龙无线能量水晶,draconicevolution:wireless_crystal,3,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,com.brandon3055.draconicevolution.client.render.tile.RenderTileEnergyCrystal
+Regions Unexplored,黄色具生荧木告示牌,regions_unexplored:sign_block_entity,44,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.SignRenderer
+Regions Unexplored,悬挂式黄色具生荧木告示牌,regions_unexplored:hanging_sign_block_entity,44,部分可重写,告示牌主体,flywheelSigns,,原版或使用相同模型的牌面。文字、发光及描边保留。,待渲染批次验收,net.minecraft.client.renderer.blockentity.HangingSignRenderer
+夸克,云,quark:cloud,1,不建议或不能,保留原渲染,—,,只存在几秒，建实例比直接画更贵,本轮未接管,org.violetmoon.quark.content.tools.client.render.be.CloudRenderer
+夸克,磁化块,quark:magnetized_block,1,不建议或不能,保留原渲染,—,,只存在几秒，建实例比直接画更贵,本轮未接管,org.violetmoon.quark.addons.oddities.client.render.be.MagnetizedBlockRenderer
+夸克,矩阵附魔台,quark:matrix_enchanting,1,可重写,书与织物、潮涌核心,flywheelMotion,,书页、旗杆、挂毯或核心部件。额外展示和原版旗布图案由原渲染器绘制。,待渲染批次验收,org.violetmoon.quark.addons.oddities.client.render.be.MatrixEnchantingTableRenderer
+夸克,铜管道玻璃箱,quark:pipe,2,部分可重写,跨帧稳定层,flywheelSnapshots,MACHINE,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,org.violetmoon.quark.addons.oddities.client.render.be.PipeRenderer
+夸克,小土豆,quark:tiny_potato,1,部分可重写,跨帧稳定层,flywheelSnapshots,DISPLAY,仅在实际渲染器匹配且跨帧几何一致时实例化。连续变化、未识别材质及超出预算走原路径。,待渲染批次验收,org.violetmoon.quark.addons.oddities.client.render.be.TinyPotatoRenderer
+夸克,海晶石箱子,quark:variant_chest,17,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,org.violetmoon.quark.content.building.client.render.be.VariantChestRenderer
+夸克,海晶石陷阱箱,quark:variant_trapped_chest,17,可重写,箱体与开盖,flywheelChests,,箱身、盖与锁扣。特殊材质和不支持的状态使用原绘制。,待渲染批次验收,org.violetmoon.quark.content.building.client.render.be.VariantChestRenderer
