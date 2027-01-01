@@ -1,6 +1,6 @@
 # 千界万锻问答包
 
-玩家只需要同版本的 `dist/SENDIMS_CHAT_PACK.md`。把这个文件拖入获准接收其中资料的对话，直接问“埃忒恩板材如何做出第一块？”或“深境证章上一级任务是什么？”。文首有版本和调查规则，文件末尾应能找到单独一行 `## [END SNAPSHOT]`。若平台截断了内容，改用下方的离线页选取证据。
+给能联网的网页 AI 发送[固定链接](https://raw.githubusercontent.com/Tonywww2/SenDims-BanForges-ModPack/main/SENDIMS_CHAT_PACK.md)和问题即可。无法读取链接时，下载同版问答包并上传。文首有版本和调查规则，文件末尾应能找到单独一行 `## [END SNAPSHOT]`。若平台截断了内容，按[分章目录](../../ai/INDEX.md)核对对应源码。
 
 具备终端的助手使用根目录 [AGENTS.md](../../../AGENTS.md)。规则维护在其中的 `QA:BEGIN` 与 `QA:END` 标记之间。生成器和离线页复用这段规则，修改规则后需重新生成。
 
@@ -51,4 +51,6 @@ python -X utf8 docs/tools/ai_builder/decompile_mods.py --mod confluence --class 
 
 ## 分发
 
-`.ai_cache/`、`.ai_build_cache/` 和 `dist/` 已加入 Git 忽略规则，发布脚本不把这些目录写入 ZIP。默认聊天包在命中时包含 `PrismaticLacewing` 反编译类，以核对召唤条件。只在授权范围内使用。若接收方无权读取第三方代码，请先将 `embed_classes` 改为 `[]` 再重建，并核对文末计数。不要公开托管源码缓存、离线页或含第三方代码的聊天包。生成器不上传资料，不调用在线模型。
+每次构建同时生成仓库根目录的 `SENDIMS_CHAT_PACK.md` 和 `docs/ai/INDEX.md`。公开版从热层直接组装，强制排除所有第三方反编译类，不受 `embed_classes` 影响。目录链接指向两个公开仓库的源文件。核实版本后，将这两个文件随整合包更新一起提交、推送到 `main`，固定链接随之更新。构建本身不会自动推送。
+
+`.ai_cache/`、`.ai_build_cache/` 和 `dist/` 已加入 Git 忽略规则，发布脚本不把这些目录写入 ZIP。私有版 `dist/SENDIMS_CHAT_PACK.md` 在命中时包含 `PrismaticLacewing` 反编译类，以核对召唤条件。仅在授权范围内使用，不要用它覆盖根目录公开版。不要公开托管源码缓存、离线页或含第三方代码的聊天包。生成器不调用在线模型。

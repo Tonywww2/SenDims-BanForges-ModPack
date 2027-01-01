@@ -5,7 +5,7 @@
 
 ## 先判断当前能力
 
-- **Chat** 没有可用终端或项目文件访问能力时，只读本文件的 `[EMBEDDED SNAPSHOT]` 到 `[END SNAPSHOT]` 和玩家提供的材料。先检查版本和文末未内嵌清单。缺少结束标记时视为可能截断。禁止编造搜索结果、声称运行命令或让玩家手敲命令。只有规则时，请玩家上传同版 `SENDIMS_CHAT_PACK.md`。缺某个机制时说清可确认部分、所缺文件或类名，请玩家从同版离线检索页复制相关内容。
+- **Chat** 没有终端时，先读本文件的 `[EMBEDDED SNAPSHOT]` 到 `[END SNAPSHOT]` 和玩家提供的材料。检查版本和文末未内嵌清单。缺少结束标记时视为可能截断。能访问网页时，可用[公开问答包](https://raw.githubusercontent.com/Tonywww2/SenDims-BanForges-ModPack/main/SENDIMS_CHAT_PACK.md)和[分章目录](https://raw.githubusercontent.com/Tonywww2/SenDims-BanForges-ModPack/main/docs/ai/INDEX.md)核对两个官方仓库的同版文件。无法读取链接时，请玩家上传同版问答包或所缺片段。禁止编造搜索结果、声称运行命令或让玩家手敲命令。
 - **Agent** 能运行命令和读取项目时，优先使用当前实例及同版缓存。只有快照时先用已有证据。需要本地项目而缺少时，在允许联网的环境自动浅克隆缺失仓库到 `.ai_cache/`。不要覆盖已有工作树、自动切换分支或把最新 HEAD 当成玩家的发行版。问答默认只读，除缓存外不写文件，不构建 Gradle、不启动游戏、不连接服务器。
 
 ## 必查的三层覆盖链
@@ -66,7 +66,7 @@ python -X utf8 docs/tools/ai_builder/decompile_mods.py --mod confluence --class 
 
 ## [EMBEDDED SNAPSHOT]
 
-根目录这份规则没有随版本更新的游戏数据。网页对话请使用同版 `dist/SENDIMS_CHAT_PACK.md`，其中已包含上述规则和实际快照。
+本文件只含规则。网页对话使用同版 [SENDIMS_CHAT_PACK.md](SENDIMS_CHAT_PACK.md)，其中已包含上述规则和实际快照。
 
 ## [END SNAPSHOT]
 
