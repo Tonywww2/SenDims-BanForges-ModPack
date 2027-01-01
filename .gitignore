@@ -121,7 +121,5 @@ config/dlc_manager/order.dc
 config/dlc_manager/servers.dc
 /SDBF_DLC/pack
 
-# 本地问答索引、克隆与反编译产物（禁止公开分发）
+# Agent 按需取回的仓库与本地调查资料
 /.ai_cache/
-/.ai_build_cache/
-/dist/
