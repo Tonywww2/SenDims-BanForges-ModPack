@@ -1,5 +1,7 @@
 # 千界·万锻｜个人难度选择 · 合约网格
 
+**实装记录**　[原生面板与十项战斗合约](./implementation.md) 记录了实际生效范围和同步文件。下方的 HTML 和截图保留设计阶段的模拟数据。
+
 SDBF r_261231 · SenDims 1.2.6 · ApricityUI 1.3.3-fix.1
 
 [58 项合约评审](./modifier-review.html)　·　[48 项基础版](./difficulty-preview.html)　·　[初选 N+6](./01-selection.png)　·　[负难度补给](./02-supplies.png)　·　[高难度叠加](./04-contracts.png)　·　[底栏预览](./05-bottom.png)　·　[最高难度确认](./03-confirmation.png)

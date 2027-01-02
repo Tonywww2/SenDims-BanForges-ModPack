@@ -34,9 +34,20 @@ let sdbfDifficultyDataSource = {
         { id: 'enemy', clientId: 'enemy', label: '敌人与受伤修正', short: '敌', order: 0 },
         { id: 'attribute', clientId: 'attributes', label: '玩家属性修正', short: '属', order: 1 },
         { id: 'mob_drop', clientId: 'drops', label: '掉落物修正', short: '掉', order: 2 },
-        { id: 'starter_item', clientId: 'items', label: '物品补给', short: '物', order: 3 }
+        { id: 'contract', clientId: 'contract', label: '战斗合约', short: '战', order: 3 },
+        { id: 'starter_item', clientId: 'items', label: '物品补给', short: '物', order: 4 }
     ],
     modifiers: [
+        { id: 'ground_duel', category: 'contract', requiredLevel: 3, short: '正面对决', score: 2, name: '正面对决', description: '与首领交战时，禁用创造飞行和装备持续飞行。保留跳跃、冲刺和短距离位移。', icon: 'minecraft:iron_boots', effect: { type: 'custom' } },
+        { id: 'pursuit', category: 'contract', requiredLevel: 5, short: '追命', score: 3, name: '追命', description: '蓝刀结束时有 30% 概率锁定你的位置。1 秒后追击，造成单段蓝刀基础伤害的 60%。', icon: 'minecraft:arrow', effect: { type: 'custom' } },
+        { id: 'blade_nature', category: 'contract', requiredLevel: 6, short: '刀剑本色', score: 2, name: '刀剑本色', description: '幻影剑和破魔矢伤害降低 90%，直接斩击伤害提高 10%。', icon: 'minecraft:iron_sword', effect: { type: 'custom' } },
+        { id: 'art_seal', category: 'contract', requiredLevel: 8, short: '绝技封印', score: 2, name: '绝技封印', description: '无法释放超 SA。普通 SA 仍可正常使用。', icon: 'minecraft:barrier', effect: { type: 'custom' } },
+        { id: 'no_regen', category: 'contract', requiredLevel: 9, short: '以攻为守', score: 3, name: '以攻为守', description: '禁用自然回血，原有饥饿消耗照常结算。成功招架额外恢复最大生命的 5%。', icon: 'minecraft:cooked_beef', effect: { type: 'custom' } },
+        { id: 'blood_tip', category: 'contract', requiredLevel: 10, short: '刀尖饮血', score: 2, name: '刀尖饮血', description: '成功招架时，基础回复从最大生命的 20% 降至 10%。额外招架治疗量不变。', icon: 'minecraft:redstone', effect: { type: 'custom' } },
+        { id: 'echo', category: 'contract', requiredLevel: 14, short: '灾厄回响', score: 3, name: '灾厄回响', description: '蓝刀预判落点，1.5 秒后爆发。半径 4 格，向上 32 格、向下 6 格，基础伤害为最大生命的 20%。', icon: 'minecraft:lightning_rod', effect: { type: 'custom' } },
+        { id: 'hunt', category: 'contract', requiredLevel: 14, short: '无尽追猎', score: 3, name: '无尽追猎', description: '首领会多追击你 10 秒。连续 12 秒未受伤后，每秒恢复最大生命的 1%。', icon: 'minecraft:wolf_spawn_egg', effect: { type: 'custom' } },
+        { id: 'mortal', category: 'contract', requiredLevel: 18, short: '凡人之躯', score: 5, name: '凡人之躯', description: '抗性提升、保护附魔、神化词条和宝石、神圣斗篷、汇流饰品等减伤效果减半。护甲、吸收和主动防御不变。', icon: 'minecraft:shield', effect: { type: 'custom' } },
+        { id: 'finale', category: 'contract', requiredLevel: 18, short: '最后的演出', score: 4, name: '最后的演出', description: '32 格内有生命低于 30% 的首领时，承伤增加 30 个百分点，治疗减半。成功招架或闪避后暂停 5 秒。', icon: 'minecraft:totem_of_undying', effect: { type: 'custom' } },
         { id: 'soul_tiny', category: 'starter_item', requiredLevel: 0, short: '破碎的耀魂', score: 0, name: '耀魂碎片补给', description: '获得 1 个耀魂碎片。', icon: 'slashblade:proudsoul_tiny', effect: { type: 'item', item: 'slashblade:proudsoul_tiny', count: 1 } },
         { id: 'skip_skyblock', category: 'starter_item', requiredLevel: 0, short: '跳过空岛', score: 0, name: '跳过初始空岛部分', description: '获得豆腐世界传送仪式所需材料：烤豆腐块 ×18、苔藓块 ×2、豆腐魔杖 ×2。', icon: 'tofucraft:tofustick', effect: { type: 'item', items: [{ item: 'tofucraft:blocktofugrilled', count: 18 }, { item: 'minecraft:moss_block', count: 2 }, { item: 'tofucraft:tofustick', count: 2 }] } },
         { id: 'skip_tofu_world', category: 'starter_item', requiredLevel: 0, short: '跳过豆腐', score: 0, name: '跳过豆腐世界部分', description: '获得深境一层传送仪式所需材料：深境证章 ×1、裂纹砖块 ×18、砖块 ×2。', icon: 'slashblade_sendims:deeprealm_certificate', effect: { type: 'item', items: [{ item: 'slashblade_sendims:deeprealm_certificate', count: 1 }, { item: 'biomemakeover:cracked_bricks', count: 18 }, { item: 'minecraft:bricks', count: 2 }] } },

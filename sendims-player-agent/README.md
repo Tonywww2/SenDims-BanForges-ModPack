@@ -23,7 +23,18 @@ npm.cmd start
 
 开发调试可运行 `npm.cmd run dev`。生产部署只需 `dist/` 下的文件，或 `sendims-static.zip`。压缩包根层是 `index.html`，可用于支持 ZIP 导入的静态托管。不要部署整个游戏目录、仓库、源代码工作目录或 `.check/`。没有部署站点时用本机地址访问，不要双击打开 HTML。若子路径部署，访问包含尾部斜杠的站点目录地址，并允许相同路径携带授权回调参数。预览服务器不需要接收上传或代理模型请求。
 
-线上使用 HTTPS，回调和主窗口必须同源。不要给页面加第三方脚本、统计插件或会记录完整查询参数的访问日志。建议在托管平台为本站独立划分域名并配置禁止嵌入的响应头。API 请求直连 OpenRouter，玩家网络需能访问该平台。
+### Cloudflare Pages
+
+[正式站点](https://sendims-player-agent.pages.dev/)使用 Cloudflare Pages 直接上传，项目名为 `sendims-player-agent`，生产分支为 `main`。当前未关联 GitHub 自动部署。更新时，在本目录中使用已登录的 Wrangler 运行以下命令。
+
+```powershell
+npm.cmd run package
+if ($LASTEXITCODE -eq 0) {
+    npm.cmd exec --yes --package=node@22.24.0 --package=wrangler@4.177.0 -- wrangler pages deploy ./dist --project-name sendims-player-agent --branch main
+}
+```
+
+线上使用 HTTPS，回调和主窗口必须同源。`public/_headers` 随构建复制到站点根目录，配置禁止嵌入、隐藏来源网址和禁止猜测文件类型的响应头。不要给页面加第三方脚本、统计插件或会记录完整查询参数的访问日志。API 请求直连 OpenRouter，玩家网络需能访问该平台。
 
 ## 授权与模型
 

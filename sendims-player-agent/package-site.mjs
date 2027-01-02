@@ -2,7 +2,7 @@ import {readFileSync,readdirSync,writeFileSync} from 'node:fs'
 import {zipSync} from 'fflate'
 
 // Only the built site. Never walk up into the instance or include local test data.
-const files=['index.html','forge.svg']
+const files=['index.html','forge.svg','_headers','_routes.json']
 for(const dir of ['assets','data']){
   for(const entry of readdirSync('dist/'+dir,{withFileTypes:true})){
     if(!entry.isFile()||!(/^[\w.-]+\.(css|js)$/.test(entry.name)&&dir==='assets'||

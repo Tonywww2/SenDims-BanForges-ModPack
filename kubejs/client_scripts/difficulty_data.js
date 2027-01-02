@@ -25,6 +25,14 @@ let localizeDifficultyConfig = configText => {
     return JSON.stringify(data);
 };
 
+let $SdbfDifficultyScreen = Java.loadClass('com.tonywww.slashblade_sendims.client.difficulty.DifficultyScreen');
+let $SdbfDangerZones = Java.loadClass('com.tonywww.slashblade_sendims.client.difficulty.DangerZones');
+NetworkEvents.dataReceived('sdbf_difficulty_warning', event => $SdbfDangerZones.receive(event.getData()));
+NetworkEvents.dataReceived('sdbf_difficulty_duel', event => {
+    if (event.player) event.player.persistentData.putBoolean('sdbf.client.ground_duel', event.getData().getBoolean('active'));
+});
 NetworkEvents.dataReceived('sdbf_difficulty_data', event => {
-    global.sdbfDifficultyDataJson = localizeDifficultyConfig(event.getData().getString('json'));
+    let data = event.getData();
+    $SdbfDifficultyScreen.open(localizeDifficultyConfig(data.getString('json')), data.getInt('level'),
+        data.getBoolean('locked'), String(data.getString('active')));
 });

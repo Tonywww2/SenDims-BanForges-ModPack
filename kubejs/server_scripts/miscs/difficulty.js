@@ -4,7 +4,6 @@ let $DifficultyRules = Java.loadClass('com.tonywww.slashblade_sendims.kubejs.Dif
 let difficultyRules = new $DifficultyRules();
 let DIFFICULTY_SUB_STAGE_PREFIX = 'sdbf_difficulty_sub_';
 let DIFFICULTY_LOCK_STAGE = 'sdbf_difficulty_locked';
-let DIFFICULTY_UI_PATH = 'screens/difficulty.html';
 let DIFFICULTY_DATA_CHANNEL = 'sdbf_difficulty_data';
 let DEFAULT_DIFFICULTY_ID = 'n_0';
 let DEFAULT_X_PAGE = 1;
@@ -287,12 +286,12 @@ let openDifficultyScreen = player => {
     syncDifficultyStages(player);
     let configPacket = new $CompoundTag();
     configPacket.putString('json', difficultyDataJson);
+    configPacket.putInt('level', getPlayerDifficulty(player).level);
+    configPacket.putBoolean('locked', player.stages.has(DIFFICULTY_LOCK_STAGE));
+    configPacket.putString('active', subModifierDefinitions
+        .filter(modifier => player.stages.has(DIFFICULTY_SUB_STAGE_PREFIX + modifier.id))
+        .map(modifier => modifier.id).join(' '));
     player.sendData(DIFFICULTY_DATA_CHANNEL, configPacket);
-    player.server.scheduleInTicks(1, callback => {
-        if (!isRealPlayer(player)) return;
-        console.info(`[SDBF Difficulty] Opening AUI for ${player.username}`);
-        ApricityUI.openScreen(player, DIFFICULTY_UI_PATH);
-    });
 };
 global.openDifficultyScreen = openDifficultyScreen;
 
@@ -642,18 +641,31 @@ global.applyDifficultySelectionFromCmd = (c, Arguments) => {
         c.source.sendFailure(Text.translatable('kubejs.difficulty.player_only'));
         return 0;
     }
-    initializePlayerDifficulty(player);
+    return applyDifficultyDraft(player, Arguments.INTEGER.getResult(c, 'level'),
+        $StringArgumentType.getString(c, 'subIds'), message => c.source.sendFailure(message));
+};
 
-    let level = Arguments.INTEGER.getResult(c, 'level');
+// Use the same atomic validation for the native panel and the command fallback.
+NetworkEvents.dataReceived('sdbf_difficulty_apply', event => {
+    let player = event.player;
+    if (!isRealPlayer(player)) return;
+    let data = event.getData();
+    let ids = String(data.getString('ids'));
+    if (!data.contains('level') || !ids || ids.length > 8192) return;
+    applyDifficultyDraft(player, data.getInt('level'), ids, message => player.tell(message.color(Color.RED)));
+});
+
+let applyDifficultyDraft = (player, level, ids, failure) => {
+    initializePlayerDifficulty(player);
     let target = axisByLevel[level];
     if (!target) {
-        c.source.sendFailure(Text.translatable('kubejs.difficulty.invalid_index'));
+        failure(Text.translatable('kubejs.difficulty.invalid_index'));
         return 0;
     }
 
-    let result = difficultyRules.applySelection(player, target.id, $StringArgumentType.getString(c, 'subIds'));
+    let result = difficultyRules.applySelection(player, target.id, ids);
     if (result.failure()) {
-        c.source.sendFailure(Text.translatable(result.failure()));
+        failure(Text.translatable(result.failure()));
         return 0;
     }
     if (result.axisChanged()) {
